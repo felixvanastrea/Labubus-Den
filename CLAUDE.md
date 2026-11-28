@@ -310,6 +310,12 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   entries. The quest got `end: 2026-11-26`; the spotlight shows the midterm until 2 December unless she says otherwise.
   Pushed after the exam's time was over.
 
+- 28 November 2026 (Abi): the endocrinology midterm came off the homepage (spotlight `until` 2026-11-27). New quest: the
+  cardiovascular surgery midterm (`cvsurg-midterm-2026`, Wednesday 2 December), Pr Benyoussef's four lectures so far:
+  peripheral artery disease (`C.pad` by concept, since the `C-pad` topic also holds carotid stenosis), acute limb ischemia
+  (`C-ali`), abdominal aortic aneurysm (`C-aaa`), deep vein thrombosis (`C-dvt`); 18 questions (7, 3, 8, 3), no
+  explanations yet.
+
 ## Crossing out and marks (from UWorld and AMBOSS, October 2026)
 
 - Crossing out: a right-click, a long press on a phone (480 ms; iPhones send no contextmenu, and the tap that ends the
