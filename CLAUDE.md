@@ -316,6 +316,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   (`C-ali`), abdominal aortic aneurysm (`C-aaa`), deep vein thrombosis (`C-dvt`); 18 questions (7, 3, 8, 3), no
   explanations yet.
 
+- 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
+  says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
+  double-check. / Claude's suggested answers. Check them against your course.); "Marked red" and "No answers yet" lost
+  "in the doc" too. Keep the docs out of anything classmates read.
+
 ## Crossing out and marks (from UWorld and AMBOSS, October 2026)
 
 - Crossing out: a right-click, a long press on a phone (480 ms; iPhones send no contextmenu, and the tap that ends the

@@ -2781,10 +2781,10 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   const KEY_SHORT = { official: 'Official', checked: 'Checked', proposed: 'Proposed', claude: 'Claude', none: 'No key' };
   const KEY_LONG = { official: 'Official answer', checked: 'Checked against lecture', proposed: 'Proposed answer', claude: "Claude's suggested answer", none: 'No answer key' };
   const KEY_LEGEND = {
-    official: 'Official answer key',
-    checked: 'Checked against the S5 lectures: every marked answer is backed by a lecture slide, an official key on a copy of the question, or textbook medicine.',
-    proposed: 'Proposed answers, green in the doc. Not official, so double-check.',
-    claude: "Nothing was highlighted in the doc, so these are Claude's suggested answers, each with a short reason. Check them against your course.",
+    official: 'Official answer key.',
+    checked: 'Checked against the lectures.',
+    proposed: 'Proposed answers. Not official, so double-check.',
+    claude: "Claude's suggested answers. Check them against your course.",
     none: "No answer marked yet, so these can't be graded yet"
   };
   // ---------- semesters ----------
@@ -3767,7 +3767,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '97ea2d2ccc00', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '08b2ece81348', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -7528,7 +7528,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
     return `<span class="bar-line" aria-hidden="true"><i class="r" style="width:${pct(st.right)}%"></i><i class="w" style="width:${pct(st.wrong)}%"></i></span>`;
   }
   function metaLine(st) {
-    if (!st.keyed) return 'No answers in the doc yet';
+    if (!st.keyed) return 'No answers yet';
     if (st.right + st.wrong === 0) return `${fmtN(st.keyed)} to answer`;
     return `${fmtN(st.right)} right · ${fmtN(st.wrong)} wrong · ${fmtN(st.left)} left`;
   }
@@ -9354,7 +9354,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
             <span class="qn" title="Question number in this exam set">Q${esc(q.n)}</span>${topicName}<span>${esc(setLabel(q))}${q.chapter ? ' · ' + esc(q.chapter) : ''}</span>
             ${stars ? cstChip(q, stars) : repBadge(rep)}
             <span class="key ${k}">${KEY_LONG[k]}</span>
-            ${q.flag ? `<span class="key flag" title="This question's text is highlighted red in the doc, with no legend">Marked red in the doc</span>` : ''}
+            ${q.flag ? `<span class="key flag" title="This question was marked red, with no explanation">Marked red</span>` : ''}
           </div>
           ${stars ? cstCard(q, stars) : ''}
           ${alsoIn}
