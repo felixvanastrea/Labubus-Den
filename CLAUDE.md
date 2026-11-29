@@ -313,8 +313,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - 28 November 2026 (Abi): the endocrinology midterm came off the homepage (spotlight `until` 2026-11-27). New quest: the
   cardiovascular surgery midterm (`cvsurg-midterm-2026`, Wednesday 2 December), Pr Benyoussef's four lectures so far:
   peripheral artery disease (`C.pad` by concept, since the `C-pad` topic also holds carotid stenosis), acute limb ischemia
-  (`C-ali`), abdominal aortic aneurysm (`C-aaa`), deep vein thrombosis (`C-dvt`); 18 questions (7, 3, 8, 3), no
-  explanations yet.
+  (`C-ali`), abdominal aortic aneurysm (`C-aaa`); 18 questions (7, 3, 8, 3), no explanations yet. 29 November (Abi: "we won't be tested
+  on it"): deep vein thrombosis came out, 15 questions.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so

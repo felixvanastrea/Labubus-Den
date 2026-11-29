@@ -1,7 +1,7 @@
 {
  "current": ["cvsurg-midterm-2026"],
  "quests": [
-  {"id": "cvsurg-midterm-2026", "title": "Cardiovascular surgery midterm", "module": "cardio-vascular-system-disease", "due": "2026-12-02", "goal": 80, "topics": [{"name": "Peripheral artery disease", "concepts": ["C.pad"]}, {"name": "Acute limb ischemia", "lecture": "C-ali"}, {"name": "Abdominal aortic aneurysm", "lecture": "C-aaa"}, {"name": "Deep vein thrombosis", "lecture": "C-dvt"}], "note": "Pr Benyoussef’s four lectures so far: peripheral artery disease, acute limb ischemia, abdominal aortic aneurysm and deep vein thrombosis."},
+  {"id": "cvsurg-midterm-2026", "title": "Cardiovascular surgery midterm", "module": "cardio-vascular-system-disease", "due": "2026-12-02", "goal": 80, "topics": [{"name": "Peripheral artery disease", "concepts": ["C.pad"]}, {"name": "Acute limb ischemia", "lecture": "C-ali"}, {"name": "Abdominal aortic aneurysm", "lecture": "C-aaa"}], "note": "Pr Benyoussef’s lectures: peripheral artery disease, acute limb ischemia and abdominal aortic aneurysm."},
   {
    "id": "gi-midterm-2026",
    "title": "Gastroenterology midterm",
