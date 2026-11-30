@@ -313,8 +313,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - 28 November 2026 (Abi): the endocrinology midterm came off the homepage (spotlight `until` 2026-11-27). New quest: the
   cardiovascular surgery midterm (`cvsurg-midterm-2026`, Wednesday 2 December), Pr Benyoussef's four lectures so far:
   peripheral artery disease (`C.pad` by concept, since the `C-pad` topic also holds carotid stenosis), acute limb ischemia
-  (`C-ali`), abdominal aortic aneurysm (`C-aaa`); 18 questions (7, 3, 8, 3), no explanations yet. 29 November (Abi: "we won't be tested
-  on it"): deep vein thrombosis came out, 15 questions.
+  (`C-ali`), abdominal aortic aneurysm (`C-aaa`); 18 questions (7, 3, 8, 3). 29 November (Abi: "we won't be tested
+  on it"): deep vein thrombosis came out, 15 questions. Explanations for all 15 on 30 November 2026 (Abi: the quest's
+  questions had none), from Pr Benyoussef's three decks in Abi's Drive (lectures `vasc-pad`, `vasc-ali`, `vasc-aaa`); no key
+  contradicted the slides. The slides don't rank AAA risk factors or say who to screen: C69 (smoking) and C71 (men 65 to 75
+  who ever smoked) lean on standard teaching, and C71's line says the slides only make ultrasound the screening test.
+  Same day (Abi: "why is acute ischemia question in peripheral artery disease"): the three acute limb ischemia questions carry
+  the `C.pad` concept too, so the PAD topic listed them as well as their own; it now drops them (`drop`: C43, C286, C341,
+  C99). Topics: PAD 4, ALI 3, AAA 8.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so

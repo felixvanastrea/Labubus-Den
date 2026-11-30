@@ -172,9 +172,36 @@
     "endo-thyroiditis": {
       "title": "Thyroiditis (Pr El Aziz)",
       "added": "2026-11-21"
+    },
+    "vasc-pad": {
+      "title": "Peripheral artery disease (Pr Benyoussef)",
+      "added": "2026-11-30"
+    },
+    "vasc-ali": {
+      "title": "Acute limb ischemia (Pr Benyoussef)",
+      "added": "2026-11-30"
+    },
+    "vasc-aaa": {
+      "title": "Abdominal aortic aneurysm (Pr Benyoussef)",
+      "added": "2026-11-30"
     }
   },
   "questions": {
+    "C74": {"lecture": "vasc-pad", "A": "No: the diagnosis is easy, but the pulses are decreased or absent, never increased.", "B": "Yes: that's the lecture's definition; atherosclerosis causes 80% of cases.", "C": "No: smoking, hypertension, diabetes and dyslipidemia are usually present.", "D": "Yes: ulcers and gangrene are stage 4 of Fontaine and Leriche."},
+    "C328": {"lecture": "vasc-pad", "A": "Yes: that's the lecture's definition; atherosclerosis causes 80% of cases.", "B": "Yes: ulcers and gangrene are stage 4 of Fontaine and Leriche.", "C": "No: the diagnosis is easy, but the pulses are decreased or absent, never increased.", "D": "Yes: smoking, hypertension, diabetes and dyslipidemia are often present."},
+    "C348": {"lecture": "vasc-pad", "A": "Yes: that's the lecture's definition; atherosclerosis causes 80% of cases.", "B": "Yes: ulcers and gangrene are stage 4 of Fontaine and Leriche.", "C": "No: the diagnosis is easy, but the pulses are decreased or absent, never increased.", "D": "Yes: smoking, hypertension, diabetes and dyslipidemia are often present."},
+    "C70": {"lecture": "vasc-pad", "A": "No: an asymptomatic patient is stage 1; critical ischemia means rest pain or trophic lesions.", "B": "No: claudication, however severe, is stage 2; critical ischemia starts with rest pain.", "C": "Yes: rest pain is stage 3 and trophic lesions stage 4.", "D": "Yes: that's the definition: 15 days or more, with toe pressure under 30 mmHg or ankle pressure under 50 mmHg."},
+    "C43": {"lecture": "vasc-ali", "A": "Yes: atrial fibrillation is the classic source of a cardiac embolus.", "B": "No: tests must never delay revascularization; the cause is looked for afterwards.", "C": "Yes: Fogarty embolectomy is the treatment of choice for an embolus on a healthy artery.", "D": "No: valve disease, mainly mitral, is a classic source of emboli."},
+    "C286": {"lecture": "vasc-ali", "A": "Yes: emboligenic valve disease is mostly mitral, such as mitral stenosis.", "B": "Yes: atrial fibrillation is the classic source of a cardiac embolus.", "C": "No: tests must never delay revascularization; the cause is looked for afterwards.", "D": "Yes: Fogarty embolectomy is the treatment of choice for an embolus on a healthy artery."},
+    "C99": {"lecture": "vasc-ali", "A": "No: the limb is cold and pale, with no pulse below the block.", "B": "No: that's chronic PAD; acute ischemia starts suddenly.", "C": "Yes: pallor, coldness and absent pulses are classic signs (the 4 Ps: pain, pallor, paralysis, pulselessness).", "D": "Yes: the pain starts abruptly, like a whiplash."},
+    "C39": {"lecture": "vasc-aaa", "A": "No: risk factors point to an atheromatous aneurysm, not Behçet's.", "B": "Yes: venous thrombosis is part of Behçet's disease.", "C": "Yes: mouth and genital (bipolar) aphthosis is the hallmark of Behçet's.", "D": "No: Behçet's aneurysms affect young patients; old age fits atherosclerosis."},
+    "C279": {"lecture": "vasc-aaa", "A": "Yes: Behçet's aneurysms affect young patients.", "B": "Yes: mouth and genital (bipolar) aphthosis is the hallmark of Behçet's.", "C": "No: risk factors point to an atheromatous aneurysm, not Behçet's.", "D": "Yes: venous thrombosis is part of Behçet's disease."},
+    "C331": {"lecture": "vasc-aaa", "A": "Yes: the sac's clot can block the aorta (Leriche syndrome, acute ischemia of both legs) or throw emboli (blue toe syndrome).", "B": "No: pericarditis isn't one; the complications are rupture, fissuring, compression, thrombosis and embolism.", "C": "Yes: \"crackling\" is fissuring, the stage just before rupture.", "D": "Yes: \"breakup\" is rupture, the deadliest complication."},
+    "C69": {"lecture": "vasc-aaa", "A": "No: men are affected about 10 times more often than women.", "B": "Yes: smoking is the strongest risk factor; the slides pair it with hypertension.", "C": "No: AAA is a disease of people over 65.", "D": "No: atherosclerosis underlies 85% of AAAs; low cholesterol doesn't raise the risk."},
+    "C71": {"lecture": "vasc-aaa", "A": "No: women and people under 65 without risk factors are not screened.", "B": "Yes: the slides make ultrasound the screening test, and men 65 to 75 who have ever smoked are the group usually screened.", "C": "No: AAA is rare at 40, so screening is targeted, not for everyone.", "D": "No: too young and never smoked, so very low risk."},
+    "C277": {"lecture": "vasc-aaa", "A": "No: shrinking is not an indication; size, growth and complications are.", "B": "Yes: growth over 5 mm in a year calls for surgery even under 5 cm.", "C": "Yes: compression is a complication, and complications are indications.", "D": "Yes: over 5 cm is the size threshold for surgery."},
+    "C100": {"lecture": "vasc-aaa", "A": "No: 5 to 7% is the risk of planned surgery, not of rupture.", "B": "No: rupture is the deadliest complication of an aneurysm.", "C": "No: far too low; even emergency surgery loses about half.", "D": "Yes: emergency surgery alone has about 50% mortality, and many die before reaching hospital."},
+    "C102": {"lecture": "vasc-aaa", "A": "No: rupture is painful; a swollen leg without pain suggests a venous problem.", "B": "No: that's an intact aneurysm; rupture brings pain and shock.", "C": "Yes: pain with hypotension, then collapse, is the classic rupture (retroperitoneal in 80%).", "D": "No: rupture pain is sudden and severe, with hypotension."},
     "E176": {"lecture": "endo-hypo", "A": "Yes: myxoedema, the infiltrated skin, is the typical skin sign.", "B": "No: hirsutism points to androgen excess, not hypothyroidism.", "C": "Yes: thick, dry, waxy skin.", "D": "No: melanoderma is Addison's disease; hypothyroid skin is pale and yellowish."},
     "E177": {"lecture": "endo-hypo", "A": "No: central hypothyroidism has a low or normal TSH; here it's high.", "B": "Yes: high TSH with low FT4 is overt primary hypothyroidism.", "C": "Yes: anti-TPO point to Hashimoto's, the commonest cause.", "D": "No: subclinical means high TSH with normal FT4; here FT4 is low."},
     "E178": {"lecture": "endo-hyper", "A": "Yes: fever, severe tachycardia, dehydration and confusion in untreated Graves' is thyroid storm.", "B": "Yes: it's a life-threatening emergency.", "C": "No: hyperthermia is the feature, not hypothermia.", "D": "No: it's a severe, life-threatening complication."},
