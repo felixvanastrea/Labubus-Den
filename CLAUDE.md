@@ -429,7 +429,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   and biostatistics, Y biophysics, L learning methods. Every key is Claude's from knowledge (`knowledge/<set>.txt`), not yet
   checked against the S1 lectures, and says so; the About line then reads "Claude's for now". Doubtful: A36 of the 2022
   second session (every option passes the greater sciatic foramen), the Dec 2025 mock's "thoracic outlet" (inlet or outlet?),
-  Jan 2023 cell biology Q24 ("death ligands"). Topics added that aren't on Abi's list: LM-09 Medical terminology, LM-10
+  Jan 2023 cell biology Q24 ("death ligands"). 1 December 2026 (Abi): A108 ("thoracic outlet") is BD, esophagus and aorta (the inferior aperture), not
+  the subclavian artery; `knowledge/anat-mock.txt` changed, with a Corrections entry in the S1 update log. Topics added that aren't on Abi's list: LM-09 Medical terminology, LM-10
   Clinical basics (vital signs, fever, nutrition, history taking), BY-20 Hearing (ask her). Statistical tests sit in BP-03.
   Dropped: a public health question with two options cut off, and the (2S)-alanine question whose figure carries someone's
   circles. Figures: `img/efm1-s1-*.webp`. Y17/Y40 (PV = nRT) print as a key conflict only because "P.V = n.R.T" and

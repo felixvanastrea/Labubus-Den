@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-01-s1-fix",
+  "date": "2026-12-01",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "items": [
+   "Anatomy I mock, the thoracic outlet question: the answer is now the esophagus and the aorta."
+  ]
+ },
+ {
   "id": "2026-11-28-s1-drive",
   "date": "2026-11-28",
   "title": "125 more S1 questions",
