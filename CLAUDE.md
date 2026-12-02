@@ -321,6 +321,13 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Same day (Abi: "why is acute ischemia question in peripheral artery disease"): the three acute limb ischemia questions carry
   the `C.pad` concept too, so the PAD topic listed them as well as their own; it now drops them (`drop`: C43, C286, C341,
   C99). Topics: PAD 4, ALI 3, AAA 8.
+- 2 December 2026 (Abi: "remove the quest and add the midterm"): the cardiovascular surgery midterm 2026–2027 (C395–C409, set
+  `s5-2627-cardio-vascular-system-disease-midterm-cardiovascular-surgery-2026-2027`, `added` that day), all 15 from the Evalbox
+  page (her name left out). No answers marked: `key: "claude"`, from Pr Benyoussef's PAD, ALI and AAA decks and the official
+  keys of their past copies (Behçet, embolic ALI, critical ischemia, AAA indications, PAD definition), with explanations, placed
+  by `lectures.json` `q` entries. Q8 is AC (the PAD slides list heparin/LMWH among medical means, for stages 3 and 4); Q4 B
+  (5.5 cm) is standard teaching, the slides' indication slide reads empty. The quest got `end: 2026-12-02`; the spotlight
+  shows the midterm until 8 December unless she says otherwise. Pushed after the exam's time was over.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so

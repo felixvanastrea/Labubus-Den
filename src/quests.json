@@ -1,7 +1,7 @@
 {
  "current": ["cvsurg-midterm-2026"],
  "quests": [
-  {"id": "cvsurg-midterm-2026", "title": "Cardiovascular surgery midterm", "module": "cardio-vascular-system-disease", "due": "2026-12-02", "goal": 80, "topics": [{"name": "Peripheral artery disease", "concepts": ["C.pad"], "drop": ["C43", "C286", "C341", "C99"]}, {"name": "Acute limb ischemia", "lecture": "C-ali"}, {"name": "Abdominal aortic aneurysm", "lecture": "C-aaa"}], "note": "Pr Benyoussef’s lectures: peripheral artery disease, acute limb ischemia and abdominal aortic aneurysm."},
+  {"id": "cvsurg-midterm-2026", "title": "Cardiovascular surgery midterm", "module": "cardio-vascular-system-disease", "due": "2026-12-02", "goal": 80, "topics": [{"name": "Peripheral artery disease", "concepts": ["C.pad"], "drop": ["C43", "C286", "C341", "C99"]}, {"name": "Acute limb ischemia", "lecture": "C-ali"}, {"name": "Abdominal aortic aneurysm", "lecture": "C-aaa"}], "note": "Pr Benyoussef’s lectures: peripheral artery disease, acute limb ischemia and abdominal aortic aneurysm.", "end": "2026-12-02"},
   {
    "id": "gi-midterm-2026",
    "title": "Gastroenterology midterm",
@@ -399,5 +399,5 @@
    "note": "Pr El Aziz’s three thyroid function lectures: hypothyroidism, hyperthyroidism and thyroiditis."
   }
  ],
- "spotlight": {"set": "s5-2627-endocrinology-midterm-endocrinology-2026-2027", "title": "Endocrinology midterm 2026–2027", "from": "2026-11-26", "until": "2026-11-27", "note": "Today’s endocrinology midterm, as it was given, answered from Pr El Aziz’s thyroid lectures."}
+ "spotlight": {"set": "s5-2627-cardio-vascular-system-disease-midterm-cardiovascular-surgery-2026-2027", "title": "Cardiovascular surgery midterm 2026–2027", "from": "2026-12-02", "until": "2026-12-08", "note": "Today’s cardiovascular surgery midterm, as it was given, answered from Pr Benyoussef’s vascular lectures."}
 }
