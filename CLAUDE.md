@@ -328,6 +328,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   by `lectures.json` `q` entries. Q8 is AC (the PAD slides list heparin/LMWH among medical means, for stages 3 and 4); Q4 B
   (5.5 cm) is standard teaching, the slides' indication slide reads empty. The quest got `end: 2026-12-02`; the spotlight
   shows the midterm until 8 December unless she says otherwise. Pushed after the exam's time was over.
+- 5 December 2026 (Abi): the cardiovascular surgery midterm came off the homepage (spotlight `until` 2026-12-04). New quest:
+  the thoracic surgery midterm (`thoracic-midterm-2026`, Thursday 10 December), Dr Bencheqroun's two lectures: chest trauma
+  (`R-trauma`, 8) and thoracic surgery infectious diseases (`R-hydatid`, the topic that lecture holds: 10 hydatid cyst
+  questions); 18 questions. His infectious diseases deck (80 MB .pptx) still reads empty and there's no chest trauma deck in
+  the folder, so aspergilloma (`R-fungal`) and empyema questions aren't in the quest until Abi says the lecture covers them.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
