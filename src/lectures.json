@@ -13,7 +13,7 @@
       {"id": "R-viral", "name": "Viral pneumonia", "take": ["R.viral", "R.covid"], "lectures": [{"t": "Acute viral pneumonia", "n": 4, "by": "Pr Nahid Zaghba", "file": "1Lezxh5QONlGioQSNFkgw3ERoEiXVwAUU"}]},
       {"id": "R-nosocomial", "name": "Nosocomial pneumonia", "take": ["R.nosocomial"], "lectures": [{"t": "Nosocomial pneumonia", "n": 5, "by": "Pr Nahid Zaghba", "file": "106kzlf89e7irxFxGqzKxiKzTgzJvPzyj"}]},
       {"id": "R-bronchiectasis", "name": "Bronchiectasis", "take": ["R.bronchiectasis", "R.hemoptysis"], "lectures": [{"t": "Bronchiectasis", "n": 6, "by": "Pr Nahid Zaghba", "file": "1neFYIpj2g7SY2v6dM4a71pyM55610tQx"}, {"t": "Bronchiectasis surgery", "by": "Dr Bencheqroun", "file": "1mOc4mVvwQRIABe5q_7zCkLiZ0mX41gPm"}]},
-      {"id": "R-fungal", "name": "Respiratory fungal infections", "take": ["R.aspergilloma"], "lectures": [{"t": "Respiratory fungal infections", "n": 7, "by": "Pr Nahid Zaghba", "file": "14qmDMdSMzXSC1zOD1b2D08Ld8jyBM-j-"}]},
+      {"id": "R-fungal", "name": "Respiratory fungal infections", "take": ["R.aspergilloma"], "lectures": [{"t": "Respiratory fungal infections", "n": 7, "by": "Pr Nahid Zaghba", "file": "14qmDMdSMzXSC1zOD1b2D08Ld8jyBM-j-"}, {"t": "Thoracic surgery: infectious diseases", "by": "Dr Bencheqroun", "file": "19atkfJgJM05ogiLt2bCqMTFw2eJvYu8a"}]},
       {"id": "R-aids", "name": "Respiratory infections in AIDS", "take": ["R.hiv"], "lectures": [{"t": "Respiratory infections in AIDS", "n": 8, "by": "Pr Nahid Zaghba", "file": "1SUkqX32iPsSUpDmDZvnHo5Xpv6yUxQwi"}]},
       {"id": "R-osas", "name": "Sleep apnea (OSAS)", "take": ["R.osas"], "lectures": [{"t": "Obstructive sleep apnea syndrome", "n": 9, "by": "Pr Nahid Zaghba", "file": "1a-MG_nOHOUe75UrN-i3zKfZyRCU7ZT5a"}]},
       {"id": "R-asthma", "name": "Asthma", "take": ["R.asthma"], "lectures": [{"t": "Asthma", "n": 10, "by": "Pr Nahid Zaghba", "file": "1-v-ycgHZ7orp1VT7ZCLlu6p-34bEsYz1"}]},
@@ -31,7 +31,7 @@
       {"id": "R-cancer-surgery", "name": "Lung cancer surgery", "take": ["R.surgery"], "lectures": [{"t": "Surgery of lung cancer", "file": "1agyIX71B6nkEw-3OW1d7dBoNucpogzls"}]},
       {"id": "R-pleural", "name": "Pleural effusion", "take": ["R.pleural", "R.pleural-tb", "R.pleural-malig", "R.empyema"], "lectures": [], "note": "no lecture in the folder"},
       {"id": "R-pneumothorax", "name": "Pneumothorax", "take": ["R.pneumothorax"], "lectures": [], "note": "no lecture in the folder"},
-      {"id": "R-trauma", "name": "Chest trauma", "take": ["R.trauma"], "lectures": [], "note": "no lecture in the folder"},
+      {"id": "R-trauma", "name": "Chest trauma", "take": ["R.trauma"], "lectures": [{"t": "Thoracic trauma", "by": "Dr Bencheqroun"}], "note": "the deck came from Abi as a PDF (5 December 2026), not in the Drive folder"},
       {"id": "R-mediastinum", "name": "Mediastinal tumours", "take": ["R.mediastinum"], "lectures": [], "note": "no lecture in the folder"}
     ],
     "cardio-vascular-system-disease": [

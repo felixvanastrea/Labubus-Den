@@ -1,7 +1,7 @@
 {
  "current": ["thoracic-midterm-2026"],
  "quests": [
-  {"id": "thoracic-midterm-2026", "title": "Thoracic surgery midterm", "module": "respiratory-system-diseases", "due": "2026-12-10", "goal": 80, "topics": [{"name": "Chest trauma", "lecture": "R-trauma"}, {"name": "Thoracic surgery: infectious diseases", "lecture": "R-hydatid"}], "note": "Dr Bencheqroun’s two thoracic surgery lectures: chest trauma and infectious diseases."},
+  {"id": "thoracic-midterm-2026", "title": "Thoracic surgery midterm", "module": "respiratory-system-diseases", "due": "2026-12-10", "goal": 80, "topics": [{"name": "Chest trauma", "lecture": "R-trauma"}, {"name": "Bronchiectasis", "lecture": "R-bronchiectasis"}, {"name": "Aspergilloma", "lecture": "R-fungal"}, {"name": "Pulmonary hydatid cyst", "lecture": "R-hydatid"}], "note": "Pr Bencheqroun’s two thoracic surgery lectures: thoracic trauma, and infectious diseases (bronchiectasis, aspergilloma, hydatid cyst)."},
   {"id": "cvsurg-midterm-2026", "title": "Cardiovascular surgery midterm", "module": "cardio-vascular-system-disease", "due": "2026-12-02", "goal": 80, "topics": [{"name": "Peripheral artery disease", "concepts": ["C.pad"], "drop": ["C43", "C286", "C341", "C99"]}, {"name": "Acute limb ischemia", "lecture": "C-ali"}, {"name": "Abdominal aortic aneurysm", "lecture": "C-aaa"}], "note": "Pr Benyoussef’s lectures: peripheral artery disease, acute limb ischemia and abdominal aortic aneurysm.", "end": "2026-12-02"},
   {
    "id": "gi-midterm-2026",

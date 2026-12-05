@@ -333,6 +333,13 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   (`R-trauma`, 8) and thoracic surgery infectious diseases (`R-hydatid`, the topic that lecture holds: 10 hydatid cyst
   questions); 18 questions. His infectious diseases deck (80 MB .pptx) still reads empty and there's no chest trauma deck in
   the folder, so aspergilloma (`R-fungal`) and empyema questions aren't in the quest until Abi says the lecture covers them.
+  Same day Abi sent both decks as PDFs: the infectious diseases lecture covers bronchiectasis surgery, aspergilloma and the
+  hydatid cyst (no empyema), so the quest is now four topics by lecture: chest trauma 8, bronchiectasis (`R-bronchiectasis`)
+  13, aspergilloma (`R-fungal`) 6, hydatid cyst 10; 37 questions. Explanations for 21 (lectures `thor-trauma`, `thor-infect`;
+  bronchiectasis already had them). Three flagged to Abi, left unexplained: R39 (tube gives nothing, patient still unstable:
+  keyed contusion, tamponade looks like the answer), R73 (intraoperative rupture: keyed anaphylaxis only, the slides also
+  warn of dissemination, B), R159 (post-traumatic pneumothorax severity: the slides make massive subcutaneous emphysema a
+  sign of tracheobronchial injury, A not keyed).
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
