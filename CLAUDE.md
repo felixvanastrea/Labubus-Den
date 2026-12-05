@@ -340,6 +340,12 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   keyed contusion, tamponade looks like the answer), R73 (intraoperative rupture: keyed anaphylaxis only, the slides also
   warn of dissemination, B), R159 (post-traumatic pneumothorax severity: the slides make massive subcutaneous emphysema a
   sign of tracheobronchial injury, A not keyed).
+  Same evening (Abi: "i really need them to be just thoracic surgery"): the bronchiectasis topic takes only the thoracic
+  surgery questions (`add`, no lecture): R29, R30, R40, R65 (the surgery blocks of the 2025–2026 finals, Q29–50, and mock,
+  Q15–26), R109 (Dr B's practice set), R124, R161, R174 (the surgery blocks of the 2020–2021 exams, next to the hydatid and
+  aspergilloma questions). Left out as pulmonology: R273, R275, R281 (Pr Zaghba's respiratory midterm 2026–2027) and R240,
+  R246, R270 (collected questions, among pulmonology ones). Aspergilloma and hydatid questions all sit in those surgery
+  blocks, so they stay. 32 questions.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
