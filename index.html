@@ -46,6 +46,7 @@
   --right: #9fc6a8;
   --wrong: #e59177;
   --half: #d6b878;
+  --part: #f0a24a; --part-wash: rgba(240, 162, 74, .1);
   --right-wash: rgba(159, 198, 168, .1);
   --wrong-wash: rgba(229, 145, 119, .1);
   --half-wash: rgba(214, 184, 120, .1);
@@ -606,6 +607,7 @@ a.semsw-o:hover, a.semsw-o:focus-visible { background: var(--plate-2); }
 .cell.draft { border-color: var(--ink-2); color: var(--ink); }
 .cell.right { background: var(--right); border-color: var(--right); color: var(--night); }
 .cell.wrong { background: var(--wrong); border-color: var(--wrong); color: var(--night); }
+.cell.wrong.part { background: var(--part); border-color: var(--part); }
 .cell.nokey { border-style: dashed; }
 .cell.cur { border-color: var(--ink); color: var(--ink); box-shadow: 0 0 0 3px var(--glow-soft), 0 0 18px var(--glow-mid); }
 .cell.cur.right, .cell.cur.wrong { color: var(--night); }
@@ -763,6 +765,8 @@ details.case[open] .case-b { margin-top: 6px; }
 .verdict.right .v-main { color: var(--right); }
 .verdict.wrong { border-color: var(--wrong); background: var(--wrong-wash); }
 .verdict.wrong .v-main { color: var(--wrong); }
+.verdict.part { border-color: var(--part); background: var(--part-wash); }
+.verdict.part .v-main { color: var(--part); }
 .verdict.nokey .v-main { font-size: 1.4rem; }
 
 .ex { display: grid; gap: 18px; min-width: 0; padding-top: 18px; border-top: 1px solid var(--hair); animation: rise .65s var(--ease) .08s both; }
@@ -1208,6 +1212,7 @@ html.intro-on #sky { opacity: 0; transition: none; }
   --ink: #f2e4da; --ink-hi: #fff5ee; --ink-2: #d4bcb2; --ink-3: #a9918b;
   --hair: #3d1a1f; --hair-2: #6e2a32; --glass: rgba(22, 9, 11, .82);
   --right: #e8c47c; --wrong: #ff5d4f; --half: #cba3de;
+  --part: #f0a24a; --part-wash: rgba(240, 162, 74, .1);
   --right-wash: rgba(232, 196, 124, .1); --wrong-wash: rgba(255, 93, 79, .1); --half-wash: rgba(203, 163, 222, .1);
   --sel-wash: rgba(230, 57, 70, .09); --glow-soft: rgba(214, 30, 48, .16); --glow-mid: rgba(214, 30, 48, .45);
   --title-glow: rgba(205, 20, 38, .6); --mottle-1: rgba(150, 12, 30, .3); --mottle-2: rgba(70, 6, 30, .26);
@@ -1266,6 +1271,7 @@ html.intro-on #sky { opacity: 0; transition: none; }
 :root[data-look="blood"] .opt.is-miss::after { left: 64%; width: 4px; animation-duration: 2.5s; animation-delay: .45s; }
 @keyframes drip { 0% { height: 0; } 55% { height: 12px; } 100% { height: 21px; border-radius: 0 0 4px 4px; } }
 :root[data-look="blood"] .verdict.wrong .v-main, :root[data-look="blood"] .verdict.zero .v-main { text-shadow: 0 0 18px rgba(255, 60, 60, .45); }
+:root[data-look="blood"] .verdict.part .v-main { text-shadow: 0 0 18px rgba(240, 162, 74, .45); }
 :root[data-look="blood"] .verdict.right .v-main, :root[data-look="blood"] .verdict.full .v-main { text-shadow: 0 0 18px rgba(232, 196, 124, .5); }
 @media (prefers-reduced-motion: reduce) {
   :root[data-look="blood"] .opt.is-miss::before, :root[data-look="blood"] .opt.is-miss::after { animation: none; height: 12px; }
@@ -1320,6 +1326,7 @@ html.intro-on #sky { opacity: 0; transition: none; }
   --ink: #eedfc2; --ink-hi: #fbf1dc; --ink-2: #d4c09c; --ink-3: #a9936e;
   --hair: #3f3021; --hair-2: #6e5638; --glass: rgba(28, 20, 13, .84);
   --right: #9cc58e; --wrong: #ea8770; --half: #e0b867;
+  --part: #f0a24a; --part-wash: rgba(240, 162, 74, .1);
   --right-wash: rgba(156, 197, 142, .1); --wrong-wash: rgba(234, 135, 112, .1); --half-wash: rgba(224, 184, 103, .1);
   --sel-wash: rgba(214, 170, 80, .08); --glow-soft: rgba(214, 170, 80, .12); --glow-mid: rgba(214, 170, 80, .34);
   --title-glow: transparent; --mottle-1: rgba(255, 180, 90, .1); --mottle-2: rgba(90, 60, 25, .25);
@@ -1363,6 +1370,7 @@ html.intro-on #sky { opacity: 0; transition: none; }
   --plate: #efe2c3; --plate-2: #e7d5ae; --night: #f3e7cc; --deep: #dcc79d;
   --sel-wash: rgba(168, 58, 38, .07); --glow-soft: rgba(168, 58, 38, .13); --glow-mid: rgba(168, 58, 38, .26);
   --right: #3b7042; --wrong: #a3281a; --half: #93680f;
+  --part: #c26a0c; --part-wash: rgba(194, 106, 12, .09);
   --right-wash: rgba(59, 112, 66, .1); --wrong-wash: rgba(163, 40, 26, .08); --half-wash: rgba(147, 104, 15, .1);
   --k-official: #57418f; --k-checked: #2c6a70; --k-proposed: #3b7042; --k-claude: #8a5f0c; --k-none: #6b5d48;
   --k-official-line: rgba(87, 65, 143, .45); --k-checked-line: rgba(44, 106, 112, .45); --k-proposed-line: rgba(59, 112, 66, .45); --k-claude-line: rgba(138, 95, 12, .45);
@@ -1434,6 +1442,7 @@ html.intro-on #sky { opacity: 0; transition: none; }
   --ink: #2b1e0e; --ink-hi: #1a1107; --ink-2: #5b4728; --ink-3: #87704b;
   --hair: rgba(130, 94, 32, .24); --hair-2: rgba(130, 94, 32, .46); --glass: rgba(246, 238, 220, .86);
   --right: #3f7a2e; --wrong: #b8361f; --half: #2f56a8;
+  --part: #c26a0c; --part-wash: rgba(194, 106, 12, .09);
   --right-wash: rgba(63, 122, 46, .09); --wrong-wash: rgba(184, 54, 31, .07); --half-wash: rgba(47, 86, 168, .08);
   --sel-wash: rgba(201, 150, 42, .1); --glow-soft: rgba(201, 150, 42, .18); --glow-mid: rgba(201, 150, 42, .42);
   --title-glow: rgba(214, 165, 49, .3); --mottle-1: rgba(222, 176, 70, .2); --mottle-2: rgba(80, 130, 60, .08); --shade: rgba(150, 104, 30, .22);
@@ -1572,6 +1581,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   --ink: #5c2c3c; --ink-hi: #46202d; --ink-2: #7a4b5a; --ink-3: #966c7a;
   --hair: rgba(62, 112, 156, .22); --hair-2: rgba(176, 138, 64, .5); --glass: rgba(234, 244, 251, .86);
   --right: #2b7a5e; --wrong: #a3486b; --half: #a5761a;
+  --part: #c26a0c; --part-wash: rgba(194, 106, 12, .09);
   --right-wash: rgba(43, 122, 94, .09); --wrong-wash: rgba(163, 72, 107, .08); --half-wash: rgba(165, 118, 26, .09);
   --sel-wash: rgba(110, 175, 222, .14); --glow-soft: rgba(120, 186, 232, .2); --glow-mid: rgba(110, 176, 226, .45);
   --title-glow: rgba(255, 255, 255, .85); --mottle-1: rgba(255, 255, 255, .55); --mottle-2: rgba(233, 169, 177, .12); --shade: rgba(60, 110, 160, .14);
@@ -1753,6 +1763,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   --ink: #262a55; --ink-hi: #171a40; --ink-2: #4b4f86; --ink-3: #6f75a6;
   --hair: rgba(90, 90, 170, .22); --hair-2: rgba(70, 140, 110, .45); --glass: rgba(240, 238, 251, .86);
   --right: #2f7d5b; --wrong: #c0395a; --half: #b8832a;
+  --part: #c26a0c; --part-wash: rgba(194, 106, 12, .09);
   --right-wash: rgba(47, 125, 91, .09); --wrong-wash: rgba(192, 57, 90, .07); --half-wash: rgba(184, 131, 42, .09);
   --sel-wash: rgba(130, 130, 210, .14); --glow-soft: rgba(150, 150, 225, .2); --glow-mid: rgba(140, 140, 220, .45);
   --title-glow: rgba(255, 255, 255, .8); --mottle-1: rgba(255, 255, 255, .5); --mottle-2: rgba(240, 163, 196, .14); --shade: rgba(80, 80, 160, .14);
@@ -2312,6 +2323,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   --ink: #5a2b37; --ink-hi: #431f29; --ink-2: #794a55; --ink-3: #977078; --hair: rgba(110, 76, 34, .26); --hair-2: rgba(110, 76, 34, .48);
   --plate: #efe2c2; --plate-2: #e8d7b0; --sel-wash: rgba(212, 165, 174, .22); --glow-soft: rgba(212, 165, 174, .25); --glow-mid: rgba(185, 122, 138, .35);
   --right: #3d6b3a; --wrong: #96405f; --half: #8a6514; --right-wash: rgba(61, 107, 58, .1); --wrong-wash: rgba(150, 64, 95, .09); --half-wash: rgba(138, 101, 20, .1);
+  --part: #c26a0c; --part-wash: rgba(194, 106, 12, .09);
   --hair-2: rgba(150, 106, 62, .55); --k-flag-line: rgba(150, 64, 95, .45);
   --lapis: #6b4a1e; color: var(--ink);
   background: var(--vn-parch); border: 0; border-radius: 0; box-shadow: inset 0 0 48px rgba(120, 80, 28, .28), inset 0 0 0 6px rgba(239, 226, 194, .4), inset 0 0 0 7px rgba(120, 84, 34, .35);
@@ -2391,6 +2403,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   --ink: #f4f9ff; --ink-hi: #ffffff; --ink-2: #d8e9fa; --ink-3: #a9c9ea;
   --hair: rgba(255, 255, 255, .22); --hair-2: rgba(255, 255, 255, .42); --glass: rgba(30, 80, 140, .45);
   --right: #7fe0a0; --wrong: #ff8f9c; --half: #ffd27a;
+  --part: #f0a24a; --part-wash: rgba(240, 162, 74, .1);
   --right-wash: rgba(127, 224, 160, .14); --wrong-wash: rgba(255, 143, 156, .12); --half-wash: rgba(255, 210, 122, .12);
   --sel-wash: rgba(140, 210, 255, .16); --glow-soft: rgba(140, 210, 255, .22); --glow-mid: rgba(140, 210, 255, .5);
   --title-glow: rgba(140, 210, 255, .6); --mottle-1: rgba(255, 255, 255, .1); --mottle-2: rgba(120, 200, 255, .1); --shade: rgba(0, 20, 50, .3);
@@ -2495,6 +2508,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   --ink: #1b2b3f; --ink-hi: #0b1a2c; --ink-2: #3b526d; --ink-3: #607893;
   --hair: rgba(30, 70, 120, .16); --hair-2: rgba(30, 70, 120, .32); --plate: #ffffff; --plate-2: #f3f8fd; --night: #ffffff; --deep: #e3eef8;
   --right: #1d8a4a; --wrong: #d23b4e; --half: #c27c0e;
+  --part: #c26a0c; --part-wash: rgba(194, 106, 12, .09);
   --right-wash: rgba(29, 138, 74, .08); --wrong-wash: rgba(210, 59, 78, .07); --half-wash: rgba(194, 124, 14, .08);
   --sel-wash: rgba(51, 153, 255, .1); --glow-soft: rgba(51, 153, 255, .18); --glow-mid: rgba(51, 153, 255, .4);
   --k-official: #2d4fb0; --k-checked: #157a8a; --k-proposed: #1e7a48; --k-claude: #a26a10; --k-none: #4f6a85;
@@ -2562,6 +2576,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   --ink: #e8e5de; --ink-hi: #ffffff; --ink-2: #b6bcc4; --ink-3: #848c96;
   --hair: rgba(205, 214, 224, .15); --hair-2: rgba(205, 214, 224, .32); --glass: rgba(14, 18, 24, .62);
   --right: #a9c6dc; --wrong: #e0353c; --half: #d9b26a;
+  --part: #f0a24a; --part-wash: rgba(240, 162, 74, .1);
   --right-wash: rgba(169, 198, 220, .13); --wrong-wash: rgba(200, 20, 28, .13); --half-wash: rgba(217, 178, 106, .1);
   --sel-wash: rgba(150, 160, 172, .22); --glow-soft: rgba(200, 210, 222, .12); --glow-mid: rgba(200, 210, 222, .3);
   --title-glow: rgba(0, 0, 0, .55); --mottle-1: rgba(0, 0, 0, 0); --mottle-2: rgba(0, 0, 0, 0); --shade: rgba(0, 0, 0, .3);
@@ -3101,6 +3116,8 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
     if (!a || !a.checked) return a && a.sel && a.sel.length ? 'draft' : 'todo';
     return a.correct ? 'right' : 'wrong';
   }
+  // checked but not all right, with at least one right answer ticked: shown orange, not red (Abi, 6 December 2026)
+  const partly = q => { const a = S.answers[q.id]; return !!(a && a.sel && a.sel.some(i => q.answer.includes(i))); };
   function isCorrect(q, sel) {
     const s = [...sel].sort((x, y) => x - y), k = [...q.answer].sort((x, y) => x - y);
     return s.length === k.length && s.every((v, i) => v === k[i]);
@@ -3768,7 +3785,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'eeec7414a8a2', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'e4ca51bb310c', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9301,7 +9318,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
     const k = keyOf(q);
     const cells = sess.qids.map((id, i) => {
       const r = result(Q.get(id));
-      const cls = ['cell', r === 'todo' ? '' : r, i === sess.idx ? 'cur' : '', S.marks[id] ? 'mk' : ''].join(' ');
+      const cls = ['cell', r === 'todo' ? '' : r, r === 'wrong' && partly(Q.get(id)) ? 'part' : '', i === sess.idx ? 'cur' : '', S.marks[id] ? 'mk' : ''].join(' ');
       const label = { right: 'right', wrong: 'wrong', nokey: 'no answer key', draft: 'started', todo: 'not answered' }[r];
       return `<button type="button" class="${cls}" data-jump="${i}" aria-label="Question ${i + 1}, ${label}"${i === sess.idx ? ' aria-current="true"' : ''}>${i + 1}</button>`;
     }).join('');
@@ -9329,7 +9346,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
     } else if (checked) {
       const overlap = a.sel.filter(i => q.answer.includes(i)).length;
       const main = a.correct ? `${ICON.check} Correct` : (overlap ? `${ICON.cross} Partly right` : `${ICON.cross} Wrong`);
-      verdict = `<div class="verdict ${a.correct ? 'right' : 'wrong'}" id="verdict" tabindex="-1" role="status">
+      verdict = `<div class="verdict ${a.correct ? 'right' : overlap ? 'wrong part' : 'wrong'}" id="verdict" tabindex="-1" role="status">
         <span class="v-main">${main}</span><span class="v-sub">${KEY_LONG[k]}: <b>${letters(q.answer)}</b></span><span class="spacer"></span>
         <button class="btn quiet" type="button" data-act="again">Try again</button>${verdictNote(q, a)}${acct.classLine(q)}</div>`;
     }

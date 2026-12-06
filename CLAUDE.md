@@ -71,6 +71,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   is the semester id (`efm3-s5`). Picking another semester than the page's goes to its page (`location.assign`), where its
   own star falls. "replay" in the footer shows the picker again (`intro.choose()`), to change semester. Automated browsers
   never get it unless asked (`navigator.webdriver`). Four years in a row; two by two on phones.
+- Partly right is orange, not red (Abi, 6 December 2026): a checked practice answer that isn't fully right but ticked at
+  least one right option gets `.verdict.wrong.part` and its strip square `.cell.wrong.part` (`partly` in `template.html`),
+  coloured `--part` (orange; a darker orange on the light looks and parchment). It still counts as wrong everywhere else.
 - A theme switcher (gothic + the original "classic" answer-sheet look) was started and parked at Abi's request.
   The work is in `src/wip_themes/` if she asks for it again.
 

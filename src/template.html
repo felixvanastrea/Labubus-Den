@@ -378,6 +378,8 @@
     if (!a || !a.checked) return a && a.sel && a.sel.length ? 'draft' : 'todo';
     return a.correct ? 'right' : 'wrong';
   }
+  // checked but not all right, with at least one right answer ticked: shown orange, not red (Abi, 6 December 2026)
+  const partly = q => { const a = S.answers[q.id]; return !!(a && a.sel && a.sel.some(i => q.answer.includes(i))); };
   function isCorrect(q, sel) {
     const s = [...sel].sort((x, y) => x - y), k = [...q.answer].sort((x, y) => x - y);
     return s.length === k.length && s.every((v, i) => v === k[i]);
@@ -6578,7 +6580,7 @@
     const k = keyOf(q);
     const cells = sess.qids.map((id, i) => {
       const r = result(Q.get(id));
-      const cls = ['cell', r === 'todo' ? '' : r, i === sess.idx ? 'cur' : '', S.marks[id] ? 'mk' : ''].join(' ');
+      const cls = ['cell', r === 'todo' ? '' : r, r === 'wrong' && partly(Q.get(id)) ? 'part' : '', i === sess.idx ? 'cur' : '', S.marks[id] ? 'mk' : ''].join(' ');
       const label = { right: 'right', wrong: 'wrong', nokey: 'no answer key', draft: 'started', todo: 'not answered' }[r];
       return `<button type="button" class="${cls}" data-jump="${i}" aria-label="Question ${i + 1}, ${label}"${i === sess.idx ? ' aria-current="true"' : ''}>${i + 1}</button>`;
     }).join('');
@@ -6606,7 +6608,7 @@
     } else if (checked) {
       const overlap = a.sel.filter(i => q.answer.includes(i)).length;
       const main = a.correct ? `${ICON.check} Correct` : (overlap ? `${ICON.cross} Partly right` : `${ICON.cross} Wrong`);
-      verdict = `<div class="verdict ${a.correct ? 'right' : 'wrong'}" id="verdict" tabindex="-1" role="status">
+      verdict = `<div class="verdict ${a.correct ? 'right' : overlap ? 'wrong part' : 'wrong'}" id="verdict" tabindex="-1" role="status">
         <span class="v-main">${main}</span><span class="v-sub">${KEY_LONG[k]}: <b>${letters(q.answer)}</b></span><span class="spacer"></span>
         <button class="btn quiet" type="button" data-act="again">Try again</button>${verdictNote(q, a)}${acct.classLine(q)}</div>`;
     }
