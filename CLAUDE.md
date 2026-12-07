@@ -776,7 +776,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Sounds: `knell` (right, a bell in the fog with a smaller one a fifth above), `creak` (next question, a door), levels
   checked against harp/ripple/surf. Theme list picture: the castle cropped from a full-size scene (`evil.disc`).
   Given to Narjis on 3 November 2026 (`narjis-evil-2026-11`, `to: 'narjis'`, no message; Abi wasn't sure of the spelling).
-- Christmas (`:root[data-look="xmas"]`, Abi, 7 December 2026): **the default look for everyone**; the other themes stay a
+- Christmas (`:root[data-look="xmas"]`, Abi, 7 December 2026). **Off since the same night** (Abi: "disable the theme for
+  everyone until the bugs are fixed"): `XMAS_LIVE = false` makes the gothic the default again, hides it from Themes and
+  leaves it only to the Labubu account; set it to true to bring it back as everyone's default. When live, the other themes stay a
   tap away under Themes. `DEFAULT_LOOK` in the account module; everyone was switched to it once (`efm3-xmas-2026`: '1' on the
   device, '2' once the account's `look` was written too). Automated browsers keep the gothic unless `window.__xmasTest`.
   Abi's brief: Black Xmas (a full moon, Santa's sleigh as a silhouette across it) with the tree rising in front of the title
@@ -794,7 +796,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `xclink` (picking: 4 takes at different pitches, the option's note tints it), `xstep` (next), `xjingle` (right),
   `xwrong`, `xchime` (the tree), `xsleigh` (the opening). Ambience: `xfire` / `xbells`, a seamless Web Audio loop from the
   first tap; the button at the bottom left goes fireplace, sleigh bells, off (`efm3-xmas-amb`; hidden on phones while
-  practising). Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
+  practising). Every button has a Christmas voice (THEME_SOUND.xmas: baubles for picks and switches, steps for screens,
+  `xpaper` for sheets and resets, `xsoft` bells at the end). The opening holds the page (`.xm-block`, `xm-lock`): it can't
+  be skipped (Abi). Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
 - `src/tests/review_looks.js [blood|codex|klimt|venus|monet|aero|evil]` takes screenshots of each theme (home, cards, a module, a wrong answer,
   a phone) for a design review.
 - Each look's disc is painted once (`discURL`, `discPaint`); `LOOK_NIGHT` lists the looks and their theme colour.
