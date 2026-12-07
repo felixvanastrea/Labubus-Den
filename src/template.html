@@ -1638,7 +1638,6 @@
     function onVis() { kick(); }
     function onScroll() {   // some phones pause the frames while a page scrolls: start them again
       kick();
-      const t = document.querySelector('.xm-tree'); if (t && !reduceMotion()) t.style.setProperty('--xm-par', Math.min(400, window.scrollY * .35).toFixed(1) + 'px');
     }
     let mo = null;
 

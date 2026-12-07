@@ -798,8 +798,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   practising). Every button has a Christmas voice (THEME_SOUND.xmas: baubles for picks and switches, steps for screens,
   `xpaper` for sheets and resets, `xsoft` bells at the end). The opening holds the page (`.xm-block`, `xm-lock`): it can't
   be skipped (Abi), but only the first time in a day (`efm3-xmas-day`); later visits get the title written in and the
-  tree rising (`short`, 4.5 s, nothing held). The tree sways a little, glows warm and stands in snow (`.xm-ground`); it
-  scrolls a little slower than the page (`--xm-par`). Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
+  tree rising (`short`, 4.5 s, nothing held). The tree sways a little, glows warm and stands in snow (`.xm-ground`);
+  It scrolls with the page (a parallax was tried and taken out the same night, Abi). Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
 - `src/tests/review_looks.js [blood|codex|klimt|venus|monet|aero|evil]` takes screenshots of each theme (home, cards, a module, a wrong answer,
   a phone) for a design review.
 - Each look's disc is painted once (`discURL`, `discPaint`); `LOOK_NIGHT` lists the looks and their theme colour.

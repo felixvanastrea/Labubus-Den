@@ -2636,7 +2636,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   55% { filter: blur(0) drop-shadow(0 0 22px rgba(255, 255, 255, .45)); }
   to { -webkit-mask-position: 0 0; mask-position: 0 0; opacity: 1; filter: blur(0) drop-shadow(0 0 0 rgba(255, 255, 255, 0)); } }
 .xm-tree { display: none; }
-:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); translate: 0 var(--xm-par, 0px); pointer-events: none; }
+:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); pointer-events: none; }
 /* the tree, alive: it breathes a little in the wind, a warm glow behind it pulses, it stands in snow lit by its lights */
 .xm-sway { position: absolute; inset: 0; transform-origin: 50% 96%; }
 .xm-tree.crown .xm-sway { animation: xm-sway 9s ease-in-out infinite alternate; }

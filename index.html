@@ -2777,7 +2777,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   55% { filter: blur(0) drop-shadow(0 0 22px rgba(255, 255, 255, .45)); }
   to { -webkit-mask-position: 0 0; mask-position: 0 0; opacity: 1; filter: blur(0) drop-shadow(0 0 0 rgba(255, 255, 255, 0)); } }
 .xm-tree { display: none; }
-:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); translate: 0 var(--xm-par, 0px); pointer-events: none; }
+:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); pointer-events: none; }
 /* the tree, alive: it breathes a little in the wind, a warm glow behind it pulses, it stands in snow lit by its lights */
 .xm-sway { position: absolute; inset: 0; transform-origin: 50% 96%; }
 .xm-tree.crown .xm-sway { animation: xm-sway 9s ease-in-out infinite alternate; }
@@ -3978,7 +3978,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '6ad38f1f67ac', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '478b7ca2066e', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4557,7 +4557,6 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     function onVis() { kick(); }
     function onScroll() {   // some phones pause the frames while a page scrolls: start them again
       kick();
-      const t = document.querySelector('.xm-tree'); if (t && !reduceMotion()) t.style.setProperty('--xm-par', Math.min(400, window.scrollY * .35).toFixed(1) + 'px');
     }
     let mo = null;
 
