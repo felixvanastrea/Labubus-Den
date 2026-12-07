@@ -2625,10 +2625,30 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 :root[data-look="xmas"] body[data-view="home"] .title { grid-column: 1 / -1; grid-row: 2; align-self: center; justify-self: stretch; margin: 0; display: flex; justify-content: center; }
 :root[data-look="xmas"] .logo .xm-lb { width: 38px; height: 40px; margin: -6px 0 -4px; }
 :root[data-look="xmas"] body[data-view="home"] .hero-cta { grid-row: 3; grid-column: 2; position: relative; z-index: 4; }
-:root[data-look="xmas"] .title canvas { animation: xm-title 2.4s ease both; }
-@keyframes xm-title { from { opacity: 0; filter: blur(8px); } to { opacity: 1; filter: none; } }
+:root[data-look="xmas"] .title canvas { animation: none; }
+/* during the opening the title is written in, left to right, out of a soft blur (only once the hold is lifted) */
+:root[data-look="xmas"].xm-open .title:not(.hold) canvas {
+  -webkit-mask-image: linear-gradient(90deg, #000 42%, transparent 58%); mask-image: linear-gradient(90deg, #000 42%, transparent 58%);
+  -webkit-mask-size: 260% 100%; mask-size: 260% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  animation: xm-write 3.4s cubic-bezier(.45, .05, .25, 1) both; }
+@keyframes xm-write {
+  from { -webkit-mask-position: 100% 0; mask-position: 100% 0; opacity: .35; filter: blur(5px) drop-shadow(0 0 0 rgba(255, 255, 255, 0)); }
+  55% { filter: blur(0) drop-shadow(0 0 22px rgba(255, 255, 255, .45)); }
+  to { -webkit-mask-position: 0 0; mask-position: 0 0; opacity: 1; filter: blur(0) drop-shadow(0 0 0 rgba(255, 255, 255, 0)); } }
 .xm-tree { display: none; }
-:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); pointer-events: none; }
+:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); translate: 0 var(--xm-par, 0px); pointer-events: none; }
+/* the tree, alive: it breathes a little in the wind, a warm glow behind it pulses, it stands in snow lit by its lights */
+.xm-sway { position: absolute; inset: 0; transform-origin: 50% 96%; }
+.xm-tree.crown .xm-sway { animation: xm-sway 9s ease-in-out infinite alternate; }
+@keyframes xm-sway { from { transform: rotate(-.45deg) scale(1); } 50% { transform: rotate(.1deg) scale(1.006); } to { transform: rotate(.45deg) scale(1); } }
+.xm-tree::before { content: ""; position: absolute; left: -45%; right: -45%; top: 8%; bottom: 0; background: radial-gradient(50% 46% at 50% 55%, rgba(255, 196, 120, .16), rgba(255, 196, 120, 0) 70%); opacity: 0; transition: opacity 2.4s; }
+.xm-tree.lit::before { opacity: 1; animation: xm-warm 4.6s ease-in-out infinite alternate; }
+@keyframes xm-warm { from { opacity: .7; transform: scale(.98); } to { opacity: 1; transform: scale(1.03); } }
+.xm-ground { display: none; }
+:root[data-look="xmas"] body[data-view="home"] .xm-ground { display: block; position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); height: 15vh; min-height: 90px; pointer-events: none; opacity: 0; transition: opacity 1.6s ease; }
+:root[data-look="xmas"] .xm-tree.up + .xm-ground { opacity: 1; }
+.xm-pool { opacity: 0; transition: opacity 2.4s ease; }
+:root[data-look="xmas"] .xm-tree.lit + .xm-ground .xm-pool { opacity: 1; animation: xm-warm 4.6s ease-in-out infinite alternate; transform-origin: 50% 60%; transform-box: fill-box; }
 :root[data-look="xmas"] .xm-tree.up { transform: translate(-50%, 0); transition: transform 2.6s cubic-bezier(.16, .84, .24, 1); }
 .xm-tree img { position: absolute; inset: 0; width: 100%; height: 100%; filter: brightness(.42) saturate(.85); transition: filter 2.2s ease; }
 .xm-tree.lit img { filter: brightness(1.04) saturate(1.05); }
@@ -2662,6 +2682,7 @@ html.xm-lock .xm-amb { visibility: hidden; }
 body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 @media (max-width: 640px) {
   :root[data-look="xmas"] .xm-tree { height: 44svh; bottom: -3svh; }
+  :root[data-look="xmas"] body[data-view="home"] .xm-ground { height: 9svh; min-height: 60px; }
   :root[data-look="xmas"] .xm-tree .xm-bloom { display: none; }
   :root[data-look="xmas"] body[data-view="home"] .hero { grid-template-rows: auto auto auto auto; padding-bottom: 44svh; align-content: start; }
   :root[data-look="xmas"] body[data-view="home"] .title { grid-row: 3; align-self: start; margin-top: 4vh; }
@@ -2675,6 +2696,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 @media (prefers-reduced-motion: reduce) {
   :root[data-look="xmas"] .title canvas, .xm-rays, .xm-tree.lit .xm-bulb { animation: none; }
   :root[data-look="xmas"] .xm-tree, .xm-tree img, .xm-star { transition: none; }
+  .xm-tree.crown .xm-sway, .xm-tree.lit::before, .xm-pool { animation: none !important; }
 }
 
 /* ---------- the extra tick: the Labubu's word (Abi, 28 October 2026) ---------- */

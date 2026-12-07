@@ -1636,7 +1636,10 @@
     function kick() { if (on && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
     function onResize() { clearTimeout(resizeT); resizeT = setTimeout(() => { paint(); scanCards(); kick(); }, 180); }
     function onVis() { kick(); }
-    function onScroll() { kick(); }   // some phones pause the frames while a page scrolls: start them again
+    function onScroll() {   // some phones pause the frames while a page scrolls: start them again
+      kick();
+      const t = document.querySelector('.xm-tree'); if (t && !reduceMotion()) t.style.setProperty('--xm-par', Math.min(400, window.scrollY * .35).toFixed(1) + 'px');
+    }
     let mo = null;
 
     // ----- the tree on the homepage -----
@@ -1647,27 +1650,40 @@
         const s = (.9 + v * .9 + r() * .5).toFixed(2), red = r() < .08;
         return `<i class="xm-bulb${red ? ' r' : ''}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--s:${s}vmin;--o:${(.5 + Math.min(.4, v * .4)).toFixed(2)};--d:${(.9 + r() * 2.2).toFixed(2)}s;--de:-${(r() * 3).toFixed(2)}s;--dl:${((1 - y) * 1.6 + r() * .5).toFixed(2)}s"></i>`;
       }).join('');
-      return `<div class="xm-tree ${treeState}" aria-hidden="true">
+      return `<div class="xm-tree ${treeState}" aria-hidden="true"><div class="xm-sway">
         <img class="xm-bloom" src="img/xmas-tree.webp" alt="" decoding="async">
         <img class="xm-photo" src="img/xmas-tree.webp" alt="" decoding="async">
         <div class="xm-bulbs">${bulbs}</div>
         <div class="xm-star"><svg viewBox="-60 -60 120 120" focusable="false"><defs><radialGradient id="xm-sg"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#fff1cf"/><stop offset=".6" stop-color="rgba(255,200,120,.35)"/><stop offset="1" stop-color="rgba(255,200,120,0)"/></radialGradient></defs>
           <circle r="58" fill="url(#xm-sg)"/><g class="xm-rays" stroke="#fff6e0" stroke-linecap="round" opacity=".55"><path d="M0-44V44M-44 0H44" stroke-width=".9"/><path d="M-20-20L20 20M-20 20L20-20" stroke-width=".5"/></g>
           <path d="M0-24L6.5-8 24-7.5 10.5 3.5 15 21 0 11-15 21-10.5 3.5-24-7.5-6.5-8Z" fill="#fffaf0"/></svg></div>
-      </div>`;
+      </div></div>
+      <svg class="xm-ground" viewBox="0 0 1600 220" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs>
+        <linearGradient id="xm-gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9edf2"/><stop offset=".35" stop-color="#9aa3ae"/><stop offset="1" stop-color="#2a2d33"/></linearGradient>
+        <radialGradient id="xm-gw" cx=".5" cy=".2" r=".5"><stop offset="0" stop-color="rgba(255,205,140,.55)"/><stop offset="1" stop-color="rgba(255,205,140,0)"/></radialGradient>
+        <filter id="xm-gb" x="-5%" y="-40%" width="110%" height="180%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+        <path d="M0 150C200 120 420 128 600 104S900 70 1000 92S1300 128 1600 112V220H0Z" fill="url(#xm-gs)" opacity=".55" filter="url(#xm-gb)"/>
+        <path d="M0 176C260 150 520 156 700 132S940 108 1040 126S1360 160 1600 146V220H0Z" fill="url(#xm-gs)" filter="url(#xm-gb)"/>
+        <ellipse class="xm-pool" cx="800" cy="128" rx="420" ry="70" fill="url(#xm-gw)"/>
+      </svg>`;
     }
     // the opening (Abi: a real intro that can't be skipped): the page is held at the top, nothing can be tapped or
     // scrolled. The sleigh crosses the moon with Santa's laugh, the title comes in, the tree rises in front of it, its
     // lights come on with the chime, the star last; then the page is let go. Phones and browsers only allow sound after a
     // first tap: if the page opened silent, the first tap starts the laugh where the sleigh is.
     let opening = null;
-    const OPEN_MS = 11800;
+    const OPEN_MS = 11800, DAY_KEY = 'efm3-xmas-day';
+    const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+    // the full opening only the first time in a day (Abi); later visits get the title written in and the tree rising
     function open() {
       if (!on || reduceMotion()) return false;
+      let seen = ''; try { seen = localStorage.getItem(DAY_KEY) || ''; } catch (e) {}
+      if (seen === today() && !window.__xmasFull) return short();
+      try { localStorage.setItem(DAY_KEY, today()); } catch (e) {}
       treeState = '';
       const root = document.documentElement, t0 = performance.now(), timers = [];
       const block = document.createElement('div'); block.className = 'xm-block'; block.setAttribute('aria-hidden', 'true'); document.body.appendChild(block);
-      root.classList.add('xm-lock');
+      root.classList.add('xm-lock', 'xm-open');
       const stop = e => { if (e.cancelable) e.preventDefault(); };
       const keys = e => { if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' ', 'Spacebar', 'Tab', 'Enter', 'Escape'].includes(e.key)) { e.preventDefault(); e.stopPropagation(); } };
       let laugh = null, heard = false;
@@ -1683,6 +1699,7 @@
         if (!opening) return; opening = null; timers.forEach(clearTimeout);
         window.removeEventListener('wheel', stop, { capture: true }); window.removeEventListener('touchmove', stop, { capture: true }); window.removeEventListener('keydown', keys, true);
         block.remove(); root.classList.remove('xm-lock'); stage('up lit crown'); releaseTitle();
+        setTimeout(() => root.classList.remove('xm-open'), 4000);
         try { acct.afterIntro(); } catch (e) {}
       };
       opening = { done: finish };
@@ -1694,6 +1711,19 @@
       timers.push(setTimeout(() => { stage('up lit'); sfx.play('xchime', { quiet: true }); }, 8900));
       timers.push(setTimeout(() => stage('up lit crown'), 10500));
       timers.push(setTimeout(finish, OPEN_MS));
+      return true;
+    }
+    function short() {
+      treeState = '';
+      const root = document.documentElement, stage = cls => { treeState = cls; const t = document.querySelector('.xm-tree'); if (t) t.className = 'xm-tree ' + cls; };
+      root.classList.add('xm-open');
+      const end = () => { opening = null; stage('up lit crown'); };
+      opening = { done: () => { releaseTitle(); end(); } };
+      setTimeout(releaseTitle, 250);
+      setTimeout(() => stage('up'), 900);
+      setTimeout(() => { stage('up lit'); sfx.play('xchime', { quiet: true }); }, 3100);
+      setTimeout(end, 4500);
+      setTimeout(() => root.classList.remove('xm-open'), 6000);
       return true;
     }
     function replay() { if (!on || opening || reduceMotion()) return false; treeState = ''; titleHold = true; render(false); return open(); }
@@ -2398,7 +2428,7 @@
 
   // ---------- themes: earned with real study milestones, worn on every device you sign in on ----------
   const THEMES = [
-    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card', gift: true },   // listed only to the Labubu while XMAS_LIVE is off
+    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card' },   // gift: true hides it from the list while XMAS_LIVE is off
     { id: 'gothic', name: 'Constellation gothic', sub: 'Bone ink on charcoal, the stars' },
     { id: 'codex', name: 'Codex', sub: 'Parchment, gold leaf, old masters' },
     { id: 'blood', name: 'Blood moon', sub: 'Crimson, castles and bats' },
@@ -2572,11 +2602,11 @@
     // a theme can be worn once earned (signed in: themes belong to accounts); the Labubu account has them all, and a
     // gift from her brings its themes
     // El Psy Kongroo (the secret code, S.unlocks.psy, synced): every theme, the ones to come and the given ones too
-    const canWear = id => id === 'xmas' ? XMAS_LIVE || vip() : id === 'gothic' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
+    const canWear = id => id === 'xmas' ? XMAS_LIVE || vip() || !!window.__xmasTest : id === 'gothic' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
     let pv = null;   // a preview running
     // XMAS_LIVE (Abi, 7 December 2026, the same night: "disable the theme for everyone until the bugs are fixed"): false =
     // Christmas is off for everyone but the Labubu account (to check the fixes); whoever was switched goes back to their default.
-    const XMAS_LIVE = false;
+    const XMAS_LIVE = true;
     // Christmas is the default look (Abi, 7 December 2026), and everyone was switched to it once: on this device
     // (XMAS_ONCE '1'), then on the account too the first time it loads ('2'). The other themes stay a tap away.
     // Automated browsers (the tests) keep the constellation gothic unless window.__xmasTest is set.
