@@ -2807,6 +2807,22 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 .xm-star svg { width: 100%; height: 100%; overflow: visible; }
 .xm-rays { transform-origin: 50% 50%; transform-box: fill-box; animation: xm-spin 18s linear infinite; }
 @keyframes xm-spin { to { transform: rotate(360deg); } }
+/* phones only (Abi: computers stay as they are): no frosted glass over the moving snow, no text shadows, the tree's
+   lights only fade (no blend, no filter), the tree doesn't sway */
+@media (pointer: coarse), (max-width: 700px) {
+  :root[data-look="xmas"] :is(.plate, .btn, .opt, .topnav, .bar, .xm-amb, .navstat, .semsw > summary) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  :root[data-look="xmas"] .plate { background: rgba(14, 14, 17, .9); }
+  :root[data-look="xmas"] :is(.btn, .opt) { background: rgba(18, 18, 22, .88); }
+  :root[data-look="xmas"] :is(.topnav, .bar) { background: rgba(10, 10, 12, .9) !important; }
+  :root[data-look="xmas"] #app { text-shadow: none; }
+  :root[data-look="xmas"] .xm-bulb { mix-blend-mode: normal; }
+  :root[data-look="xmas"] .xm-tree.lit .xm-bulb { animation-name: xm-tw-lite; }
+  @keyframes xm-tw-lite { from { opacity: calc(var(--o) * .45); } to { opacity: var(--o); } }
+  :root[data-look="xmas"] .xm-tree.crown .xm-sway, :root[data-look="xmas"] .xm-tree.lit::before { animation: none; }
+  :root[data-look="xmas"] .xm-tree::after { mix-blend-mode: normal; }
+  :root[data-look="xmas"] .xm-tree.lit + .xm-ground .xm-pool { animation: none; }   /* an animated shape in a blurred SVG repaints it every frame */
+  :root[data-look="xmas"] .xm-ground path { filter: none; }
+}
 /* the opening holds the page: nothing to tap, nothing to scroll, until the star is lit */
 .xm-block { position: fixed; inset: 0; z-index: 200; background: transparent; touch-action: none; cursor: default; }
 html.xm-lock, html.xm-lock body { overflow: hidden; overscroll-behavior: none; }
@@ -3977,7 +3993,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'b29f9b36f38a', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '1ba4c01dfbe7', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4243,8 +4259,12 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // bottom left switches between them and off (efm3-xmas-amb). Sounds: THEME_SOUND.xmas.
   const XMAS_LIGHTS = [[0.516,0.64,0.97],[0.587,0.148,0.96],[0.602,0.849,0.96],[0.678,0.701,0.95],[0.47,0.641,0.95],[0.157,0.752,0.94],[0.311,0.304,0.93],[0.263,0.447,0.93],[0.34,0.202,0.91],[0.209,0.46,0.91],[0.509,0.633,0.91],[0.623,0.62,0.91],[0.382,0.588,0.91],[0.386,0.579,0.91],[0.323,0.294,0.9],[0.253,0.769,0.9],[0.406,0.596,0.9],[0.366,0.574,0.89],[0.498,0.347,0.89],[0.297,0.675,0.89],[0.549,0.12,0.88],[0.6,0.182,0.88],[0.707,0.346,0.88],[0.212,0.748,0.88],[0.411,0.814,0.87],[0.406,0.583,0.87],[0.295,0.306,0.87],[0.43,0.83,0.87],[0.377,0.477,0.86],[0.448,0.213,0.86],[0.405,0.827,0.86],[0.14,0.807,0.85],[0.456,0.323,0.85],[0.258,0.427,0.85],[0.152,0.51,0.84],[0.325,0.26,0.84],[0.597,0.46,0.83],[0.372,0.18,0.83],[0.418,0.803,0.82],[0.802,0.629,0.82],[0.42,0.209,0.81],[0.519,0.462,0.81],[0.151,0.741,0.8],[0.696,0.376,0.8],[0.805,0.637,0.8],[0.708,0.443,0.8],[0.326,0.471,0.79],[0.478,0.062,0.79],[0.418,0.254,0.78],[0.209,0.786,0.78],[0.592,0.275,0.78],[0.647,0.877,0.77],[0.755,0.451,0.77],[0.273,0.767,0.77],[0.478,0.685,0.76],[0.246,0.378,0.76],[0.608,0.193,0.76],[0.478,0.025,0.76],[0.289,0.48,0.76],[0.288,0.289,0.75],[0.505,0.075,0.74],[0.865,0.755,0.74],[0.347,0.211,0.74],[0.506,0.509,0.74],[0.304,0.288,0.73],[0.649,0.362,0.73],[0.633,0.9,0.73],[0.241,0.432,0.72],[0.631,0.261,0.72],[0.132,0.815,0.72],[0.258,0.473,0.72],[0.726,0.431,0.72],[0.838,0.755,0.72],[0.184,0.674,0.72],[0.399,0.471,0.71],[0.369,0.239,0.7],[0.812,0.737,0.69],[0.216,0.523,0.69],[0.281,0.417,0.69],[0.531,0.258,0.68],[0.544,0.107,0.68],[0.198,0.761,0.68],[0.617,0.609,0.67],[0.365,0.501,0.67],[0.658,0.582,0.67],[0.302,0.837,0.67],[0.23,0.646,0.66],[0.509,0.69,0.65],[0.183,0.744,0.65],[0.615,0.291,0.65],[0.663,0.594,0.64],[0.489,0.275,0.64],[0.194,0.654,0.63],[0.214,0.657,0.63],[0.424,0.239,0.63],[0.275,0.462,0.61],[0.609,0.31,0.61],[0.366,0.306,0.6],[0.589,0.212,0.6],[0.426,0.247,0.6],[0.16,0.614,0.6],[0.548,0.205,0.59],[0.232,0.769,0.58],[0.409,0.216,0.58],[0.728,0.455,0.58],[0.543,0.318,0.58],[0.151,0.688,0.57],[0.85,0.617,0.57],[0.152,0.535,0.57],[0.426,0.1,0.56],[0.786,0.641,0.56],[0.728,0.446,0.55],[0.497,0.312,0.51],[0.626,0.876,0.49],[0.215,0.777,0.49],[0.535,0.483,0.49],[0.714,0.337,0.48],[0.645,0.889,0.48],[0.275,0.472,0.48],[0.713,0.368,0.47],[0.556,0.274,0.46],[0.359,0.489,0.46],[0.742,0.654,0.44],[0.1,0.72,0.43],[0.582,0.849,0.43],[0.086,0.718,0.43],[0.556,0.483,0.42],[0.367,0.517,0.41],[0.646,0.593,0.41],[0.505,0.48,0.41],[0.503,0.624,0.4],[0.209,0.477,0.4],[0.707,0.46,0.37],[0.587,0.778,0.36],[0.446,0.054,0.35],[0.121,0.649,0.35],[0.534,0.245,0.35],[0.683,0.348,0.35],[0.65,0.611,0.34],[0.229,0.51,0.33],[0.552,0.189,0.32],[0.21,0.489,0.31],[0.528,0.082,0.31],[0.596,0.763,0.3],[0.764,0.633,0.3],[0.418,0.527,0.3],[0.267,0.568,0.28],[0.59,0.876,0.27],[0.725,0.566,0.26],[0.686,0.682,0.26],[0.519,0.09,0.25],[0.172,0.625,0.25],[0.524,0.49,0.25],[0.475,0.676,0.24],[0.538,0.646,0.24],[0.514,0.242,0.23],[0.543,0.164,0.23],[0.295,0.281,0.21],[0.488,0.055,0.21],[0.306,0.692,0.21],[0.283,0.395,0.19],[0.65,0.211,0.19],[0.548,0.468,0.18],[0.585,0.803,0.18],[0.289,0.32,0.18],[0.416,0.47,0.17],[0.188,0.712,0.15],[0.733,0.752,0.15],[0.38,0.495,0.15],[0.477,0.269,0.15],[0.432,0.303,0.14],[0.639,0.625,0.14],[0.355,0.587,0.13],[0.889,0.707,0.13],[0.457,0.07,0.12],[0.474,0.453,0.12],[0.337,0.678,0.11],[0.549,0.548,0.11],[0.548,0.173,0.11],[0.674,0.897,0.1],[0.154,0.731,0.1],[0.08,0.735,0.09],[0.145,0.705,0.09],[0.447,0.33,0.08],[0.379,0.513,0.08],[0.306,0.847,0.07],[0.794,0.49,0.06],[0.633,0.606,0.06],[0.231,0.759,0.05],[0.535,0.198,0.05],[0.258,0.399,0.05],[0.576,0.691,0.04],[0.39,0.486,0.02],[0.372,0.46,0.01],[0.146,0.661,0.01],[0.571,0.111,0.01],[0.148,0.766,0.01],[0.332,0.225,0.01]];
   const xmas = (() => {
-    let bg = null, air = null, ax = null, on = false, raf = 0, W = 0, H = 0, dpr = 1, painted = '', resizeT = 0;
-    let moon = { x: 0, y: 0, r: 0 }, flakes = [], fly = null, layer = null, bits = [], last = 0;
+    let bg = null, air = null, ax = null, on = false, raf = 0, W = 0, H = 0, dpr = 1, adpr = 1, painted = '', resizeT = 0;
+    let moon = { x: 0, y: 0, r: 0 }, flakes = [], fly = null, layer = null, bits = [], last = 0, drawn = 0, fno = 0, measY = 0;
+    // phones (Abi, 7 December 2026: "a bit too laggy on phone", computers stay as they are): the snow at 30 frames a
+    // second on a lighter canvas, fewer flakes, the cards measured every 4th frame, half the tree's lights, and in the CSS
+    // no frosted glass over the moving snow (the blur was redone every frame), no text shadows, lights that only fade
+    const LITE = (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) || window.innerWidth < 700;
     const R0 = mulberry(1225);
     // value noise
     const P = new Uint8Array(512); { const r = mulberry(25), p = [...Array(256).keys()]; for (let i = 255; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; } for (let i = 0; i < 512; i++) P[i] = p[i & 255]; }
@@ -4429,7 +4449,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     }
     function drawDrift(d, w) {
       const cv = d.cv; if (!cv) return;
-      const ch = MAXH + PAD + 2, s = Math.min(2, window.devicePixelRatio || 1);
+      const ch = MAXH + PAD + 2, s = Math.min(LITE ? 1.5 : 2, window.devicePixelRatio || 1);
       if (cv.width !== Math.round(w * s) || cv.height !== Math.round(ch * s)) { cv.width = Math.round(w * s); cv.height = Math.round(ch * s); }
       const g = cv.getContext('2d'); g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, w, ch);
       const h = d.h, n = h.length, top = MAXH + 2;
@@ -4474,9 +4494,12 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     function placeCards() {
       const sy = window.scrollY, sx = window.scrollX, inIntro = document.documentElement.classList.contains('intro-on');
       const bar = document.querySelector('#app .bar'), barB = bar ? bar.getBoundingClientRect().bottom : -1e9;
+      const fresh = !LITE || fno % 4 === 0 || Math.abs(sy - measY) > 400;
+      if (fresh) measY = sy;
       for (const c of cards) {
         if (!c.vis) { c.r = null; continue; }   // off screen: its drift stays where it is on the page
-        const r = c.el.getBoundingClientRect(), cv = c.d.cv;
+        if (!fresh) { if (c.r && c.sy !== sy) { const d = c.sy - sy; c.r = { left: c.r.left, right: c.r.right, width: c.r.width, top: c.r.top + d, bottom: c.r.bottom + d }; c.sy = sy; } continue; }
+        const r = c.el.getBoundingClientRect(), cv = c.d.cv; c.sy = sy;
         c.r = r;
         if (!r.width || inIntro || r.top - (c.d.max || MAXH) < barB) { cv.style.display = 'none'; continue; }
         cv.style.display = 'block';
@@ -4513,9 +4536,11 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       if (!document.hidden && (!reduceMotion() || fly)) raf = requestAnimationFrame(frame);
     }
     function step(now) {
+      if (LITE && now - drawn < 30) return;   // phones: 30 frames a second
+      drawn = now; fno++;
       const dt = Math.min(3, (now - (last || now)) / 16.7); last = now;
       const still = reduceMotion(), t = now / 1000;
-      ax.setTransform(1, 0, 0, 1, 0, 0); ax.clearRect(0, 0, air.width, air.height); ax.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ax.setTransform(1, 0, 0, 1, 0, 0); ax.clearRect(0, 0, air.width, air.height); ax.setTransform(adpr, 0, 0, adpr, 0, 0);
       placeCards();
       const wind = Math.sin(t * .13) * .35 + .2;
       for (const f of flakes) {
@@ -4536,7 +4561,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       ax.globalAlpha = 1; bits = bits.filter(b => b.a > 0 && b.y < H + 20);
       if (!still) for (const c of cards) { const d = c.d, n = d.h.length; for (let i = 1; i < n - 1; i++) { const m = (d.h[i - 1] + d.h[i + 1]) * .5; if (d.h[i] - m > 1.2) d.h[i] -= .02; } }
       // drifts redraw when snow lands, and a few times a second for their glints
-      const glint = now - (frame.g || 0) > 90; if (glint) frame.g = now;
+      const glint = now - (frame.g || 0) > (LITE ? 260 : 90); if (glint) frame.g = now;
       for (const c of cards) if (c.r && c.r.bottom > -40 && c.r.top < H + 40 && (c.d.dirty || glint)) drawDrift(c.d, c.r.width);
     }
     function paint() {
@@ -4547,8 +4572,8 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       bg.width = Math.round(W * dpr); bg.height = Math.round(H * dpr);
       const g = bg.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
       try { scene(g, W, H); } catch (e) {}
-      air.width = bg.width; air.height = bg.height; ax = air.getContext('2d');
-      const n = Math.round(W * H / 7000); while (flakes.length < n) flakes.push(mkFlake(false)); flakes.length = n;
+      adpr = LITE ? Math.min(1.25, dpr) : dpr; air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
+      const n = Math.round(W * H / (LITE ? 10000 : 7000)); while (flakes.length < n) flakes.push(mkFlake(false)); flakes.length = n;
       kick();
     }
     function kick() { if (on && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
@@ -4563,7 +4588,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     let treeState = 'up lit crown';   // its classes: '' waiting below the page (the opening), then up, lit (the lights), crown (the star)
     function treeHTML() {
       const r = mulberry(31);
-      const bulbs = XMAS_LIGHTS.map(([x, y, v]) => {
+      const bulbs = (LITE ? XMAS_LIGHTS.filter((_, i) => i % 2 === 0) : XMAS_LIGHTS).map(([x, y, v]) => {
         const s = (.9 + v * .9 + r() * .5).toFixed(2), red = r() < .08;
         return `<i class="xm-bulb${red ? ' r' : ''}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--s:${s}vmin;--o:${(.5 + Math.min(.4, v * .4)).toFixed(2)};--d:${(.9 + r() * 2.2).toFixed(2)}s;--de:-${(r() * 3).toFixed(2)}s;--dl:${((1 - y) * 1.6 + r() * .5).toFixed(2)}s"></i>`;
       }).join('');
