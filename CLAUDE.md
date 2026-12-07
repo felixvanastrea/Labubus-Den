@@ -349,6 +349,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   aspergilloma questions). Left out as pulmonology: R273, R275, R281 (Pr Zaghba's respiratory midterm 2026–2027) and R240,
   R246, R270 (collected questions, among pulmonology ones). Aspergilloma and hydatid questions all sit in those surgery
   blocks, so they stay. 32 questions.
+  7 December 2026: R39 and R73 had already been corrected in October (`corrections.json`: R39 to A, tamponade; R73 to AB),
+  so the 5 December flags on them came from reading the raw bank, not the built page: both now have explanations. Only R159
+  still waits. Always read keys from the built page (or apply corrections) before flagging one.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
