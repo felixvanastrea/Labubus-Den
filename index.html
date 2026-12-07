@@ -2788,6 +2788,10 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 .xm-star svg { width: 100%; height: 100%; overflow: visible; }
 .xm-rays { transform-origin: 50% 50%; transform-box: fill-box; animation: xm-spin 18s linear infinite; }
 @keyframes xm-spin { to { transform: rotate(360deg); } }
+/* the opening holds the page: nothing to tap, nothing to scroll, until the star is lit */
+.xm-block { position: fixed; inset: 0; z-index: 200; background: transparent; touch-action: none; cursor: default; }
+html.xm-lock, html.xm-lock body { overflow: hidden; overscroll-behavior: none; }
+html.xm-lock .xm-amb { visibility: hidden; }
 /* the ambience: fireplace, sleigh bells or off */
 .xm-amb { position: fixed; z-index: 55; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
   min-height: 40px; padding: 0 14px; border: 1px solid var(--hair, rgba(214, 214, 220, .16)); border-radius: 0; background: rgba(10, 10, 12, .55); color: var(--ink-2, #c2c0bc);
@@ -3331,19 +3335,19 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     // and the pencil are synthesized below; the paper, cards, swishes and clicks are CC0 recordings in snd/ (SAMPLES,
     // made by src/pipeline/sounds.py, credits in snd/CREDITS.md), loaded once the sound starts, each played from a few
     // takes at random. Where a recording can't load (the claude.ai copy), a sound with a recipe falls back to it.
-    const LEVEL = { tick: .6, untick: .45, nav: .38, right: .3, wrong: .5, partial: .45, seal: .42, sparkle: .2, finish: .34, bats: .34, bell: .3, organ: .24, handbell: .26, page: .16, coins: .24, shimmer: .26, brush: .2, harp: .26, wave: .23, surf: .26, ripple: .17, kalimba: .26, bubbles: .26, bloop: .22, pop: .16, fizz: .21, knell: .28, creak: .2, wind: .32, xclink: .3, xstep: .4, xjingle: .55, xwrong: .42, xchime: .5, xsleigh: .6,
+    const LEVEL = { tick: .6, untick: .45, nav: .38, right: .3, wrong: .5, partial: .45, seal: .42, sparkle: .2, finish: .34, bats: .34, bell: .3, organ: .24, handbell: .26, page: .16, coins: .24, shimmer: .26, brush: .2, harp: .26, wave: .23, surf: .26, ripple: .17, kalimba: .26, bubbles: .26, bloop: .22, pop: .16, fizz: .21, knell: .28, creak: .2, wind: .32, xclink: .3, xstep: .4, xjingle: .55, xwrong: .42, xchime: .5, xsleigh: .6, xpaper: .42, xsoft: .5,
       key0: .27, key1: .27, key2: .27, key3: .27, keyup0: .4, keyup1: .4, space: .3, cross: .3,
       flip: .43, back: .39, sheet: .49, shut: .43, crumple: .62, erase: .69, stack: .62, mark: .48, unmark: .39, toggle: .45 };
     const WET = { right: .22, seal: .2, sparkle: .3, finish: .25, wrong: .05, partial: .05, bats: .4, bell: .38, organ: .5, handbell: .3, page: .04, coins: .22, shimmer: .45, brush: .03, harp: .34, wave: .05, surf: .4, ripple: .12, kalimba: .3, bubbles: .3, bloop: .12, pop: .06, fizz: .4, knell: .45, creak: .05, wind: .4, xjingle: .2, xchime: .3, xclink: .12 };
     const JITTER = { tick: 1, untick: 1, nav: 1, page: 1, brush: 1, wave: 1, ripple: 1, bloop: 1, pop: 1, creak: 1, key0: 1, key1: 1, key2: 1, key3: 1, keyup0: 1, keyup1: 1, space: 1, cross: 1,
-      flip: 1, back: 1, sheet: 1, shut: 1, crumple: 1, mark: 1, unmark: 1, toggle: 1, xclink: 1, xstep: 1 };
+      flip: 1, back: 1, sheet: 1, shut: 1, crumple: 1, mark: 1, unmark: 1, toggle: 1, xclink: 1, xstep: 1, xpaper: 1 };
     const BUZZ = { tick: 8, untick: 5, nav: 5, right: [12, 70, 18], partial: 16, wrong: [22, 70, 22], seal: [10, 30, 45], finish: [10, 60, 10, 60, 24],
       mark: 10, cross: 6, ripple: 6, pop: 6, bloop: 5, crumple: [6, 30, 6], erase: [8, 30, 8, 30, 8], stack: [12, 40, 12], toggle: 5 };
     // a sound played from one of its takes: the keys (four keys, two releases), and the recordings
     const VOICES = { tick: ['key0', 'key1', 'key2', 'key3'], type: ['key0', 'key1', 'key2', 'key3'], untick: ['keyup0', 'keyup1'] };
     const SAMPLES = { nav: 6, flip: 3, back: 3, sheet: 2, shut: 2, crumple: 4, erase: 1, stack: 1, mark: 2, unmark: 1, toggle: 3,
       // Christmas (Abi's recordings): picking a bauble, a step in the snow, the bells, a wrong answer, the tree, the sleigh
-      xclink: 4, xstep: 2, xjingle: 1, xwrong: 1, xchime: 1, xsleigh: 1 };
+      xclink: 4, xstep: 2, xjingle: 1, xwrong: 1, xchime: 1, xsleigh: 1, xpaper: 1, xsoft: 1 };
     // until its recordings are in, a sound borrows a key's voice (or keeps quiet)
     const STANDIN = { toggle: 'keyup0', mark: 'key1', unmark: 'keyup1', shut: 'keyup1' };
     const takes = {}, lastTake = {};
@@ -3823,13 +3827,17 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     // o.rate shifts the pitch (option notes, the streak), o.delay waits (seconds), o.quiet skips the haptic
     // a theme can have its own voice for a sound (lookNow is hoisted; the looks are defined further down)
     const THEME_SOUND = { blood: { right: 'organ' }, codex: { right: 'handbell', nav: 'page' }, klimt: { right: 'coins', nav: 'brush' }, venus: { right: 'harp', nav: 'wave' }, monet: { right: 'kalimba', nav: 'ripple' }, aero: { right: 'bubbles', nav: 'bloop' }, evil: { right: 'knell', nav: 'creak' },
-      xmas: { right: 'xjingle', nav: 'xstep', wrong: 'xwrong', tick: 'xclink' } };
+      // Christmas: every button its Christmas voice (Abi: "all the sound effects when you click the buttons"): baubles for
+      // picks and switches, a step in the snow for the next screen, wrapping paper for sheets and resets, bells at the end
+      xmas: { right: 'xjingle', nav: 'xstep', flip: 'xstep', back: 'xstep', wrong: 'xwrong', partial: 'xwrong', tick: 'xclink', untick: 'xclink',
+        toggle: 'xclink', mark: 'xclink', unmark: 'xclink', type: 'xclink', space: 'xclink', sheet: 'xpaper', shut: 'xpaper', crumple: 'xpaper', erase: 'xpaper',
+        stack: 'xsoft', finish: 'xsoft', seal: 'xsoft' } };
     // o.gain scales it (typing is a little quieter than picking)
     function play(name, o = {}) {
       const base = name;   // the haptic follows what happened, whatever the theme's voice for it
       const own = THEME_SOUND[lookNow()]; if (own && own[name] && (name !== 'nav' || !o.rate)) name = own[name];
       let rate = o.rate || 1;
-      if (base === 'tick' && name === 'xclink') rate = 1 + (rate - 1) * .25;   // the option's note only tints the clink
+      if (name === 'xclink') rate = base === 'untick' ? .86 : base === 'type' || base === 'space' ? 1.12 : 1 + (rate - 1) * .25;   // the option's note only tints the clink; unpicking a little lower
       if (VOICES[name]) {
         // the keys: a different one each time; an option's note only nudges its pitch
         if (rate !== 1) rate = 1 + (rate - 1) * 0.08;
@@ -3948,7 +3956,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'bac4ed3dc00a', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'b007c7d47651', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4426,7 +4434,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       d.dirty = false;
     }
     // the cards that hold snow: the page's plates, not the sheets, not the narrow ones
-    let cards = [];
+    let cards = [], io = null;
     function scanCards() {
       if (!layer) return;
       const els = [...document.querySelectorAll('#app .plate')].filter(el => !el.closest('[aria-modal], .sheet, dialog'));
@@ -4435,14 +4443,18 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         const r = el.getBoundingClientRect(); if (r.width < 160) return null;
         const d = drift(el, k, r.width); keep.add(d);
         if (!d.cv || !d.cv.isConnected) { d.cv = document.createElement('canvas'); d.cv.className = 'xm-drift'; layer.appendChild(d.cv); d.dirty = true; }
-        return { el, d };
+        return { el, d, vis: true };
       }).filter(Boolean);
+      if (io) io.disconnect();
+      io = 'IntersectionObserver' in window ? new IntersectionObserver(es => { for (const e of es) { const c = cards.find(x => x.el === e.target); if (c) c.vis = e.isIntersecting; } }, { rootMargin: '120px 0px' }) : null;
+      if (io) cards.forEach(c => io.observe(c.el));
       for (const c of [...layer.children]) if (![...keep].some(d => d.cv === c)) c.remove();
     }
     function placeCards() {
       const sy = window.scrollY, sx = window.scrollX, inIntro = document.documentElement.classList.contains('intro-on');
       const bar = document.querySelector('#app .bar'), barB = bar ? bar.getBoundingClientRect().bottom : -1e9;
       for (const c of cards) {
+        if (!c.vis) { c.r = null; continue; }   // off screen: its drift stays where it is on the page
         const r = c.el.getBoundingClientRect(), cv = c.d.cv;
         c.r = r;
         if (!r.width || inIntro || r.top - (c.d.max || MAXH) < barB) { cv.style.display = 'none'; continue; }
@@ -4475,6 +4487,11 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     // ----- the frame: snow, the sleigh, the drifts -----
     function frame(now) {
       raf = 0; if (!on || !ax) return;
+      try { step(now); } catch (e) { try { usage.track('page_error', { message: 'xmas frame: ' + (e && e.message), view: S.view }); } catch (x) {} }
+      // always the next frame, whatever happened in this one (an error must never freeze the snow)
+      if (!document.hidden && (!reduceMotion() || fly)) raf = requestAnimationFrame(frame);
+    }
+    function step(now) {
       const dt = Math.min(3, (now - (last || now)) / 16.7); last = now;
       const still = reduceMotion(), t = now / 1000;
       ax.setTransform(1, 0, 0, 1, 0, 0); ax.clearRect(0, 0, air.width, air.height); ax.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -4500,7 +4517,6 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       // drifts redraw when snow lands, and a few times a second for their glints
       const glint = now - (frame.g || 0) > 90; if (glint) frame.g = now;
       for (const c of cards) if (c.r && c.r.bottom > -40 && c.r.top < H + 40 && (c.d.dirty || glint)) drawDrift(c.d, c.r.width);
-      if (!document.hidden && (!still || fly)) raf = requestAnimationFrame(frame);
     }
     function paint() {
       if (!bg) return;
@@ -4517,17 +4533,18 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     function kick() { if (on && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
     function onResize() { clearTimeout(resizeT); resizeT = setTimeout(() => { paint(); scanCards(); kick(); }, 180); }
     function onVis() { kick(); }
+    function onScroll() { kick(); }   // some phones pause the frames while a page scrolls: start them again
     let mo = null;
 
     // ----- the tree on the homepage -----
-    let treeState = 'lit';   // down: waiting below the page, for the opening; lit: up, its lights on, its star lit
+    let treeState = 'up lit crown';   // its classes: '' waiting below the page (the opening), then up, lit (the lights), crown (the star)
     function treeHTML() {
       const r = mulberry(31);
       const bulbs = XMAS_LIGHTS.map(([x, y, v]) => {
         const s = (.9 + v * .9 + r() * .5).toFixed(2), red = r() < .08;
         return `<i class="xm-bulb${red ? ' r' : ''}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--s:${s}vmin;--o:${(.5 + Math.min(.4, v * .4)).toFixed(2)};--d:${(.9 + r() * 2.2).toFixed(2)}s;--de:-${(r() * 3).toFixed(2)}s;--dl:${((1 - y) * 1.6 + r() * .5).toFixed(2)}s"></i>`;
       }).join('');
-      return `<div class="xm-tree ${treeState === 'down' ? '' : 'up lit crown'}" aria-hidden="true">
+      return `<div class="xm-tree ${treeState}" aria-hidden="true">
         <img class="xm-bloom" src="img/xmas-tree.webp" alt="" decoding="async">
         <img class="xm-photo" src="img/xmas-tree.webp" alt="" decoding="async">
         <div class="xm-bulbs">${bulbs}</div>
@@ -4536,32 +4553,47 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
           <path d="M0-24L6.5-8 24-7.5 10.5 3.5 15 21 0 11-15 21-10.5 3.5-24-7.5-6.5-8Z" fill="#fffaf0"/></svg></div>
       </div>`;
     }
-    // the opening on the homepage: the sleigh crosses the moon, the title comes in, the tree rises in front of it and
-    // lights up. Any tap, key or scroll brings the end at once. Returns false when it can't run.
+    // the opening (Abi: a real intro that can't be skipped): the page is held at the top, nothing can be tapped or
+    // scrolled. The sleigh crosses the moon with Santa's laugh, the title comes in, the tree rises in front of it, its
+    // lights come on with the chime, the star last; then the page is let go. Phones and browsers only allow sound after a
+    // first tap: if the page opened silent, the first tap starts the laugh where the sleigh is.
     let opening = null;
+    const OPEN_MS = 11800;
     function open() {
       if (!on || reduceMotion()) return false;
-      treeState = 'down';
-      const timers = [], done = () => {
+      treeState = '';
+      const root = document.documentElement, t0 = performance.now(), timers = [];
+      const block = document.createElement('div'); block.className = 'xm-block'; block.setAttribute('aria-hidden', 'true'); document.body.appendChild(block);
+      root.classList.add('xm-lock');
+      const stop = e => { if (e.cancelable) e.preventDefault(); };
+      const keys = e => { if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' ', 'Spacebar', 'Tab', 'Enter', 'Escape'].includes(e.key)) { e.preventDefault(); e.stopPropagation(); } };
+      let laugh = null, heard = false;
+      try { laugh = new Audio('snd/xsleigh1.mp3'); laugh.volume = .9; } catch (e) {}
+      const tryLaugh = at => { if (!laugh || heard || !sfx.sound()) return; try { if (at) laugh.currentTime = at; const p = laugh.play(); if (p && p.then) p.then(() => { heard = true; }, () => {}); else heard = true; } catch (e) {} };
+      const tapped = () => { const el = (performance.now() - t0) / 1000; if (el < 6.8) tryLaugh(Math.max(0, el - .1)); amb.wake(); };
+      window.addEventListener('wheel', stop, { passive: false, capture: true });
+      window.addEventListener('touchmove', stop, { passive: false, capture: true });
+      window.addEventListener('keydown', keys, true);
+      block.addEventListener('pointerdown', tapped);
+      const stage = cls => { treeState = cls; const t = document.querySelector('.xm-tree'); if (t) t.className = 'xm-tree ' + cls; };
+      const finish = () => {
         if (!opening) return; opening = null; timers.forEach(clearTimeout);
-        ['pointerdown', 'keydown', 'wheel', 'touchmove'].forEach(e => window.removeEventListener(e, end, true));
-        treeState = 'lit'; const t = document.querySelector('.xm-tree'); if (t) t.classList.add('up', 'lit', 'crown');
-        releaseTitle();
+        window.removeEventListener('wheel', stop, { capture: true }); window.removeEventListener('touchmove', stop, { capture: true }); window.removeEventListener('keydown', keys, true);
+        block.remove(); root.classList.remove('xm-lock'); stage('up lit crown'); releaseTitle();
+        try { acct.afterIntro(); } catch (e) {}
       };
-      const end = () => done();
-      opening = { done };
+      opening = { done: finish };
       try { window.scrollTo(0, 0); } catch (e) {}
-      fly = { t0: performance.now(), dur: 7600 }; kick();
-      sfx.play('xsleigh', { quiet: true });
-      const tree = () => document.querySelector('.xm-tree');
-      timers.push(setTimeout(() => { releaseTitle(); }, 2600));
-      timers.push(setTimeout(() => { const t = tree(); if (t) t.classList.add('up'); }, 6600));
-      timers.push(setTimeout(() => { const t = tree(); if (t) t.classList.add('lit'); sfx.play('xchime', { quiet: true }); }, 8900));
-      timers.push(setTimeout(() => { const t = tree(); if (t) t.classList.add('crown'); treeState = 'lit'; opening = null; }, 10500));
-      setTimeout(() => { if (opening) ['pointerdown', 'keydown', 'wheel', 'touchmove'].forEach(e => window.addEventListener(e, end, true)); }, 400);
+      fly = { t0, dur: 7600 }; kick();
+      tryLaugh(0);
+      timers.push(setTimeout(releaseTitle, 2600));
+      timers.push(setTimeout(() => stage('up'), 6600));
+      timers.push(setTimeout(() => { stage('up lit'); sfx.play('xchime', { quiet: true }); }, 8900));
+      timers.push(setTimeout(() => stage('up lit crown'), 10500));
+      timers.push(setTimeout(finish, OPEN_MS));
       return true;
     }
-    function replay() { if (!on || opening || reduceMotion()) return false; treeState = 'down'; titleHold = true; render(false); return open(); }
+    function replay() { if (!on || opening || reduceMotion()) return false; treeState = ''; titleHold = true; render(false); return open(); }
 
     // ----- ambience: the fireplace or the sleigh bells, a seamless loop, from the first tap -----
     const amb = (() => {
@@ -4616,7 +4648,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         bg = document.querySelector('.xm-bg'); air = document.querySelector('.xm-air'); layer = document.querySelector('.xm-drifts');
         if (!bg || !air || on) return;
         on = true; last = 0;
-        window.addEventListener('resize', onResize); document.addEventListener('visibilitychange', onVis);
+        window.addEventListener('resize', onResize); document.addEventListener('visibilitychange', onVis); window.addEventListener('scroll', onScroll, { passive: true });
         document.addEventListener('pointerdown', onTap, true); window.addEventListener('keydown', onKey, true);
         paint(); scanCards();
         const appEl = document.getElementById('app');
@@ -4627,8 +4659,8 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       stop() {
         if (!on) return;
         on = false; cancelAnimationFrame(raf); raf = 0; fly = null; if (opening) opening.done();
-        window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis);
-        document.removeEventListener('pointerdown', onTap, true); window.removeEventListener('keydown', onKey, true);
+        window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis); window.removeEventListener('scroll', onScroll);
+        document.removeEventListener('pointerdown', onTap, true); if (io) { io.disconnect(); io = null; } window.removeEventListener('keydown', onKey, true);
         if (mo) { mo.disconnect(); mo = null; }
         if (layer) layer.innerHTML = ''; cards = []; drifts.clear();
         if (bg) { bg.width = bg.height = 0; air.width = air.height = 0; } painted = ''; W = H = 0; ax = null;
@@ -5263,7 +5295,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 
   // ---------- themes: earned with real study milestones, worn on every device you sign in on ----------
   const THEMES = [
-    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card' },
+    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card', gift: true },   // listed only to the Labubu while XMAS_LIVE is off
     { id: 'gothic', name: 'Constellation gothic', sub: 'Bone ink on charcoal, the stars' },
     { id: 'codex', name: 'Codex', sub: 'Parchment, gold leaf, old masters' },
     { id: 'blood', name: 'Blood moon', sub: 'Crimson, castles and bats' },
@@ -5437,12 +5469,15 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     // a theme can be worn once earned (signed in: themes belong to accounts); the Labubu account has them all, and a
     // gift from her brings its themes
     // El Psy Kongroo (the secret code, S.unlocks.psy, synced): every theme, the ones to come and the given ones too
-    const canWear = id => id === 'gothic' || id === 'xmas' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
+    const canWear = id => id === 'xmas' ? XMAS_LIVE || vip() : id === 'gothic' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
     let pv = null;   // a preview running
+    // XMAS_LIVE (Abi, 7 December 2026, the same night: "disable the theme for everyone until the bugs are fixed"): false =
+    // Christmas is off for everyone but the Labubu account (to check the fixes); whoever was switched goes back to their default.
+    const XMAS_LIVE = false;
     // Christmas is the default look (Abi, 7 December 2026), and everyone was switched to it once: on this device
     // (XMAS_ONCE '1'), then on the account too the first time it loads ('2'). The other themes stay a tap away.
     // Automated browsers (the tests) keep the constellation gothic unless window.__xmasTest is set.
-    const XMAS_DEF = !navigator.webdriver || !!window.__xmasTest, DEFAULT_LOOK = XMAS_DEF ? 'xmas' : 'gothic', XMAS_ONCE = 'efm3-xmas-2026';
+    const XMAS_DEF = XMAS_LIVE && (!navigator.webdriver || !!window.__xmasTest), DEFAULT_LOOK = XMAS_DEF ? 'xmas' : 'gothic', XMAS_ONCE = 'efm3-xmas-2026';
     function xmasOnce() { if (!XMAS_DEF || read(XMAS_ONCE)) return; store(XMAS_ONCE, '1'); store(LOOK_KEY, DEFAULT_LOOK); }
     function applyLook() {
       if (pv) return false;
