@@ -44,7 +44,7 @@ const answerOf = (p, right) => p.evaluate(({ KEY, right }) => {
   await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(300);
   check((await p.textContent('.foot')).includes('Sounds: on') && !(await p.textContent('.foot')).includes('Vibration'), 'footer: Sounds on, no vibration switch on a desktop');
   await p.waitForTimeout(1500);
-  check(takes.length === 28 && takes.every(c => c === 200), `the 28 recordings load once the page has settled (${takes.length}, ${[...new Set(takes)]})`);
+  check(takes.length === 38 && takes.every(c => c === 200), `the 38 recordings (10 of them Christmas's) load once the page has settled (${takes.length}, ${[...new Set(takes)]})`);
   await p.click('.q-topic[data-qtopic="0"]'); await p.waitForTimeout(250);
   pl = await plays(p);
   check(pl.length === 1 && pl[0].name === 'flip', 'opening a quiz, the first tap: a page turns: ' + pl.map(x => x.name));

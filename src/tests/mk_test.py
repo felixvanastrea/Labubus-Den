@@ -57,6 +57,8 @@ for w, st in ((400, 'normal'), (500, 'normal'), (400, 'italic')):
 for w in (300, 400, 600, 700):
     for st in ('normal', 'italic'):
         faces.append(f"@font-face{{font-family:'Open Sans';font-style:{st};font-weight:{w};src:url({F}/open-sans/files/open-sans-latin-{w}-{st}.woff2) format('woff2')}}")
+# Christmas: Ballet for the title (Special Elite above)
+faces.append(f"@font-face{{font-family:'Ballet';font-style:normal;font-weight:400;src:url({F}/ballet/files/ballet-latin-400-normal.woff2) format('woff2')}}")
 # Externe Evil: Cinzel for the title, Barlow for the rest
 for w in (600, 700):
     faces.append(f"@font-face{{font-family:'Cinzel';font-style:normal;font-weight:{w};src:url({F}/cinzel/files/cinzel-latin-{w}-normal.woff2) format('woff2')}}")

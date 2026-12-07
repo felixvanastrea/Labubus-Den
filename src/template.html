@@ -33,7 +33,11 @@
 <div class="ae-sky" aria-hidden="true"><svg class="ae-rib" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" focusable="false"><defs><linearGradient id="ae-r1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#bfe8ff" stop-opacity=".55"/><stop offset=".7" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="ae-r2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fd4ff" stop-opacity="0"/><stop offset=".5" stop-color="#7fd4ff" stop-opacity=".45"/><stop offset="1" stop-color="#b7f0d0" stop-opacity="0"/></linearGradient></defs><g class="r1"><path d="M-100 760C300 560 700 640 1000 520S1500 300 1720 360L1720 410C1480 360 1100 600 960 640S300 660 -100 820Z" fill="url(#ae-r1)"/></g><g class="r2"><path d="M-100 860C380 700 760 760 1060 640S1500 470 1720 500L1720 530C1500 510 1150 700 1000 740S360 780 -100 900Z" fill="url(#ae-r2)"/></g><g class="r3"><path d="M-100 640C260 520 640 560 900 470S1400 250 1720 260L1720 280C1420 290 1000 480 860 520S300 560 -100 670Z" fill="url(#ae-r1)" opacity=".6"/></g></svg><i style="left:4%;--w:26px;--t:34s;--d:-6s;--sx:14px;--ry:70%"></i><i style="left:13%;--w:12px;--t:26s;--d:-19s;--sx:8px;--ry:30%"></i><i style="left:22%;--w:40px;--t:41s;--d:-30s;--sx:20px;--ry:82%"></i><i style="left:31%;--w:16px;--t:29s;--d:-11s;--sx:9px;--ry:18%"></i><i style="left:47%;--w:10px;--t:24s;--d:-3s;--sx:6px;--ry:55%"></i><i style="left:61%;--w:30px;--t:38s;--d:-24s;--sx:16px;--ry:40%"></i><i style="left:72%;--w:14px;--t:27s;--d:-15s;--sx:8px;--ry:88%"></i><i style="left:83%;--w:44px;--t:44s;--d:-36s;--sx:22px;--ry:24%"></i><i style="left:92%;--w:18px;--t:31s;--d:-8s;--sx:10px;--ry:62%"></i><i style="left:97%;--w:11px;--t:23s;--d:-20s;--sx:6px;--ry:12%"></i></div>
 <canvas class="ev-bg" aria-hidden="true"></canvas>
 <canvas class="ev-air" aria-hidden="true"></canvas>
+<canvas class="xm-bg" aria-hidden="true"></canvas>
+<canvas class="xm-air" aria-hidden="true"></canvas>
 <div id="app"></div>
+<div class="xm-drifts" aria-hidden="true"></div>
+<button class="xm-amb" type="button" data-state="off" aria-label="Ambience"><svg class="xm-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg><svg class="xm-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg><span>Ambience</span></button>
 <div class="grain" aria-hidden="true"></div>
 
 <div class="lightbox" id="lightbox" hidden>
@@ -434,17 +438,19 @@
     // and the pencil are synthesized below; the paper, cards, swishes and clicks are CC0 recordings in snd/ (SAMPLES,
     // made by src/pipeline/sounds.py, credits in snd/CREDITS.md), loaded once the sound starts, each played from a few
     // takes at random. Where a recording can't load (the claude.ai copy), a sound with a recipe falls back to it.
-    const LEVEL = { tick: .6, untick: .45, nav: .38, right: .3, wrong: .5, partial: .45, seal: .42, sparkle: .2, finish: .34, bats: .34, bell: .3, organ: .24, handbell: .26, page: .16, coins: .24, shimmer: .26, brush: .2, harp: .26, wave: .23, surf: .26, ripple: .17, kalimba: .26, bubbles: .26, bloop: .22, pop: .16, fizz: .21, knell: .28, creak: .2, wind: .32,
+    const LEVEL = { tick: .6, untick: .45, nav: .38, right: .3, wrong: .5, partial: .45, seal: .42, sparkle: .2, finish: .34, bats: .34, bell: .3, organ: .24, handbell: .26, page: .16, coins: .24, shimmer: .26, brush: .2, harp: .26, wave: .23, surf: .26, ripple: .17, kalimba: .26, bubbles: .26, bloop: .22, pop: .16, fizz: .21, knell: .28, creak: .2, wind: .32, xclink: .3, xstep: .4, xjingle: .55, xwrong: .42, xchime: .5, xsleigh: .6,
       key0: .27, key1: .27, key2: .27, key3: .27, keyup0: .4, keyup1: .4, space: .3, cross: .3,
       flip: .43, back: .39, sheet: .49, shut: .43, crumple: .62, erase: .69, stack: .62, mark: .48, unmark: .39, toggle: .45 };
-    const WET = { right: .22, seal: .2, sparkle: .3, finish: .25, wrong: .05, partial: .05, bats: .4, bell: .38, organ: .5, handbell: .3, page: .04, coins: .22, shimmer: .45, brush: .03, harp: .34, wave: .05, surf: .4, ripple: .12, kalimba: .3, bubbles: .3, bloop: .12, pop: .06, fizz: .4, knell: .45, creak: .05, wind: .4 };
+    const WET = { right: .22, seal: .2, sparkle: .3, finish: .25, wrong: .05, partial: .05, bats: .4, bell: .38, organ: .5, handbell: .3, page: .04, coins: .22, shimmer: .45, brush: .03, harp: .34, wave: .05, surf: .4, ripple: .12, kalimba: .3, bubbles: .3, bloop: .12, pop: .06, fizz: .4, knell: .45, creak: .05, wind: .4, xjingle: .2, xchime: .3, xclink: .12 };
     const JITTER = { tick: 1, untick: 1, nav: 1, page: 1, brush: 1, wave: 1, ripple: 1, bloop: 1, pop: 1, creak: 1, key0: 1, key1: 1, key2: 1, key3: 1, keyup0: 1, keyup1: 1, space: 1, cross: 1,
-      flip: 1, back: 1, sheet: 1, shut: 1, crumple: 1, mark: 1, unmark: 1, toggle: 1 };
+      flip: 1, back: 1, sheet: 1, shut: 1, crumple: 1, mark: 1, unmark: 1, toggle: 1, xclink: 1, xstep: 1 };
     const BUZZ = { tick: 8, untick: 5, nav: 5, right: [12, 70, 18], partial: 16, wrong: [22, 70, 22], seal: [10, 30, 45], finish: [10, 60, 10, 60, 24],
       mark: 10, cross: 6, ripple: 6, pop: 6, bloop: 5, crumple: [6, 30, 6], erase: [8, 30, 8, 30, 8], stack: [12, 40, 12], toggle: 5 };
     // a sound played from one of its takes: the keys (four keys, two releases), and the recordings
     const VOICES = { tick: ['key0', 'key1', 'key2', 'key3'], type: ['key0', 'key1', 'key2', 'key3'], untick: ['keyup0', 'keyup1'] };
-    const SAMPLES = { nav: 6, flip: 3, back: 3, sheet: 2, shut: 2, crumple: 4, erase: 1, stack: 1, mark: 2, unmark: 1, toggle: 3 };
+    const SAMPLES = { nav: 6, flip: 3, back: 3, sheet: 2, shut: 2, crumple: 4, erase: 1, stack: 1, mark: 2, unmark: 1, toggle: 3,
+      // Christmas (Abi's recordings): picking a bauble, a step in the snow, the bells, a wrong answer, the tree, the sleigh
+      xclink: 4, xstep: 2, xjingle: 1, xwrong: 1, xchime: 1, xsleigh: 1 };
     // until its recordings are in, a sound borrows a key's voice (or keeps quiet)
     const STANDIN = { toggle: 'keyup0', mark: 'key1', unmark: 'keyup1', shut: 'keyup1' };
     const takes = {}, lastTake = {};
@@ -923,12 +929,14 @@
     }
     // o.rate shifts the pitch (option notes, the streak), o.delay waits (seconds), o.quiet skips the haptic
     // a theme can have its own voice for a sound (lookNow is hoisted; the looks are defined further down)
-    const THEME_SOUND = { blood: { right: 'organ' }, codex: { right: 'handbell', nav: 'page' }, klimt: { right: 'coins', nav: 'brush' }, venus: { right: 'harp', nav: 'wave' }, monet: { right: 'kalimba', nav: 'ripple' }, aero: { right: 'bubbles', nav: 'bloop' }, evil: { right: 'knell', nav: 'creak' } };
+    const THEME_SOUND = { blood: { right: 'organ' }, codex: { right: 'handbell', nav: 'page' }, klimt: { right: 'coins', nav: 'brush' }, venus: { right: 'harp', nav: 'wave' }, monet: { right: 'kalimba', nav: 'ripple' }, aero: { right: 'bubbles', nav: 'bloop' }, evil: { right: 'knell', nav: 'creak' },
+      xmas: { right: 'xjingle', nav: 'xstep', wrong: 'xwrong', tick: 'xclink' } };
     // o.gain scales it (typing is a little quieter than picking)
     function play(name, o = {}) {
       const base = name;   // the haptic follows what happened, whatever the theme's voice for it
       const own = THEME_SOUND[lookNow()]; if (own && own[name] && (name !== 'nav' || !o.rate)) name = own[name];
       let rate = o.rate || 1;
+      if (base === 'tick' && name === 'xclink') rate = 1 + (rate - 1) * .25;   // the option's note only tints the clink
       if (VOICES[name]) {
         // the keys: a different one each time; an option's note only nudges its pitch
         if (rate !== 1) rate = 1 + (rate - 1) * 0.08;
@@ -1302,6 +1310,452 @@
       }
     };
   })();
+  // ---------- Christmas (Abi, 7 December 2026): the default look for everyone, the other themes still a pick away ----------
+  // Black and white night with Christmas red in the details. .xm-bg is painted once per size: a black sky, stars, a full
+  // moon at the screen's resolution, mist low on the ground. .xm-air on top (fixed, behind the page): falling snow in
+  // three depths, and Santa's sleigh crossing the moon (a silhouette drawn each frame, the reindeer in a real gallop).
+  // Snow that falls on a card settles on its top edge (.xm-drifts: canvases placed on the page itself, so they scroll
+  // with it); a tap on a card shakes it off. On the homepage, Abi's tree photo (img/xmas-tree.webp, cut out) rises in
+  // front of the title on the opening, its lights (placed over the photo's own bulbs, XMAS_LIGHTS) switch on and twinkle,
+  // the star lights last. Ambience (fireplace or sleigh bells, her recordings) starts on the first tap; the button at the
+  // bottom left switches between them and off (efm3-xmas-amb). Sounds: THEME_SOUND.xmas.
+  const XMAS_LIGHTS = [[0.516,0.64,0.97],[0.587,0.148,0.96],[0.602,0.849,0.96],[0.678,0.701,0.95],[0.47,0.641,0.95],[0.157,0.752,0.94],[0.311,0.304,0.93],[0.263,0.447,0.93],[0.34,0.202,0.91],[0.209,0.46,0.91],[0.509,0.633,0.91],[0.623,0.62,0.91],[0.382,0.588,0.91],[0.386,0.579,0.91],[0.323,0.294,0.9],[0.253,0.769,0.9],[0.406,0.596,0.9],[0.366,0.574,0.89],[0.498,0.347,0.89],[0.297,0.675,0.89],[0.549,0.12,0.88],[0.6,0.182,0.88],[0.707,0.346,0.88],[0.212,0.748,0.88],[0.411,0.814,0.87],[0.406,0.583,0.87],[0.295,0.306,0.87],[0.43,0.83,0.87],[0.377,0.477,0.86],[0.448,0.213,0.86],[0.405,0.827,0.86],[0.14,0.807,0.85],[0.456,0.323,0.85],[0.258,0.427,0.85],[0.152,0.51,0.84],[0.325,0.26,0.84],[0.597,0.46,0.83],[0.372,0.18,0.83],[0.418,0.803,0.82],[0.802,0.629,0.82],[0.42,0.209,0.81],[0.519,0.462,0.81],[0.151,0.741,0.8],[0.696,0.376,0.8],[0.805,0.637,0.8],[0.708,0.443,0.8],[0.326,0.471,0.79],[0.478,0.062,0.79],[0.418,0.254,0.78],[0.209,0.786,0.78],[0.592,0.275,0.78],[0.647,0.877,0.77],[0.755,0.451,0.77],[0.273,0.767,0.77],[0.478,0.685,0.76],[0.246,0.378,0.76],[0.608,0.193,0.76],[0.478,0.025,0.76],[0.289,0.48,0.76],[0.288,0.289,0.75],[0.505,0.075,0.74],[0.865,0.755,0.74],[0.347,0.211,0.74],[0.506,0.509,0.74],[0.304,0.288,0.73],[0.649,0.362,0.73],[0.633,0.9,0.73],[0.241,0.432,0.72],[0.631,0.261,0.72],[0.132,0.815,0.72],[0.258,0.473,0.72],[0.726,0.431,0.72],[0.838,0.755,0.72],[0.184,0.674,0.72],[0.399,0.471,0.71],[0.369,0.239,0.7],[0.812,0.737,0.69],[0.216,0.523,0.69],[0.281,0.417,0.69],[0.531,0.258,0.68],[0.544,0.107,0.68],[0.198,0.761,0.68],[0.617,0.609,0.67],[0.365,0.501,0.67],[0.658,0.582,0.67],[0.302,0.837,0.67],[0.23,0.646,0.66],[0.509,0.69,0.65],[0.183,0.744,0.65],[0.615,0.291,0.65],[0.663,0.594,0.64],[0.489,0.275,0.64],[0.194,0.654,0.63],[0.214,0.657,0.63],[0.424,0.239,0.63],[0.275,0.462,0.61],[0.609,0.31,0.61],[0.366,0.306,0.6],[0.589,0.212,0.6],[0.426,0.247,0.6],[0.16,0.614,0.6],[0.548,0.205,0.59],[0.232,0.769,0.58],[0.409,0.216,0.58],[0.728,0.455,0.58],[0.543,0.318,0.58],[0.151,0.688,0.57],[0.85,0.617,0.57],[0.152,0.535,0.57],[0.426,0.1,0.56],[0.786,0.641,0.56],[0.728,0.446,0.55],[0.497,0.312,0.51],[0.626,0.876,0.49],[0.215,0.777,0.49],[0.535,0.483,0.49],[0.714,0.337,0.48],[0.645,0.889,0.48],[0.275,0.472,0.48],[0.713,0.368,0.47],[0.556,0.274,0.46],[0.359,0.489,0.46],[0.742,0.654,0.44],[0.1,0.72,0.43],[0.582,0.849,0.43],[0.086,0.718,0.43],[0.556,0.483,0.42],[0.367,0.517,0.41],[0.646,0.593,0.41],[0.505,0.48,0.41],[0.503,0.624,0.4],[0.209,0.477,0.4],[0.707,0.46,0.37],[0.587,0.778,0.36],[0.446,0.054,0.35],[0.121,0.649,0.35],[0.534,0.245,0.35],[0.683,0.348,0.35],[0.65,0.611,0.34],[0.229,0.51,0.33],[0.552,0.189,0.32],[0.21,0.489,0.31],[0.528,0.082,0.31],[0.596,0.763,0.3],[0.764,0.633,0.3],[0.418,0.527,0.3],[0.267,0.568,0.28],[0.59,0.876,0.27],[0.725,0.566,0.26],[0.686,0.682,0.26],[0.519,0.09,0.25],[0.172,0.625,0.25],[0.524,0.49,0.25],[0.475,0.676,0.24],[0.538,0.646,0.24],[0.514,0.242,0.23],[0.543,0.164,0.23],[0.295,0.281,0.21],[0.488,0.055,0.21],[0.306,0.692,0.21],[0.283,0.395,0.19],[0.65,0.211,0.19],[0.548,0.468,0.18],[0.585,0.803,0.18],[0.289,0.32,0.18],[0.416,0.47,0.17],[0.188,0.712,0.15],[0.733,0.752,0.15],[0.38,0.495,0.15],[0.477,0.269,0.15],[0.432,0.303,0.14],[0.639,0.625,0.14],[0.355,0.587,0.13],[0.889,0.707,0.13],[0.457,0.07,0.12],[0.474,0.453,0.12],[0.337,0.678,0.11],[0.549,0.548,0.11],[0.548,0.173,0.11],[0.674,0.897,0.1],[0.154,0.731,0.1],[0.08,0.735,0.09],[0.145,0.705,0.09],[0.447,0.33,0.08],[0.379,0.513,0.08],[0.306,0.847,0.07],[0.794,0.49,0.06],[0.633,0.606,0.06],[0.231,0.759,0.05],[0.535,0.198,0.05],[0.258,0.399,0.05],[0.576,0.691,0.04],[0.39,0.486,0.02],[0.372,0.46,0.01],[0.146,0.661,0.01],[0.571,0.111,0.01],[0.148,0.766,0.01],[0.332,0.225,0.01]];
+  const xmas = (() => {
+    let bg = null, air = null, ax = null, on = false, raf = 0, W = 0, H = 0, dpr = 1, painted = '', resizeT = 0;
+    let moon = { x: 0, y: 0, r: 0 }, flakes = [], fly = null, layer = null, bits = [], last = 0;
+    const R0 = mulberry(1225);
+    // value noise
+    const P = new Uint8Array(512); { const r = mulberry(25), p = [...Array(256).keys()]; for (let i = 255; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; } for (let i = 0; i < 512; i++) P[i] = p[i & 255]; }
+    const fade = t => t * t * (3 - 2 * t);
+    const vn = (x, y) => { const X = Math.floor(x), Y = Math.floor(y), fx = fade(x - X), fy = fade(y - Y), h = (i, j) => P[(P[(X + i) & 255] + Y + j) & 255] / 255;
+      const a = h(0, 0), b = h(1, 0), c = h(0, 1), d = h(1, 1); return a + (b - a) * fx + (c - a) * fy + (a - b - c + d) * fx * fy; };
+    const fbm = (x, y, o = 5) => { let v = 0, a = .5, f = 1; for (let i = 0; i < o; i++) { v += a * vn(x * f, y * f); f *= 2.03; a *= .5; } return v; };
+
+    // the full moon, at the resolution it's shown: seas, a field of small craters, a rayed crater, fine grain
+    function paintMoon(r, seed = 7) {
+      const s = Math.ceil(r * 2) + 2, c = document.createElement('canvas'); c.width = c.height = s;
+      const x = c.getContext('2d'), im = x.createImageData(s, s), d = im.data, rnd = mulberry(seed);
+      for (let j = 0; j < s; j++) for (let i = 0; i < s; i++) {
+        const u = (i - r) / r, v = (j - r) / r, q = u * u + v * v; if (q > 1.02) continue;
+        const z = Math.sqrt(Math.max(0, 1 - q)), limb = .8 + .2 * Math.pow(z, .4);
+        const wx = fbm(u * .9 + 20, v * .9 + 4, 3) * .8, m = fbm(u * 1.1 + 3.1 + wx, v * 1.1 + 7.3 + wx, 7);
+        const dark = Math.min(1, Math.max(0, (m - .49) / .12)) * .4;
+        const g = (fbm(u * 22 + 1, v * 22 + 2, 5) - .5) * .1 + (fbm(u * 70 + 5, v * 70 + 8, 3) - .5) * .07;
+        const L = 246 * limb * (1 - dark + g), k = (j * s + i) * 4;
+        d[k] = L; d[k + 1] = L * .992; d[k + 2] = L * .982; d[k + 3] = 255 * Math.max(0, Math.min(1, (1 - Math.sqrt(q)) * r * 1.5));
+      }
+      x.putImageData(im, 0, 0);
+      x.save(); x.beginPath(); x.arc(r + 1, r + 1, r, 0, 6.2832); x.clip();
+      const tx = r * 1.18, ty = r * 1.62;
+      for (let n = 0; n < 34; n++) {
+        const a = rnd() * 6.2832, l = r * (.4 + rnd() * 1.1), g2 = x.createLinearGradient(tx, ty, tx + Math.cos(a) * l, ty + Math.sin(a) * l);
+        g2.addColorStop(0, 'rgba(255,255,255,.1)'); g2.addColorStop(1, 'rgba(255,255,255,0)');
+        x.strokeStyle = g2; x.lineWidth = r * (.006 + rnd() * .016); x.beginPath(); x.moveTo(tx, ty); x.lineTo(tx + Math.cos(a) * l, ty + Math.sin(a) * l); x.stroke();
+      }
+      for (let n = 0; n < 340; n++) {
+        const a = rnd() * 6.2832, rr = Math.sqrt(rnd()) * r * .97, cx = r + 1 + Math.cos(a) * rr, cy = r + 1 + Math.sin(a) * rr;
+        const cr = r * (.003 + Math.pow(rnd(), 4) * .045), fo = 1 - Math.pow(rr / r, 4) * .7;
+        x.globalAlpha = .18 * fo;
+        x.beginPath(); x.arc(cx, cy, cr, 0, 6.2832); x.fillStyle = 'rgba(70,68,66,.35)'; x.fill();
+        x.beginPath(); x.arc(cx + cr * .12, cy + cr * .12, cr, Math.PI * .05, Math.PI * 1.05); x.strokeStyle = 'rgba(255,255,255,.75)'; x.lineWidth = Math.max(.6, cr * .22); x.stroke();
+        x.beginPath(); x.arc(cx - cr * .08, cy - cr * .08, cr * .92, Math.PI * 1.05, Math.PI * 2.05); x.strokeStyle = 'rgba(40,38,36,.5)'; x.lineWidth = Math.max(.5, cr * .16); x.stroke();
+      }
+      x.globalAlpha = 1;
+      const lg = x.createRadialGradient(r + 1, r + 1, r * .7, r + 1, r + 1, r); lg.addColorStop(0, 'rgba(255,255,255,0)'); lg.addColorStop(1, 'rgba(255,255,255,.12)');
+      x.fillStyle = lg; x.fillRect(0, 0, s, s); x.restore();
+      return c;
+    }
+    // soft night mist, thickest near the ground, silvered under the moon; and a thin band of it across the moon
+    function paintMist(g, w, h, seed, low) {
+      const sc = .5, cw = Math.ceil(w * sc), ch = Math.ceil(h * sc), c = document.createElement('canvas'); c.width = cw; c.height = ch;
+      const x = c.getContext('2d'), im = x.createImageData(cw, ch), d = im.data, mx = moon.x * sc, my = moon.y * sc;
+      for (let j = 0; j < ch; j++) {
+        const yy = j / ch, band = low ? Math.pow(Math.max(0, (yy - .42) / .58), 1.4) : Math.exp(-Math.pow((yy - (moon.y + moon.r * .9) / h) / .035, 2));
+        if (band < .005) continue;
+        for (let i = 0; i < cw; i++) {
+          const X = i / cw * (low ? 2.6 : 1.8) + seed, Y = yy * (low ? 7 : 16), wx = fbm(X * .8, Y * .3, 3) * 1.2, n = fbm(X + wx, Y + wx * .2, 7);
+          let a = Math.max(0, Math.min(1, (n - .42 + band * .35) * 2.6)) * band; if (a < .004) continue;
+          const near = Math.max(0, 1 - Math.hypot(i - mx, (j - my) * 1.6) / (cw * .55)), L = 40 + near * 170 + (n - .5) * 60;
+          if (!low) a *= Math.max(0, 1 - Math.abs(i - mx) / (cw * .3));
+          const k = (j * cw + i) * 4; d[k] = L; d[k + 1] = L; d[k + 2] = L + 3; d[k + 3] = 255 * Math.min(.92, a * (low ? 1.35 : .6));
+        }
+      }
+      x.putImageData(im, 0, 0); g.drawImage(c, 0, 0, w, h);
+    }
+    function scene(g, w, h) {
+      const phone = w < 640, rnd = mulberry(11);
+      moon = { x: w * .72, y: h * (phone ? .2 : .27), r: Math.min(w * (phone ? .17 : .105), h * .15) };
+      let gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#030303'); gr.addColorStop(.5, '#09090a'); gr.addColorStop(1, '#141414');
+      g.fillStyle = gr; g.fillRect(0, 0, w, h);
+      const halo = (r, a) => { const n = g.createRadialGradient(moon.x, moon.y, 0, moon.x, moon.y, r); n.addColorStop(0, `rgba(255,255,255,${a})`); n.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = n; g.fillRect(0, 0, w, h); };
+      halo(moon.r * 9, .05); halo(moon.r * 5.5, .15); halo(moon.r * 2.4, .22);
+      for (let i = 0, n = Math.round(w * h / 1400); i < n; i++) {
+        const x = rnd() * w, y = rnd() * h * .85, big = rnd() < .06, r = big ? rnd() * 1.3 + 1 : rnd() * .9 + .25;
+        g.globalAlpha = .25 + rnd() * .6; g.fillStyle = '#fff'; g.beginPath(); g.arc(x, y, r, 0, 6.2832); g.fill();
+        if (big && r > 1.6) { g.globalAlpha *= .4; g.strokeStyle = '#fff'; g.lineWidth = .6; g.beginPath(); g.moveTo(x - r * 4, y); g.lineTo(x + r * 4, y); g.moveTo(x, y - r * 4); g.lineTo(x, y + r * 4); g.stroke(); }
+      }
+      g.globalAlpha = 1;
+      try { const m = paintMoon(moon.r * dpr); g.drawImage(m, moon.x - moon.r, moon.y - moon.r, moon.r * 2, moon.r * 2); } catch (e) {}
+      paintMist(g, w, h, 8.1, false); paintMist(g, w, h, 1.3, true);
+    }
+
+    // ----- Santa and his eight reindeer: a silhouette, the legs in a gallop -----
+    const D2R = Math.PI / 180;
+    function limb(c, pts, ws) {
+      const L = [], R = [];
+      for (let i = 0; i < pts.length; i++) {
+        const p = pts[i], a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)];
+        let dx = b[0] - a[0], dy = b[1] - a[1]; const l = Math.hypot(dx, dy) || 1; dx /= l; dy /= l;
+        const w = ws[i] / 2; L.push([p[0] - dy * w, p[1] + dx * w]); R.push([p[0] + dy * w, p[1] - dx * w]);
+      }
+      c.beginPath(); c.moveTo(L[0][0], L[0][1]); for (const q of L.slice(1)) c.lineTo(q[0], q[1]);
+      for (const q of R.reverse()) c.lineTo(q[0], q[1]); c.closePath(); c.fill();
+      for (let i = 1; i < pts.length; i++) { c.beginPath(); c.arc(pts[i][0], pts[i][1], ws[i] / 2, 0, 6.2832); c.fill(); }
+    }
+    const chain = (o, lens, angs) => { const p = [o]; let x = o[0], y = o[1]; for (let i = 0; i < lens.length; i++) { x += Math.cos(angs[i] * D2R) * lens[i]; y += Math.sin(angs[i] * D2R) * lens[i]; p.push([x, y]); } return p; };
+    const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+    const FR = { reach: [18, -8, 14], tuck: [62, 152, 104] }, HI = { back: [128, 158, 172, 150], under: [66, 118, 64, 92] };
+    function deer(c, ph) {
+      const s = Math.sin(ph * 2 * Math.PI), e = (1 + s) / 2, e2 = (1 + Math.sin(ph * 2 * Math.PI + .5)) / 2, bob = -s * 1.4, nod = s * 3;
+      c.save(); c.translate(0, bob); c.beginPath();
+      c.moveTo(4, -25); c.bezierCurveTo(14, -29, 34, -28, 50, -29); c.bezierCurveTo(56, -30, 60, -33, 63, -37);
+      c.bezierCurveTo(66, -41, 69 + nod * .2, -46, 72 + nod * .3, -49); c.bezierCurveTo(74, -52, 77, -53, 80, -52);
+      c.bezierCurveTo(83, -51, 87, -47, 90, -45); c.bezierCurveTo(92, -44, 92, -41, 89, -41); c.bezierCurveTo(85, -41, 82, -42, 79, -41);
+      c.bezierCurveTo(75, -38, 72, -33, 70, -28); c.bezierCurveTo(68, -24, 66, -18, 60, -15); c.bezierCurveTo(48, -12, 32, -13, 22, -15);
+      c.bezierCurveTo(12, -16, 4, -18, 2, -21); c.bezierCurveTo(1, -23, 2, -24, 4, -25); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(76, -51); c.bezierCurveTo(72, -55, 69, -56, 66, -55); c.bezierCurveTo(69, -52, 72, -50, 75, -49); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(4, -24); c.bezierCurveTo(0, -27, -3, -27, -4, -25); c.bezierCurveTo(-1, -23, 1, -22, 3, -22); c.closePath(); c.fill();
+      const f1 = chain([60, -19], [12, 10, 3.5], mix(FR.tuck, FR.reach, e * .75)), f2 = chain([56, -18], [12, 10, 3.5], mix(FR.tuck, FR.reach, e2 * .7 + .1));
+      const h1 = chain([10, -21], [12, 11, 10, 3.5], mix(HI.back, HI.under, e * .38)), h2 = chain([14, -19], [12, 11, 10, 3.5], mix(HI.back, HI.under, e2 * .42 + .05));
+      limb(c, f2, [6.5, 3.2, 2.2, 1.6]); limb(c, h2, [9, 5, 2.6, 2.2, 1.6]); limb(c, f1, [7, 3.4, 2.3, 1.7]); limb(c, h1, [10, 5.4, 2.7, 2.3, 1.7]);
+      c.lineCap = 'round'; c.lineJoin = 'round'; c.save(); c.translate(-3, 7);
+      const ant = (ox, sc, w) => {
+        c.beginPath(); c.lineWidth = w;
+        c.moveTo(ox + 79, -58); c.bezierCurveTo(ox + 77, -66, ox + 72, -74, ox + 64, -80); c.bezierCurveTo(ox + 60, -83, ox + 57, -88, ox + 58, -94 * sc - (1 - sc) * 80);
+        c.moveTo(ox + 77, -64); c.bezierCurveTo(ox + 82, -67, ox + 85, -71, ox + 85, -76);
+        c.moveTo(ox + 73, -72); c.bezierCurveTo(ox + 75, -79, ox + 75, -84, ox + 73, -89);
+        c.moveTo(ox + 67, -78); c.bezierCurveTo(ox + 67, -84, ox + 66, -88, ox + 63, -92);
+        c.moveTo(ox + 80, -59); c.bezierCurveTo(ox + 84, -61, ox + 87, -61, ox + 90, -63);
+        c.stroke();
+      };
+      ant(0, 1, 1.7); ant(3, .9, 1.1); c.restore(); c.restore();
+      return [f1[0][0] + 18, -40 + bob];
+    }
+    function sleigh(c, ph) {
+      const bob = Math.sin(ph * 2 * Math.PI) * .8; c.save(); c.translate(0, bob);
+      c.beginPath(); c.moveTo(2, -8); c.lineTo(52, -8);
+      c.bezierCurveTo(62, -8, 68, -14, 70, -22); c.bezierCurveTo(72, -30, 66, -34, 62, -30); c.bezierCurveTo(59, -27, 62, -23, 65, -25);
+      c.bezierCurveTo(63, -19, 58, -17, 52, -18); c.lineTo(34, -19);
+      c.bezierCurveTo(28, -19, 24, -22, 22, -28); c.bezierCurveTo(20, -36, 18, -44, 13, -47); c.bezierCurveTo(9, -49, 5, -46, 7, -42); c.bezierCurveTo(9, -39, 12, -41, 11, -43);
+      c.bezierCurveTo(6, -40, 2, -32, 1, -22); c.bezierCurveTo(0, -15, 0, -11, 2, -8); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(7, -38); c.bezierCurveTo(0, -44, 1, -57, 11, -59); c.bezierCurveTo(21, -60, 25, -48, 21, -37); c.closePath();
+      c.moveTo(10, -58); c.lineTo(9, -62); c.lineTo(14, -62); c.lineTo(13, -58); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(22, -19); c.bezierCurveTo(19, -31, 22, -41, 30, -44); c.bezierCurveTo(36, -46, 41, -42, 42, -36);
+      c.bezierCurveTo(46, -38, 51, -40, 56, -41); c.lineTo(57, -38.5); c.bezierCurveTo(51, -37, 46, -34, 42, -30); c.lineTo(41, -19); c.closePath(); c.fill();
+      c.beginPath(); c.arc(33, -49, 5, 0, 6.2832); c.fill();
+      c.beginPath(); c.moveTo(35, -47); c.bezierCurveTo(40, -47, 41, -43, 38, -40); c.bezierCurveTo(36, -42, 34, -43, 33, -45); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(27.5, -51); c.bezierCurveTo(28, -57, 34, -59, 38.5, -52); c.bezierCurveTo(35, -55, 31, -55, 28, -52); c.closePath();
+      c.moveTo(28.5, -54); c.bezierCurveTo(26, -58, 22, -58, 19, -55); c.lineTo(20, -53.5); c.bezierCurveTo(23, -55, 26, -55, 28, -52); c.closePath(); c.fill();
+      c.beginPath(); c.arc(18.6, -54.4, 1.9, 0, 6.2832); c.fill();
+      c.beginPath(); c.lineWidth = 1.6; c.lineCap = 'round';
+      c.moveTo(-4, 0); c.lineTo(58, 0); c.bezierCurveTo(70, 0, 78, -6, 78, -14); c.bezierCurveTo(78, -20, 72, -21, 71, -17); c.bezierCurveTo(70, -14, 73, -13, 74, -15);
+      c.moveTo(10, -8); c.lineTo(8, 0); c.moveTo(28, -8); c.lineTo(28, 0); c.moveTo(46, -8); c.lineTo(48, 0); c.stroke();
+      c.restore(); return [57, -41 + bob];
+    }
+    const TEAM = [[92, -4], [164, -11], [236, -18], [308, -25]], TEAM_W = 440;
+    function team(c, x, y, scale, t, col) {
+      c.save(); c.translate(x, y); c.scale(scale, scale); c.rotate(-.05); c.fillStyle = col; c.strokeStyle = col;
+      const ph = t * 1.35, pts = [];
+      TEAM.forEach(([dx, dy], i) => { c.save(); c.translate(dx + 8, dy - 5); c.scale(.72, .72); deer(c, (ph + i * .13 + .31) % 1); c.restore(); });
+      const hand = sleigh(c, ph);
+      TEAM.forEach(([dx, dy], i) => { c.save(); c.translate(dx, dy); c.scale(.76, .76); const r = deer(c, (ph + i * .13) % 1); c.restore(); pts.push([dx + r[0] * .76, dy + r[1] * .76]); });
+      c.beginPath(); c.lineWidth = .7; c.moveTo(hand[0], hand[1]);
+      let px = hand[0], py = hand[1]; for (const [qx, qy] of pts) { c.quadraticCurveTo((px + qx) / 2, (py + qy) / 2 + 5, qx, qy); px = qx; py = qy; } c.stroke();
+      c.restore();
+    }
+    const teamScale = () => Math.max(W * .3, moon.r * 3.1) / TEAM_W;
+    function teamAt(p) { const sc = teamScale(), len = TEAM_W * sc; return [-len * 1.05 + p * (W + len * 1.1), moon.y + moon.r * .18 - Math.sin(p * Math.PI) * moon.r * .35 + (.5 - p) * moon.r * .5, sc]; }
+
+    // ----- snow: falling flakes (three depths, a few big soft ones close to the eye) -----
+    const sprite = (() => { const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d'), r = g.createRadialGradient(16, 16, 0, 16, 16, 16);
+      r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.35, 'rgba(255,255,255,.85)'); r.addColorStop(.7, 'rgba(240,244,250,.25)'); r.addColorStop(1, 'rgba(240,244,250,0)'); g.fillStyle = r; g.fillRect(0, 0, 32, 32); return c; })();
+    const mkFlake = top => { const z = Math.pow(Math.random(), 1.6), near = Math.random() < .035;
+      return { x: Math.random() * W, y: top ? -10 - Math.random() * H * .2 : Math.random() * H, z: near ? 1 : z, r: near ? 5 + Math.random() * 5 : .8 + z * 3, v: near ? 2 + Math.random() : .3 + z * 1.2, ph: Math.random() * 6.28, w: .4 + Math.random() * .9, land: !near && z > .4, near }; };
+
+    // ----- snow settling on the cards -----
+    // .xm-drifts sits on the page (absolute, not fixed), so a drift scrolls with its card. Each card's snow is a row of
+    // heights, kept per card (by its place on its screen) so a redraw of the page doesn't melt it.
+    const CW = 3, MAXH = 20, PAD = 18, drifts = new Map();
+    const small = () => /^(quiz|exam|done)$/.test(document.body.dataset.view || '');   // under the strip of squares: a lighter snow
+    const edge = (i, n) => { const e = Math.min(i, n - 1 - i) / 9; return e >= 1 ? 1 : e * e * (3 - 2 * e); };
+    function cardKey(el, k) { return (document.body.dataset.view || '') + ':' + k + ':' + (el.className || '').split(' ')[0]; }
+    function drift(el, k, w) {
+      const key = cardKey(el, k); let d = drifts.get(key);
+      const n = Math.ceil(w / CW) + 1;
+      if (!d || d.h.length !== n) {
+        const sd = k * 9 + 3, h = new Float32Array(n), lip = new Float32Array(n);
+        const sm = small() ? .45 : 1;
+        for (let i = 0; i < n; i++) { h[i] = (3 + Math.pow(fbm(i * .03 + sd, .5, 4), 1.5) * 16 + fbm(i * .22 + sd, 3, 2) * 2) * sm; lip[i] = fbm(i * .09 + sd, 7, 3); }
+        d = { h, lip, glints: [], cv: null, dirty: true, max: MAXH * sm }; drifts.set(key, d);
+      }
+      return d;
+    }
+    function deposit(d, x, amt) {
+      const h = d.h, n = h.length, ci = x / CW;
+      for (let k = -4; k <= 4; k++) { const i = Math.round(ci) + k; if (i < 0 || i >= n) continue; h[i] = Math.min((d.max || MAXH) * edge(i, n) + .4, h[i] + amt * Math.exp(-(k * k) / 5)); }
+      d.dirty = true;
+    }
+    function drawDrift(d, w) {
+      const cv = d.cv; if (!cv) return;
+      const ch = MAXH + PAD + 2, s = Math.min(2, window.devicePixelRatio || 1);
+      if (cv.width !== Math.round(w * s) || cv.height !== Math.round(ch * s)) { cv.width = Math.round(w * s); cv.height = Math.round(ch * s); }
+      const g = cv.getContext('2d'); g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, w, ch);
+      const h = d.h, n = h.length, top = MAXH + 2;
+      let sh = g.createLinearGradient(0, top, 0, top + 14); sh.addColorStop(0, 'rgba(0,0,0,.45)'); sh.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = sh; g.fillRect(0, top, w, 14);
+      g.beginPath(); g.moveTo(0, top);
+      for (let i = 0; i < n; i++) { const dd = (1.5 + d.lip[i] * d.lip[i] * 9) * Math.min(1, h[i] / 5) * edge(i, n); g.lineTo(Math.min(w, i * CW), top + dd); }
+      g.lineTo(w, top); g.closePath();
+      const lg = g.createLinearGradient(0, top, 0, top + 8); lg.addColorStop(0, '#dfe5ec'); lg.addColorStop(1, '#8e9aab'); g.fillStyle = lg; g.fill();
+      const pts = []; for (let i = 0; i < n; i++) pts.push([Math.min(w, i * CW), top + 1 - h[i] * edge(i, n)]);
+      g.beginPath(); g.moveTo(0, top + 1);
+      for (let i = 0; i < n - 1; i++) { const a = pts[i], b = pts[i + 1]; g.quadraticCurveTo(a[0], a[1], (a[0] + b[0]) / 2, (a[1] + b[1]) / 2); }
+      g.lineTo(w, top + 1); g.bezierCurveTo(w, top + 3, w - 2, top + 4, w - 6, top + 3); g.lineTo(6, top + 3); g.bezierCurveTo(2, top + 4, 0, top + 3, 0, top + 1); g.closePath();
+      const fg = g.createLinearGradient(0, 0, 0, top + 2); fg.addColorStop(0, '#ffffff'); fg.addColorStop(.6, '#eef2f7'); fg.addColorStop(1, '#c3ccd8'); g.fillStyle = fg; g.fill();
+      g.beginPath(); for (let i = 0; i < n; i++) { const p = pts[i]; i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]); } g.strokeStyle = 'rgba(255,255,255,.95)'; g.lineWidth = .8; g.stroke();
+      const t = performance.now() / 1000;
+      if (d.glints.length < Math.round(w / 40)) d.glints.push({ i: Math.floor(Math.random() * n), p: Math.random() * 6.28, s: .8 + Math.random() * 1.6 });
+      for (const gl of d.glints) {
+        const hi = h[gl.i] * edge(gl.i, n); if (hi < 2) continue;
+        const a = Math.max(0, Math.sin(t * gl.s + gl.p)); if (a < .6) continue;
+        const x = pts[gl.i][0], y = pts[gl.i][1] + 1.5, k = (a - .6) / .4;
+        g.strokeStyle = `rgba(255,255,255,${k})`; g.lineWidth = .7; g.beginPath(); g.moveTo(x - 3 * k, y); g.lineTo(x + 3 * k, y); g.moveTo(x, y - 3 * k); g.lineTo(x, y + 3 * k); g.stroke();
+      }
+      d.dirty = false;
+    }
+    // the cards that hold snow: the page's plates, not the sheets, not the narrow ones
+    let cards = [];
+    function scanCards() {
+      if (!layer) return;
+      const els = [...document.querySelectorAll('#app .plate')].filter(el => !el.closest('[aria-modal], .sheet, dialog'));
+      const keep = new Set();
+      cards = els.map((el, k) => {
+        const r = el.getBoundingClientRect(); if (r.width < 160) return null;
+        const d = drift(el, k, r.width); keep.add(d);
+        if (!d.cv || !d.cv.isConnected) { d.cv = document.createElement('canvas'); d.cv.className = 'xm-drift'; layer.appendChild(d.cv); d.dirty = true; }
+        return { el, d };
+      }).filter(Boolean);
+      for (const c of [...layer.children]) if (![...keep].some(d => d.cv === c)) c.remove();
+    }
+    function placeCards() {
+      const sy = window.scrollY, sx = window.scrollX, inIntro = document.documentElement.classList.contains('intro-on');
+      const bar = document.querySelector('#app .bar'), barB = bar ? bar.getBoundingClientRect().bottom : -1e9;
+      for (const c of cards) {
+        const r = c.el.getBoundingClientRect(), cv = c.d.cv;
+        c.r = r;
+        if (!r.width || inIntro || r.top - (c.d.max || MAXH) < barB) { cv.style.display = 'none'; continue; }
+        cv.style.display = 'block';
+        const tx = Math.round(r.left + sx), ty = Math.round(r.top + sy - MAXH - 2);
+        if (c.tx !== tx || c.ty !== ty || c.w !== r.width) { c.tx = tx; c.ty = ty; c.w = r.width; cv.style.transform = `translate(${tx}px,${ty}px)`; cv.style.width = r.width + 'px'; cv.style.height = (MAXH + PAD + 2) + 'px'; c.d.dirty = true; }
+      }
+    }
+    function shake(el) {
+      const c = cards.find(x => x.el === el); if (!c || !c.r) return;
+      const h = c.d.h, n = h.length; let any = 0;
+      for (let i = 0; i < n; i++) {
+        const hi = h[i] * edge(i, n); if (hi < .8) continue; any++;
+        for (let k = 0; k < 1 + (hi > 5 ? 2 : hi > 2 ? 1 : 0); k++) bits.push({ x: c.r.left + i * CW + Math.random() * CW, y: c.r.top - Math.random() * hi, vx: (Math.random() - .5) * 2.2, vy: -Math.random() * 2.2, r: .8 + Math.random() * 1.8, a: 1 });
+        h[i] = Math.random() * .5;
+      }
+      c.d.dirty = true;
+      el.classList.remove('xm-shake'); void el.offsetWidth; el.classList.add('xm-shake');
+      if (any > 8) sfx.play('nav', { quiet: true });
+    }
+    function onTap(e) {
+      if (!on || e.button > 0) return;
+      amb.wake();
+      const el = e.target.closest && e.target.closest('#app .plate');
+      if (!el || e.target.closest('button, a, input, select, textarea, label, summary, .opt, [role="button"], canvas')) return;
+      const c = cards.find(x => x.el === el); if (!c) return;
+      const avg = c.d.h.reduce((a, b) => a + b, 0) / c.d.h.length; if (avg > 2.5) shake(el);
+    }
+
+    // ----- the frame: snow, the sleigh, the drifts -----
+    function frame(now) {
+      raf = 0; if (!on || !ax) return;
+      const dt = Math.min(3, (now - (last || now)) / 16.7); last = now;
+      const still = reduceMotion(), t = now / 1000;
+      ax.setTransform(1, 0, 0, 1, 0, 0); ax.clearRect(0, 0, air.width, air.height); ax.setTransform(dpr, 0, 0, dpr, 0, 0);
+      placeCards();
+      const wind = Math.sin(t * .13) * .35 + .2;
+      for (const f of flakes) {
+        if (!still) {
+          const oy = f.y; f.y += f.v * dt; f.x += (Math.sin(t * f.w + f.ph) * .45 * f.z + wind * f.z) * dt;
+          if (f.land) for (const c of cards) { const r = c.r; if (r && oy < r.top && f.y >= r.top && f.x > r.left + 2 && f.x < r.right - 2 && r.top > 0) { deposit(c.d, f.x - r.left, f.r * .4); f.y = H + 50; break; } }
+          if (f.y > H + 20) Object.assign(f, mkFlake(true)); if (f.x > W + 10) f.x = -10; if (f.x < -10) f.x = W + 10;
+        }
+        const sz = f.r * 2.4; ax.globalAlpha = f.near ? .28 : .3 + f.z * .65; ax.drawImage(sprite, f.x - sz / 2, f.y - sz / 2, sz, sz);
+      }
+      ax.globalAlpha = 1;
+      if (fly) {
+        const p = (now - fly.t0) / fly.dur;
+        if (p >= 1) fly = null;
+        else { const [x, y, sc] = teamAt(p); team(ax, x, y, sc, (now - fly.t0) / 1000, '#050408'); }
+      }
+      for (const b of bits) { b.vy += .22 * dt; b.x += b.vx * dt; b.y += b.vy * dt; b.a -= .012 * dt; const sz = b.r * 2.6; ax.globalAlpha = Math.max(0, b.a); ax.drawImage(sprite, b.x - sz / 2, b.y - sz / 2, sz, sz); }
+      ax.globalAlpha = 1; bits = bits.filter(b => b.a > 0 && b.y < H + 20);
+      if (!still) for (const c of cards) { const d = c.d, n = d.h.length; for (let i = 1; i < n - 1; i++) { const m = (d.h[i - 1] + d.h[i + 1]) * .5; if (d.h[i] - m > 1.2) d.h[i] -= .02; } }
+      // drifts redraw when snow lands, and a few times a second for their glints
+      const glint = now - (frame.g || 0) > 90; if (glint) frame.g = now;
+      for (const c of cards) if (c.r && c.r.bottom > -40 && c.r.top < H + 40 && (c.d.dirty || glint)) drawDrift(c.d, c.r.width);
+      if (!document.hidden && (!still || fly)) raf = requestAnimationFrame(frame);
+    }
+    function paint() {
+      if (!bg) return;
+      const w = window.innerWidth, h = window.innerHeight; dpr = Math.min(2, window.devicePixelRatio || 1);
+      if (painted && w === W && h <= H * 1.15 && painted.endsWith('@' + dpr)) return;
+      W = w; H = Math.max(h, H && w === W ? H : 0); painted = W + 'x' + H + '@' + dpr;
+      bg.width = Math.round(W * dpr); bg.height = Math.round(H * dpr);
+      const g = bg.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      try { scene(g, W, H); } catch (e) {}
+      air.width = bg.width; air.height = bg.height; ax = air.getContext('2d');
+      const n = Math.round(W * H / 7000); while (flakes.length < n) flakes.push(mkFlake(false)); flakes.length = n;
+      kick();
+    }
+    function kick() { if (on && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
+    function onResize() { clearTimeout(resizeT); resizeT = setTimeout(() => { paint(); scanCards(); kick(); }, 180); }
+    function onVis() { kick(); }
+    let mo = null;
+
+    // ----- the tree on the homepage -----
+    let treeState = 'lit';   // down: waiting below the page, for the opening; lit: up, its lights on, its star lit
+    function treeHTML() {
+      const r = mulberry(31);
+      const bulbs = XMAS_LIGHTS.map(([x, y, v]) => {
+        const s = (.9 + v * .9 + r() * .5).toFixed(2), red = r() < .08;
+        return `<i class="xm-bulb${red ? ' r' : ''}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--s:${s}vmin;--o:${(.5 + Math.min(.4, v * .4)).toFixed(2)};--d:${(.9 + r() * 2.2).toFixed(2)}s;--de:-${(r() * 3).toFixed(2)}s;--dl:${((1 - y) * 1.6 + r() * .5).toFixed(2)}s"></i>`;
+      }).join('');
+      return `<div class="xm-tree ${treeState === 'down' ? '' : 'up lit crown'}" aria-hidden="true">
+        <img class="xm-bloom" src="img/xmas-tree.webp" alt="" decoding="async">
+        <img class="xm-photo" src="img/xmas-tree.webp" alt="" decoding="async">
+        <div class="xm-bulbs">${bulbs}</div>
+        <div class="xm-star"><svg viewBox="-60 -60 120 120" focusable="false"><defs><radialGradient id="xm-sg"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#fff1cf"/><stop offset=".6" stop-color="rgba(255,200,120,.35)"/><stop offset="1" stop-color="rgba(255,200,120,0)"/></radialGradient></defs>
+          <circle r="58" fill="url(#xm-sg)"/><g class="xm-rays" stroke="#fff6e0" stroke-linecap="round" opacity=".55"><path d="M0-44V44M-44 0H44" stroke-width=".9"/><path d="M-20-20L20 20M-20 20L20-20" stroke-width=".5"/></g>
+          <path d="M0-24L6.5-8 24-7.5 10.5 3.5 15 21 0 11-15 21-10.5 3.5-24-7.5-6.5-8Z" fill="#fffaf0"/></svg></div>
+      </div>`;
+    }
+    // the opening on the homepage: the sleigh crosses the moon, the title comes in, the tree rises in front of it and
+    // lights up. Any tap, key or scroll brings the end at once. Returns false when it can't run.
+    let opening = null;
+    function open() {
+      if (!on || reduceMotion()) return false;
+      treeState = 'down';
+      const timers = [], done = () => {
+        if (!opening) return; opening = null; timers.forEach(clearTimeout);
+        ['pointerdown', 'keydown', 'wheel', 'touchmove'].forEach(e => window.removeEventListener(e, end, true));
+        treeState = 'lit'; const t = document.querySelector('.xm-tree'); if (t) t.classList.add('up', 'lit', 'crown');
+        releaseTitle();
+      };
+      const end = () => done();
+      opening = { done };
+      try { window.scrollTo(0, 0); } catch (e) {}
+      fly = { t0: performance.now(), dur: 7600 }; kick();
+      sfx.play('xsleigh', { quiet: true });
+      const tree = () => document.querySelector('.xm-tree');
+      timers.push(setTimeout(() => { releaseTitle(); }, 2600));
+      timers.push(setTimeout(() => { const t = tree(); if (t) t.classList.add('up'); }, 6600));
+      timers.push(setTimeout(() => { const t = tree(); if (t) t.classList.add('lit'); sfx.play('xchime', { quiet: true }); }, 8900));
+      timers.push(setTimeout(() => { const t = tree(); if (t) t.classList.add('crown'); treeState = 'lit'; opening = null; }, 10500));
+      setTimeout(() => { if (opening) ['pointerdown', 'keydown', 'wheel', 'touchmove'].forEach(e => window.addEventListener(e, end, true)); }, 400);
+      return true;
+    }
+    function replay() { if (!on || opening || reduceMotion()) return false; treeState = 'down'; titleHold = true; render(false); return open(); }
+
+    // ----- ambience: the fireplace or the sleigh bells, a seamless loop, from the first tap -----
+    const amb = (() => {
+      const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'bells', 'off'], NAMES = { fire: 'Fireplace', bells: 'Sleigh bells', off: 'Ambience off' }, VOL = { fire: .5, bells: .3 };
+      let ctx = null, cur = null, bufs = {}, woke = false;
+      const pref = () => { try { const v = localStorage.getItem(KEY); return ORDER.includes(v) ? v : 'fire'; } catch (e) { return 'fire'; } };
+      const want = () => on && sfx.sound() ? pref() : 'off';
+      async function get(n) {
+        if (bufs[n]) return bufs[n];
+        const a = await (await fetch(`snd/x${n}.mp3`)).arrayBuffer();
+        return (bufs[n] = await new Promise((res, rej) => ctx.decodeAudioData(a, res, rej)));
+      }
+      function stop() { if (!cur) return; const c = cur; cur = null; try { c.g.gain.setTargetAtTime(0, ctx.currentTime, .25); c.src.stop(ctx.currentTime + 1.2); } catch (e) {} }
+      async function sync() {
+        paintBtn();
+        const n = want();
+        if (cur && cur.n === n) return;
+        stop();
+        if (n === 'off' || !woke) return;
+        try {
+          ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+          if (ctx.state !== 'running') await ctx.resume();
+          const buf = await get(n); if (want() !== n || (cur && cur.n === n)) return;
+          const src = ctx.createBufferSource(), g = ctx.createGain();
+          src.buffer = buf; src.loop = true; src.loopStart = .05; src.loopEnd = buf.duration - .05;
+          g.gain.value = 0; g.gain.setTargetAtTime(VOL[n], ctx.currentTime, .6);
+          src.connect(g).connect(ctx.destination); src.start(0, .05); cur = { n, src, g };
+        } catch (e) {}
+      }
+      function paintBtn() {
+        const b = document.querySelector('.xm-amb'); if (!b) return;
+        const n = sfx.sound() ? pref() : 'off';
+        b.dataset.state = n; b.setAttribute('aria-label', NAMES[n] + '. Tap to change the ambience');
+        const t = b.querySelector('span'); if (t) t.textContent = NAMES[n];
+      }
+      return {
+        wake() { if (woke) return; woke = true; sync(); },
+        next() {
+          woke = true;
+          const n = pref(), i = ORDER.indexOf(n), nx = ORDER[(i + 1) % ORDER.length];
+          try { localStorage.setItem(KEY, nx); } catch (e) {}
+          if (nx !== 'off' && !sfx.sound()) sfx.setSound(true);
+          sync(); usage.track('ambience_switched', { to: nx });
+        },
+        sync, stop, paintBtn
+      };
+    })();
+    function onKey() { amb.wake(); }
+
+    return {
+      start() {
+        bg = document.querySelector('.xm-bg'); air = document.querySelector('.xm-air'); layer = document.querySelector('.xm-drifts');
+        if (!bg || !air || on) return;
+        on = true; last = 0;
+        window.addEventListener('resize', onResize); document.addEventListener('visibilitychange', onVis);
+        document.addEventListener('pointerdown', onTap, true); window.addEventListener('keydown', onKey, true);
+        paint(); scanCards();
+        const appEl = document.getElementById('app');
+        mo = new MutationObserver(() => { scanCards(); kick(); }); if (appEl) mo.observe(appEl, { childList: true, subtree: false });
+        const ab = document.querySelector('.xm-amb'); if (ab) ab.onclick = () => amb.next();
+        amb.paintBtn(); amb.sync(); kick();
+      },
+      stop() {
+        if (!on) return;
+        on = false; cancelAnimationFrame(raf); raf = 0; fly = null; if (opening) opening.done();
+        window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis);
+        document.removeEventListener('pointerdown', onTap, true); window.removeEventListener('keydown', onKey, true);
+        if (mo) { mo.disconnect(); mo = null; }
+        if (layer) layer.innerHTML = ''; cards = []; drifts.clear();
+        if (bg) { bg.width = bg.height = 0; air.width = air.height = 0; } painted = ''; W = H = 0; ax = null;
+        amb.stop(); amb.paintBtn();
+      },
+      treeHTML, open, replay, opening: () => !!opening,
+      amb: () => amb.next(), ambSync: () => amb.sync(),
+      // the theme list's picture: the moon with the sleigh crossing it
+      disc(px) {
+        const cv = document.createElement('canvas'); cv.width = cv.height = px;
+        const g = cv.getContext('2d'); g.fillStyle = '#060607'; g.fillRect(0, 0, px, px);
+        const halo = g.createRadialGradient(px / 2, px / 2, 0, px / 2, px / 2, px / 2); halo.addColorStop(0, 'rgba(255,255,255,.18)'); halo.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = halo; g.fillRect(0, 0, px, px);
+        const m = paintMoon(px * .3, 9); g.drawImage(m, px * .2, px * .2, px * .6, px * .6);
+        team(g, px * .06, px * .62, px / 560, .2, '#050408');
+        return cv;
+      },
+      // for the tests
+      _: () => ({ on, cards: cards.length, drifts: cards.map(c => ({ top: c.ty, h: Math.max(...c.d.h) })), moon, fly: !!fly, flakes: flakes.length })
+    };
+  })();
   // ---------- accounts (Firebase project labubu-s-den): sign in to keep your progress on every device ----------
   // Only on the GitHub Pages site (the claude.ai link can't reach outside servers). Guests keep the whole site; an
   // account adds the sync: the progress in S (answers, first tries, clean tries, seals, exam marks) is merged with its
@@ -1309,7 +1763,7 @@
   // page is hidden. Sign in with Google (pop-up, redirect if blocked) or a link by email. Firebase loads only when
   // someone signs in, or on visits after signing in (efm3-acct). Any failure leaves the site working as a guest.
   // ---------- looks (cosmetics): the blood moon. Only the Labubu account has them for now (acct.applyLook) ----------
-  const LOOK_KEY = 'efm3-look', LOOK_NIGHT = { gothic: '#1b1a18', blood: '#120a0b', codex: '#171410', klimt: '#f3e9d2', venus: '#e2eff8', monet: '#ebe8f7', aero: '#5ebdf2', evil: '#11151b' };
+  const LOOK_KEY = 'efm3-look', LOOK_NIGHT = { gothic: '#1b1a18', blood: '#120a0b', codex: '#171410', klimt: '#f3e9d2', venus: '#e2eff8', monet: '#ebe8f7', aero: '#5ebdf2', evil: '#11151b', xmas: '#070708' };
   function lookNow() { const v = document.documentElement.dataset.look; return v && v in LOOK_NIGHT ? v : 'gothic'; }
   // a look's own typefaces, from Google Fonts, fetched the first time it's worn
   const LOOK_FONTS = {
@@ -1319,7 +1773,8 @@
     monet: 'Great+Vibes&family=Dancing+Script:wght@400..700&family=Quicksand:wght@500..700&family=Nunito:ital,wght@0,400..700;1,400..600',
     venus: 'Special+Elite',
     aero: 'Open+Sans:ital,wght@0,300..700;1,400..600',
-    evil: 'Cinzel:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400'
+    evil: 'Cinzel:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400',
+    xmas: 'Ballet:opsz@16..72&family=Special+Elite'
   };
   function lookFonts(id) {
     if (!LOOK_FONTS[id] || document.getElementById('lf-' + id)) return;
@@ -1344,6 +1799,7 @@
     if ((id === 'codex' || id === 'venus') && !r.style.getPropertyValue('--deckle')) r.style.setProperty('--deckle', deckle());
     if (id === 'aero') wcPaint();
     if (id === 'evil') evil.start(); else evil.stop();
+    if (id === 'xmas') xmas.start(); else xmas.stop();
     const m = document.querySelector('meta[name="theme-color"]');
     if (m) m.setAttribute('content', LOOK_NIGHT[lookNow()]);
     try { sky.tint(); } catch (e) {}   // the stars take the look's colours (before the sky exists, it reads them when it starts)
@@ -1387,7 +1843,7 @@
   }
   // each look's disc (the blood moon, the gilded halo), painted once and kept
   const discs = {};
-  const discPaint = (look, px) => look === 'codex' ? goldHalo(px) : look === 'klimt' ? goldCoin(px) : look === 'venus' ? venusShell(px) : look === 'monet' ? monetPond(px) : look === 'aero' ? aeroBubble(px) : look === 'evil' ? evil.disc(px) : bloodMoon(px);
+  const discPaint = (look, px) => look === 'codex' ? goldHalo(px) : look === 'klimt' ? goldCoin(px) : look === 'venus' ? venusShell(px) : look === 'monet' ? monetPond(px) : look === 'aero' ? aeroBubble(px) : look === 'evil' ? evil.disc(px) : look === 'xmas' ? xmas.disc(px) : bloodMoon(px);
   function discURL(look, px = 560) {
     const k = look + '@' + px;
     if (!(k in discs)) { try { discs[k] = discPaint(look, px).toDataURL(px > 200 ? 'image/png' : 'image/jpeg', .9); } catch (e) { discs[k] = ''; } }
@@ -1427,7 +1883,7 @@
     if (look === 'venus') return rosesHTML();
     if (look === 'monet') return pondHTML();
     if (look === 'aero') return aeroHTML();
-    if (look === 'evil') return '';
+    if (look === 'evil' || look === 'xmas') return '';
     const src = discURL(look);
     return src ? `<div class="bm bm-${look}" aria-hidden="true"><img class="bm-img" alt="" src="${src}"></div>` : '';
   }
@@ -1914,6 +2370,7 @@
 
   // ---------- themes: earned with real study milestones, worn on every device you sign in on ----------
   const THEMES = [
+    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card' },
     { id: 'gothic', name: 'Constellation gothic', sub: 'Bone ink on charcoal, the stars' },
     { id: 'codex', name: 'Codex', sub: 'Parchment, gold leaf, old masters' },
     { id: 'blood', name: 'Blood moon', sub: 'Crimson, castles and bats' },
@@ -2087,11 +2544,17 @@
     // a theme can be worn once earned (signed in: themes belong to accounts); the Labubu account has them all, and a
     // gift from her brings its themes
     // El Psy Kongroo (the secret code, S.unlocks.psy, synced): every theme, the ones to come and the given ones too
-    const canWear = id => id === 'gothic' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
+    const canWear = id => id === 'gothic' || id === 'xmas' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
     let pv = null;   // a preview running
+    // Christmas is the default look (Abi, 7 December 2026), and everyone was switched to it once: on this device
+    // (XMAS_ONCE '1'), then on the account too the first time it loads ('2'). The other themes stay a tap away.
+    // Automated browsers (the tests) keep the constellation gothic unless window.__xmasTest is set.
+    const XMAS_DEF = !navigator.webdriver || !!window.__xmasTest, DEFAULT_LOOK = XMAS_DEF ? 'xmas' : 'gothic', XMAS_ONCE = 'efm3-xmas-2026';
+    function xmasOnce() { if (!XMAS_DEF || read(XMAS_ONCE)) return; store(XMAS_ONCE, '1'); store(LOOK_KEY, DEFAULT_LOOK); }
     function applyLook() {
       if (pv) return false;
-      const v = read(LOOK_KEY), want = v in LOOK_NIGHT && canWear(v) ? v : 'gothic';
+      xmasOnce();
+      const v = read(LOOK_KEY), want = v in LOOK_NIGHT && canWear(v) ? v : DEFAULT_LOOK;
       if (want === lookNow()) return false;
       setLookAttr(want); return true;
     }
@@ -2118,7 +2581,7 @@
       noticeGifts();
       if (!member() || (here && state === 'off')) return;
       if (!Array.isArray(S.themesSeen)) S.themesSeen = [];
-      const fresh = THEMES.filter(t => t.id !== 'gothic' && canWear(t.id) && !S.themesSeen.includes(t.id) && !elsewhere.any(o => Array.isArray(o.themesSeen) && o.themesSeen.includes(t.id)));
+      const fresh = THEMES.filter(t => t.id !== 'gothic' && t.id !== 'xmas' && canWear(t.id) && !S.themesSeen.includes(t.id) && !elsewhere.any(o => Array.isArray(o.themesSeen) && o.themesSeen.includes(t.id)));
       if (!fresh.length) return;
       fresh.forEach(t => S.themesSeen.push(t.id)); save();
       const told = fresh.filter(t => !giftOf(t.id));   // a gift's theme is announced by its letter
@@ -2295,7 +2758,7 @@
         }
         elsewhere.fromDoc(d);
         let ch = false; try { ch = take(JSON.parse(d[SEM.sync] || '{}')); } catch (e) {}
-        if (d.look && d.look !== read(LOOK_KEY)) { store(LOOK_KEY, d.look); ch = applyLook() || ch; }
+        if (d.look && d.look !== read(LOOK_KEY) && read(XMAS_ONCE) !== '1') { store(LOOK_KEY, d.look); ch = applyLook() || ch; }
         if (ch) { save(true); applyLook(); refresh(); }
       }, () => {});
     }
@@ -2317,7 +2780,10 @@
         if (d[SEM.sync]) { try { full = take(JSON.parse(d[SEM.sync])) || full; } catch (e) {} }
         me = { name: d.name || '', key: d.key || '' }; if (me.name) store(NAME, me.name);
         state = me.key ? 'in' : 'naming';
-        if (d.look) store(LOOK_KEY, d.look);
+        if (read(XMAS_ONCE) === '1') {   // the switch to Christmas reaches the account once
+          store(XMAS_ONCE, '2');
+          if (d.look !== read(LOOK_KEY)) { try { const b = fb.f.writeBatch(db); b.set(ref(), { look: read(LOOK_KEY) || DEFAULT_LOOK }, { merge: true }); b.commit().catch(() => {}); } catch (e) {} }
+        } else if (d.look) store(LOOK_KEY, d.look);
         if (typeof d.skyHide === 'boolean') store(HIDE, d.skyHide ? '1' : null);
         full = applyLook() || full;
         save(true); await push(); listen();
@@ -5882,7 +6348,7 @@
       <header class="masthead wrap stage">
         ${skyclock.moonHTML()}${acct.fliesHTML()}${acct.notesHTML()}
         <nav class="topnav" aria-label="Site">
-          <button class="logo" type="button" data-act="top" aria-label="Labubu’s Den, back to top">${alive.svg('nav')}Labubu’s Den</button>
+          <button class="logo" type="button" data-act="top" aria-label="Labubu’s Den, back to top">${lookNow() === 'xmas' ? '<img class="lb xm-lb" src="img/labubu-santa.svg" alt="" width="38" height="40">' : alive.svg('nav')}Labubu’s Den</button>
           <div class="navlinks">
             <button type="button" data-act="goto-modules">Modules</button>
             ${REPS.length ? '<button type="button" data-act="repeats">Most repeated</button>' : ''}
@@ -5903,7 +6369,7 @@
           </ul>
           <h1 class="title${titleHold ? ' hold' : ''}" id="title"><span class="title-text">Labubu’s<br>Den</span><canvas id="title-canvas" aria-hidden="true"></canvas></h1>
           <div class="hero-cta rise-in" style="--d:3">${cta}${acct.noteBtnHTML()}</div>
-        </div>${lookNow() === 'codex' ? codexStripHTML() : ''}
+        </div>${lookNow() === 'codex' ? codexStripHTML() : ''}${lookNow() === 'xmas' ? xmas.treeHTML() : ''}
       </header>${lookNow() === 'blood' ? bloodLandHTML() : lookNow() === 'klimt' ? meadowHTML() : lookNow() === 'venus' ? seaHTML() : ''}
       <section class="intro wrap" aria-label="About this bank">
         <p class="i-label mono rise-in" style="--d:4">✦ About this bank</p>
@@ -7367,7 +7833,9 @@
     aero: { lines: ['Labubu’s', 'Den'], weight: '300', family: '"Open Sans", "Segoe UI", system-ui, sans-serif', gloss: true, span: .56, drip: .12 },
     // Externe Evil: one line of bone-white capitals, the first letter of each word in blood red, the paint worn away
     // (pitted, chipped, scratched, a little grime): Cinzel, close to the flared serif Abi showed
-    evil: { lines: ['LABUBU’S DEN'], weight: '700', family: 'Cinzel, "Trajan Pro", Georgia, serif', decay: true, span: .62 }
+    evil: { lines: ['LABUBU’S DEN'], weight: '700', family: 'Cinzel, "Trajan Pro", Georgia, serif', decay: true, span: .62 },
+    // Christmas: Ballet (Abi: the closest to the calligraphy she showed), white, glowing, one line in the middle
+    xmas: { lines: ['Labubu’s Den'], weight: '400', family: 'Ballet, "Pinyon Script", cursive', glow: true, span: .86 }
   };
   // with the RedaReda code on, the Venus title reads Reda's Den, typewritten in matte bronze (Abi, 21 October 2026)
   const REDA_TITLE = { lines: ['Reda’s', 'Den'], weight: '400', family: '"Special Elite", "Courier Prime", "Courier New", monospace', lapis: true, span: .56 };
@@ -7534,6 +8002,17 @@
       ctx.fillStyle = g; ctx.fillText(l, xo, y);
     });
   }
+  // Christmas's title: white calligraphy with a soft white glow, a little light around it
+  function glowText(ctx, T, lines, d, x0) {
+    ctx.clearRect(0, 0, d.w, d.h);
+    ctx.font = `${T.weight} ${d.s}px ${T.family}`; ctx.textBaseline = 'alphabetic';
+    const ys = lines.map((l, i) => d.s * 1.02 + i * d.lineH);   // Ballet's swashes rise high above the letters
+    for (const [b, a] of [[d.s * .5, .14], [d.s * .2, .28], [d.s * .07, .6]]) {
+      ctx.save(); ctx.shadowColor = `rgba(255,255,255,${a})`; ctx.shadowBlur = b; ctx.fillStyle = '#fffaf2';
+      lines.forEach((l, i) => ctx.fillText(l, x0, ys[i])); ctx.restore();
+    }
+    ctx.fillStyle = '#fffaf2'; lines.forEach((l, i) => ctx.fillText(l, x0, ys[i]));
+  }
   // Externe Evil's title, once resolved: bone with blood-red initials, then worn as old paint is. A coarse field decides
   // where it's worn most; there the letters are pitted, chipped at the edges and scratched, with grime in what's left
   const EVIL_BONE = '#ece8e0', EVIL_RED = '#c8141c';
@@ -7593,7 +8072,7 @@
     const box = c.parentElement, W = box.clientWidth; if (!W) return;
     const ink = rgbOf(cssVar('--ink'));
     const T = titleLook(), lines = T.lines;
-    const fin = T.leaf || T.lapis || T.gloss || T.decay ? 1 / Math.min(2, window.devicePixelRatio || 1) : W < 520 ? 3 : W < 900 ? 4 : 5;   // the leaf and the lapis end smooth
+    const fin = T.leaf || T.lapis || T.gloss || T.decay || T.glow ? 1 / Math.min(2, window.devicePixelRatio || 1) : W < 520 ? 3 : W < 900 ? 4 : 5;   // the leaf and the lapis end smooth
     const family = T.family;
     const ctx = c.getContext('2d', { willReadFrequently: true });
     ctx.font = `${T.weight} 100px ${family}`;
@@ -7601,14 +8080,14 @@
     const sizeCss = Math.min(W * (T.span && W > 640 ? T.span : .95) / widest * 100, 240);
     const dims = block => {
       const s = sizeCss / block, lineH = s * .84;
-      return { s, lineH, w: Math.max(1, Math.floor(W / block)), h: Math.max(1, Math.ceil(lineH * (lines.length - 1) + s * (1 + (T.drip || 0) * .8))) };
+      return { s, lineH, w: Math.max(1, Math.floor(W / block)), h: Math.max(1, Math.ceil(lineH * (lines.length - 1) + s * (1 + (T.drip || 0) * .8 + (T.glow ? .62 : 0)))) };
     };
     // every step is shown at the final size, so nothing below the title moves while the pixels resolve
     const end = dims(fin), cssW = end.w * fin, cssH = end.h * fin;
     const draw = block => {
       const d = dims(block);
       c.width = d.w; c.height = d.h;
-      if ((T.leaf || T.lapis || T.gloss || T.decay) && block === fin) { (T.decay ? decayText : T.gloss ? glossText : T.lapis ? lapisText : leafText)(ctx, T, lines, d, d.s * .03 + 2); c.style.width = cssW + 'px'; c.style.height = cssH + 'px'; return; }
+      if ((T.leaf || T.lapis || T.gloss || T.decay || T.glow) && block === fin) { (T.glow ? glowText : T.decay ? decayText : T.gloss ? glossText : T.lapis ? lapisText : leafText)(ctx, T, lines, d, T.glow ? d.s * .25 : d.s * .03 + 2); c.style.width = cssW + 'px'; c.style.height = cssH + 'px'; return; }
       ctx.font = `${T.weight} ${d.s}px ${family}`;
       ctx.fillStyle = '#fff'; ctx.textBaseline = 'alphabetic';
       const lx = d.s * .03 + (T.gild || T.mosaic || T.leaf || T.lapis || T.decay ? 2 : T.gloss ? 2 + d.s * .05 : 0);
@@ -7622,7 +8101,7 @@
     };
     box.classList.add('pixel-ready');
     clearTimeout(titleTimer); titleTimer = 0;
-    if (!animate || reduceMotion()) { draw(fin); return; }
+    if (!animate || reduceMotion() || T.glow) { draw(fin); return; }   // Christmas's title fades in instead (CSS)
     const steps = (W < 520 ? [13, 9, 6, 4] : [24, 16, 11, 8, 6]).filter(b => b > fin).concat(fin);
     let k = 0;
     const tick = () => { if (!c.isConnected) return; draw(steps[k]); k++; titleTimer = k < steps.length ? setTimeout(tick, 95) : 0; };
@@ -8550,6 +9029,7 @@
       else if (lk === 'venus' || lk === 'monet') sfx.play('surf', { delay: .1 + d, quiet: true });
       else if (lk === 'aero') sfx.play('fizz', { delay: .1 + d, quiet: true });
       else if (lk === 'evil') sfx.play('wind', { delay: .05 + d, quiet: true });
+      else if (lk === 'xmas') sfx.play('xchime', { delay: .1 + d, quiet: true });
     }
     function skipHint() {
       hint = document.createElement('p'); hint.className = 'intro-hint'; hint.setAttribute('aria-hidden', 'true');
@@ -8577,7 +9057,7 @@
       skipHint();
       t0 = performance.now() - T_STAR;   // the story starts as the star leaves
     }
-    return { play, skip, active: () => on, picking: () => picking, choose: () => { forcePick = true; } };
+    return { play, skip, active: () => on, picking: () => picking, choose: () => { forcePick = true; }, needsPick: () => PICKER() };
   })();
   function replayIntro() {
     if (intro.active() || reduceMotion()) return;
@@ -8929,7 +9409,10 @@
     const opening = !dh && !lk && !fresh.reloaded && S.view === 'home' && introOn() && !reduceMotion() && (!navigator.webdriver || /#intro$/.test(location.hash));
     titleHold = opening;
     skyclock.start();
+    // Christmas has its own opening, on the homepage itself (the sleigh, then the tree), once the semester is picked
+    const xo = opening && lookNow() === 'xmas' && !intro.needsPick() && xmas.open();
     render(false);
+    if (xo) { sky.start(); if (lk) openLink(lk); return; }
     if (opening && intro.play()) return;   // the intro starts the sky when its star lands
     releaseTitle();
     app.classList.add('first');

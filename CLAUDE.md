@@ -776,6 +776,25 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Sounds: `knell` (right, a bell in the fog with a smaller one a fifth above), `creak` (next question, a door), levels
   checked against harp/ripple/surf. Theme list picture: the castle cropped from a full-size scene (`evil.disc`).
   Given to Narjis on 3 November 2026 (`narjis-evil-2026-11`, `to: 'narjis'`, no message; Abi wasn't sure of the spelling).
+- Christmas (`:root[data-look="xmas"]`, Abi, 7 December 2026): **the default look for everyone**; the other themes stay a
+  tap away under Themes. `DEFAULT_LOOK` in the account module; everyone was switched to it once (`efm3-xmas-2026`: '1' on the
+  device, '2' once the account's `look` was written too). Automated browsers keep the gothic unless `window.__xmasTest`.
+  Abi's brief: Black Xmas (a full moon, Santa's sleigh as a silhouette across it) with the tree rising in front of the title
+  like her Santa's Shop picture; black and white with Christmas red; Ballet for the title (the closest free face to her
+  "Winter Snowflakes" calligraphy; send its real name or file to swap it), Special Elite for every other word; the buttons
+  and cards are Externe Evil's menus in crimson (she asked). Built in `xmas` in `template.html` (before the accounts):
+  `.xm-bg` (sky, stars, the moon painted at screen resolution, mist), `.xm-air` (snow in three depths, the sleigh: eight
+  reindeer galloping, drawn each frame), `.xm-drifts` (snow settling on each `.plate`'s top edge as flakes land; the
+  canvases sit on the page, absolute, so they scroll with the cards; a tap on a card with snow shakes it off; lighter
+  snow on the question screens and none under the sticky bar), the tree (`img/xmas-tree.webp`, Abi's photo cut out with
+  rembg; `XMAS_LIGHTS` = its bulbs, found in the photo, each a twinkling glow; the star at 47.8% / 1.2%, the tip).
+  The opening (homepage, once the semester was picked): the sleigh crosses the moon, the title fades in, the tree rises,
+  its lights come on with the chime, the star last; a tap, key or scroll ends it. Logo: `img/labubu-santa.svg` (her head
+  under a Santa hat that hides both ears, Abi asked). Sounds (her recordings, `snd/x*.mp3`, levelled to the others):
+  `xclink` (picking: 4 takes at different pitches, the option's note tints it), `xstep` (next), `xjingle` (right),
+  `xwrong`, `xchime` (the tree), `xsleigh` (the opening). Ambience: `xfire` / `xbells`, a seamless Web Audio loop from the
+  first tap; the button at the bottom left goes fireplace, sleigh bells, off (`efm3-xmas-amb`; hidden on phones while
+  practising). Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
 - `src/tests/review_looks.js [blood|codex|klimt|venus|monet|aero|evil]` takes screenshots of each theme (home, cards, a module, a wrong answer,
   a phone) for a design review.
 - Each look's disc is painted once (`discURL`, `discPaint`); `LOOK_NIGHT` lists the looks and their theme colour.

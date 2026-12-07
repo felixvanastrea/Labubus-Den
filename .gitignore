@@ -8,3 +8,4 @@ __pycache__/
 *.pyc
 src/tests/version.json
 src/tests/efm1-s1/
+src/tests/snd

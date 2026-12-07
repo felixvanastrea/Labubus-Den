@@ -2518,6 +2518,161 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
   :root[data-look="evil"] :is(.ev-bg, .ev-air, .paper) { transition: none; }
 }
 
+/* ---------- Christmas (Abi, 7 December 2026): the default look, black and white with Christmas red ----------
+   Built on Externe Evil's menus (Abi: the same buttons, with a crimson palette): dark see-through rows with a hairline,
+   frosted, square; the main one with a crimson mark. Special Elite for every word, Ballet (a calligraphy) for the title
+   only. Right answers glow warm gold, wrong is crimson, partly right orange; the answer letters are baubles.
+   The night is painted in code (xmas in template.html): .xm-bg the sky, the moon and the mist; .xm-air the snow and the
+   sleigh; .xm-drifts the snow settled on the cards; .xm-tree the tree on the homepage. */
+:root[data-look="xmas"] {
+  --night: #070708; --deep: #030303; --plate: #121214; --plate-2: rgba(160, 160, 168, .1);
+  --ink: #f2f0ec; --ink-hi: #ffffff; --ink-2: #c2c0bc; --ink-3: #8e8c89;
+  --hair: rgba(214, 214, 220, .16); --hair-2: rgba(214, 214, 220, .34); --glass: rgba(14, 14, 16, .62);
+  --right: #ffd89a; --wrong: #e0294a; --half: #f0a24a;
+  --part: #f0a24a; --part-wash: rgba(240, 162, 74, .1);
+  --right-wash: rgba(255, 214, 150, .1); --wrong-wash: rgba(176, 18, 44, .14); --half-wash: rgba(240, 162, 74, .1);
+  --sel-wash: rgba(176, 18, 44, .2); --glow-soft: rgba(230, 230, 236, .12); --glow-mid: rgba(230, 230, 236, .3);
+  --title-glow: rgba(0, 0, 0, .55); --mottle-1: rgba(0, 0, 0, 0); --mottle-2: rgba(0, 0, 0, 0); --shade: rgba(0, 0, 0, .3);
+  --k-official: #c3d2e0; --k-checked: #a9c6dc; --k-proposed: #b9c9b0; --k-claude: #d9b26a; --k-none: #9aa2ac;
+  --k-official-line: rgba(195, 210, 224, .45); --k-checked-line: rgba(169, 198, 220, .45); --k-proposed-line: rgba(185, 201, 176, .45);
+  --k-claude-line: rgba(217, 178, 106, .45); --k-none-line: rgba(154, 162, 172, .4); --k-flag-line: rgba(224, 53, 60, .5);
+  --fig-bg: #f2f0ea;
+  --wax-hi: #e0484e; --wax-mid: #a5121a; --wax-edge: #4e060b; --scrim: rgba(4, 6, 9, .62);
+  --blood: #a3122a; --blood-hi: #e0294a;
+  --gold: #ffd89a; --gold-hi: #fff1cf; --gold-deep: #9c7a3c; --gold-ink: #6e5424; --gold-txt: #d9b26a;
+  --f-display: "Special Elite", "Courier Prime", "Courier New", monospace;
+  --f-read: "Special Elite", "Courier Prime", "Courier New", monospace;
+  --f-mono: "Special Elite", "Courier Prime", "Courier New", monospace;
+  --star-pal: #ffffff #f4f4f4 #e2e2e6 #ffffff;
+  --intro-ink: #eef1f4; --intro-ink-hi: #ffffff; --fx: #f2f4f7; --fx-hi: #ffffff;
+  --star-ink: #eef2f6; --fly: #f2f4f7; --fly-glow: rgba(220, 228, 236, .6); --fly-glow2: rgba(200, 210, 222, .2); --sheen: rgba(220, 228, 236, .18); --sheen-blend: soft-light;
+  --tod-dusk-1: rgba(120, 130, 150, .08); --tod-dusk-2: rgba(60, 60, 80, .05); --tod-dawn-1: rgba(150, 165, 185, .08); --tod-dawn-2: rgba(90, 100, 120, .05); --tod-day: rgba(255, 255, 255, 0);
+  --r: 0px;
+  font-synthesis: none; scrollbar-color: #4a4a50 #0a0a0b; color-scheme: dark;
+}
+:root[data-look="xmas"] body { background: #070708; }
+.xm-bg, .xm-air { display: none; }
+:root[data-look="xmas"] :is(.xm-bg, .xm-air) { display: block; position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: 0; pointer-events: none; transition: opacity 1s var(--ease); }
+:root[data-look="xmas"] .xm-air { z-index: 1; }
+:root[data-look="xmas"].intro-on :is(.xm-bg, .xm-air) { opacity: 0; transition: none; }
+/* a veil under the words: the left of the homepage, and heavier on the inner pages so the questions read */
+:root[data-look="xmas"] .paper { background: rgba(6, 6, 8, .18); transition: background .8s var(--ease); }
+:root[data-look="xmas"] body:not([data-view="home"]) .paper { background: rgba(6, 6, 8, .55); }
+:root[data-look="xmas"].intro-on .paper { opacity: 0; transition: none; }
+:root[data-look="xmas"] :is(#sky, .rmoon, .astro) { display: none; }
+:root[data-look="xmas"] .grain { opacity: .06; }
+:root[data-look="xmas"] #app { text-shadow: 0 1px 3px rgba(0, 0, 0, .55); }
+:root[data-look="xmas"] .title canvas { image-rendering: auto; filter: none; }
+/* upright and plain, like a menu */
+:root[data-look="xmas"] :not(em, i, cite) { font-style: normal; }
+:root[data-look="xmas"] :is(.h1, .h2, .h3, .bar-title) { font-weight: 400; letter-spacing: 0; }
+:root[data-look="xmas"] .lede::first-letter { font-style: normal; }
+:root[data-look="xmas"] .eyebrow { color: var(--ink-3); letter-spacing: .02em; }
+:root[data-look="xmas"] .stem::first-letter { color: var(--blood-hi); }
+:root[data-look="xmas"] ::selection { background: #8f1016; color: #fff; }
+/* the bars: dark glass with a hairline */
+:root[data-look="xmas"] .topnav { padding: 6px 14px; border: 1px solid var(--hair); background: rgba(10, 10, 12, .45); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+:root[data-look="xmas"] .bar { background: rgba(10, 10, 12, .7) !important; border-bottom: 1px solid var(--hair); }
+:root[data-look="xmas"] .navlinks button::after { background: var(--blood); height: 1px; }
+:root[data-look="xmas"] .logo .lb { color: #f2f0ec; --lb-line: #070708; }
+/* every card: a dark see-through panel, frosted, a hairline, square */
+:root[data-look="xmas"] .plate {
+  background: rgba(14, 14, 18, .58); border: 1px solid var(--hair); border-radius: 0;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .8);
+}
+/* the buttons: a row of the menu. In focus: lighter, with a thin bright outline; the main one has a red mark on its left */
+:root[data-look="xmas"] .btn { border-radius: 0; border: 1px solid var(--hair); background: rgba(14, 14, 18, .5); color: var(--ink); font-weight: 400; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+:root[data-look="xmas"] .btn:hover { background: var(--sel-wash); border-color: rgba(232, 236, 240, .75); color: #fff; }
+:root[data-look="xmas"] .btn.primary { background: rgba(150, 150, 160, .22); border-color: rgba(240, 240, 244, .75); color: #fff; box-shadow: inset 3px 0 0 var(--blood); }
+:root[data-look="xmas"] .btn.primary:hover { background: rgba(176, 18, 44, .3); border-color: #fff; box-shadow: inset 3px 0 0 var(--blood-hi), 0 0 18px rgba(224, 41, 74, .2); }
+:root[data-look="xmas"] .btn.primary svg { color: #fff; }
+:root[data-look="xmas"] .btn.quiet { border-color: transparent; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+:root[data-look="xmas"] .btn.quiet:hover { border-color: var(--hair-2); background: var(--sel-wash); }
+:root[data-look="xmas"] .btn.danger { color: var(--blood-hi); }
+/* the answers: rows of the menu; the letter plain, no disc */
+:root[data-look="xmas"] .opt { border-radius: 0; background: rgba(14, 14, 18, .5); }
+:root[data-look="xmas"] .opt:hover { background: var(--sel-wash); border-color: rgba(232, 236, 240, .6); }
+:root[data-look="xmas"] .bub { border: 0; border-radius: 50%; color: #1a1a1a; background: radial-gradient(circle at 35% 30%, #fff, #e6e1da 50%, #a49c92) !important; box-shadow: 0 1px 0 rgba(0, 0, 0, .6) !important; font-family: var(--f-read); font-style: normal; font-weight: 400; position: relative; overflow: visible; }
+:root[data-look="xmas"] .bub::before { content: ""; position: absolute; top: -5px; left: 50%; width: 8px; height: 5px; margin-left: -4px; background: #bdb6ac; border-radius: 1px 1px 0 0; }
+:root[data-look="xmas"] .opts:not(.checked) .opt[aria-pressed="true"] { background: rgba(150, 150, 160, .22); border-color: rgba(240, 240, 244, .85); }
+:root[data-look="xmas"] .opt[aria-pressed="true"] .bub { color: #fff; animation: none; background: radial-gradient(circle at 35% 30%, #ff8a9c, var(--blood) 55%, #4a0612) !important; }
+:root[data-look="xmas"] .opt.is-hit { border-color: rgba(255, 222, 170, .9); background: rgba(255, 214, 150, .06); box-shadow: inset 0 0 26px rgba(255, 214, 150, .14); }
+:root[data-look="xmas"] .opt.is-hit .bub { color: #2a1a00; background: radial-gradient(circle at 35% 30%, #fff7e0, #ffd38a 55%, #a8742a) !important; box-shadow: 0 0 12px rgba(255, 210, 140, .55) !important; }
+:root[data-look="xmas"] .opt.is-miss { border-color: rgba(224, 41, 74, .9); background: rgba(176, 18, 44, .14); box-shadow: inset 3px 0 0 var(--blood-hi); }
+:root[data-look="xmas"] .opt.is-miss .bub { color: #fff; background: radial-gradient(circle at 35% 30%, #ff8a9c, var(--blood) 55%, #4a0612) !important; }
+:root[data-look="xmas"] .opt.is-missed .bub { color: #2a1a00; background: radial-gradient(circle at 35% 30%, #fff7e0, #ffd38a 55%, #a8742a) !important; }
+:root[data-look="xmas"] .sky-field { --sky-star: #ffffff; --sky-gold: #ffd89a; --sky-neb: #4a4a52 #2a2a30; --sky-hill: #141416 #08080a; background: radial-gradient(130% 120% at 70% 0%, #26262a 0%, #070708 75%); }
+:root[data-look="xmas"] .sky-field::after { box-shadow: inset 0 0 0 1px var(--hair-2), inset 0 0 60px rgba(0, 0, 0, .5); }
+:root[data-look="xmas"] :is(.pick, .intro-hint) { --ink: #f2f0ec; --ink-hi: #ffffff; --ink-2: #c8c6c2; --ink-3: #908e8a; --hair: #2a2a2e; --hair-2: #4a4a50; --glow-mid: rgba(236, 236, 240, .4); --glow-soft: rgba(236, 236, 240, .14); --title-glow: rgba(255, 255, 255, .3); }
+@media (max-width: 640px) {
+  :root[data-look="xmas"] .logo { white-space: nowrap; font-size: .92em; letter-spacing: -.01em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-look="xmas"] :is(.xm-bg, .xm-air, .paper) { transition: none; }
+}
+
+.xm-drifts { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 3; pointer-events: none; }
+.xm-drift { position: absolute; left: 0; top: 0; pointer-events: none; }
+:root:not([data-look="xmas"]) :is(.xm-drifts, .xm-amb) { display: none; }
+:root[data-look="xmas"] :is(#sky, .rmoon, .astro, .bm) { display: none; }
+:root[data-look="xmas"] .greet { display: none; }
+:root[data-look="xmas"] .xm-shake { animation: xm-shake .5s cubic-bezier(.36, .07, .19, .97); }
+@keyframes xm-shake { 20% { transform: translateX(-3px) rotate(-.3deg); } 40% { transform: translateX(4px) rotate(.3deg); } 60% { transform: translateX(-3px); } 80% { transform: translateX(2px); } }
+/* the homepage: one screen of night, the title in the middle, the tree in front of it */
+:root[data-look="xmas"] body[data-view="home"] .masthead { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+:root[data-look="xmas"] body[data-view="home"] .hero { flex: 1; grid-template-rows: auto 1fr auto; padding-bottom: 28px; }
+:root[data-look="xmas"] body[data-view="home"] .title { grid-column: 1 / -1; grid-row: 2; align-self: center; justify-self: stretch; margin: 0; display: flex; justify-content: center; }
+:root[data-look="xmas"] .logo .xm-lb { width: 38px; height: 40px; margin: -6px 0 -4px; }
+:root[data-look="xmas"] body[data-view="home"] .hero-cta { grid-row: 3; grid-column: 2; position: relative; z-index: 4; }
+:root[data-look="xmas"] .title canvas { animation: xm-title 2.4s ease both; }
+@keyframes xm-title { from { opacity: 0; filter: blur(8px); } to { opacity: 1; filter: none; } }
+.xm-tree { display: none; }
+:root[data-look="xmas"] .xm-tree { display: block; position: absolute; z-index: 3; left: 50%; bottom: -7vh; height: min(86vh, 1040px); aspect-ratio: 900 / 1454; transform: translate(-50%, 105%); pointer-events: none; }
+:root[data-look="xmas"] .xm-tree.up { transform: translate(-50%, 0); transition: transform 2.6s cubic-bezier(.16, .84, .24, 1); }
+.xm-tree img { position: absolute; inset: 0; width: 100%; height: 100%; filter: brightness(.42) saturate(.85); transition: filter 2.2s ease; }
+.xm-tree.lit img { filter: brightness(1.04) saturate(1.05); }
+.xm-tree .xm-bloom { filter: blur(18px) brightness(1.4); mix-blend-mode: screen; opacity: 0; transition: opacity 2.4s ease; }
+.xm-tree.lit .xm-bloom { opacity: .22; filter: blur(18px) brightness(1.4); }
+.xm-tree::after { content: ""; position: absolute; left: -30%; right: -30%; bottom: -6%; height: 42%; background: radial-gradient(50% 50% at 50% 70%, rgba(255, 190, 110, .32), transparent 70%); opacity: 0; transition: opacity 2s; mix-blend-mode: screen; }
+.xm-tree.lit::after { opacity: 1; }
+.xm-bulb { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); border-radius: 50%; mix-blend-mode: screen; opacity: 0;
+  background: radial-gradient(circle, #fff 0 12%, rgba(255, 238, 200, .9) 20%, rgba(255, 200, 130, .35) 38%, rgba(255, 170, 90, .08) 58%, transparent 70%); }
+.xm-bulb.r { background: radial-gradient(circle, #fff 0 8%, rgba(255, 150, 160, .95) 16%, rgba(227, 40, 70, .5) 34%, rgba(200, 16, 46, .14) 55%, transparent 70%); }
+.xm-tree.lit .xm-bulb { opacity: var(--o); transition: opacity .35s ease var(--dl); animation: xm-tw var(--d) ease-in-out var(--de) infinite alternate; }
+@keyframes xm-tw { 0% { transform: scale(1); filter: brightness(1); } 60% { transform: scale(.82); filter: brightness(.75); } 100% { transform: scale(1.18); filter: brightness(1.25); } }
+/* the star on the tip of the tree (47.8% across, 1.2% down in the photo) */
+.xm-star { position: absolute; left: 47.8%; top: 1.2%; width: 13%; aspect-ratio: 1; transform: translate(-50%, -50%) scale(.2); opacity: 0; transition: transform 1.2s cubic-bezier(.2, 1.6, .4, 1), opacity .6s; }
+.xm-tree.crown .xm-star { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.xm-star svg { width: 100%; height: 100%; overflow: visible; }
+.xm-rays { transform-origin: 50% 50%; transform-box: fill-box; animation: xm-spin 18s linear infinite; }
+@keyframes xm-spin { to { transform: rotate(360deg); } }
+/* the ambience: fireplace, sleigh bells or off */
+.xm-amb { position: fixed; z-index: 55; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
+  min-height: 40px; padding: 0 14px; border: 1px solid var(--hair, rgba(214, 214, 220, .16)); border-radius: 0; background: rgba(10, 10, 12, .55); color: var(--ink-2, #c2c0bc);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font: inherit; font-size: .9rem; cursor: pointer; touch-action: manipulation; }
+.xm-amb:hover { color: #fff; border-color: rgba(240, 240, 244, .7); background: rgba(176, 18, 44, .2); }
+.xm-amb[data-state="fire"], .xm-amb[data-state="bells"] { box-shadow: inset 3px 0 0 var(--blood, #a3122a); color: var(--ink, #f2f0ec); }
+.xm-amb svg { width: 16px; height: 16px; flex: none; }
+.xm-amb[data-state="off"] .xm-on, .xm-amb:not([data-state="off"]) .xm-off { display: none; }
+body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
+@media (max-width: 640px) {
+  :root[data-look="xmas"] .xm-tree { height: 44svh; bottom: -3svh; }
+  :root[data-look="xmas"] .xm-tree .xm-bloom { display: none; }
+  :root[data-look="xmas"] body[data-view="home"] .hero { grid-template-rows: auto auto auto auto; padding-bottom: 44svh; align-content: start; }
+  :root[data-look="xmas"] body[data-view="home"] .title { grid-row: 3; align-self: start; margin-top: 4vh; }
+  :root[data-look="xmas"] body[data-view="home"] .hero-cta { grid-column: 1; grid-row: 4; }
+  :root[data-look="xmas"] .topnav { padding: 6px 10px; gap: 8px; }
+  :root[data-look="xmas"] .navstat { padding: 0 7px; font-size: .74rem; }
+  :root[data-look="xmas"] .logo .xm-lb { width: 30px; height: 32px; }
+  .xm-amb span { display: none; }
+  body:is([data-view="quiz"], [data-view="exam"], [data-view="done"]) .xm-amb { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-look="xmas"] .title canvas, .xm-rays, .xm-tree.lit .xm-bulb { animation: none; }
+  :root[data-look="xmas"] .xm-tree, .xm-tree img, .xm-star { transition: none; }
+}
+
 /* ---------- the extra tick: the Labubu's word (Abi, 28 October 2026) ---------- */
 .lb-say { position: fixed; z-index: 60; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(86px + env(safe-area-inset-bottom, 0px)); width: min(440px, calc(100vw - 32px));
   display: grid; grid-template-columns: 64px 1fr; align-items: end; gap: 6px; pointer-events: none;

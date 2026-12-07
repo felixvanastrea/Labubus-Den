@@ -49,7 +49,7 @@ async function as(b, who, viewport) {
   check(!(await p.isVisible('.lt-sheet')) && look === 'blood', 'Wear it now: the letter closes and the Den turns Blood moon (' + look + ')');
   await p.evaluate(() => document.querySelector('.th-wrap').scrollIntoView({ block: 'center' })); await p.waitForTimeout(300);
   const rows = await p.$$eval('.th-wrap .th-card', cs => cs.map(c => c.textContent.replace(/\s+/g, ' ').trim()));
-  check(/Blood moon.*A gift from the Labubu.*Wearing/.test(rows[2]) && /Preview/.test(rows[1]), 'Themes: the Blood moon is his, a gift; Codex still locked');
+  check(/Blood moon.*A gift from the Labubu.*Wearing/.test(rows[3]) && /Preview/.test(rows[2]), 'Themes: the Blood moon is his, a gift; Codex still locked');
   await (await p.$('.th-wrap')).screenshot({ path: OUT + 'gift_themes.png' });
   await p.evaluate(() => window.dispatchEvent(new Event('pagehide'))); await p.evaluate(() => document.dispatchEvent(new Event('visibilitychange'))); await p.waitForTimeout(400);
   const doc = await p.evaluate(() => window.__fb.docs['users/u5']);
@@ -123,8 +123,8 @@ async function as(b, who, viewport) {
   const s = await c2.newPage(); s.on('pageerror', e => errors.push('pageerror: ' + e.message));
   await s.goto(URL, { waitUntil: 'load' }); await s.waitForTimeout(1500);
   const srows = await s.$$eval('.th-wrap .th-card', cs => cs.map(c => c.textContent.replace(/\s+/g, ' ').trim()));
-  check(!(await s.isVisible('.lt-sheet')) && /Complete a full moon/.test(srows[2]) && !/gift/.test(srows.join(' ')), 'Sara: no letter, and the Blood moon still asks for a full moon');
-  check(!/Birth of Venus/.test(srows.join(' ')) && srows.length === 4 && await s.evaluate(() => !document.documentElement.dataset.look), 'Sara: the Birth of Venus isn’t listed, and isn’t worn even saved on her device');
+  check(!(await s.isVisible('.lt-sheet')) && /Complete a full moon/.test(srows[3]) && !/gift/.test(srows.join(' ')), 'Sara: no letter, and the Blood moon still asks for a full moon');
+  check(!/Birth of Venus/.test(srows.join(' ')) && srows.length === 5 && await s.evaluate(() => !document.documentElement.dataset.look), 'Sara: the Birth of Venus isn’t listed, and isn’t worn even saved on her device');
   await c2.close();
 
   // El Psy Kongroo in the search: every theme for good, the Birth of Venus too, kept on the account
@@ -136,7 +136,7 @@ async function as(b, who, viewport) {
   check(/El Psy Kongroo\. Every theme is yours now/.test(t9.toast) && t9.q === '', 'El Psy Kongroo: every theme unlocked, the search cleared ' + JSON.stringify(t9));
   await ok.evaluate(() => document.querySelector('.th-wrap').scrollIntoView({ block: 'center' })); await ok.waitForTimeout(300);
   const orows = await ok.$$eval('.th-wrap .th-card', cs => cs.map(c => c.textContent.replace(/\s+/g, ' ').trim()));
-  check(orows.length === 8 && orows.slice(1).every(r => /Wear it/.test(r)) && /Birth of Venus/.test(orows[4]) && /Water lilies/.test(orows[5]) && /Frutiger aero/.test(orows[6]) && /Externe Evil/.test(orows[7]), 'Themes: all eight to wear');
+  check(orows.length === 9 && orows.filter((r, i) => i !== 1).every(r => /Wear it/.test(r)) && /Birth of Venus/.test(orows[5]) && /Water lilies/.test(orows[6]) && /Frutiger aero/.test(orows[7]) && /Externe Evil/.test(orows[8]), 'Themes: all nine to wear (Christmas first)');
   await ok.click('.th-wrap [data-theme="codex"]'); await ok.waitForTimeout(400);
   await ok.evaluate(() => window.dispatchEvent(new Event('pagehide'))); await ok.waitForTimeout(400);
   check(await ok.evaluate(() => document.documentElement.dataset.look) === 'codex' && await ok.evaluate(() => /"unlocks"/.test(window.__fb.docs['users/u3'].s || '')), 'wears the Codex, and the unlock is on the account');
@@ -159,7 +159,7 @@ async function as(b, who, viewport) {
   await lb.screenshot({ path: OUT + 'gift_reda.png' });
   await lb.fill('#q', 'redareda'); await lb.waitForTimeout(300);
   check(await lb.evaluate(() => /venus\.webp/.test(getComputedStyle(document.querySelector('.vn-bg')).backgroundImage) && !localStorage.getItem('efm3-reda')), 'typed again: the painting is back');
-  check(lrows.length === 8 && /Birth of Venus.*Wear it/.test(lrows[4]) && /Water lilies.*Wear it/.test(lrows[5]) && /Frutiger aero.*Wear it/.test(lrows[6]) && /Externe Evil.*Wear it/.test(lrows[7]), 'the Labubu: the Birth of Venus, Water lilies, Frutiger aero and Externe Evil listed, to wear');
+  check(lrows.length === 9 && /Birth of Venus.*Wear it/.test(lrows[5]) && /Water lilies.*Wear it/.test(lrows[6]) && /Frutiger aero.*Wear it/.test(lrows[7]) && /Externe Evil.*Wear it/.test(lrows[8]), 'the Labubu: the Birth of Venus, Water lilies, Frutiger aero and Externe Evil listed, to wear');
   await c8.close();
 
   console.log('ERRORS:', errors.length ? errors.join('\n') : 'none');

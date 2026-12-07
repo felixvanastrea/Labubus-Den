@@ -8,3 +8,6 @@ https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds. They were trimmed, f
 - Retail Therapy Sample Pack, Micro Pack: Organic Wooshes, and Smol Mechanisms, by Ben Burnes (abstractionmusic.com), CC0:
   stack (shoofing papers), back (swishes), toggle (click buttons)
 - 100 CC0 SFX (OpenGameArt), CC0: crumple, erase (paper)
+
+- Christmas (x*.mp3: xclink, xstep, xjingle, xwrong, xchime, xsleigh, xfire, xbells): recordings Abi sent on 7 December 2026,
+  trimmed and levelled to the others; xclink is one clink at four pitches, xfire and xbells loop.
