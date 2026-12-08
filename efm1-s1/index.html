@@ -3993,7 +3993,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'bd0b424bf9e6', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '2e623ef41f20', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4692,7 +4692,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     // ----- ambience: the fireplace or the sleigh bells, a seamless loop, from the first tap -----
     const amb = (() => {
       const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'off'], NAMES = { fire: 'Fireplace', off: 'Ambience off' }, VOL = { fire: .5 };   // the sleigh bells loop went (Abi)
-      let ctx = null, cur = null, bufs = {}, woke = false, delay = 0;
+      let ctx = null, cur = null, bufs = {}, woke = false, delay = 0, away = false;
       const pref = () => { try { const v = localStorage.getItem(KEY); return ORDER.includes(v) ? v : 'fire'; } catch (e) { return 'fire'; } };
       const want = () => on && sfx.sound() ? pref() : 'off';
       async function get(n) {
@@ -4706,11 +4706,11 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         const n = want();
         if (cur && cur.n === n) return;
         stop();
-        if (n === 'off' || !woke) return;
+        if (n === 'off' || !woke || away || document.hidden) return;
         try {
           ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
           if (ctx.state !== 'running') await ctx.resume();
-          const buf = await get(n); if (want() !== n || (cur && cur.n === n)) return;
+          const buf = await get(n); if (want() !== n || (cur && cur.n === n) || away || document.hidden) return;
           const src = ctx.createBufferSource(), g = ctx.createGain(), at = ctx.currentTime + delay; delay = 0;
           src.buffer = buf; src.loop = true; src.loopStart = .05; src.loopEnd = buf.duration - .05;
           g.gain.value = 0; g.gain.setValueAtTime(0, at); g.gain.setTargetAtTime(VOL[n], at, .9);   // under the laugh, it fades in
@@ -4736,10 +4736,25 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         },
         sync, stop, paintBtn,
         // leaving the app or the tab (Abi, 8 December 2026: the fireplace kept playing): everything goes quiet, and comes back
-        hide() { try { if (ctx && ctx.state === 'running') ctx.suspend(); } catch (e) {} try { if (laughEl && !laughEl.paused) laughEl.pause(); } catch (e) {} },
-        show() { try { if (ctx && woke && want() !== 'off') ctx.resume(); } catch (e) {} }
+        // suspending alone wasn't enough on her phone: the loop is cut dead (gain 0, source stopped), the context suspended,
+        // and nothing starts again while the page is hidden; coming back starts it afresh with its fade-in
+        hide() {
+          away = true;
+          if (cur) { const c = cur; cur = null; try { c.g.gain.cancelScheduledValues(0); c.g.gain.value = 0; c.g.disconnect(); c.src.stop(); } catch (e) {} }
+          try { if (ctx && ctx.state !== 'closed') ctx.suspend(); } catch (e) {}
+          try { if (laughEl && !laughEl.paused) laughEl.pause(); } catch (e) {}
+        },
+        show() { if (!away) return; away = false; delay = 0; sync(); }
       };
     })();
+    {
+      const gone = () => amb.hide(), back = () => { if (!document.hidden) amb.show(); };
+      document.addEventListener('visibilitychange', () => document.hidden ? gone() : back());
+      window.addEventListener('pagehide', gone); document.addEventListener('freeze', gone);
+      window.addEventListener('pageshow', back); window.addEventListener('focus', back);
+      if (matchMedia('(pointer: coarse)').matches) window.addEventListener('blur', gone);   // phones: switching apps blurs first
+      setInterval(() => { if (document.hidden) gone(); }, 1000);
+    }
     function onKey() { wakeSound(); }
     function onTouch() { wakeSound(); }
 

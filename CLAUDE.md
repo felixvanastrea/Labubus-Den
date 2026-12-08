@@ -800,7 +800,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   ambience button jumped to the sleigh bells): the first tap anywhere (`touchend` / `click` / a key: iPhones don't unlock
   sound on `pointerdown`) plays the laugh (`laughNow`, where the sleigh is if the opening still flies) and the fireplace
   fades in under it 2.8 s later; the ambience button's first press starts what it shows instead of moving on. Leaving the app or the tab
-  suspends it (`amb.hide` on `visibilitychange` / `pagehide`, Abi: the fireplace kept playing) and coming back resumes it.
+  cuts the loop dead (`amb.hide`: gain 0, source stopped, context suspended; listeners always on: `visibilitychange`,
+  `pagehide`, `freeze`, `blur` on touch devices, and a 1 s check of `document.hidden`; Abi: the fireplace kept playing, and
+  suspending alone didn't stop it on her phone) and coming back starts it afresh with its fade-in.
   App icons for Christmas: `src/pipeline/app_icons_xmas.js` (the Santa Labubu on the night); `app_icons.js` puts the plain
   ones back after Christmas. The opening holds the page (`.xm-block`, `xm-lock`): it can't
   be skipped (Abi), but only the first time in a day (`efm3-xmas-day`); later visits get the title written in and the
