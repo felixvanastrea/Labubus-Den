@@ -793,8 +793,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   its lights come on with the chime, the star last; a tap, key or scroll ends it. Logo: `img/labubu-santa.svg` (her head
   under a Santa hat that hides both ears, Abi asked). Sounds (her recordings, `snd/x*.mp3`, levelled to the others):
   `xclink` (picking: 4 takes at different pitches, the option's note tints it), `xstep` (next), `xjingle` (right),
-  `xwrong`, `xchime` (the tree), `xsleigh` (the opening). Ambience: `xfire` / `xbells`, a seamless Web Audio loop from the
-  first tap; the button at the bottom left goes fireplace, sleigh bells, off (`efm3-xmas-amb`; hidden on phones while
+  `xwrong`, `xchime` (the tree), `xsleigh` (the opening). Ambience: `xfire`, a seamless Web Audio loop from the first tap
+  (the sleigh bells loop `xbells` was taken out on 8 December, Abi); the button at the bottom left goes fireplace, off (`efm3-xmas-amb`; hidden on phones while
   practising). Every button has a Christmas voice (THEME_SOUND.xmas: baubles for picks and switches, steps for screens,
   `xpaper` for sheets and resets, `xsoft` bells at the end). The first sound (8 December 2026, Abi: on a phone it started silent, then the
   ambience button jumped to the sleigh bells): the first tap anywhere (`touchend` / `click` / a key: iPhones don't unlock

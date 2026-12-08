@@ -1756,7 +1756,7 @@
 
     // ----- ambience: the fireplace or the sleigh bells, a seamless loop, from the first tap -----
     const amb = (() => {
-      const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'bells', 'off'], NAMES = { fire: 'Fireplace', bells: 'Sleigh bells', off: 'Ambience off' }, VOL = { fire: .5, bells: .3 };
+      const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'off'], NAMES = { fire: 'Fireplace', off: 'Ambience off' }, VOL = { fire: .5 };   // the sleigh bells loop went (Abi)
       let ctx = null, cur = null, bufs = {}, woke = false, delay = 0;
       const pref = () => { try { const v = localStorage.getItem(KEY); return ORDER.includes(v) ? v : 'fire'; } catch (e) { return 'fire'; } };
       const want = () => on && sfx.sound() ? pref() : 'off';

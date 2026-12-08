@@ -3993,7 +3993,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '09d2b8b738df', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '82039fc3d1b1', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4690,7 +4690,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 
     // ----- ambience: the fireplace or the sleigh bells, a seamless loop, from the first tap -----
     const amb = (() => {
-      const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'bells', 'off'], NAMES = { fire: 'Fireplace', bells: 'Sleigh bells', off: 'Ambience off' }, VOL = { fire: .5, bells: .3 };
+      const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'off'], NAMES = { fire: 'Fireplace', off: 'Ambience off' }, VOL = { fire: .5 };   // the sleigh bells loop went (Abi)
       let ctx = null, cur = null, bufs = {}, woke = false, delay = 0;
       const pref = () => { try { const v = localStorage.getItem(KEY); return ORDER.includes(v) ? v : 'fire'; } catch (e) { return 'fire'; } };
       const want = () => on && sfx.sound() ? pref() : 'off';
