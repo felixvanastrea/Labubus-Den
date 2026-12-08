@@ -799,7 +799,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `xpaper` for sheets and resets, `xsoft` bells at the end). The first sound (8 December 2026, Abi: on a phone it started silent, then the
   ambience button jumped to the sleigh bells): the first tap anywhere (`touchend` / `click` / a key: iPhones don't unlock
   sound on `pointerdown`) plays the laugh (`laughNow`, where the sleigh is if the opening still flies) and the fireplace
-  fades in under it 2.8 s later; the ambience button's first press starts what it shows instead of moving on.
+  fades in under it 2.8 s later; the ambience button's first press starts what it shows instead of moving on. Leaving the app or the tab
+  suspends it (`amb.hide` on `visibilitychange` / `pagehide`, Abi: the fireplace kept playing) and coming back resumes it.
   App icons for Christmas: `src/pipeline/app_icons_xmas.js` (the Santa Labubu on the night); `app_icons.js` puts the plain
   ones back after Christmas. The opening holds the page (`.xm-block`, `xm-lock`): it can't
   be skipped (Abi), but only the first time in a day (`efm3-xmas-day`); later visits get the title written in and the

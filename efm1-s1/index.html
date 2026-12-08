@@ -3993,7 +3993,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'a46ea693dabe', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'bd0b424bf9e6', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4577,7 +4577,8 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     }
     function kick() { if (on && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
     function onResize() { clearTimeout(resizeT); resizeT = setTimeout(() => { paint(); scanCards(); kick(); }, 180); }
-    function onVis() { kick(); }
+    function onVis() { if (document.hidden) amb.hide(); else { amb.show(); kick(); } }
+    function onHide() { amb.hide(); }
     function onScroll() {   // some phones pause the frames while a page scrolls: start them again
       kick();
     }
@@ -4733,7 +4734,10 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
           if (nx !== 'off' && !sfx.sound()) sfx.setSound(true);
           sync(); usage.track('ambience_switched', { to: nx });
         },
-        sync, stop, paintBtn
+        sync, stop, paintBtn,
+        // leaving the app or the tab (Abi, 8 December 2026: the fireplace kept playing): everything goes quiet, and comes back
+        hide() { try { if (ctx && ctx.state === 'running') ctx.suspend(); } catch (e) {} try { if (laughEl && !laughEl.paused) laughEl.pause(); } catch (e) {} },
+        show() { try { if (ctx && woke && want() !== 'off') ctx.resume(); } catch (e) {} }
       };
     })();
     function onKey() { wakeSound(); }
@@ -4744,7 +4748,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         bg = document.querySelector('.xm-bg'); air = document.querySelector('.xm-air'); layer = document.querySelector('.xm-drifts');
         if (!bg || !air || on) return;
         on = true; last = 0;
-        window.addEventListener('resize', onResize); document.addEventListener('visibilitychange', onVis); window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('resize', onResize); document.addEventListener('visibilitychange', onVis); window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('pagehide', onHide);
         document.addEventListener('pointerdown', onTap, true); window.addEventListener('keydown', onKey, true);
         document.addEventListener('touchend', onTouch, true); document.addEventListener('click', onTouch, true);
         paint(); scanCards();
@@ -4756,7 +4760,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       stop() {
         if (!on) return;
         on = false; cancelAnimationFrame(raf); raf = 0; fly = null; if (opening) opening.done();
-        window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis); window.removeEventListener('scroll', onScroll);
+        window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis); window.removeEventListener('scroll', onScroll); window.removeEventListener('pagehide', onHide);
         document.removeEventListener('pointerdown', onTap, true); if (io) { io.disconnect(); io = null; } window.removeEventListener('keydown', onKey, true);
         document.removeEventListener('touchend', onTouch, true); document.removeEventListener('click', onTouch, true);
         if (mo) { mo.disconnect(); mo = null; }
