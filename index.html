@@ -3994,7 +3994,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '7c569896549a', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '6b0c5ed91e30', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4522,7 +4522,6 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     }
     function onTap(e) {
       if (!on || e.button > 0) return;
-      amb.wake();
       const el = e.target.closest && e.target.closest('#app .plate');
       if (!el || e.target.closest('button, a, input, select, textarea, label, summary, .opt, [role="button"], canvas')) return;
       const c = cards.find(x => x.el === el); if (!c) return;
@@ -4629,19 +4628,18 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       root.classList.add('xm-lock', 'xm-open');
       const stop = e => { if (e.cancelable) e.preventDefault(); };
       const keys = e => { if (['ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End', ' ', 'Spacebar', 'Tab', 'Enter', 'Escape'].includes(e.key)) { e.preventDefault(); e.stopPropagation(); } };
-      let laugh = null, heard = false;
-      try { laugh = new Audio('snd/xsleigh1.mp3'); laugh.volume = .9; } catch (e) {}
-      const tryLaugh = at => { if (!laugh || heard || !sfx.sound()) return; try { if (at) laugh.currentTime = at; const p = laugh.play(); if (p && p.then) p.then(() => { heard = true; }, () => {}); else heard = true; } catch (e) {} };
-      const tapped = () => { const el = (performance.now() - t0) / 1000; if (el < 6.8) tryLaugh(Math.max(0, el - .1)); amb.wake(); };
+      openT0 = t0;
+      const tryLaugh = at => laughNow(at);
+      const tapped = () => wakeSound();
       window.addEventListener('wheel', stop, { passive: false, capture: true });
       window.addEventListener('touchmove', stop, { passive: false, capture: true });
       window.addEventListener('keydown', keys, true);
-      block.addEventListener('pointerdown', tapped);
+      block.addEventListener('touchend', tapped); block.addEventListener('click', tapped);
       const stage = cls => { treeState = cls; const t = document.querySelector('.xm-tree'); if (t) t.className = 'xm-tree ' + cls; };
       const finish = () => {
         if (!opening) return; opening = null; timers.forEach(clearTimeout);
         window.removeEventListener('wheel', stop, { capture: true }); window.removeEventListener('touchmove', stop, { capture: true }); window.removeEventListener('keydown', keys, true);
-        block.remove(); root.classList.remove('xm-lock'); stage('up lit crown'); releaseTitle();
+        openT0 = 0; block.remove(); root.classList.remove('xm-lock'); stage('up lit crown'); releaseTitle();
         setTimeout(() => root.classList.remove('xm-open'), 4000);
         try { acct.afterIntro(); } catch (e) {}
       };
@@ -4671,10 +4669,30 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     }
     function replay() { if (!on || opening || reduceMotion()) return false; treeState = ''; titleHold = true; render(false); return open(); }
 
+    // ----- the first sound (Abi, 8 December 2026: on a phone it started silent, then the ambience button jumped to the
+    // sleigh bells): phones only allow sound from a tap (a touchend or click; iPhones don't count a pointerdown), so the
+    // first tap anywhere plays Santa's laugh with the sleigh (where the sleigh is, if the opening is still flying) and the
+    // fireplace fades in under it a few seconds later.
+    let laughEl = null, laughed = false, openT0 = 0;
+    function laughNow(at) {
+      if (laughed || !on || !sfx.sound()) return false;
+      try {
+        laughEl = laughEl || new Audio('snd/xsleigh1.mp3'); laughEl.volume = .9;
+        if (at) laughEl.currentTime = at;
+        laughed = true; const p = laughEl.play(); if (p && p.catch) p.catch(() => { laughed = false; });   // refused (no tap yet): the next tap tries again
+      } catch (e) {}
+      return true;
+    }
+    function wakeSound() {
+      if (!on) return;
+      if (!laughed) { const el = openT0 ? (performance.now() - openT0) / 1000 : 0; if (el < 6.8) laughNow(Math.max(0, el - .1)); }
+      amb.wake();
+    }
+
     // ----- ambience: the fireplace or the sleigh bells, a seamless loop, from the first tap -----
     const amb = (() => {
       const KEY = 'efm3-xmas-amb', ORDER = ['fire', 'bells', 'off'], NAMES = { fire: 'Fireplace', bells: 'Sleigh bells', off: 'Ambience off' }, VOL = { fire: .5, bells: .3 };
-      let ctx = null, cur = null, bufs = {}, woke = false;
+      let ctx = null, cur = null, bufs = {}, woke = false, delay = 0;
       const pref = () => { try { const v = localStorage.getItem(KEY); return ORDER.includes(v) ? v : 'fire'; } catch (e) { return 'fire'; } };
       const want = () => on && sfx.sound() ? pref() : 'off';
       async function get(n) {
@@ -4693,9 +4711,9 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
           ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
           if (ctx.state !== 'running') await ctx.resume();
           const buf = await get(n); if (want() !== n || (cur && cur.n === n)) return;
-          const src = ctx.createBufferSource(), g = ctx.createGain();
+          const src = ctx.createBufferSource(), g = ctx.createGain(), at = ctx.currentTime + delay; delay = 0;
           src.buffer = buf; src.loop = true; src.loopStart = .05; src.loopEnd = buf.duration - .05;
-          g.gain.value = 0; g.gain.setTargetAtTime(VOL[n], ctx.currentTime, .6);
+          g.gain.value = 0; g.gain.setValueAtTime(0, at); g.gain.setTargetAtTime(VOL[n], at, .9);   // under the laugh, it fades in
           src.connect(g).connect(ctx.destination); src.start(0, .05); cur = { n, src, g };
         } catch (e) {}
       }
@@ -4706,8 +4724,10 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         const t = b.querySelector('span'); if (t) t.textContent = NAMES[n];
       }
       return {
-        wake() { if (woke) return; woke = true; sync(); },
+        wake() { if (woke) return; woke = true; delay = laughed || (laughEl && !laughEl.paused) ? 2.8 : 0; sync(); },
         next() {
+          // nothing heard yet (the first tap is this one): start what the button shows, don't move on
+          if (!woke || (!cur && pref() !== 'off' && sfx.sound())) { woke = true; if (!sfx.sound()) sfx.setSound(true); laughNow(0); delay = 2.8; sync(); return; }
           woke = true;
           const n = pref(), i = ORDER.indexOf(n), nx = ORDER[(i + 1) % ORDER.length];
           try { localStorage.setItem(KEY, nx); } catch (e) {}
@@ -4717,7 +4737,8 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         sync, stop, paintBtn
       };
     })();
-    function onKey() { amb.wake(); }
+    function onKey() { wakeSound(); }
+    function onTouch() { wakeSound(); }
 
     return {
       start() {
@@ -4726,6 +4747,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         on = true; last = 0;
         window.addEventListener('resize', onResize); document.addEventListener('visibilitychange', onVis); window.addEventListener('scroll', onScroll, { passive: true });
         document.addEventListener('pointerdown', onTap, true); window.addEventListener('keydown', onKey, true);
+        document.addEventListener('touchend', onTouch, true); document.addEventListener('click', onTouch, true);
         paint(); scanCards();
         const appEl = document.getElementById('app');
         mo = new MutationObserver(() => { scanCards(); kick(); }); if (appEl) mo.observe(appEl, { childList: true, subtree: false });
@@ -4737,6 +4759,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
         on = false; cancelAnimationFrame(raf); raf = 0; fly = null; if (opening) opening.done();
         window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis); window.removeEventListener('scroll', onScroll);
         document.removeEventListener('pointerdown', onTap, true); if (io) { io.disconnect(); io = null; } window.removeEventListener('keydown', onKey, true);
+        document.removeEventListener('touchend', onTouch, true); document.removeEventListener('click', onTouch, true);
         if (mo) { mo.disconnect(); mo = null; }
         if (layer) layer.innerHTML = ''; cards = []; drifts.clear();
         if (bg) { bg.width = bg.height = 0; air.width = air.height = 0; } painted = ''; W = H = 0; ax = null;

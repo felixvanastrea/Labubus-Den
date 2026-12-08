@@ -796,7 +796,12 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `xwrong`, `xchime` (the tree), `xsleigh` (the opening). Ambience: `xfire` / `xbells`, a seamless Web Audio loop from the
   first tap; the button at the bottom left goes fireplace, sleigh bells, off (`efm3-xmas-amb`; hidden on phones while
   practising). Every button has a Christmas voice (THEME_SOUND.xmas: baubles for picks and switches, steps for screens,
-  `xpaper` for sheets and resets, `xsoft` bells at the end). The opening holds the page (`.xm-block`, `xm-lock`): it can't
+  `xpaper` for sheets and resets, `xsoft` bells at the end). The first sound (8 December 2026, Abi: on a phone it started silent, then the
+  ambience button jumped to the sleigh bells): the first tap anywhere (`touchend` / `click` / a key: iPhones don't unlock
+  sound on `pointerdown`) plays the laugh (`laughNow`, where the sleigh is if the opening still flies) and the fireplace
+  fades in under it 2.8 s later; the ambience button's first press starts what it shows instead of moving on.
+  App icons for Christmas: `src/pipeline/app_icons_xmas.js` (the Santa Labubu on the night); `app_icons.js` puts the plain
+  ones back after Christmas. The opening holds the page (`.xm-block`, `xm-lock`): it can't
   be skipped (Abi), but only the first time in a day (`efm3-xmas-day`); later visits get the title written in and the
   tree rising (`short`, 4.5 s, nothing held). The tree sways a little, glows warm and stands in snow (`.xm-ground`);
   It scrolls with the page (a parallax was tried and taken out the same night, Abi).
