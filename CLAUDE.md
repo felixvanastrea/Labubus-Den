@@ -361,6 +361,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   mock and Dr B's practice set (four propositions), none of the 2020–2021 or collected pleural questions. Explanations for the
   13 new ones (lectures `thor-pleura`, from standard teaching and his trauma deck's retained hemothorax slide; `thor-periop`,
   his infectious deck's preoperative assessment: FEV1, DLCO, FEV1 under 1.5 L).
+  Then (Abi: "it has to be his style", and he only started teaching last year, so no 2020–2021 questions): the six
+  two-answer "A, C" questions of the practice set came out too (R102, R106, R107, R108, R109, R111): 28 questions,
+  4, 5, 7, 1, 4, 3, 4. Left in and asked about: R71 and R73, mock 2025–2026 questions whose keys were corrected from A
+  to AB in October.
   7 December 2026: R39 and R73 had already been corrected in October (`corrections.json`: R39 to A, tamponade; R73 to AB),
   so the 5 December flags on them came from reading the raw bank, not the built page: both now have explanations. Only R159
   still waits. Always read keys from the built page (or apply corrections) before flagging one.
