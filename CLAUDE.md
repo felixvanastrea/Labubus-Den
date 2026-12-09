@@ -352,7 +352,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   9 December 2026 (Abi: Dr Bencheqroun's questions are four propositions, one right answer, mostly clinical cases): the
   five-proposition, several-answer questions of the 2020–2021 exams came out of the quest: bronchiectasis R124, R174, R161
   (out of `add`), aspergilloma R173, R209 and hydatid R123, R170, R171, R172, R211 (`drop` on their lecture topics; the
-  build writes `cut`, the count dropped from a lecture, which lectures.js subtracts). 22 questions: 8, 5, 4, 5.
+  build writes `cut`, the count dropped from a lecture, which lectures.js subtracts). 22 questions: 8, 5, 4, 5. Then
+  chest trauma R159 too (the same style; it was also the one key still flagged): 21 questions, 7, 5, 4, 5.
   7 December 2026: R39 and R73 had already been corrected in October (`corrections.json`: R39 to A, tamponade; R73 to AB),
   so the 5 December flags on them came from reading the raw bank, not the built page: both now have explanations. Only R159
   still waits. Always read keys from the built page (or apply corrections) before flagging one.
