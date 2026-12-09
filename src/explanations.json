@@ -9,6 +9,14 @@
       "title": "Thoracic surgery: infectious diseases (Pr Bencheqroun)",
       "added": "2026-12-05"
     },
+    "thor-pleura": {
+      "title": "Pleural effusion, pleural infection and malignancy",
+      "added": "2026-12-09"
+    },
+    "thor-periop": {
+      "title": "Preoperative assessment and postoperative care (Pr Bencheqroun)",
+      "added": "2026-12-09"
+    },
     "acute-bronchitis": {
       "title": "Acute bronchitis",
       "added": "2026-10-02"
@@ -195,6 +203,19 @@
     }
   },
   "questions": {
+    "R33": {"lecture": "thor-pleura", "A": "No: an empyema is pus, an exudate with a high LDH.", "B": "No: a malignant effusion is an exudate.", "C": "Yes: low protein and low LDH (Light's criteria not met) make a transudate, as in heart failure.", "D": "No: an exudate has a high protein or LDH."},
+    "R34": {"lecture": "thor-pleura", "A": "No: a loculated, infected effusion won't clear with antibiotics alone.", "B": "Yes: a complicated parapneumonic effusion (loculated, septic) needs a chest tube, with antibiotics.", "C": "No: diuretics treat a transudate, not an infection.", "D": "No: an infected, loculated collection doesn't wait."},
+    "R42": {"lecture": "thor-pleura", "A": "No: more of the same antibiotics won't sterilise the pleural space.", "B": "No: a complicated effusion isn't sent home on oral antibiotics.", "C": "No: an infected effusion organises into a peel and a trapped lung.", "D": "Yes: pH under 7.2 and low glucose define a complicated parapneumonic effusion: drain it with a chest tube."},
+    "R74": {"lecture": "thor-pleura", "A": "Yes: a chronic empyema with a peel and a trapped lung needs decortication to free the lung (his trauma deck: a fibrous rind encasing the lung needs decortication).", "B": "No: a tube can't drain a thick organised peel or re-expand the lung.", "C": "No: pleurodesis needs a lung that re-expands, and isn't for infection.", "D": "No: repeated taps don't remove the peel."},
+    "R107": {"lecture": "thor-pleura", "A": "Yes: in the organising phase the peel traps the lung, and decortication frees it.", "B": "No: a loculated empyema needs drainage, not antibiotics alone.", "C": "Yes: empyema moves through stages (exudative, fibrinopurulent, organising), and the stage decides the treatment.", "D": "No: pneumonectomy is never first line for an empyema."},
+    "R46": {"lecture": "thor-pleura", "A": "Yes: a lung that doesn't re-expand can't be glued to the chest wall, so an indwelling pleural catheter is the answer.", "B": "No: pleurodesis needs the two pleural layers to meet, which a trapped lung prevents.", "C": "No: decortication is a big operation, not for metastatic cancer with a trapped lung.", "D": "No: talc slurry fails when the lung can't re-expand."},
+    "R76": {"lecture": "thor-pleura", "A": "Yes: after negative cytology, pleuroscopy with biopsies under vision gives the diagnosis.", "B": "No: repeating the tap adds little once one cytology is negative and suspicion is high.", "C": "No: pleurodesis treats; it doesn't diagnose.", "D": "No: there's no indication for a pneumonectomy here."},
+    "R97": {"lecture": "thor-pleura", "A": "Yes: for a recurrent malignant effusion with a lung that re-expands, pleurodesis (talc) stops the refilling.", "B": "No: a lobectomy doesn't treat a pleural effusion.", "C": "No: neither does a pneumonectomy.", "D": "No: cryobiopsy is a diagnostic tool."},
+    "R98": {"lecture": "thor-pleura", "A": "Yes: a fibrous peel trapping the lung is removed by decortication.", "B": "No: pleurodesis can't work on a lung that doesn't re-expand.", "C": "No: the lung isn't the problem, the peel over it is.", "D": "No: bronchoscopy doesn't treat the pleura."},
+    "R101": {"lecture": "thor-pleura", "A": "Yes: medical pleuroscopy is done under local anaesthesia and sedation, with biopsies under vision.", "B": "No: a pneumonectomy is a resection, not a diagnostic procedure.", "C": "No: bronchoscopy looks inside the airways, not the pleura.", "D": "No: a thoracotomy needs general anaesthesia."},
+    "R102": {"lecture": "thor-pleura", "A": "Yes: biopsies under vision have a much higher yield than blind ones, especially for mesothelioma.", "B": "No: pleuroscopy can be done under local anaesthesia.", "C": "Yes: the nodules and thickened areas can be aimed at.", "D": "No: suspected malignancy is its main indication."},
+    "R71": {"lecture": "thor-periop", "A": "Yes: DLCO measures gas exchange across the alveolar membrane.", "B": "Yes: his preoperative assessment uses FEV1 and DLCO to predict postoperative risk, so a low DLCO raises it even with a fair FEV1.", "C": "No: airway obstruction is what FEV1 measures.", "D": "No: they're used together; neither replaces the other."},
+    "R111": {"lecture": "thor-periop", "A": "Yes: spirometry, DLCO and predicted postoperative function are his preoperative assessment (FEV1 under 1.5 L is high risk).", "B": "No: they're done before any lung resection, not only a pneumonectomy.", "C": "Yes: the point is to know whether the patient can tolerate the resection.", "D": "No: nothing here is about asthma."},
     "R39": {"lecture": "thor-trauma", "A": "Yes: still unstable after a tube that drained nothing: tension and hemothorax are ruled out, so the obstructive cause left is tamponade.", "B": "No: a contusion lowers oxygen; it doesn't keep a patient in shock.", "C": "No: the chest tube would have drained it.", "D": "No: the tube gave no blood."},
     "R73": {"lecture": "thor-infect", "A": "Yes: the released fluid can trigger anaphylaxis: antihistamines and epinephrine ready.", "B": "Yes: the slides warn that rupture spreads the parasite (secondary cysts), hence the hypertonic saline lavage.", "C": "No: a pneumothorax isn't the only risk: anaphylaxis and seeding are the ones to prepare for.", "D": "No: rupture has consequences, anaphylaxis and secondary cysts."},
     "R35": {"lecture": "thor-trauma", "A": "Yes: 1,500 mL at once is a massive hemothorax, an indication for urgent thoracotomy to tie the bleeding vessel.", "B": "No: a massive hemothorax doesn't wait.", "C": "No: an unstable patient doesn't go to CT.", "D": "No: clamping hides the bleeding; it doesn't stop it."},
