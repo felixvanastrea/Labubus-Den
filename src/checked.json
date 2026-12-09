@@ -2556,8 +2556,8 @@
     },
     "R65": {
       "where": "Mock 2025–2026 Q15",
-      "label": false,
-      "key": "AC",
+      "label": true,
+      "key": "A",
       "options": {
         "A": {
           "status": "tick",
@@ -2570,9 +2570,9 @@
           "why": "Slide 59: 'Surgery is rarely indicated'."
         },
         "C": {
-          "status": "unsure",
-          "basis": "none",
-          "why": "Slide 58 says brensocatib 'pending widespread regulatory approval'; FDA approved Aug 2025, intent unclear."
+          "status": "no",
+          "basis": "lecture",
+          "why": "Slide 58 says brensocatib 'pending widespread regulatory approval' (the FDA approved it in Aug 2025, but the lecture decides here)."
         },
         "D": {
           "status": "no",
@@ -2584,7 +2584,7 @@
         "Bronchiectasis - Definition",
         "Bronchiectasis surgery"
       ],
-      "note": "A is certain; C is factually true (FDA approval August 2025) but the slide calls it pending, so it is a gamble."
+      "note": "Abi, 9 December 2026: A only (the October fix to AC undone). His slide calls brensocatib pending, and his questions have one right answer."
     },
     "R70": {
       "where": "Mock 2025–2026 Q20",

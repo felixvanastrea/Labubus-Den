@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-09-corrections",
+    "date": "2026-12-09",
+    "title": "Corrected questions",
+    "kind": "Corrections",
+    "items": ["Respiratory: the bronchiectasis management question from the 2025–2026 mock (Q15) now has one answer, airway clearance, as in the professor's lecture."]
+  },
+  {
     "id": "2026-12-02-cvsurg-midterm",
     "date": "2026-12-02",
     "title": "Cardiovascular surgery midterm 2026–2027",
