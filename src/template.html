@@ -1560,7 +1560,7 @@
     function placeCards() {
       const sy = window.scrollY, sx = window.scrollX, inIntro = document.documentElement.classList.contains('intro-on');
       const bar = document.querySelector('#app .bar'), barB = bar ? bar.getBoundingClientRect().bottom : -1e9;
-      const fresh = !LITE || fno % 4 === 0 || Math.abs(sy - measY) > 400;
+      const fresh = (!LITE && !scrolling) || fno % (LITE ? 4 : 3) === 0 || Math.abs(sy - measY) > 400;
       if (fresh) measY = sy;
       for (const c of cards) {
         if (!c.vis) { c.r = null; continue; }   // off screen: its drift stays where it is on the page
@@ -1626,7 +1626,7 @@
       ax.globalAlpha = 1; bits = bits.filter(b => b.a > 0 && b.y < H + 20);
       if (!still) for (const c of cards) { const d = c.d, n = d.h.length; for (let i = 1; i < n - 1; i++) { const m = (d.h[i - 1] + d.h[i + 1]) * .5; if (d.h[i] - m > 1.2) d.h[i] -= .02; } }
       // drifts redraw when snow lands, and a few times a second for their glints
-      const glint = now - (frame.g || 0) > (LITE ? 260 : 90); if (glint) frame.g = now;
+      const glint = !scrolling && now - (frame.g || 0) > (LITE ? 260 : 90); if (glint) frame.g = now;
       for (const c of cards) if (c.r && c.r.bottom > -40 && c.r.top < H + 40 && (c.d.dirty || glint)) drawDrift(c.d, c.r.width);
     }
     function paint() {
@@ -1637,7 +1637,7 @@
       bg.width = Math.round(W * dpr); bg.height = Math.round(H * dpr);
       const g = bg.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
       try { scene(g, W, H); } catch (e) {}
-      adpr = LITE ? Math.min(1.25, dpr) : dpr; air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
+      adpr = LITE ? Math.min(1.25, dpr) : Math.min(1.5, dpr); air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
       const n = Math.round(W * H / (LITE ? 10000 : 7000)); while (flakes.length < n) flakes.push(mkFlake(false)); flakes.length = n;
       kick();
     }
@@ -1645,8 +1645,14 @@
     function onResize() { clearTimeout(resizeT); resizeT = setTimeout(() => { paint(); scanCards(); kick(); }, 180); }
     function onVis() { if (document.hidden) amb.hide(); else { amb.show(); kick(); } }
     function onHide() { amb.hide(); }
+    // while a computer scrolls (Abi, 9 December 2026: snow, GIFs and every animation froze mid-scroll): the heavy work
+    // steps aside until the page is still again: no frosted glass, no blended lights (xm-scrolling in the CSS), no glints
+    let scrolling = 0, scrollT = 0;
     function onScroll() {   // some phones pause the frames while a page scrolls: start them again
       kick();
+      if (LITE) return;
+      if (!scrolling) { scrolling = 1; document.documentElement.classList.add('xm-scrolling'); }
+      clearTimeout(scrollT); scrollT = setTimeout(() => { scrolling = 0; document.documentElement.classList.remove('xm-scrolling'); }, 260);
     }
     let mo = null;
 

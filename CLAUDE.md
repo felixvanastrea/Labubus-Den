@@ -808,6 +808,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   be skipped (Abi), but only the first time in a day (`efm3-xmas-day`); later visits get the title written in and the
   tree rising (`short`, 4.5 s, nothing held). The tree sways a little, glows warm and stands in snow (`.xm-ground`);
   It scrolls with the page (a parallax was tried and taken out the same night, Abi).
+  Computers while scrolling (Abi, 9 December 2026: snow, GIFs and animations froze mid-scroll): `xm-scrolling` on `<html>`
+  until 260 ms after the last scroll event drops the frosted glass and the lights' blend, the drifts skip their glints and
+  are measured every 3rd frame; the snow canvas is capped at 1.5× on computers.
   Phones only (`LITE`: a coarse pointer or under 700 px; Abi: "laggy on phone", the homepage; computers unchanged): snow at
   30 frames a second on a 1.25× canvas with fewer flakes, cards measured every 4th frame (the scroll in between), half the
   tree's lights, and in CSS no frosted glass, no text shadows, lights that only fade, no sway, no animated glow in the snow. Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
