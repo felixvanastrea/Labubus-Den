@@ -1515,7 +1515,7 @@
     }
     function drawDrift(d, w) {
       const cv = d.cv; if (!cv) return;
-      const ch = MAXH + PAD + 2, s = Math.min(LITE ? 1.5 : 2, window.devicePixelRatio || 1);
+      const ch = MAXH + PAD + 2, s = Math.min(LITE ? 1.25 : 1.5, window.devicePixelRatio || 1);
       if (cv.width !== Math.round(w * s) || cv.height !== Math.round(ch * s)) { cv.width = Math.round(w * s); cv.height = Math.round(ch * s); }
       const g = cv.getContext('2d'); g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, w, ch);
       const h = d.h, n = h.length, top = MAXH + 2;
@@ -1541,7 +1541,7 @@
       d.dirty = false;
     }
     // the cards that hold snow: the page's plates, not the sheets, not the narrow ones
-    let cards = [], io = null;
+    let cards = [], io = null, remeasure = true;
     function scanCards() {
       if (!layer) return;
       const els = [...document.querySelectorAll('#app .plate')].filter(el => !el.closest('[aria-modal], .sheet, dialog'));
@@ -1556,11 +1556,12 @@
       io = 'IntersectionObserver' in window ? new IntersectionObserver(es => { for (const e of es) { const c = cards.find(x => x.el === e.target); if (c) c.vis = e.isIntersecting; } }, { rootMargin: '120px 0px' }) : null;
       if (io) cards.forEach(c => io.observe(c.el));
       for (const c of [...layer.children]) if (![...keep].some(d => d.cv === c)) c.remove();
+      remeasure = true;
     }
     function placeCards() {
       const sy = window.scrollY, sx = window.scrollX, inIntro = document.documentElement.classList.contains('intro-on');
       const bar = document.querySelector('#app .bar'), barB = bar ? bar.getBoundingClientRect().bottom : -1e9;
-      const fresh = (!LITE && !scrolling) || fno % (LITE ? 4 : 3) === 0 || Math.abs(sy - measY) > 400;
+      const fresh = remeasure || fno % (LITE ? 4 : 6) === 0 || Math.abs(sy - measY) > 400; remeasure = false;
       if (fresh) measY = sy;
       for (const c of cards) {
         if (!c.vis) { c.r = null; continue; }   // off screen: its drift stays where it is on the page
@@ -1626,8 +1627,9 @@
       ax.globalAlpha = 1; bits = bits.filter(b => b.a > 0 && b.y < H + 20);
       if (!still) for (const c of cards) { const d = c.d, n = d.h.length; for (let i = 1; i < n - 1; i++) { const m = (d.h[i - 1] + d.h[i + 1]) * .5; if (d.h[i] - m > 1.2) d.h[i] -= .02; } }
       // drifts redraw when snow lands, and a few times a second for their glints
-      const glint = !scrolling && now - (frame.g || 0) > (LITE ? 260 : 90); if (glint) frame.g = now;
+      const glint = !scrolling && now - (frame.g || 0) > (LITE ? 260 : 120); if (glint) frame.g = now;
       for (const c of cards) if (c.r && c.r.bottom > -40 && c.r.top < H + 40 && (c.d.dirty || glint)) drawDrift(c.d, c.r.width);
+      drawLights(now);
     }
     function paint() {
       if (!bg) return;
@@ -1637,7 +1639,7 @@
       bg.width = Math.round(W * dpr); bg.height = Math.round(H * dpr);
       const g = bg.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
       try { scene(g, W, H); } catch (e) {}
-      adpr = LITE ? Math.min(1.25, dpr) : Math.min(1.5, dpr); air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
+      adpr = Math.min(1.25, dpr); air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
       const n = Math.round(W * H / (LITE ? 10000 : 7000)); while (flakes.length < n) flakes.push(mkFlake(false)); flakes.length = n;
       kick();
     }
@@ -1646,28 +1648,67 @@
     function onVis() { if (document.hidden) amb.hide(); else { amb.show(); kick(); } }
     function onHide() { amb.hide(); }
     // while a computer scrolls (Abi, 9 December 2026: snow, GIFs and every animation froze mid-scroll): the heavy work
-    // steps aside until the page is still again: no frosted glass, no blended lights (xm-scrolling in the CSS), no glints
+    // steps aside until the page is still again: the drifts skip their glints
     let scrolling = 0, scrollT = 0;
     function onScroll() {   // some phones pause the frames while a page scrolls: start them again
       kick();
-      if (LITE) return;
-      if (!scrolling) { scrolling = 1; document.documentElement.classList.add('xm-scrolling'); }
-      clearTimeout(scrollT); scrollT = setTimeout(() => { scrolling = 0; document.documentElement.classList.remove('xm-scrolling'); }, 260);
+      scrolling = 1; clearTimeout(scrollT); scrollT = setTimeout(() => { scrolling = 0; }, 260);
     }
     let mo = null;
+
+    // ----- the tree's lights: one canvas, drawn with the snow (they were 197 blended, filtered DOM bulbs, each one
+    // repainting the whole tree every frame: the heaviest thing on the page). Same twinkle, same order of lighting.
+    const BULBS = (() => {
+      const r = mulberry(31);
+      return (LITE ? XMAS_LIGHTS.filter((_, i) => i % 2 === 0) : XMAS_LIGHTS).map(([x, y, v]) => ({
+        x, y, s: .9 + v * .9 + r() * .5, red: r() < .08, o: .5 + Math.min(.4, v * .4),
+        d: .9 + r() * 2.2, de: r() * 3, dl: (1 - y) * 1.6 + r() * .5, fl: r() }));
+    })();
+    const glow = red => {
+      const c = document.createElement('canvas'); c.width = c.height = 96; const g = c.getContext('2d');
+      const R = 96 * .7071, gr = g.createRadialGradient(48, 48, 0, 48, 48, R);
+      if (red) { gr.addColorStop(0, '#fff'); gr.addColorStop(.08, '#fff'); gr.addColorStop(.16, 'rgba(255,150,160,.95)'); gr.addColorStop(.34, 'rgba(227,40,70,.5)'); gr.addColorStop(.55, 'rgba(200,16,46,.14)'); gr.addColorStop(.7, 'rgba(200,16,46,0)'); }
+      else { gr.addColorStop(0, '#fff'); gr.addColorStop(.12, '#fff'); gr.addColorStop(.2, 'rgba(255,238,200,.9)'); gr.addColorStop(.38, 'rgba(255,200,130,.35)'); gr.addColorStop(.58, 'rgba(255,170,90,.08)'); gr.addColorStop(.7, 'rgba(255,170,90,0)'); }
+      g.fillStyle = gr; g.fillRect(0, 0, 96, 96); return c;
+    };
+    let lightSpr = null, lcv = null, ltree = null, litAt = 0, lDrawn = 0, lOn = true, lio = null;
+    function lightsUp() {
+      const t = document.querySelector('.xm-tree'), cv = t && t.querySelector('.xm-lights');
+      if (cv === lcv) return;
+      lcv = cv; ltree = t; litAt = 0;
+      if (lio) { lio.disconnect(); lio = null; }
+      if (t && 'IntersectionObserver' in window) { lio = new IntersectionObserver(es => { lOn = es[es.length - 1].isIntersecting; }); lio.observe(t); } else lOn = true;
+    }
+    function drawLights(now) {
+      lightsUp(); if (!lcv || !lOn) return;
+      if (now - lDrawn < 33) return; lDrawn = now;   // 30 a second is plenty for a twinkle
+      if (!lightSpr) lightSpr = [glow(false), glow(true)];
+      const lit = ltree.classList.contains('lit');
+      if (!lit) { if (litAt) { litAt = 0; lcv.getContext('2d').clearRect(0, 0, lcv.width, lcv.height); } return; }
+      if (!litAt) litAt = now;
+      const w = lcv.clientWidth, h = lcv.clientHeight; if (!w) return;
+      const k = Math.min(LITE ? 1.25 : 1.5, window.devicePixelRatio || 1);
+      if (lcv.width !== Math.round(w * k)) { lcv.width = Math.round(w * k); lcv.height = Math.round(h * k); }
+      const g = lcv.getContext('2d'); g.setTransform(k, 0, 0, k, 0, 0); g.clearRect(0, 0, w, h);
+      g.globalCompositeOperation = 'lighter';
+      const vmin = Math.min(window.innerWidth, window.innerHeight) / 100, t = now / 1000, since = (now - litAt) / 1000, still = reduceMotion();
+      for (const b of BULBS) {
+        const on = Math.min(1, Math.max(0, (since - b.dl) / .35)); if (!on) continue;
+        // the old twinkle: scale .82 to 1.18, brightness .75 to 1.25, each bulb on its own beat
+        const p = still ? .5 : .5 - .5 * Math.cos(Math.PI * ((t + b.de) / b.d));
+        const sz = b.s * vmin * (.82 + .36 * p), a = Math.min(1, b.o * (.75 + .5 * p)) * on;
+        g.globalAlpha = a; g.drawImage(lightSpr[b.red ? 1 : 0], b.x * w - sz / 2, b.y * h - sz / 2, sz, sz);
+      }
+      g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+    }
 
     // ----- the tree on the homepage -----
     let treeState = 'up lit crown';   // its classes: '' waiting below the page (the opening), then up, lit (the lights), crown (the star)
     function treeHTML() {
-      const r = mulberry(31);
-      const bulbs = (LITE ? XMAS_LIGHTS.filter((_, i) => i % 2 === 0) : XMAS_LIGHTS).map(([x, y, v]) => {
-        const s = (.9 + v * .9 + r() * .5).toFixed(2), red = r() < .08;
-        return `<i class="xm-bulb${red ? ' r' : ''}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--s:${s}vmin;--o:${(.5 + Math.min(.4, v * .4)).toFixed(2)};--d:${(.9 + r() * 2.2).toFixed(2)}s;--de:-${(r() * 3).toFixed(2)}s;--dl:${((1 - y) * 1.6 + r() * .5).toFixed(2)}s"></i>`;
-      }).join('');
       return `<div class="xm-tree ${treeState}" aria-hidden="true"><div class="xm-sway">
         <img class="xm-bloom" src="img/xmas-tree.webp" alt="" decoding="async">
         <img class="xm-photo" src="img/xmas-tree.webp" alt="" decoding="async">
-        <div class="xm-bulbs">${bulbs}</div>
+        <canvas class="xm-lights"></canvas>
         <div class="xm-star"><svg viewBox="-60 -60 120 120" focusable="false"><defs><radialGradient id="xm-sg"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#fff1cf"/><stop offset=".6" stop-color="rgba(255,200,120,.35)"/><stop offset="1" stop-color="rgba(255,200,120,0)"/></radialGradient></defs>
           <circle r="58" fill="url(#xm-sg)"/><g class="xm-rays" stroke="#fff6e0" stroke-linecap="round" opacity=".55"><path d="M0-44V44M-44 0H44" stroke-width=".9"/><path d="M-20-20L20 20M-20 20L20-20" stroke-width=".5"/></g>
           <path d="M0-24L6.5-8 24-7.5 10.5 3.5 15 21 0 11-15 21-10.5 3.5-24-7.5-6.5-8Z" fill="#fffaf0"/></svg></div>

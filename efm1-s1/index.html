@@ -2711,27 +2711,34 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 :root[data-look="xmas"] .stem::first-letter { color: var(--blood-hi); }
 :root[data-look="xmas"] ::selection { background: #8f1016; color: #fff; }
 /* the bars: dark glass with a hairline */
-:root[data-look="xmas"] .topnav { padding: 6px 14px; border: 1px solid var(--hair); background: rgba(10, 10, 12, .45); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
-:root[data-look="xmas"] .bar { background: rgba(10, 10, 12, .7) !important; border-bottom: 1px solid var(--hair); }
+:root[data-look="xmas"] .topnav { padding: 6px 14px; border: 1px solid var(--hair); background: rgba(10, 10, 12, .8); }
+:root[data-look="xmas"] .bar { background: rgba(10, 10, 12, .88) !important; border-bottom: 1px solid var(--hair); }
 :root[data-look="xmas"] .navlinks button::after { background: var(--blood); height: 1px; }
 :root[data-look="xmas"] .logo .lb { color: #f2f0ec; --lb-line: #070708; }
 /* every card: a dark see-through panel, frosted, a hairline, square */
 :root[data-look="xmas"] .plate {
-  background: rgba(14, 14, 18, .58); border: 1px solid var(--hair); border-radius: 0;
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  box-shadow: 0 30px 60px -40px rgba(0, 0, 0, .8);
+  background: linear-gradient(180deg, rgba(24, 24, 29, .8), rgba(11, 11, 14, .86)); border: 1px solid var(--hair); border-radius: 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 30px 60px -40px rgba(0, 0, 0, .8);
 }
+/* no frosted glass anywhere in Christmas (Abi, 9 December 2026: it was slow): a blur over snow that moves every frame
+   has to be redone every frame, for every card. Darker, lit-from-above panels instead read the same. */
+:root[data-look="xmas"] *, :root[data-look="xmas"] *::before, :root[data-look="xmas"] *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+:root[data-look="xmas"] { --sheen: rgba(235, 238, 242, .045); --sheen-blend: normal; }
 /* the buttons: a row of the menu. In focus: lighter, with a thin bright outline; the main one has a red mark on its left */
-:root[data-look="xmas"] .btn { border-radius: 0; border: 1px solid var(--hair); background: rgba(14, 14, 18, .5); color: var(--ink); font-weight: 400; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+:root[data-look="xmas"] .btn { border-radius: 0; border: 1px solid var(--hair); background: rgba(16, 16, 20, .74); color: var(--ink); font-weight: 400; }
 :root[data-look="xmas"] .btn:hover { background: var(--sel-wash); border-color: rgba(232, 236, 240, .75); color: #fff; }
 :root[data-look="xmas"] .btn.primary { background: rgba(150, 150, 160, .22); border-color: rgba(240, 240, 244, .75); color: #fff; box-shadow: inset 3px 0 0 var(--blood); }
 :root[data-look="xmas"] .btn.primary:hover { background: rgba(176, 18, 44, .3); border-color: #fff; box-shadow: inset 3px 0 0 var(--blood-hi), 0 0 18px rgba(224, 41, 74, .2); }
 :root[data-look="xmas"] .btn.primary svg { color: #fff; }
+:root[data-look="xmas"] .hero-cta .btn.primary { animation: none; position: relative; }
+:root[data-look="xmas"] .hero-cta .btn.primary::after { content: ""; position: absolute; inset: -1px; pointer-events: none; box-shadow: 0 0 0 5px rgba(224, 224, 230, .08), 0 12px 38px -14px rgba(224, 41, 74, .45); opacity: 0; animation: xm-cta 4.8s ease-in-out infinite; }
+:root[data-look="xmas"] .hero-cta .btn.primary:hover::after { animation: none; opacity: 0; }
+@keyframes xm-cta { 50% { opacity: 1; } }
 :root[data-look="xmas"] .btn.quiet { border-color: transparent; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 :root[data-look="xmas"] .btn.quiet:hover { border-color: var(--hair-2); background: var(--sel-wash); }
 :root[data-look="xmas"] .btn.danger { color: var(--blood-hi); }
 /* the answers: rows of the menu; the letter plain, no disc */
-:root[data-look="xmas"] .opt { border-radius: 0; background: rgba(14, 14, 18, .5); }
+:root[data-look="xmas"] .opt { border-radius: 0; background: rgba(16, 16, 20, .74); }
 :root[data-look="xmas"] .opt:hover { background: var(--sel-wash); border-color: rgba(232, 236, 240, .6); }
 :root[data-look="xmas"] .bub { border: 0; border-radius: 50%; color: #1a1a1a; background: radial-gradient(circle at 35% 30%, #fff, #e6e1da 50%, #a49c92) !important; box-shadow: 0 1px 0 rgba(0, 0, 0, .6) !important; font-family: var(--f-read); font-style: normal; font-weight: 400; position: relative; overflow: visible; }
 :root[data-look="xmas"] .bub::before { content: ""; position: absolute; top: -5px; left: 50%; width: 8px; height: 5px; margin-left: -4px; background: #bdb6ac; border-radius: 1px 1px 0 0; }
@@ -2788,7 +2795,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 :root[data-look="xmas"] body[data-view="home"] .xm-ground { display: block; position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); height: 15vh; min-height: 90px; pointer-events: none; opacity: 0; transition: opacity 1.6s ease; }
 :root[data-look="xmas"] .xm-tree.up + .xm-ground { opacity: 1; }
 .xm-pool { opacity: 0; transition: opacity 2.4s ease; }
-:root[data-look="xmas"] .xm-tree.lit + .xm-ground .xm-pool { opacity: 1; animation: xm-warm 4.6s ease-in-out infinite alternate; transform-origin: 50% 60%; transform-box: fill-box; }
+:root[data-look="xmas"] .xm-tree.lit + .xm-ground .xm-pool { opacity: 1; }   /* still: an animated shape in a blurred SVG repaints it every frame */
 /* the message fireflies and who's-here lights fly in front of the tree and its snow (Abi, 9 December 2026) */
 :root[data-look="xmas"] .ffs, :root[data-look="xmas"] .flies { z-index: 6; }
 :root[data-look="xmas"] .xm-tree.up { transform: translate(-50%, 0); transition: transform 2.6s cubic-bezier(.16, .84, .24, 1); }
@@ -2798,11 +2805,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 .xm-tree.lit .xm-bloom { opacity: .22; filter: blur(18px) brightness(1.4); }
 .xm-tree::after { content: ""; position: absolute; left: -30%; right: -30%; bottom: -6%; height: 42%; background: radial-gradient(50% 50% at 50% 70%, rgba(255, 190, 110, .32), transparent 70%); opacity: 0; transition: opacity 2s; mix-blend-mode: screen; }
 .xm-tree.lit::after { opacity: 1; }
-.xm-bulb { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); border-radius: 50%; mix-blend-mode: screen; opacity: 0;
-  background: radial-gradient(circle, #fff 0 12%, rgba(255, 238, 200, .9) 20%, rgba(255, 200, 130, .35) 38%, rgba(255, 170, 90, .08) 58%, transparent 70%); }
-.xm-bulb.r { background: radial-gradient(circle, #fff 0 8%, rgba(255, 150, 160, .95) 16%, rgba(227, 40, 70, .5) 34%, rgba(200, 16, 46, .14) 55%, transparent 70%); }
-.xm-tree.lit .xm-bulb { opacity: var(--o); transition: opacity .35s ease var(--dl); animation: xm-tw var(--d) ease-in-out var(--de) infinite alternate; }
-@keyframes xm-tw { 0% { transform: scale(1); filter: brightness(1); } 60% { transform: scale(.82); filter: brightness(.75); } 100% { transform: scale(1.18); filter: brightness(1.25); } }
+.xm-lights { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 /* the star on the tip of the tree (47.8% across, 1.2% down in the photo) */
 .xm-star { position: absolute; left: 47.8%; top: 1.2%; width: 13%; aspect-ratio: 1; transform: translate(-50%, -50%) scale(.2); opacity: 0; transition: transform 1.2s cubic-bezier(.2, 1.6, .4, 1), opacity .6s; }
 .xm-tree.crown .xm-star { opacity: 1; transform: translate(-50%, -50%) scale(1); }
@@ -2812,31 +2815,22 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 /* phones only (Abi: computers stay as they are): no frosted glass over the moving snow, no text shadows, the tree's
    lights only fade (no blend, no filter), the tree doesn't sway */
 @media (pointer: coarse), (max-width: 700px) {
-  :root[data-look="xmas"] :is(.plate, .btn, .opt, .topnav, .bar, .xm-amb, .navstat, .semsw > summary) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
   :root[data-look="xmas"] .plate { background: rgba(14, 14, 17, .9); }
   :root[data-look="xmas"] :is(.btn, .opt) { background: rgba(18, 18, 22, .88); }
   :root[data-look="xmas"] :is(.topnav, .bar) { background: rgba(10, 10, 12, .9) !important; }
   :root[data-look="xmas"] #app { text-shadow: none; }
-  :root[data-look="xmas"] .xm-bulb { mix-blend-mode: normal; }
-  :root[data-look="xmas"] .xm-tree.lit .xm-bulb { animation-name: xm-tw-lite; }
-  @keyframes xm-tw-lite { from { opacity: calc(var(--o) * .45); } to { opacity: var(--o); } }
   :root[data-look="xmas"] .xm-tree.crown .xm-sway, :root[data-look="xmas"] .xm-tree.lit::before { animation: none; }
   :root[data-look="xmas"] .xm-tree::after { mix-blend-mode: normal; }
-  :root[data-look="xmas"] .xm-tree.lit + .xm-ground .xm-pool { animation: none; }   /* an animated shape in a blurred SVG repaints it every frame */
   :root[data-look="xmas"] .xm-ground path { filter: none; }
 }
-/* computers, while scrolling: the frosted glass and the blended lights step aside, so the snow, the GIFs and the
-   animations keep moving (Abi, 9 December 2026: they froze mid-scroll); back the moment the page is still */
-:root[data-look="xmas"].xm-scrolling :is(.plate, .btn, .opt, .topnav, .bar, .xm-amb, .navstat, .semsw > summary, .ff-pop) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
-:root[data-look="xmas"].xm-scrolling :is(.xm-bulb, .xm-tree::after, .xm-bloom) { mix-blend-mode: normal; }
 /* the opening holds the page: nothing to tap, nothing to scroll, until the star is lit */
 .xm-block { position: fixed; inset: 0; z-index: 200; background: transparent; touch-action: none; cursor: default; }
 html.xm-lock, html.xm-lock body { overflow: hidden; overscroll-behavior: none; }
 html.xm-lock .xm-amb { visibility: hidden; }
 /* the ambience: fireplace, sleigh bells or off */
 .xm-amb { position: fixed; z-index: 55; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
-  min-height: 40px; padding: 0 14px; border: 1px solid var(--hair, rgba(214, 214, 220, .16)); border-radius: 0; background: rgba(10, 10, 12, .55); color: var(--ink-2, #c2c0bc);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font: inherit; font-size: .9rem; cursor: pointer; touch-action: manipulation; }
+  min-height: 40px; padding: 0 14px; border: 1px solid var(--hair, rgba(214, 214, 220, .16)); border-radius: 0; background: rgba(10, 10, 12, .8); color: var(--ink-2, #c2c0bc);
+  font: inherit; font-size: .9rem; cursor: pointer; touch-action: manipulation; }
 .xm-amb:hover { color: #fff; border-color: rgba(240, 240, 244, .7); background: rgba(176, 18, 44, .2); }
 .xm-amb[data-state="fire"], .xm-amb[data-state="bells"] { box-shadow: inset 3px 0 0 var(--blood, #a3122a); color: var(--ink, #f2f0ec); }
 .xm-amb svg { width: 16px; height: 16px; flex: none; }
@@ -2856,7 +2850,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   body:is([data-view="quiz"], [data-view="exam"], [data-view="done"]) .xm-amb { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  :root[data-look="xmas"] .title canvas, .xm-rays, .xm-tree.lit .xm-bulb { animation: none; }
+  :root[data-look="xmas"] .title canvas, .xm-rays { animation: none; }
   :root[data-look="xmas"] .xm-tree, .xm-tree img, .xm-star { transition: none; }
   .xm-tree.crown .xm-sway, .xm-tree.lit::before, .xm-pool { animation: none !important; }
 }
@@ -3999,7 +3993,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '9001b2a3b50e', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'a06004090be2', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4455,7 +4449,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     }
     function drawDrift(d, w) {
       const cv = d.cv; if (!cv) return;
-      const ch = MAXH + PAD + 2, s = Math.min(LITE ? 1.5 : 2, window.devicePixelRatio || 1);
+      const ch = MAXH + PAD + 2, s = Math.min(LITE ? 1.25 : 1.5, window.devicePixelRatio || 1);
       if (cv.width !== Math.round(w * s) || cv.height !== Math.round(ch * s)) { cv.width = Math.round(w * s); cv.height = Math.round(ch * s); }
       const g = cv.getContext('2d'); g.setTransform(s, 0, 0, s, 0, 0); g.clearRect(0, 0, w, ch);
       const h = d.h, n = h.length, top = MAXH + 2;
@@ -4481,7 +4475,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       d.dirty = false;
     }
     // the cards that hold snow: the page's plates, not the sheets, not the narrow ones
-    let cards = [], io = null;
+    let cards = [], io = null, remeasure = true;
     function scanCards() {
       if (!layer) return;
       const els = [...document.querySelectorAll('#app .plate')].filter(el => !el.closest('[aria-modal], .sheet, dialog'));
@@ -4496,11 +4490,12 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       io = 'IntersectionObserver' in window ? new IntersectionObserver(es => { for (const e of es) { const c = cards.find(x => x.el === e.target); if (c) c.vis = e.isIntersecting; } }, { rootMargin: '120px 0px' }) : null;
       if (io) cards.forEach(c => io.observe(c.el));
       for (const c of [...layer.children]) if (![...keep].some(d => d.cv === c)) c.remove();
+      remeasure = true;
     }
     function placeCards() {
       const sy = window.scrollY, sx = window.scrollX, inIntro = document.documentElement.classList.contains('intro-on');
       const bar = document.querySelector('#app .bar'), barB = bar ? bar.getBoundingClientRect().bottom : -1e9;
-      const fresh = (!LITE && !scrolling) || fno % (LITE ? 4 : 3) === 0 || Math.abs(sy - measY) > 400;
+      const fresh = remeasure || fno % (LITE ? 4 : 6) === 0 || Math.abs(sy - measY) > 400; remeasure = false;
       if (fresh) measY = sy;
       for (const c of cards) {
         if (!c.vis) { c.r = null; continue; }   // off screen: its drift stays where it is on the page
@@ -4566,8 +4561,9 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       ax.globalAlpha = 1; bits = bits.filter(b => b.a > 0 && b.y < H + 20);
       if (!still) for (const c of cards) { const d = c.d, n = d.h.length; for (let i = 1; i < n - 1; i++) { const m = (d.h[i - 1] + d.h[i + 1]) * .5; if (d.h[i] - m > 1.2) d.h[i] -= .02; } }
       // drifts redraw when snow lands, and a few times a second for their glints
-      const glint = !scrolling && now - (frame.g || 0) > (LITE ? 260 : 90); if (glint) frame.g = now;
+      const glint = !scrolling && now - (frame.g || 0) > (LITE ? 260 : 120); if (glint) frame.g = now;
       for (const c of cards) if (c.r && c.r.bottom > -40 && c.r.top < H + 40 && (c.d.dirty || glint)) drawDrift(c.d, c.r.width);
+      drawLights(now);
     }
     function paint() {
       if (!bg) return;
@@ -4577,7 +4573,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
       bg.width = Math.round(W * dpr); bg.height = Math.round(H * dpr);
       const g = bg.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
       try { scene(g, W, H); } catch (e) {}
-      adpr = LITE ? Math.min(1.25, dpr) : Math.min(1.5, dpr); air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
+      adpr = Math.min(1.25, dpr); air.width = Math.round(W * adpr); air.height = Math.round(H * adpr); ax = air.getContext('2d');
       const n = Math.round(W * H / (LITE ? 10000 : 7000)); while (flakes.length < n) flakes.push(mkFlake(false)); flakes.length = n;
       kick();
     }
@@ -4586,28 +4582,67 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
     function onVis() { if (document.hidden) amb.hide(); else { amb.show(); kick(); } }
     function onHide() { amb.hide(); }
     // while a computer scrolls (Abi, 9 December 2026: snow, GIFs and every animation froze mid-scroll): the heavy work
-    // steps aside until the page is still again: no frosted glass, no blended lights (xm-scrolling in the CSS), no glints
+    // steps aside until the page is still again: the drifts skip their glints
     let scrolling = 0, scrollT = 0;
     function onScroll() {   // some phones pause the frames while a page scrolls: start them again
       kick();
-      if (LITE) return;
-      if (!scrolling) { scrolling = 1; document.documentElement.classList.add('xm-scrolling'); }
-      clearTimeout(scrollT); scrollT = setTimeout(() => { scrolling = 0; document.documentElement.classList.remove('xm-scrolling'); }, 260);
+      scrolling = 1; clearTimeout(scrollT); scrollT = setTimeout(() => { scrolling = 0; }, 260);
     }
     let mo = null;
+
+    // ----- the tree's lights: one canvas, drawn with the snow (they were 197 blended, filtered DOM bulbs, each one
+    // repainting the whole tree every frame: the heaviest thing on the page). Same twinkle, same order of lighting.
+    const BULBS = (() => {
+      const r = mulberry(31);
+      return (LITE ? XMAS_LIGHTS.filter((_, i) => i % 2 === 0) : XMAS_LIGHTS).map(([x, y, v]) => ({
+        x, y, s: .9 + v * .9 + r() * .5, red: r() < .08, o: .5 + Math.min(.4, v * .4),
+        d: .9 + r() * 2.2, de: r() * 3, dl: (1 - y) * 1.6 + r() * .5, fl: r() }));
+    })();
+    const glow = red => {
+      const c = document.createElement('canvas'); c.width = c.height = 96; const g = c.getContext('2d');
+      const R = 96 * .7071, gr = g.createRadialGradient(48, 48, 0, 48, 48, R);
+      if (red) { gr.addColorStop(0, '#fff'); gr.addColorStop(.08, '#fff'); gr.addColorStop(.16, 'rgba(255,150,160,.95)'); gr.addColorStop(.34, 'rgba(227,40,70,.5)'); gr.addColorStop(.55, 'rgba(200,16,46,.14)'); gr.addColorStop(.7, 'rgba(200,16,46,0)'); }
+      else { gr.addColorStop(0, '#fff'); gr.addColorStop(.12, '#fff'); gr.addColorStop(.2, 'rgba(255,238,200,.9)'); gr.addColorStop(.38, 'rgba(255,200,130,.35)'); gr.addColorStop(.58, 'rgba(255,170,90,.08)'); gr.addColorStop(.7, 'rgba(255,170,90,0)'); }
+      g.fillStyle = gr; g.fillRect(0, 0, 96, 96); return c;
+    };
+    let lightSpr = null, lcv = null, ltree = null, litAt = 0, lDrawn = 0, lOn = true, lio = null;
+    function lightsUp() {
+      const t = document.querySelector('.xm-tree'), cv = t && t.querySelector('.xm-lights');
+      if (cv === lcv) return;
+      lcv = cv; ltree = t; litAt = 0;
+      if (lio) { lio.disconnect(); lio = null; }
+      if (t && 'IntersectionObserver' in window) { lio = new IntersectionObserver(es => { lOn = es[es.length - 1].isIntersecting; }); lio.observe(t); } else lOn = true;
+    }
+    function drawLights(now) {
+      lightsUp(); if (!lcv || !lOn) return;
+      if (now - lDrawn < 33) return; lDrawn = now;   // 30 a second is plenty for a twinkle
+      if (!lightSpr) lightSpr = [glow(false), glow(true)];
+      const lit = ltree.classList.contains('lit');
+      if (!lit) { if (litAt) { litAt = 0; lcv.getContext('2d').clearRect(0, 0, lcv.width, lcv.height); } return; }
+      if (!litAt) litAt = now;
+      const w = lcv.clientWidth, h = lcv.clientHeight; if (!w) return;
+      const k = Math.min(LITE ? 1.25 : 1.5, window.devicePixelRatio || 1);
+      if (lcv.width !== Math.round(w * k)) { lcv.width = Math.round(w * k); lcv.height = Math.round(h * k); }
+      const g = lcv.getContext('2d'); g.setTransform(k, 0, 0, k, 0, 0); g.clearRect(0, 0, w, h);
+      g.globalCompositeOperation = 'lighter';
+      const vmin = Math.min(window.innerWidth, window.innerHeight) / 100, t = now / 1000, since = (now - litAt) / 1000, still = reduceMotion();
+      for (const b of BULBS) {
+        const on = Math.min(1, Math.max(0, (since - b.dl) / .35)); if (!on) continue;
+        // the old twinkle: scale .82 to 1.18, brightness .75 to 1.25, each bulb on its own beat
+        const p = still ? .5 : .5 - .5 * Math.cos(Math.PI * ((t + b.de) / b.d));
+        const sz = b.s * vmin * (.82 + .36 * p), a = Math.min(1, b.o * (.75 + .5 * p)) * on;
+        g.globalAlpha = a; g.drawImage(lightSpr[b.red ? 1 : 0], b.x * w - sz / 2, b.y * h - sz / 2, sz, sz);
+      }
+      g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+    }
 
     // ----- the tree on the homepage -----
     let treeState = 'up lit crown';   // its classes: '' waiting below the page (the opening), then up, lit (the lights), crown (the star)
     function treeHTML() {
-      const r = mulberry(31);
-      const bulbs = (LITE ? XMAS_LIGHTS.filter((_, i) => i % 2 === 0) : XMAS_LIGHTS).map(([x, y, v]) => {
-        const s = (.9 + v * .9 + r() * .5).toFixed(2), red = r() < .08;
-        return `<i class="xm-bulb${red ? ' r' : ''}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--s:${s}vmin;--o:${(.5 + Math.min(.4, v * .4)).toFixed(2)};--d:${(.9 + r() * 2.2).toFixed(2)}s;--de:-${(r() * 3).toFixed(2)}s;--dl:${((1 - y) * 1.6 + r() * .5).toFixed(2)}s"></i>`;
-      }).join('');
       return `<div class="xm-tree ${treeState}" aria-hidden="true"><div class="xm-sway">
         <img class="xm-bloom" src="../img/xmas-tree.webp" alt="" decoding="async">
         <img class="xm-photo" src="../img/xmas-tree.webp" alt="" decoding="async">
-        <div class="xm-bulbs">${bulbs}</div>
+        <canvas class="xm-lights"></canvas>
         <div class="xm-star"><svg viewBox="-60 -60 120 120" focusable="false"><defs><radialGradient id="xm-sg"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#fff1cf"/><stop offset=".6" stop-color="rgba(255,200,120,.35)"/><stop offset="1" stop-color="rgba(255,200,120,0)"/></radialGradient></defs>
           <circle r="58" fill="url(#xm-sg)"/><g class="xm-rays" stroke="#fff6e0" stroke-linecap="round" opacity=".55"><path d="M0-44V44M-44 0H44" stroke-width=".9"/><path d="M-20-20L20 20M-20 20L20-20" stroke-width=".5"/></g>
           <path d="M0-24L6.5-8 24-7.5 10.5 3.5 15 21 0 11-15 21-10.5 3.5-24-7.5-6.5-8Z" fill="#fffaf0"/></svg></div>

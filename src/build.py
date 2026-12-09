@@ -291,7 +291,9 @@ def build_quest(cur):
         picked.sort(key=rank)
         ids = list(dict.fromkeys(cst[q['cst']][0] if 'cst' in q else q['id'] for q in picked))
         assert ids, f"quest topic {t['name']!r} has no questions"
-        topics.append({k: v for k, v in {'name': t['name'], 'q': ids, 'lec': t.get('lecture')}.items() if v})
+        # questions of the lecture the topic leaves out on purpose (Abi: not the professor's style); lectures.js counts them
+        cut = len(drop & add) if t.get('lecture') else 0
+        topics.append({k: v for k, v in {'name': t['name'], 'q': ids, 'lec': t.get('lecture'), 'cut': cut}.items() if v})
         flat += [i for i in ids if i not in seen]
         seen.update(ids)
     out = {k: cur[k] for k in ('id', 'title', 'module', 'due', 'goal', 'note', 'end') if k in cur}

@@ -59,7 +59,7 @@ const view = p => p.evaluate(() => document.body.dataset.view);
   const qlec = bank.quest.topics.filter(t => t.lec);
   if (bank.quest.module !== MOD) { await p.click('.bar .back'); await p.waitForTimeout(250); await p.click(`[data-topic="${bank.quest.module}"]`); await p.waitForTimeout(250); await p.click('[data-by="lecture"]'); await p.waitForTimeout(250); }
   const qc = qlec.map(t => t.q.length).join(), lc = [];
-  for (const t of qlec) lc.push(+(await txt(p, `[data-lec="${t.lec}"] .e-count`)).replace(' Qs', '') - late(bank.diag.find(d => d.id === t.lec)));
+  for (const t of qlec) lc.push(+(await txt(p, `[data-lec="${t.lec}"] .e-count`)).replace(' Qs', '') - late(bank.diag.find(d => d.id === t.lec)) - (t.cut || 0));
   check(qlec.length > 0 && lc.join() === qc, `the quest's lectures match its topics: ${lc.join(' ')} (quest ${qc.replace(/,/g, ' ')})`);
   if (bank.quest.module !== MOD) { await p.click('.bar .back'); await p.waitForTimeout(250); await p.click(`[data-topic="${MOD}"]`); await p.waitForTimeout(250); await p.click('[data-by="lecture"]'); await p.waitForTimeout(250); }
   await p.screenshot({ path: OUT + 'lec_list.png', fullPage: true });

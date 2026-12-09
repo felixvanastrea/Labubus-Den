@@ -349,6 +349,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   aspergilloma questions). Left out as pulmonology: R273, R275, R281 (Pr Zaghba's respiratory midterm 2026–2027) and R240,
   R246, R270 (collected questions, among pulmonology ones). Aspergilloma and hydatid questions all sit in those surgery
   blocks, so they stay. 32 questions.
+  9 December 2026 (Abi: Dr Bencheqroun's questions are four propositions, one right answer, mostly clinical cases): the
+  five-proposition, several-answer questions of the 2020–2021 exams came out of the quest: bronchiectasis R124, R174, R161
+  (out of `add`), aspergilloma R173, R209 and hydatid R123, R170, R171, R172, R211 (`drop` on their lecture topics; the
+  build writes `cut`, the count dropped from a lecture, which lectures.js subtracts). 22 questions: 8, 5, 4, 5.
   7 December 2026: R39 and R73 had already been corrected in October (`corrections.json`: R39 to A, tamponade; R73 to AB),
   so the 5 December flags on them came from reading the raw bank, not the built page: both now have explanations. Only R159
   still waits. Always read keys from the built page (or apply corrections) before flagging one.
@@ -808,9 +812,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   be skipped (Abi), but only the first time in a day (`efm3-xmas-day`); later visits get the title written in and the
   tree rising (`short`, 4.5 s, nothing held). The tree sways a little, glows warm and stands in snow (`.xm-ground`);
   It scrolls with the page (a parallax was tried and taken out the same night, Abi).
-  Computers while scrolling (Abi, 9 December 2026: snow, GIFs and animations froze mid-scroll): `xm-scrolling` on `<html>`
-  until 260 ms after the last scroll event drops the frosted glass and the lights' blend, the drifts skip their glints and
-  are measured every 3rd frame; the snow canvas is capped at 1.5× on computers.
+  Performance pass (Abi, 9 December 2026: snow, GIFs and animations froze while scrolling on a computer, "not well
+  optimised"): no frosted glass anywhere in Christmas (a blur over snow that changes every frame is redone every frame for
+  every card; panels are darker gradients lit from above instead); the tree's 197 lights are one canvas (`.xm-lights`,
+  `BULBS`, `drawLights` in the snow's frame, 30 a second, only while the tree is on screen), not DOM bulbs whose animated
+  filter and blend repainted the whole tree every frame; the snow and the drifts at 1.25× / 1.5× at most; cards measured
+  every 6th frame (4th on phones) and moved with the scroll in between, at once after a change (`remeasure`); no glints
+  while scrolling; the main button's breathing is a composited glow (`xm-cta`), not an animated box-shadow (which hid its
+  red mark); the cursor's sheen without blend; the snow pool under the tree still.
   Phones only (`LITE`: a coarse pointer or under 700 px; Abi: "laggy on phone", the homepage; computers unchanged): snow at
   30 frames a second on a 1.25× canvas with fewer flakes, cards measured every 4th frame (the scroll in between), half the
   tree's lights, and in CSS no frosted glass, no text shadows, lights that only fade, no sway, no animated glow in the snow. Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
