@@ -1135,6 +1135,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   an emergency; the past copies asked about urgency, where it was false).
 - Since 5 November 2026 the dermatology midterm and retake 2026–2027 (S246–S285) and the gastroenterology midterm
   2026–2027 (D259–D273) are `key: "official"` (Abi asked), Claude's notes dropped, explanations kept.
+- Since 10 December 2026 every 2026–2027 midterm is `key: "official"` (Abi: "the AI midterm correction was totally
+  correct, count all added midterms as official"): AI in medicine (A15–A34), cardiology (C380–C394), cardiovascular
+  surgery (C395–C409), endocrinology (E176–E190) joined the others; Claude's notes dropped, explanations kept.
 - `key: "claude"` answers were suggested by Claude because nothing was highlighted in the source doc; they carry a reason note.
 - `src/pipeline/` is how `bank.json` was made from the Word docs (unzipped .docx → `parse_v2.py` → `merge_bank.py`),
   plus repeat detection (`repeats.py` with scikit-learn → `clusters_raw.json` → `repeats_final.py` with hand-checked
