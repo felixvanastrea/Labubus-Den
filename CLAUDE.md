@@ -371,8 +371,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 
 - 10 December 2026 (Abi: "remove the quest and add the midterm"): the thoracic surgery midterm 2026–2027 (R286–R305, set
   `s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027`, `added` that day), all 20 from the Evalbox page
-  (her name left out; five stems refer to a table or figure that came through only as "image": Q2, Q3, Q4, Q8, Q10, Q13
-  are still answerable from the text). `key: "official"` straight away (Abi had said that morning to count added midterms
+  (her name left out). Six stems refer to a table: Q2, Q3, Q4, Q8, Q10, Q13; Abi sent them the same afternoon as a Gmail PDF,
+  cropped into `img/s5-2627-thoracic-q{n}.webp` (`stemImgs`), and their explanations quote the numbers. `key: "official"` straight away (Abi had said that morning to count added midterms
   as official), answered by Claude, with explanations (lectures `thor-pleura`, `thor-trauma`, `thor-periop`, `thor-infect`),
   placed by `lectures.json` `q` entries. Key: D C C B D A A C D D C D D A A D C B D C. The quest got `end: 2026-12-10`; the
   spotlight shows the midterm until 16 December unless she says otherwise.
