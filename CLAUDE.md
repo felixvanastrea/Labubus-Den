@@ -369,6 +369,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   so the 5 December flags on them came from reading the raw bank, not the built page: both now have explanations. Only R159
   still waits. Always read keys from the built page (or apply corrections) before flagging one.
 
+- 10 December 2026 (Abi: "remove the quest and add the midterm"): the thoracic surgery midterm 2026–2027 (R286–R305, set
+  `s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027`, `added` that day), all 20 from the Evalbox page
+  (her name left out; five stems refer to a table or figure that came through only as "image": Q2, Q3, Q4, Q8, Q10, Q13
+  are still answerable from the text). `key: "official"` straight away (Abi had said that morning to count added midterms
+  as official), answered by Claude, with explanations (lectures `thor-pleura`, `thor-trauma`, `thor-periop`, `thor-infect`),
+  placed by `lectures.json` `q` entries. Key: D C C B D A A C D D C D D A A D C B D C. The quest got `end: 2026-12-10`; the
+  spotlight shows the midterm until 16 December unless she says otherwise.
+
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
   double-check. / Claude's suggested answers. Check them against your course.); "Marked red" and "No answers yet" lost
