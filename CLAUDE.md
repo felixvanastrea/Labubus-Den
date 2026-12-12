@@ -242,6 +242,30 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - After the due date the card shows "Quest ended" and the hero goes back to normal. For the next exam,
   ask Abi for the topics and date, add a quest to `quests.json` and point `current` at it.
 
+## The finals (Abi, 12 December 2026)
+
+- First-session finals of every semester, from the school's schedule (one row per year: EFM1 9 AM, EFM2 11 AM, EFM3 1 PM):
+  `finals` in each semester's `quests.json` (`title`, `session`, `exams`: [{`m` module id, `d` day}]); the build checks the
+  modules and sorts by day (`bank.finals`). S5: digestive 4 Jan 2027, dermatology 6, respiratory 8, cardiovascular 12,
+  endocrinology 15, communication & AI 18. S1: anatomy I 4, biostatistics 6, biophysics 8, chemistry 12, biology 15,
+  learning methods 18. S3: anatomy III 4, vital functions 6, physiology 8, semiology 12, clinical biochemistry 15, art &
+  history 18.
+- Homepage (`finalsHTML`, `recentHTML`, after the spotlight, until the last exam day; `finOn`): the module worked on last
+  (`finRecent`: the latest checked answer's time in `S.stamps`, else the session's module; before any, "Start here" with
+  the first exam's) with its progress and three buttons: Continue (`finContinue`: the lecture of the last answer if it has
+  questions left, else the next one in course order; all done, redo the wrong; then practise it again), Most asked, Mock
+  final (module exam mode); then the finals card: every module in exam order with its day, progress and % done, the days
+  to the next exam, "Open the map". A module whose day has passed is dimmed, "Sat". The hero's button continues the recent
+  module (`finCtaHTML`). Ended quest cards are hidden while the finals are on. No daily plan (Abi didn't want it).
+- Progress counts each question once, as its lead (`lecLeads`, like the quest and lecture lists), and a copy answered
+  anywhere counts for its lead (`grp`, `grpRes`: the copy checked last). No "solid" level (Abi): not started / started / done.
+- The map (`S.view = 'finals'`, `renderFinals`, only from the button): each module a plate, each lecture a tag (`.fin-tag`
+  todo dashed, part gold filled to its %, done with a star, none dotted for lectures without answers). A tag practises the
+  lecture (`startLecture(id, 'finals')`; Back returns to the map); a module's name opens it.
+- Most asked (`mostAsked`, `practiseMostAsked`): every question asked in two or more exam sets (`repeats` `s` >= 2), one
+  version each, the most asked first. On the recent card and on every module page, where it replaced "Repeated only".
+  The module page's eyebrow names the final's day. Guests get all of it. Test: finals.js.
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.
@@ -375,7 +399,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   cropped into `img/s5-2627-thoracic-q{n}.webp` (`stemImgs`), and their explanations quote the numbers. `key: "official"` straight away (Abi had said that morning to count added midterms
   as official), answered by Claude, with explanations (lectures `thor-pleura`, `thor-trauma`, `thor-periop`, `thor-infect`),
   placed by `lectures.json` `q` entries. Key: D C C B D A A C D D C D D A A D C B D C. The quest got `end: 2026-12-10`; the
-  spotlight shows the midterm until 16 December unless she says otherwise.
+  spotlight shows the midterm until 16 December unless she says otherwise. 12 December (Abi: "remove the thoracic midterm
+  since it's done"): spotlight `until` 2026-12-11; the finals took the homepage.
 
 - 28 November 2026 (Abi: "don't mention the doc, they are not supposed to access it"): the answer legend (`KEY_LEGEND`)
   says only what each kind is (Official answer key. / Checked against the lectures. / Proposed answers. Not official, so
@@ -617,7 +642,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Signed in: Sign out, Delete my data (the doc and the name, then the account; if Firebase wants a fresh sign-in, the
   data goes and they're told to sign in and delete again). Top bar: the word on wide screens, a 34 px square on phones.
 
-## Tonight: sure / not sure and the moon
+## Tonight: taken out (Abi, 12 December 2026)
+
+- The Tonight card and the moon went (Abi chose to drop the moon too): `moonTick` only counts the day's questions for the
+  class sky (`S.days`); `S.moon` stays in the state and `SYNCED` so old saves load, and a full moon earned before still
+  gives the Blood moon. The Blood moon's requirement now reads "Play your first duel". Marked questions are practised from
+  their module page. Sure / not sure stays. tonight.js was removed. What follows is how it worked.
+
+## Tonight: sure / not sure and the moon (before 12 December 2026)
 
 - Two study habits, explained in the comment block "tonight" in `template.html`. Sure / not sure: an optional pick
   before checking, with a line under the verdict (first tries go to `S.sure`; its "Your instinct" line went with the
@@ -945,6 +977,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 
 ## Duels and parties (Abi, 12 October 2026)
 
+- 12 December 2026 (Abi: "hide the duels"): the homepage's duels card is hidden (shown only with `window.__duelTest`, which
+  duel.js sets). Duel and party buttons stay on exam pages, links and invitations still work.
+
 - A challenge is one exam drawn once (`examDraw`), the same questions in the same order for everyone, graded like exam
   mode. A duel is 2 people with a colour at stake; a party is up to 8, for a ranking, and moves no colours. Played within
   24 hours, each when they like, or live: the maker presses Start now once people are in, everyone's exam starts at the
@@ -1158,8 +1193,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local fonts
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
-node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node tonight.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node efm1.js; node s3.js
+node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

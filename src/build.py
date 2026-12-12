@@ -340,6 +340,16 @@ if spot:
     bank['spotlight'] = dict(spot, module=s_['topic'], label=s_['label'], n=n_)
     print('spotlight', s_['label'], '|', n_, 'questions |', spot['from'], 'to', spot['until'])
 
+# the finals (quests.json "finals", Abi, 12 December 2026): each module's final exam day, for the homepage's finals card,
+# the recently worked on module and the map. Every topic named must be a module of this semester.
+fin = quests.get('finals')
+if fin:
+    tids = {t['id'] for t in bank['topics']}
+    for e in fin['exams']:
+        assert e['m'] in tids, f"finals: {e['m']} is not a module of {SEM['id']}"
+    bank['finals'] = dict(fin, exams=sorted(fin['exams'], key=lambda e: e['d']))
+    print('finals', ', '.join(f"{e['m']} {e['d']}" for e in bank['finals']['exams']))
+
 # the update log (updates.json, newest first): what changed and when. An entry that brought questions names
 # its exam sets ("sets": set ids, or "types": exam types) and/or single questions ("questions": short ids);
 # the build stores the set ids, any single question ids, and the question count. "kind" relabels an entry

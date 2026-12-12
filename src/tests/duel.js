@@ -34,6 +34,7 @@ const errors = [];
   };
   await ctx.addInitScript(([seed, K, today]) => {
     if (location.protocol === 'about:') return;
+    window.__duelTest = true;   // the homepage's duels card is hidden (12 December 2026) but kept for this test
     if (!localStorage.getItem('seeded')) {
       localStorage.clear(); localStorage.setItem('seeded', '1');
       localStorage.setItem('fake-user', JSON.stringify({ uid: 'u2', displayName: 'Rim', email: 'rim@example.com' }));

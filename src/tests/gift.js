@@ -123,7 +123,7 @@ async function as(b, who, viewport) {
   const s = await c2.newPage(); s.on('pageerror', e => errors.push('pageerror: ' + e.message));
   await s.goto(URL, { waitUntil: 'load' }); await s.waitForTimeout(1500);
   const srows = await s.$$eval('.th-wrap .th-card', cs => cs.map(c => c.textContent.replace(/\s+/g, ' ').trim()));
-  check(!(await s.isVisible('.lt-sheet')) && /Complete a full moon/.test(srows[3]) && !/gift/.test(srows.join(' ')), 'Sara: no letter, and the Blood moon still asks for a full moon');
+  check(!(await s.isVisible('.lt-sheet')) && /Play your first duel/.test(srows[3]) && !/gift/.test(srows.join(' ')), 'Sara: no letter, and the Blood moon asks for a first duel');
   check(!/Birth of Venus/.test(srows.join(' ')) && srows.length === 5 && await s.evaluate(() => !document.documentElement.dataset.look), 'Sara: the Birth of Venus isn’t listed, and isn’t worn even saved on her device');
   await c2.close();
 

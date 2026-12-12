@@ -1,6 +1,6 @@
 // Crossing out, marks and what the class ticked. Crossing out: a right-click, Shift + a letter, or a long press on a
 // phone strikes an option through, unpicks it, and isn't graded; picking it brings it back. Marks: the Mark button (or
-// M) marks a question; it shows on the strip, on the homepage's Tonight card and the module page, which practise the
+// M) marks a question; it shows on the strip and on the module page, which practise the
 // marked ones afresh; in an exam a mark shows on the strip and in "Hand in". The class: a first try's picks are counted
 // on the lead's options (a copy in another order is mapped), and a checked question shows the share of the class who
 // ticked each option (against account.js's fake Firebase). Screenshots: shots/tools_*.png.
@@ -67,20 +67,17 @@ const MOD = 'digestive-system-disease';
   check(!!(await p.$('#verdict')) && outs.join() === [0, 1].filter(i => !q.answer.includes(i)).join(), 'after checking, the crossed-out ones still show: ' + outs.join());
   await p.screenshot({ path: OUT + 'tools_checked.png' });
 
-  // the homepage: marked questions on the Tonight card; practising them starts afresh
+  // the module page: Marked 1; practising them starts afresh (the Tonight card went on 12 December 2026)
   await p.click('.bar .back'); await p.waitForTimeout(250);
   await p.click('.bar .back'); await p.waitForTimeout(300);
-  await p.evaluate(() => document.querySelector('.tn-marked').scrollIntoView({ block: 'center' })); await p.waitForTimeout(150);
-  check(/1 marked question, to see again/.test(await txt(p, '.tn-marked')), 'Tonight: ' + await txt(p, '.tn-marked'));
-  await (await p.$('.tn')).screenshot({ path: OUT + 'tools_tonight.png' });
-  await p.click('.tn-marked [data-act="practice-marked"]'); await p.waitForTimeout(300);
-  S = await state(p);
-  check(S.view === 'quiz' && S.session.qids.join() === q1 && /Marked questions/.test(await txt(p, '.bar-title')) && !(await p.$('#verdict')) && !S.answers[q1] && S.first[q1] === true,
-    'Practise them: the marked question afresh, its first try kept');
-  // the module page
-  await p.click('.bar .back'); await p.waitForTimeout(250);
+  check(!(await p.$('.tn')), 'no Tonight card on the homepage');
   await p.click(`[data-topic="${MOD}"]`); await p.waitForTimeout(250);
   check(/Marked 1/.test(await txt(p, '.page-head [data-act="practice-marked"]')), 'the module page: Marked 1');
+  await p.click('.page-head [data-act="practice-marked"]'); await p.waitForTimeout(300);
+  S = await state(p);
+  check(S.view === 'quiz' && S.session.qids.join() === q1 && /Marked/.test(await txt(p, '.bar-title')) && !(await p.$('#verdict')) && !S.answers[q1] && S.first[q1] === true,
+    'Practise them: the marked question afresh, its first try kept');
+  await p.click('.bar .back'); await p.waitForTimeout(250);
 
   // ---- an exam: cross out, mark, and "Hand in" counts the marks ----
   await p.click('.bar .back'); await p.waitForTimeout(250);

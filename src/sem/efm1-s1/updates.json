@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-12-finals",
+  "date": "2026-12-12",
+  "title": "The finals",
+  "kind": "New on the site",
+  "items": [
+   "A finals card on the homepage: every module in exam order, its exam day and how far you are.",
+   "The module you worked on last, with Continue where you stopped, Most asked and a mock final.",
+   "The map: every lecture of every module, not started, started or done. Tap one to practise it.",
+   "Most asked on every module: the questions that came up in two or more exams, the most asked first."
+  ]
+ },
+ {
   "id": "2026-12-01-s1-fix",
   "date": "2026-12-01",
   "title": "Corrected questions",

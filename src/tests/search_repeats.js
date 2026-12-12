@@ -81,8 +81,8 @@ const QUERIES = ['pneumonia', 'acute bronchitis', 'bronchitis', 'BPCO', 'IDM', '
   await p.click('button[data-topic="cardio-vascular-system-disease"]');
   console.log('\nmodule buttons:', (await p.textContent('.page-head .row')).replace(/\s+/g, ' ').trim());
   await p.screenshot({ path: OUT + 'v5_module.png' });
-  await p.click('button[data-act="practice-repeated"]');
-  console.log('repeated-only quiz:', await p.textContent('.bar-title'), await p.textContent('.bar-count'));
+  await p.click('button[data-act="most-asked"]');
+  console.log('most asked quiz:', await p.textContent('.bar-title'), await p.textContent('.bar-count'));
   await p.click('button[data-act="back"]');
   console.log('back ->', await p.textContent('.bar-title'));
   // mobile + dark

@@ -400,5 +400,6 @@
    "note": "Pr El Aziz’s three thyroid function lectures: hypothyroidism, hyperthyroidism and thyroiditis."
   }
  ],
- "spotlight": {"set": "s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027", "module": "respiratory-system-diseases", "title": "Thoracic surgery midterm 2026–2027", "from": "2026-12-10", "until": "2026-12-16", "note": "Today’s thoracic surgery midterm, as it was given, every option explained."}
+ "spotlight": {"set": "s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027", "module": "respiratory-system-diseases", "title": "Thoracic surgery midterm 2026–2027", "from": "2026-12-10", "until": "2026-12-11", "note": "Today’s thoracic surgery midterm, as it was given, every option explained."},
+ "finals": {"title": "The finals", "session": "First session 2026–2027", "exams": [{"m": "digestive-system-disease", "d": "2027-01-04"}, {"m": "dermatology", "d": "2027-01-06"}, {"m": "respiratory-system-diseases", "d": "2027-01-08"}, {"m": "cardio-vascular-system-disease", "d": "2027-01-12"}, {"m": "endocrinology", "d": "2027-01-15"}, {"m": "technical-communication", "d": "2027-01-18"}]}
 }
