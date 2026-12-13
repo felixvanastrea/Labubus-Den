@@ -505,6 +505,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   standard teaching). Flagged, unexplained: R204 (keys as-needed salbutamol alone at step 1; the GINA 2026 slides give ICS
   with every reliever and no SABA alone), R213 (the acute TB slides say the lymphatic route explains some cold miliaries;
   A not keyed), R224 (node calcification is a late complication on the TB infection slides; C not keyed), R159 (still).
+  Dermatology the same night: 129 questions (lectures `derm-*`), from Pr Chiheb's skin cancers and leishmaniasis decks and
+  standard teaching for the rest. Left out: S32 (the S32/S250 key conflict) and S234, flagged (the leishmaniasis slides give
+  L. major rapid spontaneous healing in 3 to 5 months; E not keyed).
 - `lectures.json` lists each module's lectures in course order, as the topics the site uses (`bank.diag`): the module
   page's "By lecture" list, lecture exams and the exam results. A topic is one lecture; a lecture with under 3 past
   questions shares a topic with the closest one (COPD and cor pulmonale, the four cardiomyopathy lectures...), and
