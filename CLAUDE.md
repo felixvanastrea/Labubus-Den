@@ -495,6 +495,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   cancers is a readable PDF now. Unasked: tricuspid regurgitation and stenosis (Pr Nazzi), lecture 6 short stature, MEN,
   autoimmune polyendocrinopathies (Pr Hristov). The two CV surgery class recordings (14 and 21 November) are in the folder.
   Explanations still come from last year's decks unless a quest's note says otherwise.
+  13 December 2026 (the finals content job): explanations for all of endocrinology but two (lectures `endo-*`): diabetes
+  1 to 3, obesity and metabolism from Pr Hristov's 2026-2027 decks; adrenals from Pr El Aziz's 2026 canvas; parathyroids and
+  pituitary from her 2025 decks; hypopituitarism and diabetes insipidus, gonads, goiter and nodules from standard teaching (decks
+  not reread). Flagged to Abi, left unexplained: E152 (visual field troubles keyed as a pheochromocytoma sign, not on the
+  slides) and E153 (Cushing disease keyed as possibly ectopic; the pituitary deck keeps Cushing's disease for the pituitary).
 - `lectures.json` lists each module's lectures in course order, as the topics the site uses (`bank.diag`): the module
   page's "By lecture" list, lecture exams and the exam results. A topic is one lecture; a lecture with under 3 past
   questions shares a topic with the closest one (COPD and cor pulmonale, the four cardiomyopathy lectures...), and
