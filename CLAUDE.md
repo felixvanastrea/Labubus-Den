@@ -500,6 +500,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   pituitary from her 2025 decks; hypopituitarism and diabetes insipidus, gonads, goiter and nodules from standard teaching (decks
   not reread). Flagged to Abi, left unexplained: E152 (visual field troubles keyed as a pheochromocytoma sign, not on the
   slides) and E153 (Cushing disease keyed as possibly ectopic; the pituitary deck keeps Cushing's disease for the pituitary).
+  Respiratory the same night: 148 questions (lectures `resp-*`, pleura under `thor-pleura`), from Pr Zaghba's 2026-2027 decks
+  (asthma, COPD, OSAS, AIDS, TB infection and acute forms read; the rest and lung cancer, pneumothorax, mediastinum from
+  standard teaching). Flagged, unexplained: R204 (keys as-needed salbutamol alone at step 1; the GINA 2026 slides give ICS
+  with every reliever and no SABA alone), R213 (the acute TB slides say the lymphatic route explains some cold miliaries;
+  A not keyed), R224 (node calcification is a late complication on the TB infection slides; C not keyed), R159 (still).
 - `lectures.json` lists each module's lectures in course order, as the topics the site uses (`bank.diag`): the module
   page's "By lecture" list, lecture exams and the exam results. A topic is one lecture; a lecture with under 3 past
   questions shares a topic with the closest one (COPD and cor pulmonale, the four cardiomyopathy lectures...), and
