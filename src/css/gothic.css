@@ -2820,3 +2820,41 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 .fin-tag:hover { border-color: var(--ink); }
 .fin-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .fin-legend .fin-tag.done::after { content: none; }
+
+/* finals focus and study tools (13 December 2026) */
+.fin-focus .ffs, .fin-focus .ff-send, .fin-focus .flies { display: none !important; }
+.more-wrap { display: flex; justify-content: center; padding-block: 8px 18px; }
+.more-btn { min-height: 44px; white-space: normal; text-align: center; max-width: 100%; }
+.fin-count { font-size: .74rem; color: var(--ink-2); white-space: nowrap; }
+.bar .fin-count { margin-left: auto; padding-left: 8px; }
+.fin-recent .fin-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+.fin-recent .fin-grid .btn { width: 100%; min-width: 0; justify-content: center; }
+.fin-recent .fin-grid .btn[disabled] { opacity: .45; cursor: default; }
+.fin-recent .fin-grid .fin-cont { grid-column: 1 / -1; }
+.fin-recent .fin-grid .fin-cl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fin-today .fin-grid .fin-cont { grid-column: auto; }
+.fin-weak { margin: 8px 0 0; font-size: .98rem; color: var(--ink-2); line-height: 1.5; }
+.fin-weak-l { all: unset; cursor: pointer; color: var(--ink); text-decoration: underline; text-decoration-color: var(--hair-2); text-underline-offset: 3px; }
+.fin-weak-l:hover { text-decoration-color: currentColor; }
+.fin-weak-l:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.fin-weak-l .num { font-family: var(--f-mono); font-size: .82em; color: var(--wrong); }
+.ph-weak { margin-top: 2px; }
+.fin-seal { display: inline-block; width: 30px; height: 30px; transform: rotate(-12deg); }
+.fin-seal svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .35)); }
+.fin-today .quest-plate { border-color: var(--blood-hi, var(--hair-2)); }
+details.alsoin-n { display: block; }
+details.alsoin-n summary { display: flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; }
+details.alsoin-n summary::-webkit-details-marker { display: none; }
+details.alsoin-n summary .pill::after { content: " ▾"; }
+details.alsoin-n[open] summary .pill::after { content: " ▴"; }
+.alsoin-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+@media (max-width: 480px) {
+  .actions .mark-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .actions .btn.primary { white-space: nowrap; padding-inline: .8rem; flex: 1 1 auto; min-width: 0; }
+  .actions .grow { flex: 0 0 0; }
+  .fin-recent .fin-grid .btn { padding-inline: .5rem; font-size: .95rem; }
+}
+:root[data-look="xmas"]:not(.intro-on) .xm-bg { opacity: calc(.12 + .88 * var(--xm-top, 1)); transition: none; }
+/* Christmas: questions and explanations in a plain reading face; the typewriter stays for titles and buttons */
+:root[data-look="xmas"] :is(.stem, .otext, .case-b, .why-b, .ex-block p, .qnote, .note-b) { font-family: "EB Garamond", Georgia, serif; font-size: 1.08em; letter-spacing: 0; }
+:root[data-look="xmas"] .stem { font-weight: 500; font-size: calc(var(--t-stem) * 1.08); }

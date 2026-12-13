@@ -11,6 +11,7 @@ let fails = 0; const check = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m
   const b = await chromium.launch(); const errors = [];
   const page = async (vp, when) => {
     const ctx = await b.newContext({ viewport: vp, reducedMotion: 'reduce' });
+    await ctx.addInitScript(() => { window.__focusTest = true; });
     const p = await ctx.newPage(); p.on('pageerror', e => errors.push(e.message));
     await p.clock.install({ time: when }); return p;
   };
@@ -24,6 +25,13 @@ let fails = 0; const check = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m
   const mods = await p.$$eval('#finals .fin-mod .e-name', e => e.map(x => x.textContent));
   check(mods.length === 6 && /Digestive/.test(mods[0]) && /Dermatology/.test(mods[1]) && /Communication/.test(mods[5]), 'finals card: six modules in exam order: ' + mods.join(' | '));
   check(!(await p.$('.tn')) && !(await p.$('#duels')) && !(await p.$('#spotlight')), 'no Tonight, no duels card, no spotlight');
+  // finals focus: the countdown names no module; About, the sky and the themes wait behind More
+  check(/^Finals in 23 d/.test(await txt(p, '.navstat.fin-nav')), 'top bar: ' + await txt(p, '.navstat.fin-nav'));
+  check(!(await p.$('section.intro')) && !(await p.$('.themes, #themes')) && !!(await p.$('[data-act="more"]')), 'About and themes behind More');
+  check(await p.$eval('[data-act="fin-mistakes"]', b => b.disabled), 'Mistakes 0, disabled');
+  await p.click('[data-act="more"]'); await p.waitForTimeout(400);
+  check(!!(await p.$('section.intro')) && /Show less/.test(await txt(p, '[data-act="more"]')), 'More opens About');
+  await p.click('[data-act="more"]'); await p.waitForTimeout(400);
   // answer two questions of the dermatology acne lecture: the recent card follows
   const B = await p.evaluate(() => JSON.parse(document.getElementById('bank').textContent));
   const acne = B.diag.find(d => d.id === 'S-acne');
@@ -32,14 +40,18 @@ let fails = 0; const check = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m
     ids.forEach((id, i) => { S.answers[id] = { sel: qs[i], checked: true, correct: true }; S.stamps['answers/' + id] = Date.now() + i; });
     localStorage.setItem(KEY, JSON.stringify(S));
   }, [KEY, acne.q.slice(0, 2), acne.q.slice(0, 2).map(id => B.questions.find(q => q.id === id).answer)]);
+  await p.evaluate(([KEY, id, q]) => { const S = JSON.parse(localStorage.getItem(KEY)); S.answers[id] = { sel: [q.answer[0] === 0 ? 1 : 0], checked: true, correct: false }; S.stamps['answers/' + id] = Date.now() - 5000; localStorage.setItem(KEY, JSON.stringify(S)); },
+    [KEY, acne.q[2], B.questions.find(q => q.id === acne.q[2])]);
   await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(500);
   check(/Last worked on/.test(await txt(p, '#recent .eyebrow')) && /Dermatology/.test(await txt(p, '#rec-h')) && /Continue: Acne/.test(await txt(p, '#recent [data-act="fin-continue"]')),
     'recent card: dermatology, Continue: Acne');
+  check(/Mistakes 1/.test(await txt(p, '[data-act="fin-mistakes"]')) && !(await p.$eval('[data-act="fin-mistakes"]', b => b.disabled)), 'Mistakes 1 after a wrong answer');
+  check(/Your weakest: Acne 67%/.test(await txt(p, '#recent .fin-weak')), 'weakest: ' + await txt(p, '#recent .fin-weak'));
   await (await p.$('#recent')).screenshot({ path: OUT + 'fin_recent.png' });
   await (await p.$('#finals')).screenshot({ path: OUT + 'fin_card.png' });
   await p.click('#recent [data-act="fin-continue"]'); await p.waitForTimeout(400);
   let S = await p.evaluate(K => JSON.parse(localStorage.getItem(K)), KEY);
-  check(S.view === 'quiz' && S.session.lec === 'S-acne' && S.session.idx === 2, 'Continue opens acne at its first unanswered question');
+  check(S.view === 'quiz' && S.session.lec === 'S-acne' && S.session.idx === 3, 'Continue opens acne at its first unanswered question');
   await p.click('.bar .back'); await p.waitForTimeout(400);
   check(await p.evaluate(() => document.body.dataset.view) === 'home', 'Back: home');
   await p.click('#recent [data-act="fin-most"]'); await p.waitForTimeout(400);
@@ -68,6 +80,17 @@ let fails = 0; const check = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m
   await q.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' }); await q.evaluate(() => localStorage.clear()); await q.reload({ waitUntil: 'load' }); await q.waitForTimeout(500);
   check(/is-sat/.test(await q.$eval('#finals [data-fin-mod="digestive-system-disease"]', e => e.className)) && /^Sat/.test(await txt(q, '#finals [data-fin-mod="digestive-system-disease"] .e-meta')) && /1\s*day to Dermatology/.test(await txt(q, '#finals .qp-side')),
     'after 4 January: digestive sat, 1 day to dermatology');
+  // the evening before the first final: the Labubu's bubble, once
+  const e = await page({ width: 1280, height: 900 }, new Date(2027, 0, 3, 19, 0));
+  await e.addInitScript(() => { window.__eveTest = true; });
+  await e.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' }); await e.waitForTimeout(2500);
+  check(/Tomorrow: Digestive/.test(await txt(e, '.lb-eve')) && /Final tomorrow/.test(await txt(e, '.navstat.fin-nav')), 'eve bubble and "Final tomorrow"');
+  await e.click('.lb-eve [data-say="ok"]'); await e.reload({ waitUntil: 'load' }); await e.waitForTimeout(2500);
+  check(!(await e.$('.lb-eve')), 'the bubble shows once');
+  // exam day: the module's card leads with Most asked
+  const x = await page({ width: 1280, height: 900 }, new Date(2027, 0, 4, 8, 0));
+  await x.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' }); await x.waitForTimeout(600);
+  check(/Exam today/.test(await txt(x, '#recent .eyebrow')) && /Digestive/.test(await txt(x, '#rec-h')) && /Most asked/.test(await txt(x, '#recent .fin-grid .btn')), 'exam day card');
   // after the last exam: gone
   const r = await page({ width: 1280, height: 900 }, new Date(2027, 0, 19, 10, 0));
   await r.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' }); await r.waitForTimeout(500);

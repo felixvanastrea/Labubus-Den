@@ -2179,6 +2179,15 @@
     el.style.setProperty('--km-scroll', Math.max(0, 1 - window.scrollY / (window.innerHeight * .75)).toFixed(3));
   }
   window.addEventListener('scroll', () => { if (!kmRaf && BG_OF[lookNow()]) kmRaf = requestAnimationFrame(kmScroll); }, { passive: true });
+  // Christmas: the moon (and the sky painted with it) is full in the hero and fades once you scroll into the cards, so it
+  // never sits behind words (Abi, 13 December 2026); faint on every other screen
+  let xmRaf = 0;
+  function xmScroll() {
+    xmRaf = 0; if (lookNow() !== 'xmas') return;
+    const v = S.view === 'home' ? Math.max(0, 1 - window.scrollY / (window.innerHeight * .7)) : 0;
+    document.documentElement.style.setProperty('--xm-top', v.toFixed(3));
+  }
+  window.addEventListener('scroll', () => { if (!xmRaf && lookNow() === 'xmas') xmRaf = requestAnimationFrame(xmScroll); }, { passive: true });
   // gold leaf drifting down through the hero now and then, turning as it falls
   function leavesHTML() {
     const L = [[72, 0, 1], [58, 3.4, .7], [84, 7.9, .85], [64, 12.2, .6], [90, 16.8, .75], [77, 21, .9], [52, 25.5, .65]];
@@ -5358,8 +5367,9 @@
   function render(scrollTop, focusWhat, vt, after) {
     questFor();
     fresh.after();
+    requestAnimationFrame(xmScroll);
     if (lockedView() && !acct.member()) S.view = 'home';
-    if (sayEl && (S.view !== 'quiz' || !S.session || !curQ() || curQ().id !== sayEl.dataset.q)) sayClose();   // the Labubu's word stays with its question
+    if (sayEl && !(sayEl.classList.contains('lb-eve') && S.view === 'home') && (S.view !== 'quiz' || !S.session || !curQ() || curQ().id !== sayEl.dataset.q)) sayClose();   // the Labubu's word stays with its question
     const key = screenKey();
     const changed = lastKey !== null && key !== lastKey;
     lastKey = key;
@@ -5447,7 +5457,7 @@
     return `<div class="bar"><div class="wrap">
       <button class="btn quiet back" type="button" data-act="${backAct}" aria-label="${backLabel ? 'Back to ' + esc(backLabel) : 'Back'}">${ICON.back}${backLabel ? `<span class="bl">${esc(backLabel)}</span>` : ''}</button>
       <div class="bar-title">${esc(title)}</div>
-      ${right || ''}
+      ${right || finCountHTML('bar-count')}
     </div></div>`;
   }
 
@@ -6536,6 +6546,35 @@
     usage.track('most_asked_opened', { module: m });
     startList(ids, -1, { topic: m, from: from || 'topic', title: `${t.name} · most asked` });
   }
+  // Mistakes: the module's questions whose last check was wrong, always on (Abi, 13 December 2026)
+  function practiseMistakes(m, from) {
+    const wrong = finWrong(m), t = TOPIC.get(m); if (!wrong.length || !t) return;
+    wrong.forEach(id => { keepFirst(id); delete S.answers[id]; delete S.cross[id]; });
+    sfx.play('crumple');
+    usage.track('mistakes_opened', { module: m });
+    startList(wrong, 0, { topic: m, from: from || 'topic', mode: 'mistakes', title: `${t.name} · mistakes` });
+  }
+  // the module's weakest lectures: % right of the answered ones, three answered or more, the lowest first
+  function weakest(m, n) {
+    return modLecs(m).map(d => { const st = finStats(lecLeads(d)), a = st.right + st.wrong; return { d, a, p: a ? pct(st.right, a) : 0 }; })
+      .filter(x => x.a >= 3 && x.p < 100).sort((x, y) => x.p - y.p || y.a - x.a).slice(0, n || 3);
+  }
+  function weakHTML(m, cls) {
+    const w = weakest(m); if (!w.length) return '';
+    return `<p class="${cls || 'fin-weak'}">Your weakest: ${w.map(x => `<button type="button" class="fin-weak-l" data-weak-lec="${esc(x.d.id)}">${esc(x.d.n)} <span class="num">${x.p}%</span></button>`).join(', ')}</p>`;
+  }
+  // the finals countdown, with no module named (Abi): in the top bar and the module and map bars
+  function finCountText() {
+    if (!finOn()) return '';
+    const ex = finExams(), next = ex.find(e => !finSat(e)), days = finDays(next.d), started = ex.some(finSat);
+    if (days <= 0) return 'Final today';
+    if (days === 1) return 'Final tomorrow';
+    return started ? `Next final in ${days} d` : `Finals in ${days} d`;
+  }
+  // the focus layout and the countdown; automated browsers keep the old homepage unless a test asks (window.__focusTest)
+  const focusOn = () => finOn() && !(navigator.webdriver && !window.__focusTest);
+  const finCountHTML = cls => focusOn() ? `<span class="fin-count mono num ${cls || ''}" title="${esc(finCountText())}">${esc(finCountText())}</span>` : '';
+  const finToday = () => finExams().find(e => finDays(e.d) === 0) || null;
   function finContinue(m, from) {
     const r = finRecent(), d = finNextLec(m, r && r.m === m ? r.id : null);
     if (d) { startLecture(d.id, from); return; }
@@ -6554,6 +6593,7 @@
     const w = finWrong(m).length;
     return w ? `Redo the ${fmtN(w)} wrong` : 'Practise it again';
   }
+  const FIN_SEAL = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2.5l3.1 2.4 3.9-.6 1.6 3.6 3.6 1.6-.6 3.9 2.4 3.1-2.4 3.1.6 3.9-3.6 1.6-1.6 3.6-3.9-.6L20 30.5l-3.1-2.4-3.9.6-1.6-3.6-3.6-1.6.6-3.9L6 16.5l2.4-3.1-.6-3.9 3.6-1.6L13 4.3l3.9.6z" transform="translate(0 3.5)" fill="var(--seal, #8e1d24)"/><circle cx="20" cy="20" r="9.5" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/><path d="M20 13.5l1.7 4.4 4.7.3-3.6 3 1.2 4.6-4-2.6-4 2.6 1.2-4.6-3.6-3 4.7-.3z" fill="rgba(255,240,220,.85)"/></svg>';
   const finShort = t => t.name.replace(/\s+(System )?Diseases?$/i, '').replace(/^Diseases of the /i, '');
   function finalsHTML() {
     if (!finOn()) return '';
@@ -6565,7 +6605,7 @@
       const meta = st.keyed ? `${fmtN(ans)} of ${fmtN(st.keyed)} done${ans ? ` · ${pct(st.right, ans)}% right` : ''}` : 'No answers yet';
       return `<li><button type="button" class="entry fin-mod${sat ? ' is-sat' : ''}" data-fin-mod="${esc(e.m)}">
         <span class="e-main"><span class="e-name">${esc(t.name)}</span>${barLine(st)}<span class="e-meta">${sat ? 'Sat' : 'Exam'} ${esc(finDate(e.d))} · ${meta}</span></span>
-        <span class="e-side"><span class="e-count num">${st.keyed ? pct(ans, st.keyed) + '%' : ''}</span><span class="e-go">${ICON.next}</span></span>
+        <span class="e-side">${st.keyed && !st.left ? `<span class="fin-seal" title="Every question done" aria-label="Every question done">${FIN_SEAL}</span>` : `<span class="e-count num">${st.keyed ? pct(ans, st.keyed) + '%' : ''}</span>`}<span class="e-go">${ICON.next}</span></span>
       </button></li>`;
     }).join('');
     const ans = all.right + all.wrong;
@@ -6586,28 +6626,31 @@
       </div>
     </section>`;
   }
-  // the module worked on last (or, before any, the first exam's), with what to do next
+  // the module worked on last (or, before any, the first exam's), with what to do next; on an exam's day, that module
   function recentHTML() {
     if (!finOn()) return '';
-    const r = finRecent(), ex = finExams();
-    const mine = r && !finSat(finOf(r.m));
-    const m = mine ? r.m : ex.find(e => !finSat(e)).m;
+    const r = finRecent(), ex = finExams(), today = finToday();
+    const mine = !today && r && !finSat(finOf(r.m));
+    const m = today ? today.m : mine ? r.m : ex.find(e => !finSat(e)).m;
     const t = TOPIC.get(m), e = finOf(m), st = finStats(modLeads(m)), ans = st.right + st.wrong, ma = mostAsked(m).length, days = finDays(e.d);
-    const canExam = questionsFor('all', m).some(q => q.answer.length);
-    return `<section class="quest wrap fin-recent" id="recent" aria-labelledby="rec-h">
+    const wn = finWrong(m).length, canExam = questionsFor('all', m).some(q => q.answer.length);
+    const eyebrow = today ? 'Exam today' : `${mine ? 'Last worked on' : 'Start here'} · exam ${esc(finDate(e.d, true))}`;
+    const mist = `<button class="btn" type="button" data-act="fin-mistakes" data-m="${esc(m)}"${wn ? '' : ' disabled'} title="The questions of this module you got wrong last time">Mistakes <span class="n">${fmtN(wn)}</span></button>`;
+    const most = ma ? `<button class="btn${today ? ' primary' : ''}" type="button" data-act="fin-most" data-m="${esc(m)}" title="Every question asked in two or more exams, the most asked first">Most asked <span class="n">${fmtN(ma)}</span></button>` : '';
+    const cont = `<button class="btn fin-cont${today || examRunning() ? '' : ' primary'}" type="button" data-act="fin-continue" data-m="${esc(m)}"><span class="fin-cl">${esc(finContLabel(m, mine ? r.id : null))}</span> ${ICON.next}</button>`;
+    const mock = canExam ? `<button class="btn" type="button" data-act="fin-mock" data-m="${esc(m)}" title="A timed mock of the module, out of 20">${acct.member() ? ICON.hourglass : LOCK}Mock final</button>` : '';
+    return `<section class="quest wrap fin-recent${today ? ' fin-today' : ''}" id="recent" aria-labelledby="rec-h">
       <div class="quest-plate plate">
         <div class="qp-main">
-          <p class="eyebrow">${mine ? 'Last worked on' : 'Start here'} · exam ${esc(finDate(e.d, true))}</p>
+          <p class="eyebrow">${eyebrow}</p>
           <h2 class="h2" id="rec-h">${esc(t.name)}</h2>
-          <div class="qp-progress">${barLine(st)}<p class="qp-stats">${st.keyed ? `${fmtN(ans)} of ${fmtN(st.keyed)} done${ans ? ` · ${pct(st.right, ans)}% right` : ''}` : 'No answers yet'}</p></div>
-          <div class="qp-actions">
-            <button class="btn${examRunning() ? '' : ' primary'}" type="button" data-act="fin-continue" data-m="${esc(m)}">${esc(finContLabel(m, mine ? r.id : null))} ${ICON.next}</button>
-            ${ma ? `<button class="btn" type="button" data-act="fin-most" data-m="${esc(m)}" title="Every question asked in two or more exams, the most asked first">Most asked <span class="n">${fmtN(ma)}</span></button>` : ''}
-            ${canExam ? `<button class="btn" type="button" data-act="fin-mock" data-m="${esc(m)}" title="A timed mock of the module, out of 20">${acct.member() ? ICON.hourglass : LOCK}Mock final</button>` : ''}
-            <button class="btn quiet" type="button" data-fin-mod="${esc(m)}">Open the module</button>
+          ${today ? `<p class="qp-note">Last look before the exam: the questions the exams keep asking, then your mistakes.</p>` : ''}
+          <div class="qp-progress">${barLine(st)}<p class="qp-stats">${st.keyed ? `${fmtN(ans)} of ${fmtN(st.keyed)} done${ans ? ` · ${pct(st.right, ans)}% right` : ''}` : 'No answers yet'}</p>${weakHTML(m)}</div>
+          <div class="qp-actions fin-grid">${today ? most + mist + cont + mock : cont + most + mist + mock}
+            <button class="btn fin-open" type="button" data-fin-mod="${esc(m)}">Open the module</button>
           </div>
         </div>
-        <div class="qp-side"><p class="qp-count"><b class="num">${st.keyed ? pct(ans, st.keyed) : 0}%</b><span>done${days > 0 ? `, ${days} ${days === 1 ? 'day' : 'days'} left` : days === 0 ? ', exam today' : ''}</span></p></div>
+        <div class="qp-side"><p class="qp-count${today ? ' today' : ''}"><b class="num">${st.keyed ? pct(ans, st.keyed) : 0}%</b><span>done${days > 0 ? `, ${days} ${days === 1 ? 'day' : 'days'} left` : days === 0 ? ', exam today' : ''}</span></p></div>
       </div>
     </section>`;
   }
@@ -6656,6 +6699,20 @@
 
   // ---------- home ----------
   // a masthead with the pixel title over a turning astrolabe, search across the Milky Way, modules as arched windows
+  function moreOpen() { try { return localStorage.getItem('efm3-more') === '1'; } catch (e) { return false; } }
+  function setMore(on) { try { on ? localStorage.setItem('efm3-more', '1') : localStorage.removeItem('efm3-more'); } catch (e) {} }
+  function ABOUT_TPL() {
+    return `<section class="intro wrap" aria-label="About this bank">
+        <p class="i-label mono rise-in" style="--d:4">✦ About this bank</p>
+        <div class="i-body rise-in" style="--d:4">
+          <p class="lede">Every question here comes straight from past ${esc(SEM.year)} exams (midterms, mocks, finals and second sessions) and from the professors' question sets. ${BANK.questions.every(q => (q.answer || []).length || q.key !== 'none') && BANK.questions.some(q => q.key !== 'claude' && q.key !== 'none') ? 'The answers were checked against several sources, and each question shows where its answer comes from.' : BANK.questions.every(q => (q.answer || []).length && q.key === 'claude') ? ''   /* no line about who answered (Abi, 28 November 2026) */ : BANK.questions.some(q => (q.answer || []).length) ? 'Answers are being added lecture by lecture, each one from the lecture slides.' : 'No answers yet: they are added lecture by lecture, each one checked against the lecture.'}</p>
+          <p>Answers can still contain mistakes: report anything that looks wrong. This is a study tool, not medical advice. <button class="foot-btn" type="button" data-act="privacy">Privacy</button></p>
+          <p class="credit">Made by <b>the Labubu</b></p>
+          ${FB ? `<p class="ask">Want the Den to do something new? ${askHTML('btn ask-btn', 'Ask the Labubu')}</p>` : ''}
+          ${app_.slot('home')}
+        </div>
+      </section>`;
+  }
   function renderHome() {
     acct.noticeUnlocks();
     if (BG_OF[lookNow()]) requestAnimationFrame(kmScroll);
@@ -6686,6 +6743,9 @@
       : `<p class="cta-note">${fmtN(REPS.length)} questions came up in more than one exam.</p>
          <button class="btn primary" type="button" data-act="repeats">Start with those ${ICON.next}</button>`;
     const cards = BANK.topics.map((t, i) => archCard(t, i)).join('');
+    const focus = focusOn(), more = focus && moreOpen();
+    document.body.classList.toggle('fin-focus', focus && !more);
+    const aboutHTML = ABOUT_TPL();
     app.innerHTML = `
       <header class="masthead wrap stage">
         ${skyclock.moonHTML()}${acct.fliesHTML()}${acct.notesHTML()}
@@ -6700,7 +6760,7 @@
           <div class="nav-end">
             ${acct.here ? `<button type="button" class="nav-acct" data-act="account" aria-label="${esc(acct.label())}">${acct.navHTML()}</button>` : ''}
             ${semSwitchHTML()}
-            <button class="navstat mono num" type="button" data-act="updates" title="Update log">${BANK.questions.length ? `${fmtN(BANK.questions.length)} questions` : `${fmtN(DIAG.length)} lectures`}${newPill()}</button>
+            <button class="navstat mono num${focusOn() ? ' fin-nav' : ''}" type="button" data-act="updates" title="${focusOn() ? esc(finCountText()) + '. Update log' : 'Update log'}">${focusOn() ? esc(finCountText()) : BANK.questions.length ? `${fmtN(BANK.questions.length)} questions` : `${fmtN(DIAG.length)} lectures`}${newPill()}</button>
           </div>
         </nav>
         <div class="hero">
@@ -6713,16 +6773,7 @@
           <div class="hero-cta rise-in" style="--d:3">${cta}${acct.noteBtnHTML()}</div>
         </div>${lookNow() === 'codex' ? codexStripHTML() : ''}${lookNow() === 'xmas' ? xmas.treeHTML() : ''}
       </header>${lookNow() === 'blood' ? bloodLandHTML() : lookNow() === 'klimt' ? meadowHTML() : lookNow() === 'venus' ? seaHTML() : ''}
-      <section class="intro wrap" aria-label="About this bank">
-        <p class="i-label mono rise-in" style="--d:4">✦ About this bank</p>
-        <div class="i-body rise-in" style="--d:4">
-          <p class="lede">Every question here comes straight from past ${esc(SEM.year)} exams (midterms, mocks, finals and second sessions) and from the professors' question sets. ${BANK.questions.every(q => (q.answer || []).length || q.key !== 'none') && BANK.questions.some(q => q.key !== 'claude' && q.key !== 'none') ? 'The answers were checked against several sources, and each question shows where its answer comes from.' : BANK.questions.every(q => (q.answer || []).length && q.key === 'claude') ? ''   /* no line about who answered (Abi, 28 November 2026) */ : BANK.questions.some(q => (q.answer || []).length) ? 'Answers are being added lecture by lecture, each one from the lecture slides.' : 'No answers yet: they are added lecture by lecture, each one checked against the lecture.'}</p>
-          <p>Answers can still contain mistakes: report anything that looks wrong. This is a study tool, not medical advice. <button class="foot-btn" type="button" data-act="privacy">Privacy</button></p>
-          <p class="credit">Made by <b>the Labubu</b></p>
-          ${FB ? `<p class="ask">Want the Den to do something new? ${askHTML('btn ask-btn', 'Ask the Labubu')}</p>` : ''}
-          ${app_.slot('home')}
-        </div>
-      </section>
+      ${focus ? '' : aboutHTML}
       ${spotlightHTML()}
       ${recentHTML()}
       ${finalsHTML()}
@@ -6730,9 +6781,7 @@
       ${questsLive().filter(x => !finOn() || withQuest(x, () => questDays()) >= 0).map((x, k) => x === QUEST ? questHTML(qi, k) : withQuest(x, () => questHTML(questInfo(), k))).join('')}
       ${practiceCardHTML()}
       ${tickCardHTML()}
-      ${acct.skyHTML()}
-      ${window.__duelTest ? acct.duelsHTML() : ''}
-      ${themesSectionHTML()}
+      ${focus ? '' : acct.skyHTML() + (window.__duelTest ? acct.duelsHTML() : '') + themesSectionHTML()}
       <section class="skyband" aria-label="Search the questions"${BANK.questions.length ? '' : ' hidden'}>
         <canvas id="milky" aria-hidden="true"></canvas>
         <div class="wrap">
@@ -6764,10 +6813,14 @@
         ${featureHTML()}
         ${BANK.questions.length ? legendHTML('section wrap legend') : ''}
       </div>
+      ${focus ? `<section class="more-wrap wrap" aria-label="More">
+        <button class="btn quiet more-btn" type="button" data-act="more" aria-expanded="${more}">${more ? 'Show less' : 'More: about, class sky, themes'}</button>
+      </section>${more ? aboutHTML + acct.skyHTML() + (window.__duelTest ? acct.duelsHTML() : '') + themesSectionHTML() : ''}` : ''}
       <div class="wrap">${footHTML()}</div>`;
     updateSearch();
     paintHome();
     noticeNews();
+    eveSay();
     stampSeals(qi);
   }
   function archCard(t, i) {
@@ -6913,9 +6966,11 @@
             <p class="eyebrow">Module · ${nsets ? `${nsets} exam ${nsets === 1 ? 'set' : 'sets'}` : `${fmtN(lecs.length)} ${lecs.length === 1 ? 'lecture' : 'lectures'}`}${finOf(t.id) && !finSat(finOf(t.id)) ? ` · final ${esc(finDate(finOf(t.id).d, true))}` : ''}</p>
             <h1 class="h1">${esc(t.name)}</h1>
             <p class="ph-stats">${BANK.questions.some(q => q.topic === t.id) ? `${fmtN(qs.length)} questions · ${metaLine(st)}` : 'No questions yet'}</p>
+            ${weakHTML(t.id, 'fin-weak ph-weak')}
             ${!BANK.questions.some(q => q.topic === t.id) ? '' : `<div class="row">
               <button class="btn primary" type="button" data-start="${esc(t.id)}">Practice all ${fmtN(qs.length)} ${ICON.next}</button>
               ${mostAsked(t.id).length ? `<button class="btn" type="button" data-act="most-asked" title="Every question asked in two or more exams, one version each, the most asked first">Most asked <span class="n">${fmtN(mostAsked(t.id).length)}</span></button>` : ''}
+              ${finWrong(t.id).length ? `<button class="btn" type="button" data-act="mistakes" title="The questions of this module you got wrong last time">Mistakes <span class="n">${fmtN(finWrong(t.id).length)}</span></button>` : ''}
               <button class="btn" type="button" data-act="exam-module" title="A mock exam drawn from every past question of this module">${acct.member() ? ICON.hourglass : LOCK}Exam mode</button>
               ${markedIn(t.id).length ? `<button class="btn" type="button" data-act="practice-marked" title="The questions you marked in this module">${ICON.mark}Marked <span class="n">${fmtN(markedIn(t.id).length)}</span></button>` : ''}
               <button class="btn" type="button" data-share="module:${esc(t.id)}">${LINK}Share</button>
@@ -7056,6 +7111,37 @@
   // in practice, right after a question lost to an extra tick
   let sayEl = null;
   function sayClose() { if (!sayEl) return; const el = sayEl; sayEl = null; el.classList.remove('on'); setTimeout(() => el.remove(), reduceMotion() ? 0 : 400); }
+  // the evening before a final (from 5 pm), once per exam on this device: the Labubu says which module and how many
+  // mistakes are left (Abi, 13 December 2026); waits for the intro, a sheet or an exam to be out of the way
+  let eveTry = 0;
+  function eveSay() {
+    if (!finOn() || (navigator.webdriver && !window.__eveTest)) return;
+    const now = new Date(window.__skyNow || Date.now()), e = finExams().find(x => finDays(x.d) === 1);
+    if (!e || now.getHours() < 17) return;
+    const key = 'efm3-eve-' + e.m + '-' + e.d;
+    try { if (localStorage.getItem(key)) return; } catch (err) { return; }
+    clearTimeout(eveTry);
+    eveTry = setTimeout(function go(n) {
+      if (S.view !== 'home') return;
+      if (sayEl || intro.active() || examRunning() || document.querySelector('.acct-sheet:not([hidden])')) { if ((n || 0) < 30) eveTry = setTimeout(() => go((n || 0) + 1), 2000); return; }
+      try { localStorage.setItem(key, '1'); } catch (err) { return; }
+      const t = TOPIC.get(e.m), w = finWrong(e.m).length;
+      const el = document.createElement('div');
+      el.className = 'lb-say lb-eve'; el.setAttribute('role', 'status');
+      el.innerHTML = `<div class="lb-say-head">${alive.svg('say')}</div>
+        <div class="lb-say-bub"><p class="lb-say-who">The Labubu</p>
+          <p><b>Tomorrow: ${esc(t.name)}.</b> ${w ? `${fmtN(w)} ${w === 1 ? 'mistake' : 'mistakes'} left.` : 'No mistakes left. Go to bed.'}</p>
+          <div class="lb-say-act">${w ? `<button class="btn primary" type="button" data-say="redo">Redo them</button>` : ''}<button class="btn quiet" type="button" data-say="ok">Got it</button></div></div>`;
+      document.body.appendChild(el); sayEl = el;
+      el.addEventListener('click', ev => {
+        const b = ev.target.closest('[data-say]'); if (!b) return;
+        sayClose(); if (b.dataset.say === 'redo') practiseMistakes(e.m, 'home');
+      });
+      requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('on')));
+      sfx.play('sheet', { quiet: true });
+      usage.track('eve_shown', { module: e.m });
+    }, 1500);
+  }
   function tickSay(q, sel) {
     if (S.view !== 'quiz' || !S.session) return;
     const hit = sel.filter(k => q.answer.includes(k)), bad = sel.filter(k => !q.answer.includes(k));
@@ -7430,7 +7516,9 @@
     const rep = repOf(q);
     const stars = (sess.from === 'quest' || sess.lec) && CST.has(q.id) && CST.get(q.id)[0] === q.id ? CST.get(q.id) : null;
     const others = rep ? [...new Set(rep.q.map(id => Q.get(id).source))].filter(s => s !== q.source && SRC.has(s)).sort((x, y) => SRC_ORDER.get(x) - SRC_ORDER.get(y)) : [];
-    const alsoIn = others.length ? `<div class="alsoin"><span>Also in</span>${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div>` : '';
+    // one line on phones (Abi, 13 December 2026): "Also in N exams", tap to see which
+    const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
+      : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
     const right = `${streakHTML()}<span class="bar-count num">${fmtN(sess.idx + 1)}/${fmtN(sess.qids.length)}</span>
       ${soundBtn()}
       ${sess.qids.length > 2 ? `<button class="btn quiet toggle" type="button" data-act="shuffle" aria-pressed="${!!sess.shuffle}" title="Shuffle question order">${ICON.shuffle}<span class="sr-label">Shuffle</span></button>` : ''}`;
@@ -9484,6 +9572,7 @@
     if (t.dataset.set) { startSession(S.topicId, t.dataset.set); return; }
     if (t.dataset.lec) { startLecture(t.dataset.lec); return; }
     if (t.dataset.finLec) { startLecture(t.dataset.finLec, 'finals'); return; }
+    if (t.dataset.weakLec) { usage.track('weakest_opened'); startLecture(t.dataset.weakLec, S.view === 'home' ? 'home' : undefined); return; }
     if (t.dataset.finMod) { if (TOPIC.has(t.dataset.finMod)) openTopic(t.dataset.finMod); return; }
     if (t.dataset.sure !== undefined) { setSure(t.dataset.sure === '1'); return; }
     if (t.dataset.by) {
@@ -9592,6 +9681,9 @@
       case 'finals-map': openFinals(); break;
       case 'fin-continue': if (TOPIC.has(t.dataset.m)) finContinue(t.dataset.m, 'home'); break;
       case 'fin-most': if (TOPIC.has(t.dataset.m)) practiseMostAsked(t.dataset.m, 'home'); break;
+      case 'fin-mistakes': if (TOPIC.has(t.dataset.m)) practiseMistakes(t.dataset.m, 'home'); break;
+      case 'mistakes': practiseMistakes(S.topicId, 'topic'); break;
+      case 'more': { const on = !moreOpen(); setMore(on); usage.track('more_opened', { on }); sfx.play('toggle'); render(false); if (on) requestAnimationFrame(() => { const m = document.querySelector('.more-wrap'); if (m) m.scrollIntoView({ block: 'start', behavior: reduceMotion() ? 'auto' : 'smooth' }); }); break; }
       case 'fin-mock': if (TOPIC.has(t.dataset.m)) openExam({ kind: 'module', id: t.dataset.m }); break;
       case 'account': acct.open(); break;
       case 'sky-hide': acct.toggleSky(); break;

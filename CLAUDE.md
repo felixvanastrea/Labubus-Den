@@ -266,6 +266,29 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   version each, the most asked first. On the recent card and on every module page, where it replaced "Repeated only".
   The module page's eyebrow names the final's day. Guests get all of it. Test: finals.js.
 
+- Finals focus (Abi, 13 December 2026, from a report of what a classmate needs): until the last exam (`focusOn`: `finOn()`,
+  and automated browsers only with `window.__focusTest`, which finals.js sets) the homepage goes hero, the recent card, the
+  finals card, quests, search, modules, Most repeated, legend; About, the class sky and the themes sit behind "More: about,
+  class sky, themes" at the foot (`efm3-more`, this device; open = the old sections there, `fin-focus` off), and the message
+  fireflies, their button and the who's-here lights are hidden while it's closed (`body.fin-focus`). The top bar's question
+  count becomes the countdown with no module named (`finCountText`: "Finals in N d", "Next final in N d", "Final
+  tomorrow", "Final today"; it still opens the update log); `barHTML` shows it on the right of bars that have nothing
+  else there (module page, map). The recent card: Continue (full width, the lecture name cut with an ellipsis), Most asked,
+  Mistakes N (`practiseMistakes`, `finWrong`; disabled at 0), Mock final, Open the module, in a 2-column grid; "Your
+  weakest:" (`weakest`, `weakHTML`: lectures with 3+ answered and under 100%, lowest first, three; a tap practises it,
+  `data-weak-lec`) on it and on the module page, which also gets a Mistakes button. On an exam's day the card is that
+  module's ("Exam today", `finToday`), Most asked first. A module fully done shows a wax seal on its finals row (`FIN_SEAL`).
+  The evening before a final (from 5 pm, once per exam on the device, `efm3-eve-<module>-<day>`) the Labubu's bubble says
+  "Tomorrow: <module>. N mistakes left." with Redo them / Got it (`eveSay`, `.lb-eve`; it waits for the intro, a sheet or an
+  exam; automated browsers only with `window.__eveTest`).
+  Question screen: "Also in" is one line when there are 2+ other exams ("Also in N exams", a `details` that opens the list);
+  on phones (≤480 px) Mark is icon only and Check answer takes the rest of the bar. Christmas: stems, options, cases and
+  explanations in EB Garamond (the typewriter stays for titles and buttons); the moon and its sky fade from full in the
+  hero to 12% once you scroll into the cards, and stay faint off the homepage (`xmScroll`, `--xm-top`).
+- 13 December 2026: this year's midterm questions that repeat an older one (49, from the repeat analysis that day) are in
+  `repeats.json` clusters now (23 joined an old cluster, 17 new clusters, 9 were already in), so Most asked, constellations
+  and the finals progress count them; the lecture counts dropped by the merged copies. S32/S250 is the known key conflict.
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.
