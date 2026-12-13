@@ -459,6 +459,19 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Abi's Drive folder "S5 | 2025-2026 Lectures" (id `1J7CQn7OQdBKNY8H5NYLkqkdQY75QPLmB`) has every lecture of the
   semester by module. Read them with the Google Drive tools; big .pptx decks often come back empty, and a PDF copy
   in her Drive may work instead. `lectures.json` gives each lecture's Drive file id.
+- 13 December 2026 (Abi uploaded this year's decks, "S5 Lectures updated", id `1zx3WGLG_o8nlxktgfum3PQNzPbJvEtNJ`, not
+  complete): every lecture with a 2026-2027 deck points at it (`y: "2026-2027"`); a lecture missing from that folder keeps
+  last year's file (Abi: "what's missing is missing, use the 2025 one"). Changes: Pr Hristov's diabetes and metabolism
+  lectures replace Pr El Aziz's diabetes canvases (Diabetes 1: definition, classification, diagnosis, GDM → `E-dm`,
+  `E-gdm`; Diabetes 2: monitoring and therapy → `E-t1`, `E-t2`, `E-gdm`; Diabetes 3: acute and chronic complications →
+  `E-acute`, `E-macro`, `E-micro`, `E-neuropathy`; lecture 4 metabolism (dyslipidemia, hyperuricemia, obesity) → `E-gout`;
+  obesity → `E-obesity`); new topic `D-gibleed` (Pr Taiymi's GI bleeding, `D.ugib` moved there from `D-ulcer`, plus D174:
+  6 questions); digestive TB is now Pr Taiymi's intestinal and peritoneal TB decks, malabsorption has its own deck; Dr
+  Bencheqroun's pleural disease (effusions only, so `R-pneumothorax` still has none), thoracic trauma and mediastinal
+  syndromes decks fill those topics; dermatophytosis and parasitic dermatoses replace the fungal and scabies decks; skin
+  cancers is a readable PDF now. Unasked: tricuspid regurgitation and stenosis (Pr Nazzi), lecture 6 short stature, MEN,
+  autoimmune polyendocrinopathies (Pr Hristov). The two CV surgery class recordings (14 and 21 November) are in the folder.
+  Explanations still come from last year's decks unless a quest's note says otherwise.
 - `lectures.json` lists each module's lectures in course order, as the topics the site uses (`bank.diag`): the module
   page's "By lecture" list, lecture exams and the exam results. A topic is one lecture; a lecture with under 3 past
   questions shares a topic with the closest one (COPD and cor pulmonale, the four cardiomyopathy lectures...), and
