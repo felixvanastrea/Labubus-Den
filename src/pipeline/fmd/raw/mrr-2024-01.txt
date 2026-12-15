@@ -136,3 +136,106 @@ A Une expansion supplémentaire qui peut atteindre 10 fois l'expansion de prise.
 B Obtenue si on augmente la quantité d'eau dans le mélange eau-hémihydrate.
 C Obtenue si l'on ajoute de l'eau au mélange eau-hémihydrate un certain temps après le début du malaxage.
 D Obtenue si l'on ajoute de la poudre au mélange eau-hémihydrate un certain temps après le début du malaxage.
+E Caractérisée par un grossissement des cristaux plus important par rapport à la prise à l'air libre.
+24 Lors de la mise en œuvre des plâtres :
+A On commence par mettre la poudre dans le bol puis on verse dessus de l'eau.
+B On commence par mettre l'eau dans le bol puis on saupoudre dessus la poudre.
+C On utilise de l'eau glacée.
+D L'utilisation du vibreur est indispensable.
+E La spatulation est faite au fur et à mesure du rajout de poudre.
+25 Les cires dentaires sont :
+A Des polymères minéraux.
+B Résistantes à l'hydrolyse.
+C Des matériaux d'assemblage.
+D Des matériaux thermoplastiques.
+E Constituées de cires naturelles uniquement.
+26 Parmi les propriétés des cires :
+A Le caractère insipide.
+B La provocation de lésions du parenchyme pulpaire en cas de non-respect de la température.
+C Une expansion lors du refroidissement.
+D Un module de Young faible.
+E Une grande réactivité chimique.
+27 Les cires utilisées pour la réalisation des bourrelets d'occlusion sont :
+A Les cires collantes.
+B Les cires de fonderie.
+C Les cires d'occlusion.
+D Les mélanges à empreinte thermoplastiques réversibles anciens.
+E Les mélanges à empreinte thermoplastiques réversibles modernes.
+28 Les revêtements compensateurs sont :
+A Des matériaux d'enregistrement de l'occlusion.
+B Des matériaux de réplique.
+C Caractérisés par une rétraction de prise.
+D Utilisés dans la coulée des empreintes.
+E Utilisés dans la technique de fonderie à cire perdue.
+29 La silice est :
+A Un des constituants des revêtements compensateurs.
+B Un substrat résistant à une température supérieure à 1500 °C.
+C Responsable de la résistance mécanique du moule.
+D Retrouvée dans la nature sous forme de quartz.
+E Caractérisée par des réactions d'inversion et de conversion.
+30 Les revêtements à liant phosphate sont :
+A Utilisés pour la coulée des alliages non précieux.
+B Utilisés pour la coulée des alliages dont la température de fusion est supérieure à 1100 °C.
+C Ont une réaction de prise exothermique.
+D Sont composés de poudre à mélanger avec de l'eau distillée.
+E Caractérisés par une expansion thermique.
+31 Lors de la technique de la cire perdue, les maquettes :
+A Sont badigeonnées d'un agent mouillant.
+B Sont remplies précautionneusement de revêtement.
+C Sont fixées aux tiges de coulée du côté de leur intrados.
+D Sont fixées aux tiges de coulée du côté des cuspides.
+E Sont fixées aux tiges de coulée lesquelles sont orientées à 45 degrés par rapport aux nourrices.
+32 Les alliages utilisés en prothèse conjointe sont :
+A Les alliages de titane.
+B Le NiCr.
+C Le CoCr.
+D Le laiton.
+E L'acier inoxydable.
+33 Les alliages de titane sont caractérisés par :
+A Des températures de fusion peu élevées.
+B Une transformation allotropique à 882 °C.
+C Une masse volumique inférieure à celle des autres alliages.
+D Leur biocompatibilité.
+E Une faible résistance à la corrosion.
+34 Quel alliage doit être évité chez un patient porteur de plusieurs amalgames ?
+A L'alliage précieux.
+B Le nickel-chrome.
+C Le cobalt-chrome.
+D Le titane allié.
+E Le titane pur.
+35 Les différences entre un alliage à couler et un alliage pour technique céramo-métallique sont :
+A Les intervalles de fusion.
+B L'aptitude à l'oxydation.
+C La composition chimique.
+D La biocompatibilité.
+E Le pouvoir allergisant.
+36 Lesquels de ces matériaux sont à la fois des matériaux à empreinte, de réplique et d'enregistrement de l'occlusion ?
+A Les plâtres.
+B Les cires.
+C Les revêtements.
+D Les résines.
+E Les alliages.
+37 Les résines dentaires sont :
+A Des polymères organiques.
+B Des matériaux de restauration provisoire en prothèse conjointe.
+C Caractérisées par une réaction de prise exothermique.
+D Conditionnées en poudre et liquide ou en pâtes dans des cartouches.
+E Parfois responsables d'allergies.
+38 Les critères de classification des résines dentaires sont :
+A Le mode de réticulation.
+B Le coefficient de dilatation thermique.
+C La composition chimique.
+D La biocompatibilité.
+E Le module de Young.
+39 Les résines utilisées pour la réalisation de modèles de travail sont :
+A Les résines époxy.
+B Les résines méthacrylates de méthyle.
+C Les résines polycarbonates.
+D Les résines épimines.
+E Les résines polyuréthanes.
+40 Les avantages des résines diacrylates sont :
+A L'absence de phase plastique.
+B Le coût faible.
+C L'exothermie de prise moindre.
+D L'expansion de prise.
+E La stabilité de la couleur dans le temps.

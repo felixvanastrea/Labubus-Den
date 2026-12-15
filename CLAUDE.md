@@ -659,7 +659,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `python3 src/pipeline/fmd/import_fmd.py`, then the build. Keys from students' corrections are `proposed`; the UM6SS online
   quiz's platform key is `official` (`OFFICIAL`). Keys still to be checked against the lectures; doubtful ones go to Abi.
 - Sets so far: UM6SS Jan 2022 MRR (40, a student's highlighted correction), UM6SS contrôle continu MRR (10, platform key);
-  FMD Hassan II MRR Jan 2025, June 2024, Jan 2024 (Q1–22 so far), OR Jan 2025.
+  FMD Hassan II MRR Jan 2025, June 2024, Jan 2024, OR Jan 2025. A projected Word copy (mrr-compil p10–28) is a variant of Jan 2024 marked by the same student: used only to settle doubts, not a set.
 
 ## Weak spots: taken out (Abi, 21 November 2026)
 

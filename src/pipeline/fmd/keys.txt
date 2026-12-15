@@ -179,3 +179,21 @@ um6-cc 7 ADE
 um6-cc 8 ABE
 um6-cc 9 ABDE
 um6-cc 10 AC
+mrr-2024-01 23 E
+mrr-2024-01 24 B
+mrr-2024-01 25 BD
+mrr-2024-01 26 ABD
+mrr-2024-01 27 D
+mrr-2024-01 28 BDE
+mrr-2024-01 29 ABDE
+mrr-2024-01 30 ABCD?  # E circled, not crossed; phosphate-bonded investments do expand thermally
+mrr-2024-01 31 ABDE
+mrr-2024-01 32 BC
+mrr-2024-01 33 BCD  # E crossed on the pink copy, not on the same hand's projected copy
+mrr-2024-01 34 A
+mrr-2024-01 35 ABC?  # "chat Gpt" written beside it
+mrr-2024-01 36 ABC?  # revêtements are no impression material; circle on D
+mrr-2024-01 37 ABCDE
+mrr-2024-01 38 AC
+mrr-2024-01 39 AE
+mrr-2024-01 40 CE

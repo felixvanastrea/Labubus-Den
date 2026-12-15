@@ -932,10 +932,115 @@
   "n": 22
  },
  "MR153": {
-  "key": "",
-  "by": "none",
+  "key": "E",
+  "by": "corr",
   "set": "mrr-2024-01",
   "n": 23
+ },
+ "MR154": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 24
+ },
+ "MR155": {
+  "key": "BD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 25
+ },
+ "MR156": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 26
+ },
+ "MR157": {
+  "key": "D",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 27
+ },
+ "MR158": {
+  "key": "BDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 28
+ },
+ "MR159": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 29
+ },
+ "MR160": {
+  "key": "ABCD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 30,
+  "flag": "E circled, not crossed; phosphate-bonded investments do expand thermally"
+ },
+ "MR161": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 31
+ },
+ "MR162": {
+  "key": "BC",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 32
+ },
+ "MR163": {
+  "key": "BCD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 33
+ },
+ "MR164": {
+  "key": "A",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 34
+ },
+ "MR165": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 35,
+  "flag": "\"chat Gpt\" written beside it"
+ },
+ "MR166": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 36,
+  "flag": "revêtements are no impression material; circle on D"
+ },
+ "MR167": {
+  "key": "ABCDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 37
+ },
+ "MR168": {
+  "key": "AC",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 38
+ },
+ "MR169": {
+  "key": "AE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 39
+ },
+ "MR170": {
+  "key": "CE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 40
  },
  "OR1": {
   "key": "BC",
