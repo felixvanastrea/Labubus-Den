@@ -10,11 +10,12 @@ os.makedirs(D, exist_ok=True)
 
 # Abi (15 December 2026): the section is for UM6SS dental students; other schools share professors, so their
 # exams are kept as their own sets, the school named in every set's label (SCHOOL).
-SCHOOL = {'um6ss': 'UM6SS', 'fmdc': 'FMD Hassan II', 'fpmdm': 'FPMDM'}
+SCHOOL = {'um6ss': 'UM6SS', 'fmdc': 'FMD Hassan II', 'fpmdm': 'FPMDM', 'rev': 'Étudiants'}
 SETS = {   # key: (épreuve as printed on the paper, type, year, school, when)
  'um6-2022-01': ('Matériaux de restauration et de réplique', 'Finals', '2022', 'um6ss', 'Examen janvier 2022'),
  'um6-cc': ('Matériaux de restauration et de réplique', 'Midterms', '', 'um6ss', 'Contrôle continu'),
  'eco-um6-2018': ('Écosystème oral', 'Finals', '2018', 'um6ss', 'Examen janvier 2018'),
+ 'he-um6-2018': ('Histologie / embryologie dentaire et parodonte', 'Finals', '2018', 'um6ss', 'Examen final 2017–2018'),
  'he-um6-2023': ('Histologie-embryologie dentaire', 'Finals', '2023', 'um6ss', 'Examen décembre 2023'),
  'ph-um6': ('Physiologie oro-faciale', 'Finals', '', 'um6ss', 'Examen en ligne'),
  'pt-um6-2018': ('Pathologie dentaire', 'Finals', '2019', 'um6ss', 'Examen final 2018–2019'),
@@ -23,8 +24,18 @@ SETS = {   # key: (épreuve as printed on the paper, type, year, school, when)
  'mrr-2025-ratt': ('Matériaux de restauration et de réplique', 'Second session', '2025', 'fmdc', 'Rattrapage 2025'),
  'cc-fpmdm-2025-mrr': ('Matériaux de restauration et de réplique', 'Midterms', '2025', 'fpmdm', 'Contrôle continu 2025'),
  'cc-fpmdm-2025-pc': ('Prothèse conjointe', 'Midterms', '2025', 'fpmdm', 'Contrôle continu 2025'),
+ 'mrr-2022-01': ('Matériaux de restauration et de réplique', 'Finals', '2022', 'fmdc', 'Examen janvier 2022'),
+ 'mrr-2022-06': ('Matériaux de restauration et de réplique', 'Second session', '2022', 'fmdc', 'Session de juin 2022'),
+ 'pf-blanc-benfaida': ('PFURT', 'Mock', '', 'fmdc', 'Examen blanc (Pr Benfaida)'),
  'mrr-2024-06': ('Matériaux de restauration et de réplique', 'Second session', '2024', 'fmdc', 'Rattrapage juin 2024'),
  'mrr-2024-01': ('Matériaux de restauration et de réplique', 'Finals', '2024', 'fmdc', 'Examen janvier 2024'),
+ 'pt-karami-corr': ('Pathologie dentaire', 'Collected', '', 'rev', 'QCM du Pr Karami'),
+ 'pt-karami-ex': ('Pathologie dentaire', 'Collected', '', 'rev', 'Exemples de QCM du Pr Karami'),
+ 'rev-occ2a': ("Initiation à l'occlusodontie", 'Collected', '', 'rev', 'QCM de révision OCC 2A'),
+ 'rev-occ40': ("Occlusodontie et appareil manducateur", 'Collected', '', 'rev', 'QCM de révision'),
+ 'rev-am41': ('Appareil manducateur', 'Collected', '', 'rev', 'QCM de révision'),
+ 'rev-chafii-gemeni': ('PFURT (Pr Chafii)', 'Collected', '', 'rev', 'QCM de révision'),
+ 'rev-chafii-walid': ('PFURT (Pr Chafii)', 'Collected', '', 'rev', 'QCM de révision (Walid)'),
  'or-2025-01': ('Odontologie restauratrice', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
  'eco-2024-01': ('Écosystème oral', 'Finals', '2024', 'fmdc', 'Examen janvier 2024'),
  'eco-2026-01': ('Écosystème oral', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),

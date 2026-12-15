@@ -83,6 +83,15 @@
    "added": "2026-12-15"
   },
   {
+   "id": "fmd-he-um6-2018-histo-physio",
+   "topic": "histo-physio",
+   "type": "Finals",
+   "year": "2018",
+   "label": "Examen final 2017–2018 · UM6SS · Histologie / embryologie dentaire et parodonte",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
    "id": "fmd-he-um6-2023-histo-physio",
    "topic": "histo-physio",
    "type": "Finals",
@@ -173,6 +182,33 @@
    "added": "2026-12-15"
   },
   {
+   "id": "fmd-mrr-2022-01-restaurations-posterieures",
+   "topic": "restaurations-posterieures",
+   "type": "Finals",
+   "year": "2022",
+   "label": "Examen janvier 2022 · FMD Hassan II · Matériaux de restauration et de réplique",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-mrr-2022-06-restaurations-posterieures",
+   "topic": "restaurations-posterieures",
+   "type": "Second session",
+   "year": "2022",
+   "label": "Session de juin 2022 · FMD Hassan II · Matériaux de restauration et de réplique",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "topic": "restaurations-fixees",
+   "type": "Mock",
+   "year": "",
+   "label": "Examen blanc (Pr Benfaida) · FMD Hassan II · PFURT",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
    "id": "fmd-mrr-2024-06-restaurations-posterieures",
    "topic": "restaurations-posterieures",
    "type": "Second session",
@@ -206,6 +242,69 @@
    "year": "2024",
    "label": "Examen janvier 2024 · FMD Hassan II · Matériaux de restauration et de réplique (partie Pr Benfaida)",
    "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-pt-karami-corr-pathologies",
+   "topic": "pathologies",
+   "type": "Collected",
+   "year": "",
+   "label": "QCM du Pr Karami · Étudiants · Pathologie dentaire",
+   "school": "rev",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-pt-karami-ex-pathologies",
+   "topic": "pathologies",
+   "type": "Collected",
+   "year": "",
+   "label": "Exemples de QCM du Pr Karami · Étudiants · Pathologie dentaire",
+   "school": "rev",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-rev-occ2a-histo-physio",
+   "topic": "histo-physio",
+   "type": "Collected",
+   "year": "",
+   "label": "QCM de révision OCC 2A · Étudiants · Initiation à l'occlusodontie",
+   "school": "rev",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-rev-occ40-histo-physio",
+   "topic": "histo-physio",
+   "type": "Collected",
+   "year": "",
+   "label": "QCM de révision · Étudiants · Occlusodontie et appareil manducateur",
+   "school": "rev",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-rev-am41-histo-physio",
+   "topic": "histo-physio",
+   "type": "Collected",
+   "year": "",
+   "label": "QCM de révision · Étudiants · Appareil manducateur",
+   "school": "rev",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "topic": "restaurations-fixees",
+   "type": "Collected",
+   "year": "",
+   "label": "QCM de révision · Étudiants · PFURT (Pr Chafii)",
+   "school": "rev",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-rev-chafii-walid-restaurations-fixees",
+   "topic": "restaurations-fixees",
+   "type": "Collected",
+   "year": "",
+   "label": "QCM de révision (Walid) · Étudiants · PFURT (Pr Chafii)",
+   "school": "rev",
    "added": "2026-12-15"
   },
   {
@@ -2018,6 +2117,1061 @@
    "key": "claude",
    "c": [
     "EO-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "90876b8755",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des aspects morphologiques de l'odontogenèse :",
+   "options": [
+    "Le mur saillant donne 2 lames : une vestibulaire et une dentaire secondaire.",
+    "La lame dentaire primaire sera à l'origine de la formation du vestibule.",
+    "Au cours de la phase d'initiation, on assiste à la formation d'un épithélium odontogène.",
+    "La lame dentaire primaire est une structure conjonctive.",
+    "La lame vestibulaire sera à l'origine de la formation de la lame dentaire primaire."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c71294ec81",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des aspects morphologiques de l'odontogenèse :",
+   "options": [
+    "Le stade de la cloche précède le stade d'initiation.",
+    "Le stade de morphogenèse précède le stade d'initiation.",
+    "La formation des placodes dentaires précède celle du stomodéum.",
+    "Le stade de morphogenèse précède le stade de la cloche.",
+    "Le stade de la cupule précède le stade d'initiation."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "0b05848b41",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des aspects morphologiques de l'odontogenèse :",
+   "options": [
+    "Les nœuds de l'émail secondaires et les cordons de l'émail sont des structures permanentes.",
+    "Le nœud de l'émail primaire disparaît lors du stade de cupule jeune.",
+    "Dès le stade du bourgeon, la masse épithéliale devient organe de l'émail.",
+    "Le sac folliculaire apparaît au centre de la masse épithéliale.",
+    "La condensation mésenchymateuse se forme au stade de la cupule."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "0cba831252",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des aspects morphologiques de l'odontogenèse :",
+   "options": [
+    "La papille mésenchymateuse dentaire est responsable de la formation de l'organe de l'émail.",
+    "L'invagination épithéliale est responsable de la formation de la papille mésenchymateuse.",
+    "Le sac folliculaire est responsable de la formation de l'organe de l'émail.",
+    "L'invagination épithéliale est responsable de la formation de l'organe de l'émail.",
+    "Le sac folliculaire est responsable de la formation de la dentine."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6ee0732778",
+   "n": 5,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de l'innervation et de la vascularisation du germe dentaire :",
+   "options": [
+    "Les vaisseaux sanguins proviennent de l'artère pulmonaire.",
+    "L'organe de l'émail est une structure très vascularisée.",
+    "La papille mésenchymateuse est une structure non innervée.",
+    "L'innervation est plus précoce que la vascularisation.",
+    "La vascularisation est plus précoce que l'innervation."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "139791910d",
+   "n": 6,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la phase de cytodifférenciation :",
+   "options": [
+    "La différenciation améloblastique précède la différenciation odontoblastique.",
+    "Les améloblastes reçoivent le message des fibrilles d'ancrage de la membrane basale.",
+    "La différenciation odontoblastique précède la différenciation améloblastique.",
+    "Les odontoblastes reçoivent le message des cellules mésenchymateuses.",
+    "Les cellules de l'épithélium dentaire interne se différencient en odontoblastes."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "7aab4d7aff",
+   "n": 7,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "L'amélogenèse débute :",
+   "options": [
+    "Par la formation d'une couche d'émail prismatique interne.",
+    "Par la formation d'une couche d'émail aprismatique interne.",
+    "Avant le début de la formation de la dentine coronaire.",
+    "Après le début de la formation de la dentine radiculaire.",
+    "Après le début de la formation du cément stratifié."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "bbf56fbb10",
+   "n": 8,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de l'amélogenèse :",
+   "options": [
+    "La sécrétion de la matrice de l'émail est centripète.",
+    "Le collagène de type I est la composante essentielle de la matrice de l'émail.",
+    "Le prisme est synthétisé par plusieurs améloblastes.",
+    "Le prisme occupe l'emplacement du prolongement améloblastique.",
+    "L'émail interprismatique est synthétisé par un seul améloblaste."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "5f70b59171",
+   "n": 9,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de l'amélogenèse :",
+   "options": [
+    "Les molécules de tuftéline forment à l'extérieur des améloblastes des agrégats sphériques.",
+    "La majorité du calcium provient de la papille mésenchymateuse au stade de maturation.",
+    "Les protéases sont produites par les améloblastes principalement au stade présécréteur.",
+    "Les amélogénines sont sécrétées en quantités plus importantes que les autres protéines.",
+    "Les cristaux d'hydroxyapatite sont sécrétés par les améloblastes."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "38d2b9cdf6",
+   "n": 10,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de l'amélogenèse :",
+   "options": [
+    "L'émail immature comporte 3 % de matrice organique.",
+    "L'émail mature est formé de 20 % de minéral.",
+    "L'émail immature comporte 80 % de matrice organique et d'eau.",
+    "L'émail immature comporte 97 % de minéral.",
+    "L'émail mature est formé de 80 % de matrice organique et d'eau."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "622e3aabf8",
+   "n": 11,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de l'odontoblaste :",
+   "options": [
+    "L'odontoblaste est responsable de la synthèse et de la sécrétion de la tuftéline.",
+    "Les odontoblastes sont reliés entre eux par des jonctions de type desmosome.",
+    "Les odontoblastes sont reliés entre eux par des jonctions de type toile terminale.",
+    "L'odontoblaste se différencie à partir de l'épithélium dentaire interne.",
+    "L'odontoblaste est responsable de la synthèse et de la sécrétion de l'amélogénine."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "514412ffb9",
+   "n": 12,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la dentinogenèse :",
+   "options": [
+    "La sécrétion de prédentine est secondaire à la minéralisation.",
+    "La formation de dentine est centripète.",
+    "Le type de collagène majoritaire dans la dentine est le type II.",
+    "La matrice dentinaire ne subit pas de phénomènes de maturation.",
+    "La sécrétion de la prédentine se fait au niveau du pôle basal odontoblastique."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e8ad09a836",
+   "n": 13,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la minéralisation de la dentine :",
+   "options": [
+    "La minéralisation se fait grâce à des vésicules matricielles dans l'ensemble de la dentine.",
+    "Les vésicules matricielles contiennent majoritairement des protéines et du collagène.",
+    "Les vésicules matricielles sont issues du bourgeonnement de la membrane des odontoblastes.",
+    "Les vésicules matricielles sont issues du bourgeonnement de la membrane des améloblastes.",
+    "La minéralisation de la dentine circumpulpaire fait appel à des vésicules matricielles."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6a32910b94",
+   "n": 14,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la formation de la racine :",
+   "options": [
+    "La radiculogenèse est la formation de la couronne.",
+    "Le développement de la racine débute après la formation de la couronne.",
+    "La gaine d'Hertwig se développe à la fin du stade du bourgeon.",
+    "La gaine d'Hertwig est une structure d'origine mésenchymateuse.",
+    "L'épithélium dentaire interne est à l'origine de la formation du cément."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "129e700f53",
+   "n": 15,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos du cément :",
+   "options": [
+    "Le cément est constitué essentiellement de collagène de type IV.",
+    "Le cément fibrillaire intrinsèque cellulaire est déposé selon un processus très lent.",
+    "Le cément stratifié recouvre les tiers cervical et moyen de la racine.",
+    "Le cément fibrillaire intrinsèque cellulaire contient de nombreux ostéocytes.",
+    "Sa minéralisation fait appel aux vésicules matricielles."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "HE-04"
+   ]
+  },
+  {
+   "id": "cf1feba1f9",
+   "n": 16,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la gaine d'Hertwig :",
+   "options": [
+    "Elle est formée de trois couches de cellules de forme étoilée.",
+    "Elle progresse et prolifère en direction apicale.",
+    "Les cellules épithéliales en regard du mésenchyme pulpaire sont aplaties.",
+    "Les cellules épithéliales en regard du sac folliculaire sont cubiques.",
+    "Les cellules épithéliales en regard du sac folliculaire sécrètent la dentine."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "f55d662a31",
+   "n": 17,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos du cément intermédiaire :",
+   "options": [
+    "Il est synthétisé par la couche externe de la gaine d'Hertwig.",
+    "Sa matrice contient la sialoprotéine dentinaire.",
+    "Il est déposé après le dépôt de la prédentine qui se minéralise en dentine.",
+    "Sa matrice contient des glycoprotéines.",
+    "Il est synthétisé par les cellules du réticulum étoilé."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "2cca6abebb",
+   "n": 18,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la gaine d'Hertwig :",
+   "options": [
+    "Elle résulte de l'accolement de l'épithélium dentaire externe et du stratum intermedium.",
+    "Elle disparaît avant la formation du cément intermédiaire.",
+    "Elle progresse et prolifère en direction apicale.",
+    "Elle sera à l'origine de la formation de l'organe de l'émail.",
+    "C'est la structure épithéliale annulaire qui prolonge le sac folliculaire."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c5ac269bf2",
+   "n": 19,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos du cément fibrillaire extrinsèque acellulaire :",
+   "options": [
+    "Il contient des cémentocytes.",
+    "Il contient des fibres intrinsèques.",
+    "Il contient des fibroblastes.",
+    "Sa formation est lente.",
+    "Il recouvre l'émail au niveau du collet."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "7f2f763d5b",
+   "n": 20,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos du cément afibrillaire acellulaire :",
+   "options": [
+    "Il recouvre une partie de l'émail.",
+    "Il contient des fibres de collagène.",
+    "Il contient des fibres élastiques.",
+    "Il contient des cémentocytes.",
+    "Il se forme au contact de la dentine."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "83aee89131",
+   "n": 21,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de l'émail dentaire :",
+   "options": [
+    "C'est la structure la moins dure de l'organisme.",
+    "Il contient des fibres de réticuline.",
+    "Il est sécrété par les améloblastes.",
+    "C'est une structure très vascularisée.",
+    "C'est une structure d'origine mésenchymateuse."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ec9174242f",
+   "n": 22,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la protéine tuftéline :",
+   "options": [
+    "Elle est localisée au niveau des buissons de l'émail.",
+    "Elle est localisée dans la substance interprismatique.",
+    "Elle forme des nanosphères qui séparent les cristaux.",
+    "Elle est localisée au niveau des tubules dentinaires.",
+    "Elle est localisée au niveau des prismes de l'émail."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "2b4b42f558",
+   "n": 23,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la première couche de matrice de l'émail :",
+   "options": [
+    "Elle est sécrétée directement au contact de la gaine d'Hertwig.",
+    "Elle est sécrétée par les odontoblastes.",
+    "C'est une couche prismatique externe.",
+    "Elle ne contient pas de cristaux d'hydroxyapatite.",
+    "C'est une couche aprismatique interne."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "26cc40a929",
+   "n": 24,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des bandes de Hunter-Schreger :",
+   "options": [
+    "Elles correspondent à la quantité d'émail formée par un odontoblaste en une journée.",
+    "Ce sont des lignes de croissance qui traduisent la formation par couches de l'émail.",
+    "Elles représentent des rangées de prismes sectionnées soit transversalement, soit longitudinalement.",
+    "Elles correspondent à la quantité de dentine formée par des améloblastes en plusieurs jours.",
+    "Elles correspondent à la quantité d'émail formée par des améloblastes en plusieurs jours."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8ca3fe213c",
+   "n": 25,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des périkymaties :",
+   "options": [
+    "Ce sont des stries de Retzius causées par le stress de la naissance.",
+    "Ce sont des ondulations observées à la surface de l'émail.",
+    "Elles se forment lorsque les stries de Retzius arrivent à la surface de la dentine.",
+    "Ce sont des défauts linéaires qui partent de la surface de l'émail et se dirigent vers la JAD.",
+    "Ce sont des structures arborescentes qui se trouvent au niveau de la JAD."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1d8ea94fd6",
+   "n": 26,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la dentine :",
+   "options": [
+    "Plus la dent vieillit, plus elle se déminéralise.",
+    "Elle est plus minéralisée que l'émail.",
+    "Elle est composée à plus de 3 % de collagène de type IV.",
+    "Elle est moins minéralisée que l'os ou le cartilage.",
+    "Sa surface interne est en contact avec la pulpe."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "18cdbc48e0",
+   "n": 27,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la structure histologique de la dentine :",
+   "options": [
+    "Le manteau dentinaire recouvre la dentine circumpulpaire.",
+    "Le manteau dentinaire comprend les tubules dentinaires.",
+    "La dentine primaire est élaborée en cas d'agression pathologique.",
+    "La dentine tertiaire n'est pas séparée de la dentine secondaire par la ligne de démarcation.",
+    "La dentine secondaire est élaborée en cas d'agression pathologique."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e164cd3561",
+   "n": 28,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos du manteau dentinaire :",
+   "options": [
+    "Il est tubulaire.",
+    "Il est pauvre en protéoglycanes.",
+    "Il contient des phosphophoryines.",
+    "Il est moins minéralisé que la dentine circumpulpaire.",
+    "Les fibres de collagène sont parallèles à la JED."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "77a4c46f17",
+   "n": 29,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos de la dentine péritubulaire :",
+   "options": [
+    "Les cristaux d'hydroxyapatite ne présentent pas d'orientation préférentielle.",
+    "Les cristaux d'hydroxyapatite sont parallèles aux fibres de collagène.",
+    "C'est la dentine qui sépare les unités métaboliques dentinaires.",
+    "Elle est moins minéralisée que la dentine intertubulaire.",
+    "Elle contient une grande quantité de fibres de collagène."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "078c7b88d2",
+   "n": 30,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "À propos des tubules dentinaires primaires :",
+   "options": [
+    "Leur diamètre augmente en allant de la jonction dentine-pulpe vers la surface.",
+    "Leur diamètre diminue en allant de la jonction dentine-pulpe vers la surface.",
+    "Leur nombre augmente en allant de la jonction dentine-pulpe vers la surface.",
+    "Ils contiennent des cristaux d'hydroxyapatite.",
+    "Ils se ramifient en arrivant à proximité de la pulpe dentaire."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "52718b06f5",
+   "n": 31,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "Dans la pulpe dentaire :",
+   "options": [
+    "Les fibroblastes sont responsables des propriétés neurosensorielles.",
+    "La dentine réparatrice est formée par les odontoblastes embryonnaires.",
+    "Les cellules dendritiques sont responsables des propriétés sensorielles.",
+    "La dentine réparatrice est formée par les odontoblastes de remplacement.",
+    "Les cellules dendritiques sont responsables des fonctions nutritives."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-07"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "67f6da8798",
+   "n": 32,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "Dans la pulpe dentaire :",
+   "options": [
+    "Le réseau lymphatique est formé par de petits vaisseaux issus du ganglion cervical supérieur.",
+    "Les anastomoses artério-veineuses permettent la diffusion du processus inflammatoire.",
+    "La vascularisation sanguine est assurée par des branches issues de l'artère pulmonaire.",
+    "Les cellules dendritiques fixent les antigènes protéiques étrangers de manière spécifique.",
+    "La vascularisation sanguine est assurée par des branches issues de l'artère alvéolaire."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-07"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "81b53cbd45",
+   "n": 33,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "Dans la pulpe dentaire :",
+   "options": [
+    "Les fibres sensitives sont issues du ganglion cervical supérieur.",
+    "Les fibres nerveuses sympathiques sécrètent la substance P.",
+    "Le plexus de Raschkow est formé au niveau de la prédentine.",
+    "Le plexus marginal prédentinaire se forme au moment de l'éruption de la dent.",
+    "Les fibres sensitives sont issues du nerf trijumeau."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-07"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "36fee36000",
+   "n": 41,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "Le desmodonte :",
+   "options": [
+    "Est la seule structure histologique du système d'attache.",
+    "Est une structure calcifiée autour de la dent.",
+    "Contient des cellules souches capables de régénérer l'ensemble du parodonte.",
+    "Permet aux implants dentaires ostéo-intégrés un attachement souple.",
+    "Ses fibres sont orientées parallèlement à l'axe de la dent."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "931d7d474e",
+   "n": 42,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "Suite à une force de translation dentaire :",
+   "options": [
+    "La surface osseuse en direction du mouvement est une zone en tension.",
+    "La surface osseuse en direction du mouvement est une zone d'apposition osseuse.",
+    "La surface osseuse de la zone de pression présente des géodes lacunaires de résorption osseuse entourées d'ostéoblastes.",
+    "La zone de tension est une zone d'apposition osseuse.",
+    "Le parodonte ne répond pas."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "dac1306be7",
+   "n": 43,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "L'ostéon :",
+   "options": [
+    "Est un ensemble de lamelles osseuses concentriques autour d'un canal neurovasculaire.",
+    "Est la structure de base de l'os spongieux.",
+    "Est constitué par la juxtaposition de plusieurs couches d'ostéoclastes.",
+    "Est la structure de base de l'os trabéculaire.",
+    "Est non vascularisé."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c433f50c57",
+   "n": 44,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "Le cément :",
+   "options": [
+    "Est une structure histologique non vascularisée.",
+    "A un haut potentiel de remodelage.",
+    "Est une surface continue qui ne permet pas de communication entre l'endodonte et le parodonte.",
+    "Est attaché à l'os alvéolaire par une attache épithélio-conjonctive.",
+    "Sa face externe est lisse."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "355f03798d",
+   "n": 45,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2018-histo-physio",
+   "stem": "L'ostéoclaste :",
+   "options": [
+    "Est une cellule mononucléée.",
+    "Est d'origine hématopoïétique.",
+    "Est une cellule ronde à contour régulier.",
+    "Sa fonction principale est la production des fibres de collagène.",
+    "Est encapsulé dans une logette intra-osseuse appelée ostéoplaste."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "HE-09"
    ],
    "qNotes": [
     {
@@ -6019,6 +7173,976 @@
    ]
   },
   {
+   "id": "df40db4243",
+   "n": 1,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Un matériau composite est un matériau :",
+   "options": [
+    "De restauration dentaire définitive.",
+    "Qui peut être placé chez un patient avec une mauvaise hygiène.",
+    "Composé d’oxyde de zinc eugénol et d’acide polyalkénolique.",
+    "Composé de charges minérales et d’une matrice organique.",
+    "Composé d’un squelette de charges inorganiques et d’une matrice Bis-GMA."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "37ba258163",
+   "n": 2,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Parmi les composants du matériau composite on retrouve :",
+   "options": [
+    "Des silicates de verres.",
+    "Des inhibiteurs de prise.",
+    "Des initiateurs photosensibles.",
+    "Des diluants ou contrôleurs de viscosité.",
+    "Des charges de quartz, de céramique ou de verre."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "654e0301eb",
+   "n": 3,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Un matériau composite micro-chargé :",
+   "options": [
+    "Se caractérise par une excellente aptitude au polissage.",
+    "Présente les propriétés mécaniques les plus performantes par rapport aux autres familles de composites.",
+    "Les micro-charges sont des charges de silices.",
+    "Les micro-charges sont principalement des charges de céramique.",
+    "Est un composite où l’on retrouve des charges de quartz."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "34043b0cb0",
+   "n": 4,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "L’adhérence à l’émail du matériau composite se base sur :",
+   "options": [
+    "L’application sur la surface de l’émail d’un agent mouillant sans appliquer une solution acide avant.",
+    "Principalement, une adhérence mécanique.",
+    "Sur un mordançage acide qui crée des anfractuosités de 20 µm au niveau des coeurs des prismes.",
+    "Sur l’application sur la surface de l’émail d’une solution aqueuse acide puis d’un agent mouillant.",
+    "Sur un mordançage acide qui crée des anfractuosités de 20 µm au niveau de la gaine des prismes. 5. **La toxicité directe des matériaux composites :** A. Peut être liée au manque d’étanchéité. B. C’est l’élément résineux qui est responsable de cette toxicité. C. Est plus considérable quand le fond de la cavité est à proximité pulpaire. D. Les composites pauvres en charges sont les moins dangereux. E. Est présente quand la polymérisation est insuffisante."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "cf190852cb",
+   "n": 5,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "La toxicité directe des matériaux composites :",
+   "options": [
+    "Peut être liée au manque d’étanchéité.",
+    "C’est l’élément résineux qui est responsable de cette toxicité.",
+    "Est plus considérable quand le fond de la cavité est à proximité pulpaire.",
+    "Les composites pauvres en charges sont les moins dangereux.",
+    "Est présente quand la polymérisation est insuffisante."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "8fd3f2e135",
+   "n": 6,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Le mercure dans les amalgames dentaires :",
+   "options": [
+    "Fait partie intégrante du matériau après la réaction d’amalgamation.",
+    "Fait partie intégrante du matériau avant la réaction d’amalgamation.",
+    "La libération de vapeurs de mercure peut survenir, lors de la condensation des amalgames.",
+    "La libération de vapeurs de mercure peut survenir, lors de la dépose des amalgames.",
+    "Peut traverser la peau et causer une intoxication au mercure avant sa prise."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "1c12932afc",
+   "n": 7,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Lors de la dépose d’un amalgame dentaire, il faut :",
+   "options": [
+    "Placer une digue et vous assurer que le patient ne va pas avaler des débris d’amalgame.",
+    "Placer du coton salivaire, si quelques débris passent dans la gorge du patient, ce n’est pas très grave.",
+    "Jeter l’amalgame déposé dans la poubelle.",
+    "Le récupérer, le garder dans un flacon étanche en toute position pour le donner à une société de gestion des déchets.",
+    "Aérer la salle de soins, après la dépose, c’est important pour ne pas inhaler les vapeurs de mercure dégagées."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "9f12ba085c",
+   "n": 8,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Parmi les facteurs augmentant la libération du mercure des amalgames :",
+   "options": [
+    "Machouiller des chewing-gum.",
+    "Le brossage dentaire.",
+    "Prendre une boisson fraîche.",
+    "Le bruxisme.",
+    "Certaines étapes cliniques telles que le polissage."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "c70bf4740a",
+   "n": 9,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "L’hydroxyde de calcium :",
+   "options": [
+    "C’est la chaux vive.",
+    "Peut être appelé chaux hydratée, chaux éteinte ou chaux délitée.",
+    "Se présente sous forme d’une poudre grise.",
+    "Se présente sous forme d’une poudre blanche pour la forme commerciale.",
+    "Peut être mélangé à un liquide stérile."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "cb0d755bf9",
+   "n": 10,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "L’hydroxyde de calcium est utilisé en dentisterie pour les indications suivantes.",
+   "options": [
+    "Un coiffage pulpaire direct : la forme commerciale peut être placée directement sur la pulpe.",
+    "Un coiffage dentino-pulpaire, la forme commerciale peut être placée seule quand l’épaisseur de la dentine résiduelle dépasse 2mm.",
+    "Un coiffage pulpaire indirect, la forme commerciale peut être placée seule quand l’épaisseur de la dentine résiduelle est de 0,5mm.",
+    "Un coiffage pulpaire indirect, la forme magistrale est placée en premier puis protégée par la forme commerciale, quand l'épaisseur de la dentine résiduelle est de 0,5mm.",
+    "Un coiffage pulpaire direct : la forme magistrale est placée directement sur la pulpe puis protégée par la forme commerciale."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "acb3f4c675",
+   "n": 11,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Pour une apexogénèse, on peut utiliser :",
+   "options": [
+    "L’hydroxyde de calcium sur la pulpe radiculaire car elle est toujours vivante.",
+    "L’hydroxyde de calcium au niveau de l’apex car la pulpe est nécrosée.",
+    "De l’hydroxyde de calcium pur.",
+    "De l’hydroxyde de calcium durcissant.",
+    "Aucune réponse n’est juste."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "d92de6c17e",
+   "n": 12,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "L’hydroxyde de calcium peut provoquer lors de son action sur la pulpe :",
+   "options": [
+    "Une destruction de l’os alvéolaire.",
+    "Une nécrose de la couche superficielle pulpaire.",
+    "Une nécrose de tout le tissu pulpaire.",
+    "Une zone de nécrose de coagulation de \\(1 \\div 1,5 \\, \\text{mm}) d’épaisseur.",
+    "Une matrice fibro-cicatricielle induite par le fibroblaste."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "4957167055",
+   "n": 13,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Le ZOE ou Oxyde de zinc eugénol :",
+   "options": [
+    "Est un ciment d’obturation organo-minéral.",
+    "Présente un pH moyen de 13.",
+    "A un pH qui avoisine 7 et ne présente pas d’agressivité pulpaire.",
+    "La contraction au cours de la prise est importante.",
+    "La conductivité thermique de l’oxyde de zinc eugénol est faible."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "a5fb51b501",
+   "n": 14,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Parmi les utilisations de l’Oxyde de zinc eugénol en dentisterie, nous pouvons citer :",
+   "options": [
+    "Fond de cavité sous les composites dentaires.",
+    "Matériau d’empreinte chez un patient denté (qui a des dents).",
+    "Pansement chirurgical en parodontologie.",
+    "Pansement provisoire.",
+    "Matériau pour obturation canalaire en endodontie."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "44e3f002db",
+   "n": 15,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Les silicates de calcium utilisés en dentisterie :",
+   "options": [
+    "Ont été inspirés de ciments utilisés dans le domaine des travaux publiques.",
+    "Sont issus du ciment de Portland.",
+    "L’oxyde de zinc eugénol et les composites font partie de cette famille.",
+    "Le MTA fait partie de la famille des silicates de calcium.",
+    "On peut les appeler également ciments tri-calciques."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "fea58ff49f",
+   "n": 16,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Le MTA :",
+   "options": [
+    "Est composé principalement de calcium, phosphate, silice et oxygène.",
+    "Peut se présenter sous forme de poudre grise ou blanche.",
+    "A un temps de prise moyen de 12 minutes.",
+    "A un temps de prise moyen de 170 minutes.",
+    "On doit observer une étape de polissage après sa mise en place."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "3680c68996",
+   "n": 17,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Le Biodentine est un matériau qui :",
+   "options": [
+    "Présente une bioactivité.",
+    "Induit la stimulation du tissu pulpaire et a un pouvoir dentinogène.",
+    "Peut stimuler la formation du tissu osseux.",
+    "Va durcir selon une réaction de chélation. ✓.",
+    "Va libérer, au cours de sa réaction de prise des ions d’hydroxyde de calcium."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "7839579f50",
+   "n": 18,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Parmi les propriétés du MTA, on retrouve :",
+   "options": [
+    "Un pH neutre.",
+    "Une bonne étanchéité après sa prise.",
+    "Un effet antibactérien à cause de son pH alcalin (12,5).",
+    "Prise en présence de sang ou d’humidité.",
+    "Induction de tissu minéralisé."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "d5aa2df0cc",
+   "n": 19,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Le MTA peut être utilisé dans les situations cliniques suivantes :",
+   "options": [
+    "Un coiffage indirect.",
+    "Un coiffage direct.",
+    "L’apexogenèse.",
+    "L’apexification.",
+    "Une résorption radiculaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "52cf425b87",
+   "n": 20,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-01-restaurations-posterieures",
+   "stem": "Le Biodentine présente :",
+   "options": [
+    "Une résistance à la dissolution avant sa prise.",
+    "Une résistance à la compression suffisante 253,2 Mpa.",
+    "Une étanchéité insuffisante.",
+    "Une résistance à la flexion importante.",
+    "Une biocompatibilité démontrée. ---."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "1566cfe08a",
+   "n": 1,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Quels métaux rentrent dans la composition des amalgames dentaires ?",
+   "options": [
+    "Le mercure (Hg) métal liquide à température ambiante.",
+    "Le zinc (Zn).",
+    "Le molybdène (Mo).",
+    "L'argent (Ag).",
+    "L'indium (In)."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "a8ca6e8dc1",
+   "n": 2,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Les amalgames dentaires présentent un inconvénient majeur : la libération de mercure. Cette libération se fait dans laquelle des situations suivantes ?",
+   "options": [
+    "Lors de la dépose des amalgames.",
+    "Chez les bruxomanes et les personnes qui mâchent du chewing-gum.",
+    "La libération de mercure est importante après la prise du matériau.",
+    "Lors des étapes de condensation et de polissage.",
+    "Est plus importante avec les amalgames gamma 2."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "fa227d7e0e",
+   "n": 3,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Une patiente consulte pour un amalgame défectueux qui doit être remplacé. Lors de la dépose (enlèvement), vous vous assurez que :",
+   "options": [
+    "La patiente n'est pas enceinte.",
+    "La digue est placée et est bien étanche.",
+    "Votre assistante porte un masque, des lunettes et des gants.",
+    "La salle est ventilée.",
+    "Toutes les réponses sont correctes."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "54d8404607",
+   "n": 4,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Les dernières années ont connu une polémique autour de l'utilisation des amalgames dentaires, ce qui a conduit à une réduction de leur utilisation. Quelles raisons ont poussé à utiliser de moins en moins les amalgames ?",
+   "options": [
+    "Ils contiennent de l'argent (Ag).",
+    "Ils contiennent du plomb (Pb).",
+    "Ces matériaux sont responsables de la maladie de Minamata.",
+    "La toxicité avant la prise des amalgames pour vous (praticien) et votre assistante.",
+    "Le mercure est aussi toxique pour le praticien que pour le patient."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "5ffa10d8b2",
+   "n": 5,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Quelle solution proposez-vous pour gérer les déchets des amalgames dentaires ?",
+   "options": [
+    "Réserver des récipients étanches et les donner une fois remplis de déchets d'amalgames à des sociétés de gestion de déchets.",
+    "Utiliser la digue systématiquement, elle permet de récupérer les excès du matériau qui sera mis directement dans un récipient de collecte de déchets.",
+    "Doivent être jetés dans une décharge publique.",
+    "Doivent être jetés dans les égouts.",
+    "Sont récupérés et donnés au patient à sa sortie du cabinet."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "df4e6b5932",
+   "n": 6,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Comment pouvez-vous définir les matériaux composites ?",
+   "options": [
+    "Ce sont des matériaux qui durcissent par polyaddition (matrice résineuse).",
+    "Ils sont composés d'une phase inorganique.",
+    "Ce sont des matériaux qui contiennent des charges et de l'agent de couplage.",
+    "Ce sont des matériaux composés d'une matrice organique, de charges minérales et d'un silane.",
+    "Ce sont des matériaux composés d'une matrice, de charge minérale et d'un silane."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "273d36789c",
+   "n": 7,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Comment pouvez-vous définir la matrice résineuse des matériaux composites ?",
+   "options": [
+    "C'est le composant chimiquement actif.",
+    "C'est l'élément dont la réaction de prise est une réaction de polymérisation.",
+    "Le Bis-GMA est la molécule la plus utilisée.",
+    "Est l'élément responsable de la toxicité du matériau.",
+    "Le maillon fort du matériau."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "bd6c634546",
+   "n": 8,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Quelles propriétés caractérisent la matrice résineuse des matériaux composites ?",
+   "options": [
+    "La matrice résineuse est le composant qui présente les propriétés mécaniques les plus importantes.",
+    "La matrice résineuse est une masse plastique avant la polymérisation.",
+    "La matrice résineuse a une stabilité de volume après la réaction de polymérisation.",
+    "La matrice résineuse est responsable de l'absorption hydrique du matériau.",
+    "Est le composant du matériau qui présente une dureté élevée."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "3fd10c3f00",
+   "n": 9,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Parmi les propriétés physiques des matériaux composites, que pouvez-vous citer ?",
+   "options": [
+    "Une expansion thermique 2 à 6 fois supérieure à celle de l'émail dentaire.",
+    "La conductivité thermique est similaire aux tissus dentaires.",
+    "Une bonne aptitude au polissage.",
+    "Une porosité plus importante des composites hybrides photopolymérisables.",
+    "L'absorption hydrique importante des composites macro-chargés."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "bbd5a1d674",
+   "n": 10,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "L'aptitude au polissage des matériaux composites est une propriété intéressante qui :",
+   "options": [
+    "Permet d'obtenir un aspect lisse de la surface du composite.",
+    "Permet de réduire l'accumulation de plaque.",
+    "Est une propriété intéressante que l'on retrouve surtout dans la famille des macro-chargés et hybrides ( &gt; 10 µm).",
+    "Améliore les propriétés esthétiques du matériau.",
+    "Reste facile à réaliser quand le composite est placé en sous gingival."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "127794db79",
+   "n": 11,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Parmi les propriétés de l'hydroxyde de calcium que vous connaissez, que pouvez-vous citer ?",
+   "options": [
+    "C'est un matériau qui présente une solubilité augmentée par la présence d'alcool et de sucre (saccharose).",
+    "Il est très peu soluble dans l'eau.",
+    "En milieu aqueux, il libère des ions hydroxyles au contact des tissus dentaires.",
+    "A une action antibactérienne liée à la réaction inflammatoire.",
+    "A une action hémostatique."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "e2e2e74bbf",
+   "n": 12,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Quelles sont les présentations commerciales de l'hydroxyde de calcium que vous connaissez ?",
+   "options": [
+    "En poudre seule (forme magistrale).",
+    "En seringue (hydroxyde de calcium pur).",
+    "Sous forme de 2 tubes (base + catalyseur).",
+    "En capsule.",
+    "Toutes les réponses sont correctes."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "66fe449ff6",
+   "n": 13,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "L'hydroxyde de calcium :",
+   "options": [
+    "Provient de la résine du composite.",
+    "Provient de la réaction de durcissement des ciments au silicate.",
+    "Appelé chaux vive.",
+    "Formule chimique Ca(OH)₂.",
+    "N'est pas toxique pour la pulpe dentaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "0c8b1f986e",
+   "n": 14,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Dans la famille des silicates de calcium, que retrouvez-vous comme matériaux ?",
+   "options": [
+    "La Biodentine.",
+    "Le ciment de Portland.",
+    "Le MTA.",
+    "L'hydroxyde de calcium.",
+    "Les ciments verres ionomères."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "733462163a",
+   "n": 15,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Le MTA est un matériau que l'on peut utiliser dans certaines situations cliniques. Quelles sont les indications de ce matériau ?",
+   "options": [
+    "Obturation d'une cavité de l'émail.",
+    "Résorptions radiculaires.",
+    "Traitement d'apexogenèse.",
+    "Apexification.",
+    "Coiffage pulpaire direct."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "c490a3f2f4",
+   "n": 16,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Le MTA utilisé en dentisterie : Quelles sont ses propriétés ou actions ?",
+   "options": [
+    "Radio-opacité inférieure à celle de l'émail et dentine.",
+    "Pas d'effets sur les tissus dentaires.",
+    "Anti-bactérien.",
+    "Peut durcir en milieu humide.",
+    "Peut faire sa prise en présence de sang."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "51b6db2fb1",
+   "n": 17,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "La Biodentine est un matériau que l'on peut utiliser dans différentes situations cliniques. Quels sont les composants de ce matériau ?",
+   "options": [
+    "Silicate tricalcique.",
+    "Charges de verre.",
+    "Carbonates de calcium.",
+    "Oxyde de zinc.",
+    "Chlorure de calcium."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "e3b20bd119",
+   "n": 18,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Quelles sont les propriétés de Biodentine ?",
+   "options": [
+    "Induit la formation de tissus dentaires.",
+    "A une faible résistance à la flexion.",
+    "Présente une faible solubilité.",
+    "Toxicité vis à vis de la pulpe dentaire.",
+    "Antibactérien."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "17f395ff92",
+   "n": 19,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Le ZOE :",
+   "options": [
+    "Présente une forte dégradation hydrolytique (taux de solubilité élevé entre 0,02 et 0,1%).",
+    "A un pH moyen de 7.",
+    "Est un bon conducteur thermique.",
+    "Peut être utilisé en fond de cavité sous les composites.",
+    "Peut être utilisé en fond de cavité sous les amalgames."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "487f52e5b1",
+   "n": 20,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2022-06-restaurations-posterieures",
+   "stem": "Le ciment Oxyde de zinc eugénol :",
+   "options": [
+    "Est un matériau d'obturation définitive.",
+    "Peut être utilisé comme obturation provisoire.",
+    "L'IRM est un ZOE auquel on a ajouté des accélérateurs de prise.",
+    "Peut être utilisé comme ciment d'obturation canalaire.",
+    "Peut être utilisé comme pansement chirurgical.."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "24acaa2bd5",
+   "n": 1,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Quel est le constituant principal du plâtre dentaire ?",
+   "options": [
+    "L'hémihydrate de sulfate de sodium.",
+    "L’hémihydrate de sulfate de magnésium.",
+    "L'hémihydrate de sulfate d’aluminium.",
+    "L'hémihydrate de sulfate de calcium."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "9316e234c4",
+   "n": 2,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Le plâtre dentaire peut être utilisé comme :",
+   "options": [
+    "Matériau à empreinte.",
+    "Matériau de restauration.",
+    "Matériau de réplique ou de moulage.",
+    "Liant dans les revêtements."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "56c9c81597",
+   "n": 3,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Quel type de plâtre est utilisé pour la prise d’empreinte chez un patient édenté complet ?",
+   "options": [
+    "Plâtre type I.",
+    "Plâtre type II.",
+    "Plâtre type III.",
+    "Plâtre type IV."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "0a4eb9d618",
+   "n": 4,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Pour préparer correctement le plâtre pierre, il convient :",
+   "options": [
+    "De verser la poudre en premier, puis ajouter l’eau.",
+    "De laisser la poudre s’imbiber pendant 15 à 30 secondes.",
+    "De rechercher lors du malaxage une consistance de type mastic.",
+    "D’ajouter de la poudre en excès pour accélérer la prise."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "c380ac773a",
+   "n": 5,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Les cires dentaires présentent les propriétés suivantes :",
+   "options": [
+    "Un caractère insipide.",
+    "Une thermoplasticité.",
+    "Une expansion lors du refroidissement.",
+    "Une inertie chimique Scanné avec CamScanner."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "ca8f66bce0",
+   "n": 6,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Les cires utilisées pour la réalisation des bourrelets d’occlusion sont :",
+   "options": [
+    "Les cires collantes.",
+    "Les cires de fonderie.",
+    "Les cires d’occlusion.",
+    "Les mélanges à empreinte thermoplastiques réversibles anciens."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "0b054157c4",
+   "n": 7,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Quel type de revêtement compensateur est utilisé lors de la coulée des alliages Ni-Cr ?",
+   "options": [
+    "À liant plâtre.",
+    "À liant silicique.",
+    "À liant phosphate.",
+    "À liant alumine."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "05ec0a33e7",
+   "n": 8,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Le rôle principal du substrat réfractaire dans un revêtement compensateur est :",
+   "options": [
+    "De favoriser la fluidité du métal en fusion.",
+    "D’assurer l’expansion thermique du revêtement.",
+    "D'augmenter la résistance du revêtement aux hautes températures.",
+    "De faciliter le démoulage de la pièce métallique."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-08"
+   ]
+  },
+  {
+   "id": "ecdd261e34",
+   "n": 9,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Les alliages précieux :",
+   "options": [
+    "Contiennent plus de 50 % de métaux précieux dans leur composition.",
+    "Ont une conductivité thermique inférieure à celle des alliages non précieux.",
+    "Sont classés selon leur dureté.",
+    "Ont un module d’élasticité inférieur à celui des alliages non précieux."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "f173986665",
+   "n": 10,
+   "topic": "restaurations-fixees",
+   "source": "fmd-pf-blanc-benfaida-restaurations-fixees",
+   "stem": "Les alliages à base de cobalt-chrome :",
+   "options": [
+    "Présentent une excellente rigidité même sous faible épaisseur.",
+    "Offrent une bonne tolérance biologique.",
+    "Permettent la réalisation de châssis métalliques.",
+    "Ont une faible dureté par rapport aux autres alliages à base de nickel-chrome."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
    "id": "57de339b62",
    "n": 1,
    "topic": "restaurations-posterieures",
@@ -7828,6 +9952,3166 @@
    "key": "proposed",
    "c": [
     "PF-10"
+   ]
+  },
+  {
+   "id": "110493c2c1",
+   "n": 1,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "Les tests thermiques réalisés lors d'un examen clinique:",
+   "options": [
+    "Se font sur des dents humides.",
+    "Sont réalisés au niveau coronaire.",
+    "Sont réalisés au niveau cervical.",
+    "Sont pratiqués après avoir isolé les dents.",
+    "Sont réalisés sur des dents controlatérales en premier."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-03"
+   ]
+  },
+  {
+   "id": "11aad9567c",
+   "n": 2,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "Parmi les facteurs étiologiques des caries corono-radiculaires, on cite :",
+   "options": [
+    "La mauvaise hygiène bucco-dentaire.",
+    "La récession gingivale.",
+    "L'hyposialie pathologique.",
+    "L'hypersialie physiologique.",
+    "Prothèses inadaptées."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "013c41decc",
+   "n": 3,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "Les traitements inadaptees pouvant induire de caries corono-radiculaires:",
+   "options": [
+    "Appareillages fixes orthodontiques mal conçus.",
+    "Couronne prothétique non etanche ou débordante.",
+    "Crochets de prothèse amovible mal realise8.",
+    "Obturation coronaire occlusale debordante.",
+    "Obturation cervicale ou proximale défectueuse."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "4302385a5e",
+   "n": 4,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "La face la plus touchee dans les caries corono-radiculaires",
+   "options": [
+    "La face distale.",
+    "La face palatine.",
+    "La face vestibulaire.",
+    "La face mesiale.",
+    "La face linguale."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "8b2132c778",
+   "n": 5,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "La carie corono-radiculaires est",
+   "options": [
+    "Plus profonde que larges.",
+    "Plus large que profonde.",
+    "Généralement a progression lente.",
+    "Peut-etre sus gingivale.",
+    "Responsable parfois d'hypersensibilité dentaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "2524f8db74",
+   "n": 6,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "Les lesions non carieuses",
+   "options": [
+    "Ont une origine microbienne.",
+    "Peuvent être physiologiques.",
+    "Sont de diagnostic difficile.",
+    "Peuvent être liées à une origine chimique ou mécanique.",
+    "Nécessitent un traitement étiologique."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "59b4582db5",
+   "n": 7,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-corr-pathologies",
+   "stem": "Parmi les étiologies des dyschromies des dents dépulpées, on cite:",
+   "options": [
+    "Une hémorragie lors d'un traitement endodontique.",
+    "Une nécrose pulpaire.",
+    "L'utilisation des escarotiques.",
+    "Une percolation marginale.",
+    "L'administration des tétracyclines avant 8 ans."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "fba1b342cf",
+   "n": 1,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-ex-pathologies",
+   "stem": "Exemple QCM : Pathologie dentaire La lésion carieuse corono-radiculaire:",
+   "options": [
+    "Peut ntéresser l’émail et la dentine.",
+    "Peut être juxta ou sous gingivale.",
+    "Peut être à ras de la gencive marginale.",
+    "A toujours un accès facile.",
+    "Intéresse le cément uniquement."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "81c4ac1c4e",
+   "n": 2,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-ex-pathologies",
+   "stem": "L’abrasion est :",
+   "options": [
+    "Une perte de tissus dentaires par contacts répétés avec un corps étranger.",
+    "Généralement symétrique.",
+    "Une lésion non carieuse.",
+    "Une usure dentaire.",
+    "Liée à une dissolution chimique."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "9674f57dfc",
+   "n": 3,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-ex-pathologies",
+   "stem": "La perméabilité dentinaire:",
+   "options": [
+    "Est liée à l'existence de microcanaux nommés tubuli.",
+    "Est liée à la présence des pores au niveau de l’émail.",
+    "Permet des échanges hydro-ioniques entre la pulpe et la dentine.",
+    "Fait appel au phénomène de diffusion.",
+    "Fait appel au phénomène de filtration."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-04"
+   ]
+  },
+  {
+   "id": "2e4ce5acd0",
+   "n": 4,
+   "topic": "pathologies",
+   "source": "fmd-pt-karami-ex-pathologies",
+   "stem": "Parmi les structures apparaissant radio claires sur une rétro-alvéoalmire, on cite :",
+   "options": [
+    "La pulpe.",
+    "La dentine.",
+    "La carie amélaire.",
+    "La carie dentinaire.",
+    "L’os."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PT-03"
+   ]
+  },
+  {
+   "id": "cf5c292844",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "L'appareil manducateur est une unité fonctionnelle composée de :",
+   "options": [
+    "L'unité articulaire (les ATM).",
+    "L'unité dentaire (les arcades et le parodonte).",
+    "L'unité neuromusculaire.",
+    "L'unité esthétique uniquement."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e25a47f8f7",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Le disque articulaire de l'articulation temporo-mandibulaire (ATM) :",
+   "options": [
+    "Est une structure biconcave.",
+    "Est dépourvu de vaisseaux et de nerfs dans sa zone centrale.",
+    "Assure la congruence entre les surfaces osseuses.",
+    "Est constitué de cartilage hyalin pur."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "450ef773f6",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Quels muscles participent à l'élévation de la mandibule ?",
+   "options": [
+    "Le muscle masséter.",
+    "Le muscle temporal.",
+    "Le muscle ptérygoïdien médial.",
+    "Le muscle digastrique (chef antérieur)."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "94a37e04c3",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Les récepteurs desmodontaux (du ligament parodontal) permettent :",
+   "options": [
+    "De détecter des surépaisseurs de 0,03 mm.",
+    "De déclencher des réflexes d'évitement (nociceptifs).",
+    "D'informer le système nerveux sur la pression exercée sur les dents.",
+    "De réguler la température de la pulpe."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "13b9ffb92c",
+   "n": 5,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "La courbe de Spee se définit comme :",
+   "options": [
+    "Une courbe d'occlusion sagittale.",
+    "Une courbe à concavité supérieure.",
+    "Une courbe reliant les pointes cuspidiennes des dents postérieures.",
+    "Une courbe transversale reliant les dents droite et gauche."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "5861889ca7",
+   "n": 6,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Concernant la courbe de Wilson :",
+   "options": [
+    "Elle s'observe dans le plan frontal (transversal).",
+    "Elle présente une concavité supérieure.",
+    "Elle relie les pointes cuspidiennes vestibulaires et linguales des dents homologues.",
+    "Elle est identique à la courbe de Spee."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "a14d9f4e12",
+   "n": 7,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Le point de contact interproximal a pour fonctions de :",
+   "options": [
+    "Stabiliser les dents sur l'arcade.",
+    "Protéger la papille gingivale contre le tassement alimentaire.",
+    "Favoriser la migration mésiale physiologique.",
+    "Répartir les forces de mastication sur l'arcade."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "ad559d0950",
+   "n": 8,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "L'Occlusion en Intercuspidie Maximale (OIM) est :",
+   "options": [
+    "La position où le nombre de contacts dentaires est maximum.",
+    "La position de calage de la mandibule.",
+    "Utilisée lors de la phase terminale de la déglutition.",
+    "Une position toujours identique à la Relation Centrée."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "b40bd617fb",
+   "n": 9,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Les cuspides d'appui (ou de support) sont les suivantes :",
+   "options": [
+    "Cuspides vestibulaires supérieures.",
+    "Cuspides palatines supérieures.",
+    "Cuspides vestibulaires inférieures.",
+    "Cuspides linguales inférieures."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "3958a747f2",
+   "n": 10,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Le surplomb (Overjet) se définit comme :",
+   "options": [
+    "Une distance verticale.",
+    "Une distance horizontale.",
+    "L'écart entre le bord libre supérieur et la face vestibulaire de l'incisive inférieure.",
+    "Une mesure exprimée en millimètres."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "7df0806ceb",
+   "n": 11,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Le recouvrement (Overbite) se définit comme :",
+   "options": [
+    "Une distance verticale.",
+    "La hauteur dont les incisives supérieures recouvrent les inférieures.",
+    "Une mesure prise dans le plan frontal.",
+    "Une mesure nulle dans le cas d'une béance."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "78e105c39e",
+   "n": 12,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "La Classe I molaire d'Angle est caractérisée par :",
+   "options": [
+    "La cuspide mésio-vestibulaire de la 16/26 en face du sillon vestibulaire de la 36/46.",
+    "Un rapport d'engrènement normal dans le sens mésio-distal.",
+    "Un décalage de la molaire supérieure vers l'arrière.",
+    "Une relation de bout-à-bout molaire."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "5a602e7a56",
+   "n": 13,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "La Relation Centrée (RC) est :",
+   "options": [
+    "Une position articulaire de référence.",
+    "Reproductible et transférable sur articulateur.",
+    "Indépendante des contacts dentaires.",
+    "Une position de forcée vers l'arrière."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "a9fc69c8ab",
+   "n": 14,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Le mouvement d'ouverture buccale physiologiquement normal :",
+   "options": [
+    "Commence par une rotation pure des condyles.",
+    "Comporte une phase secondaire de translation condylienne.",
+    "Est assuré par le muscle ptérygoïdien latéral.",
+    "Est un mouvement rectiligne simple."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e8a1b09f96",
+   "n": 15,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Lors d'un mouvement de propulsion :",
+   "options": [
+    "Le guidage est assuré par les dents antérieures.",
+    "On observe idéalement une désocclusion des dents postérieures.",
+    "Les molaires doivent rester en contact.",
+    "Les condyles se déplacent vers le bas et l'avant."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "0cf5921016",
+   "n": 16,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "La \"Fonction Canine\" en latéralité (diduction) implique :",
+   "options": [
+    "Un contact exclusif de la canine du côté travaillant.",
+    "Une désocclusion immédiate de toutes les autres dents.",
+    "Un contact du côté non-travaillant (équilibrage).",
+    "Une protection des dents postérieures contre les forces horizontales."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "f04118d9e1",
+   "n": 17,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "L'espace libre de repos :",
+   "options": [
+    "Est la différence entre la Dimension Verticale de Repos et celle d'Occlusion.",
+    "Mesure en moyenne 2 à 3 mm.",
+    "Est inexistant chez le sujet sain.",
+    "Est maintenu par le tonus des muscles."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "c37b4b7a04",
+   "n": 18,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Les embrasures sont des espaces :",
+   "options": [
+    "En forme de V s'ouvrant à partir du point de contact.",
+    "Servant de couloirs d'échappement aux aliments.",
+    "Contribuant à l'autonettoyage dentaire.",
+    "Uniquement situés du côté vestibulaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "fb7eb1f2b7",
+   "n": 19,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Les cuspides de protection (ou guides) ont pour rôle de :",
+   "options": [
+    "Maintenir la dimension verticale.",
+    "Écarter les tissus mous (joues, langue) pour éviter les morsures.",
+    "Participer au broyage des aliments.",
+    "Guider la mandibule vers l'OIM."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "32382af7aa",
+   "n": 20,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ2a-histo-physio",
+   "stem": "Une occlusion pathologique peut provoquer :",
+   "options": [
+    "Des facettes d'usure anormales.",
+    "Des myalgies (douleurs musculaires).",
+    "Des bruits articulaires (claquements).",
+    "Des mobilités dentaires RÉPONSES Question Réponses Correctes 1 A, B, C 2 A, B, C 3 A, B, C 4 A, B, C 5 A, B, C 6 A, B, C 7 A, B, D 8 A, B, C 9 B, C 10 B, C, D 11 A, B, D 12 A, B 13 A, B, C 14 A, B, C 15 A, B, D 16 A, B, D 17 A, B, D 18 A, B, C 19 B, D 20 A, B, C, D."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "9a8b9696d3",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L'occlusodontie est une spécialité qui étudie les relations entre :",
+   "options": [
+    "Les articulations temporo-mandibulaires (ATM).",
+    "Les muscles manducateurs.",
+    "Les structures dentaires.",
+    "La posture cranio rachidienne uniquement.",
+    "Uniquement les dents de sagesse."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e7a6f9bd9e",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L’appareil manducateur (AM) est impliqué dans les fonctions suivantes :",
+   "options": [
+    "La mastication et la déglutition.",
+    "La phonation et la respiration.",
+    "L'expression faciale.",
+    "La digestion gastrique.",
+    "L'équilibre postural."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "c0f51746e3",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Quelles structures composent l’appareil manducateur ?",
+   "options": [
+    "Le système ostéo-articulaire (ATM).",
+    "Le système musculaire.",
+    "Le système dentaire.",
+    "Le système neurosensoriel (coordination).",
+    "Le système vestibulaire de l'oreille interne."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "aeae31aa4b",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Concernant la terminologie, quelles affirmations sont exactes ?",
+   "options": [
+    "L’appareil manducateur est synonyme de \"stomatognathic system\".",
+    "Le \"masticatory system\" est une sous-partie du système stomatognathique.",
+    "Le terme \"appareil manducateur\" est privilégié dans la littérature francophone.",
+    "Le système masticateur n'inclut pas les muscles.",
+    "Ces termes désignent tous strictement la même chose sans nuance."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "6b1478e349",
+   "n": 5,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L’occlusion d’intercuspidie maximale (OIM) se définit par :",
+   "options": [
+    "Le maximum de contacts inter-arcades.",
+    "Une position de référence dentaire.",
+    "Une position de référence articulaire.",
+    "Un engrènement dentaire stable.",
+    "L'absence totale de contact dentaire."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "eb2dcfe321",
+   "n": 6,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L’occlusion en relation centrée (ORC) correspond à :",
+   "options": [
+    "Une situation condylienne de référence.",
+    "Une position où les condyles sont stables et symétriques dans les fosses glénoïdes.",
+    "Une relation de référence articulaire.",
+    "Une position adoptée lors de la mastication active.",
+    "Une position indépendante des contacts dentaires."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "edd20d8a40",
+   "n": 7,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La position de repos mandibulaire (PRP) est :",
+   "options": [
+    "Adoptée en l’absence de fonction volontaire.",
+    "Un reflet de l’équilibre musculaire tonique.",
+    "Caractérisée par un espace libre d’inocclusion.",
+    "Considérée comme une position stable en réhabilitation prothétique.",
+    "Utilisée comme repère pour évaluer la dimension verticale."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "026f9ef44e",
+   "n": 8,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La dimension verticale de l’occlusion (DVO) :",
+   "options": [
+    "Se mesure entre deux points de référence cutanés (nez/menton).",
+    "S'évalue lorsque les arcades sont en contact occlusal.",
+    "Est identique à la dimension verticale de repos (DVR).",
+    "Est supérieure à la DVR.",
+    "Permet d'évaluer l'espace libre d'inocclusion par différence avec la DVR."
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "6303c1a862",
+   "n": 9,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Une occlusion fonctionnelle se caractérise par :",
+   "options": [
+    "Un état d’équilibre stable entre dents, ATM et muscles.",
+    "L'absence de douleur et d'usure pathologique.",
+    "L'absence de contrainte articulaire.",
+    "Une classe I d'Angle obligatoire.",
+    "Des fonctions orales s'exerçant harmonieusement."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "dc83a65633",
+   "n": 10,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Une malocclusion fonctionnelle (ou de convenance) :",
+   "options": [
+    "Présente des anomalies (classe II, III, surplomb).",
+    "Ne présente pas de retentissement clinique notable.",
+    "Maintient l’équilibre neuromusculaire.",
+    "Est toujours associée à des douleurs articulaires.",
+    "Est visuellement parfaite mais biologiquement instable."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "bb4de1aa1e",
+   "n": 11,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Quels signes indiquent une malocclusion pathogène ?",
+   "options": [
+    "Douleurs musculaires ou articulaires.",
+    "Usure dentaire excessive.",
+    "Mobilité dentaire.",
+    "Déplacement articulaire non physiologique.",
+    "Présence de diastèmes sans douleur."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "797e695b74",
+   "n": 12,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Selon Peter Dawson, la qualité de l’occlusion dépend de :",
+   "options": [
+    "La classe dentaire uniquement.",
+    "La stabilité articulaire.",
+    "La stabilité musculaire.",
+    "L'alignement parfait des incisives.",
+    "L'absence de déplacement articulaire non physiologique pour atteindre l'OIM."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "49ca6113db",
+   "n": 13,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Quels sont les outils instrumentaux de diagnostic en occlusodontie ?",
+   "options": [
+    "L'articulateur et l'arc facial.",
+    "L'axiographie.",
+    "L'électromyographie (EMG).",
+    "Le T-Scan.",
+    "Le stéthoscope."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "6f9023c96e",
+   "n": 14,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L'approche systémique en occlusodontie implique :",
+   "options": [
+    "L'interdépendance fonctionnelle des éléments de l'AM.",
+    "Le respect de l'équilibre global lors d'une réhabilitation.",
+    "L'étude isolée de chaque dent sans lien avec les muscles.",
+    "La prise en compte du système nerveux central.",
+    "L'ignorance des facteurs psychiques."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "b63030ad33",
+   "n": 15,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les capteurs au niveau des ATM comprennent :",
+   "options": [
+    "Les corpuscules de Ruffini.",
+    "Les corpuscules de Pacini.",
+    "Les fuseaux neuromusculaires.",
+    "Les organes de Golgi.",
+    "Ils informent sur les mouvements et les positions de l'articulation."
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "f2765f2cff",
+   "n": 16,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "À propos des muscles masticateurs et de leurs capteurs :",
+   "options": [
+    "Ils sont proportionnellement plus riches en capteurs que d'autres muscles.",
+    "Ils possèdent des fuseaux neuromusculaires.",
+    "Ils possèdent des organes tendineux de Golgi.",
+    "Leurs informations proviennent majoritairement de la muqueuse buccale.",
+    "Les informations sont coordonnées par le système neurosensoriel."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "0cbfc88282",
+   "n": 17,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les capteurs desmodontaux sont :",
+   "options": [
+    "Très précis et performants.",
+    "Peu nombreux.",
+    "Capables de détecter des surépaisseurs de 3/100 de mm.",
+    "À l'origine de réflexes de protection (évitement).",
+    "Absents chez l'édenté complet."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "53c7524717",
+   "n": 18,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La capacité d’adaptation de l’AM se manifeste par :",
+   "options": [
+    "Un remodelage histophysiologique.",
+    "Des migrations ou usures dentaires (anatomo-positionnel).",
+    "Une adaptation neuromusculaire.",
+    "Une modification des comportements manducateurs.",
+    "Une décompensation immédiate à la moindre anomalie."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "d275bd5b31",
+   "n": 19,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L'articulation temporo-mandibulaire (ATM) est :",
+   "options": [
+    "Une diarthrose bicondylienne.",
+    "Une articulation synoviale.",
+    "La seule articulation mobile de la face.",
+    "Issue du premier arc branchial.",
+    "Une articulation fixe reliant le maxillaire au crâne."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "c6bee02431",
+   "n": 20,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Le disque articulaire de l’ATM :",
+   "options": [
+    "Est une lentille biconcave.",
+    "Délimite deux compartiments (supérieur et inférieur).",
+    "Est richement vascularisé en son centre.",
+    "Est dépourvu d'innervation dans sa zone centrale.",
+    "Est un stabilisateur et un répartiteur de pressions."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "61a406741e",
+   "n": 21,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La zone bilaminaire rétrodiscale :",
+   "options": [
+    "Est richement vascularisée et innervée.",
+    "Contient le coussin vasculaire de Zenker.",
+    "Joue un rôle d’amortisseur hydraulique.",
+    "Est une source principale de liquide synovial.",
+    "Est inextensible et fibreuse."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "032a82aea5",
+   "n": 22,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Quels muscles font partie des muscles élévateurs de la mandibule ?",
+   "options": [
+    "Le muscle masséter.",
+    "Le muscle temporal.",
+    "Le muscle ptérygoïdien médial.",
+    "Le muscle ptérygoïdien latéral (faisceau inférieur).",
+    "Le muscle digastrique (ventre antérieur)."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "cbcc190735",
+   "n": 23,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Le muscle ptérygoïdien latéral (faisceau supérieur) :",
+   "options": [
+    "Assure la coaptation condylo-discale.",
+    "Est un stabilisateur du disque.",
+    "Est activé en fin de fermeture buccale.",
+    "Est le moteur principal de l'abaissement.",
+    "Participe à la rétropulsion."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "941869543a",
+   "n": 24,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L'innervation des muscles masticateurs est assurée par :",
+   "options": [
+    "Le nerf mandibulaire (V3).",
+    "Le nerf facial (VII).",
+    "Le nerf trijumeau (V).",
+    "Le nerf grand hypoglosse (XII).",
+    "Le nerf vague (X)."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "f4f8c53c40",
+   "n": 25,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les muscles abaisseurs directs (sus-hyoïdiens) incluent :",
+   "options": [
+    "Le muscle génio-hyoïdien.",
+    "Le muscle mylo-hyoïdien.",
+    "Le muscle digastrique.",
+    "Le muscle sterno-thyroïdien.",
+    "Le muscle stylo-hyoïdien."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "a22f9ccf86",
+   "n": 26,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La cinématique mandibulaire se caractérise par :",
+   "options": [
+    "Des mouvements de rotation (compartiment inférieur).",
+    "Des mouvements de translation (compartiment supérieur).",
+    "Des mouvements composés (roto-translation).",
+    "Environ 10 000 mouvements par 24 heures.",
+    "Un axe uniquement sagittal."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "658e999c8c",
+   "n": 27,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Le diagramme de Posselt représente :",
+   "options": [
+    "L'enveloppe limite des mouvements mandibulaires.",
+    "L'activité électrique des muscles.",
+    "Les mouvements fondamentaux extrêmes.",
+    "La position de repos exclusivement.",
+    "Les mouvements d'ouverture, de propulsion et de diduction."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "ed37dd0c13",
+   "n": 28,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "L’abaissement mandibulaire (ouverture) :",
+   "options": [
+    "Est un mouvement symétrique.",
+    "Combine rotation pure initiale puis roto-translation.",
+    "A une amplitude moyenne de 50,2 mm.",
+    "Est induit par les muscles élévateurs.",
+    "Est limité par la position d'ouverture maximale (POM)."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "a4ab63e8de",
+   "n": 29,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La courbe de Spee est :",
+   "options": [
+    "Une courbe sagittale à concavité supérieure.",
+    "Issue du sommet de la cuspide de la canine mandibulaire.",
+    "Suit les pointes cuspidiennes vestibulaires postérieures mandibulaires.",
+    "Une courbe frontale.",
+    "Indispensable pour une désocclusion postérieure harmonieuse."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "8e28990334",
+   "n": 30,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La courbe de Wilson est :",
+   "options": [
+    "Une courbe frontale à concavité supérieure.",
+    "Relie les sommets cuspidiens V et L des dents homologues.",
+    "S'accentue vers les troisièmes molaires.",
+    "Permet un plan de mastication mécaniquement stable.",
+    "Est identique à la courbe de Spee."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "aecf33247b",
+   "n": 31,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Concernant l'agencement intra-arcade :",
+   "options": [
+    "Les faces proximales adjacentes sont souvent l'image l'une de l'autre.",
+    "Le contour cervical est plus prononcé sur les dents antérieures.",
+    "Les points de contact protègent la papille interdentaire.",
+    "Toutes les dents sont inclinées en mésial, sauf les incisives.",
+    "Les contours axiaux des couronnes sont toujours convexes au tiers cervical."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-03"
+   ]
+  },
+  {
+   "id": "108dbedefa",
+   "n": 32,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les cuspides d'appui (ou de support) sont :",
+   "options": [
+    "Les cuspides vestibulaires mandibulaires.",
+    "Les cuspides linguales maxillaires.",
+    "Les cuspides vestibulaires maxillaires.",
+    "Responsables du broyage des aliments.",
+    "Celles qui maintiennent la dimension verticale (DVO)."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "a96db04017",
+   "n": 33,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les cuspides guides sont :",
+   "options": [
+    "Les cuspides vestibulaires maxillaires.",
+    "Les cuspides linguales mandibulaires.",
+    "Celles qui protègent les joues et la langue.",
+    "Celles qui assurent le calage principal en OIM.",
+    "Responsables du guidage des mouvements mandibulaires."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "bef3376d31",
+   "n": 34,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les contacts dentaires en OIM sont idéalement :",
+   "options": [
+    "Punctiformes.",
+    "Tripodiques (surface convexe contre 3 surfaces).",
+    "Dipodiques (surface convexe contre 2 surfaces).",
+    "Larges et aplatis pour plus de stabilité.",
+    "En nombre maximal."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "a0a7ca6c07",
+   "n": 35,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "La classification d'Angle (sens antéro-postérieur) :",
+   "options": [
+    "La Classe I correspond à une normoclusion.",
+    "La Classe II correspond à une distoclusion.",
+    "La Classe III correspond à une mésioclusion.",
+    "La Classe II division 2 présente une vestibulo-version des incisives.",
+    "La Classe II division 1 présente une version palatine des incisives."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "835bef14ed",
+   "n": 36,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Les fonctions de l’occlusion incluent :",
+   "options": [
+    "Le calage (stabilité des couples dentaires).",
+    "Le centrage (position de non-contrainte des ATM).",
+    "Le guidage (facilite les mouvements mandibulaires).",
+    "La protection mutuelle entre dents antérieures et postérieures.",
+    "L'augmentation systématique de l'usure dentaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "dab694c4d9",
+   "n": 37,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Dans le sens vestibulo-lingual (VL), les règles d'organisation indiquent :",
+   "options": [
+    "L'arcade maxillaire surplombe l'arcade mandibulaire en vestibulaire.",
+    "Les cuspides linguales mandibulaires débordent les maxillaires.",
+    "Les cuspides d'appui s'articulent dans les fosses ou sur les crêtes marginales.",
+    "Les incisives mandibulaires sont en avant des maxillaires en OIM.",
+    "L'arcade mandibulaire est plus large que la maxillaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "050965cab3",
+   "n": 38,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Quelles sont les exceptions à la règle \"une dent s'articule avec deux dents\" ?",
+   "options": [
+    "L’incisive centrale mandibulaire.",
+    "La troisième molaire maxillaire.",
+    "La canine maxillaire.",
+    "La première molaire mandibulaire.",
+    "L'incisive latérale maxillaire."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "b3fa263761",
+   "n": 39,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Le parodonte :",
+   "options": [
+    "Assure la liaison entre la dent et l'os.",
+    "Est constitué du cément, du desmodonte et de l'os alvéolaire.",
+    "Joue un rôle d'amortisseur.",
+    "Est un récepteur proprioceptif.",
+    "N'a aucune influence sur l'équilibre occlusal."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-01"
+   ]
+  },
+  {
+   "id": "85a3ea2090",
+   "n": 40,
+   "topic": "histo-physio",
+   "source": "fmd-rev-occ40-histo-physio",
+   "stem": "Le liquide synovial :",
+   "options": [
+    "Est sécrété par la membrane synoviale.",
+    "Provient du plasma sanguin.",
+    "Assure la lubrification de l'ATM.",
+    "Assure le métabolisme des tissus avasculaires (disque).",
+    "Est présent uniquement dans le compartiment supérieur * ### Tableau des réponses justes | Question | Réponses Justes | Sources | | :--- | :--- | :--- | | 1 | A, B, C | | | 2 | A, B, C, E | | | 3 | A, B, C, D | | | 4 | A, B, C | | | 5 | A, B, D | | | 6 | A, B, C, E | | | 7 | A, B, C, E | | | 8 | A, B, E | | | 9 | A, B, C, E | | | 10 | A, B, C | | | 11 | A, B, C, D | | | 12 | B, C, E | | | 13 | A, B, C, D | | | 14 | A, B, D | | | 15 | A, B, E | | | 16 | A, B, C, E | | | 17 | A, C, D | | | 18 | A, B, C, D | | | 19 | A, B, C, D | | | 20 | A, B, D, E | | | 21 | A, B, C, D | | | 22 | A, B, C | | | 23 | A, B, C, E | | | 24 | A, C | | | 25 | A, B, C, E | | | 26 | A, B, C, D | | | 27 | A, C, E | | | 28 | A, B, C, E | | | 29 | A, B, C, E | | | 30 | A, B, C, D | | | 31 | A, B, C, E | | | 32 | A, B, D, E | | | 33 | A, B, C, E | | | 34 | A, B, C, E | | | 35 | A, B, C | | | 36 | A, B, C, D | | | 37 | A, B, C | | | 38 | A, B | | | 39 | A, B, C, D | | | 40 | A, B, C, D | | .*."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "02e0dffec8",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "L’appareil manducateur est constitué :",
+   "options": [
+    "Uniquement d’éléments actifs.",
+    "D’éléments passifs articulaires et occlusaux.",
+    "D’un système musculaire actif.",
+    "D’un système neurosensoriel coordinateur.",
+    "D’un seul système articulaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "845b56c6e8",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "L’appareil manducateur doit être considéré :",
+   "options": [
+    "Isolément des autres systèmes.",
+    "Comme un ensemble fonctionnel.",
+    "En relation avec la posture crânio-rachidienne.",
+    "Indépendamment de l’occlusion.",
+    "Uniquement au repos."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "b25110cb92",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les ATM sont :",
+   "options": [
+    "Des synarthroses.",
+    "Des diarthroses.",
+    "Des articulations synoviales.",
+    "Uniques et asymétriques.",
+    "Les seules articulations mobiles de la face."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "9d6afb40b7",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les ATM se caractérisent par :",
+   "options": [
+    "Leur isolement fonctionnel.",
+    "Leur fonctionnement jumelé.",
+    "Des mouvements simples uniquement rotatoires.",
+    "Des mouvements de rotation et de translation.",
+    "L’absence de disque articulaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "706e52c304",
+   "n": 5,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le disque articulaire :",
+   "options": [
+    "Sépare l’articulation en deux compartiments.",
+    "Délimite un compartiment disco-mandibulaire.",
+    "Délimite un compartiment disco-temporal.",
+    "Est osseux.",
+    "Est interposé entre les surfaces osseuses."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "8ee5056c05",
+   "n": 6,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Chaque ATM comprend :",
+   "options": [
+    "Une seule surface osseuse.",
+    "Deux surfaces osseuses.",
+    "Un appareil discal.",
+    "Un système suspenseur.",
+    "Un ligament unique."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "ff346a59ba",
+   "n": 7,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "L’origine embryologique de l’ATM est :",
+   "options": [
+    "Le deuxième arc branchial.",
+    "Le mésenchyme du premier arc branchial.",
+    "Le cartilage de Meckel.",
+    "Un tissu osseux direct.",
+    "Indépendante de la mandibule."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "27513f353e",
+   "n": 8,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les surfaces articulaires de l’os temporal sont :",
+   "options": [
+    "Le condyle.",
+    "La fosse mandibulaire.",
+    "Le tubercule articulaire.",
+    "Le col condylien.",
+    "Le processus coronoïde."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "5ef0e31a2e",
+   "n": 9,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les surfaces soumises au frottement sont recouvertes",
+   "options": [
+    "Cartilage hyalin.",
+    "Tissu fibreux articulaire.",
+    "Os compact.",
+    "Synoviale.",
+    "Cément."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "d19340a67a",
+   "n": 10,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La fosse mandibulaire :",
+   "options": [
+    "Est située en avant du tubercule articulaire.",
+    "Est de forme ellipsoïdale.",
+    "Est entièrement articulaire.",
+    "Présente une partie antérieure articulaire.",
+    "Est tapissée de tissu fibreux uniquement en arrière."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "dcc6494688",
+   "n": 11,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le condyle mandibulaire :",
+   "options": [
+    "Est une saillie oblongue.",
+    "A un grand axe oblique en dedans et en arrière.",
+    "Mesure environ 20 mm × 10 mm.",
+    "Possède un pôle latéral et un pôle médial.",
+    "Est entièrement recouvert de tissu fibreux."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "371d5a305d",
+   "n": 12,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le disque articulaire est :",
+   "options": [
+    "Une lentille biconcave.",
+    "Une différenciation du tendon du ptérygoïdien latéral.",
+    "Vascularisé et innervé.",
+    "Fibreux et inextensible.",
+    "Osseux."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "cc6bfca584",
+   "n": 13,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le disque proprement dit est :",
+   "options": [
+    "Avasculaire.",
+    "Dépourvu d’innervation.",
+    "Composé d’un bourrelet antérieur.",
+    "Composé d’une zone centrale mince.",
+    "Composé d’un bourrelet postérieur."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "9e3413e1f6",
+   "n": 14,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La zone bilaminaire rétro-discale :",
+   "options": [
+    "Est une zone d’attache postérieure.",
+    "Contient une lame postéro-supérieure élastique.",
+    "Contient une lame postéro-inférieure collagénique.",
+    "Est pauvrement vascularisée.",
+    "Joue un rôle d’amortisseur hydraulique."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "eca372f045",
+   "n": 15,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La zone inter-laminaire rétro-discale :",
+   "options": [
+    "Est richement vascularisée.",
+    "Est richement innervée.",
+    "Est appelée coussin vasculaire de Zenker.",
+    "Sécrète une partie du liquide synovial.",
+    "Est dépourvue de rôle fonctionnel."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "14e3d6a58e",
+   "n": 16,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le système suspenseur comprend :",
+   "options": [
+    "La capsule.",
+    "La synoviale.",
+    "Les ligaments articulaires.",
+    "Les ligaments extra-articulaires.",
+    "Les muscles élévateurs."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "0090535712",
+   "n": 17,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La capsule articulaire :",
+   "options": [
+    "Est un manchon fibreux collagénique.",
+    "S’insère sur le tubercule articulaire.",
+    "S’insère sur le col du condyle.",
+    "Est tapissée intérieurement par la synoviale.",
+    "Est un ligament extra-articulaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "5adbc81c68",
+   "n": 18,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les ligaments articulaires sont :",
+   "options": [
+    "Le ligament latéral.",
+    "Le ligament médial.",
+    "Le ligament sphéno-mandibulaire.",
+    "Le ligament stylo-mandibulaire.",
+    "Le ligament ptérygo-mandibulaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e8ea453658",
+   "n": 19,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La vascularisation de l’ATM est assurée principalement par :",
+   "options": [
+    "L’artère carotide interne.",
+    "L’artère temporale superficielle.",
+    "L’artère maxillaire.",
+    "Le système jugulaire (drainage veineux).",
+    "L’artère faciale."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "42bbdafee4",
+   "n": 20,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "L’innervation de l’ATM est assurée par :",
+   "options": [
+    "Le nerf facial.",
+    "Le nerf trijumeau (V).",
+    "Une innervation sensitive.",
+    "Une innervation motrice.",
+    "Des propriocepteurs."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "2085bb2bd1",
+   "n": 21,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La cinématique mandibulaire :",
+   "options": [
+    "Met en jeu une triple articulation.",
+    "N’implique que les ATM.",
+    "Implique l’occlusion dentaire.",
+    "Correspond à environ 10 000 mouvements / 24 h.",
+    "Est exceptionnelle."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "d13c6f59af",
+   "n": 22,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les mouvements élémentaires des ATM sont :",
+   "options": [
+    "Rotation.",
+    "Translation.",
+    "Diduction.",
+    "Roto-translation.",
+    "Propulsion."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "96c3befc6e",
+   "n": 23,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La rotation se fait dans :",
+   "options": [
+    "Le compartiment disco-temporal.",
+    "Le compartiment disco-mandibulaire.",
+    "La capsule.",
+    "Le ligament latéral.",
+    "Le disque uniquement."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "460e831940",
+   "n": 24,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les mouvements fondamentaux sont décrits à partir :",
+   "options": [
+    "De l’ouverture maximale.",
+    "De l’OIM / Relation centrée.",
+    "De la propulsion maximale.",
+    "D’une position statique de référence.",
+    "De la diduction."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "ce415541ff",
+   "n": 25,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "L’ouverture buccale :",
+   "options": [
+    "Est un mouvement simple.",
+    "Est d’abord une rotation pure.",
+    "Se poursuit par une roto-translation.",
+    "A une amplitude moyenne d’environ 50 mm.",
+    "Est asymétrique physiologiquement."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "ae7c8ba5e1",
+   "n": 26,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La rétraction mandibulaire :",
+   "options": [
+    "Se fait en avant de l’OIM.",
+    "Se fait entre OIM et ORC.",
+    "A une amplitude inférieure à 1 mm.",
+    "A été décrite par Ferrein.",
+    "Est un mouvement de grande amplitude."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "458f9237c5",
+   "n": 27,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "La diduction est :",
+   "options": [
+    "Un mouvement symétrique.",
+    "Un mouvement asymétrique.",
+    "Un mouvement excentré.",
+    "Un mouvement à composante horizontale.",
+    "Composée d’une excursion et d’une incursion."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "564e25a288",
+   "n": 28,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "En situation normale bouche fermée :",
+   "options": [
+    "Le condyle est en arrière du disque.",
+    "Le condyle est en rapport avec la zone intermédiaire.",
+    "L’interligne articulaire est uniforme.",
+    "Les surfaces osseuses sont irrégulières.",
+    "Le disque est non coapté."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "deeaf3fe28",
+   "n": 29,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "En bouche ouverte normale :",
+   "options": [
+    "Le disque se sépare du condyle.",
+    "L’ensemble disco-condylien reste solidaire.",
+    "Le disque est tendu.",
+    "Les surfaces condylo-temporales sont coaptées.",
+    "Toute non-coaptation est forcément pathologique."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "3cfe0412b7",
+   "n": 30,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le rôle physiologique du disque articulaire est :",
+   "options": [
+    "Amortisseur.",
+    "Protecteur par interposition.",
+    "Stabilisateur.",
+    "Sécréteur de liquide synovial.",
+    "Moteur de l’ATM."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "a71eb5d7e0",
+   "n": 31,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le muscle ptérygoïdien latéral :",
+   "options": [
+    "Est court et épais.",
+    "Est constitué de deux faisceaux.",
+    "A une double insertion.",
+    "Ne participe pas à l’appareil discal.",
+    "Contrôle le disque et le condyle."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e1a6c63d5f",
+   "n": 32,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le faisceau supérieur du ptérygoïdien latéral :",
+   "options": [
+    "Est moteur du condyle.",
+    "Assure la coaptation condylo-discale.",
+    "Est activé en fin de fermeture.",
+    "Intervient dans la rétropulsion.",
+    "Assure la propulsion."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e088c41f09",
+   "n": 33,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le faisceau inférieur du ptérygoïdien latéral :",
+   "options": [
+    "Stabilise le disque.",
+    "Est moteur du condyle.",
+    "Assure la propulsion.",
+    "Assure la diduction controlatérale.",
+    "Est inactif lors des mouvements mandibulaires."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "3131d4f4cc",
+   "n": 34,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les muscles élévateurs :",
+   "options": [
+    "Comprennent le masséter.",
+    "Comprennent le temporal.",
+    "Comprennent le ptérygoïdien médial.",
+    "Peuvent générer une force très élevée.",
+    "Sont innervés par V3."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "ffba00030c",
+   "n": 35,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le muscle temporal :",
+   "options": [
+    "Est élévateur.",
+    "Est propulseur.",
+    "Est rétropulseur par son faisceau postérieur.",
+    "A trois faisceaux.",
+    "S’insère sur l’angle mandibulaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "4be93aa2b0",
+   "n": 36,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le masséter :",
+   "options": [
+    "Est un muscle rectangulaire épais.",
+    "A trois faisceaux.",
+    "Est élévateur.",
+    "Est propulseur.",
+    "Est abaisseur."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "31c7561e2c",
+   "n": 37,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les muscles abaisseurs directs sont :",
+   "options": [
+    "Les muscles sus-hyoïdiens.",
+    "Le muscle génio-hyoïdien.",
+    "Le muscle mylo-hyoïdien.",
+    "Le muscle digastrique.",
+    "Le muscle omo-hyoïdien."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "e91de80ac8",
+   "n": 38,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Les muscles sous-hyoïdiens :",
+   "options": [
+    "Sont des abaisseurs indirects.",
+    "Abaissent directement la mandibule.",
+    "Participent à la posture.",
+    "Maintiennent l’équilibre de la tête.",
+    "Sont toujours au repos."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "510b9e2bd8",
+   "n": 39,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le système dentaire est étudié selon :",
+   "options": [
+    "L’organe dentaire isolé.",
+    "L’agencement intra-arcade.",
+    "L’agencement inter-arcade.",
+    "Un seul niveau hiérarchique.",
+    "Trois niveaux hiérarchiques."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-04"
+   ]
+  },
+  {
+   "id": "4bac9e86e5",
+   "n": 40,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Le parodonte :",
+   "options": [
+    "Relie la dent à l’os.",
+    "Comprend le cément.",
+    "Comprend le desmodonte.",
+    "Comprend l’os alvéolaire.",
+    "N’a aucun rôle proprioceptif."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "744f98ca52",
+   "n": 41,
+   "topic": "histo-physio",
+   "source": "fmd-rev-am41-histo-physio",
+   "stem": "Conclusion logique du cours :",
+   "options": [
+    "Les systèmes articulaire, musculaire et dentaire sont indépendants.",
+    "L’équilibre de l’appareil manducateur est essentiel.",
+    "Une perturbation d’un système affecte l’ensemble.",
+    "L’occlusodontie vise une approche globale.",
+    "Les dysfonctions sont uniquement dentaires."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OC-02"
+   ]
+  },
+  {
+   "id": "6e9b6a151c",
+   "n": 1,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Selon l'introduction à la prothèse conjointe, quels sont les objectifs d'une restauration ?",
+   "options": [
+    "Rétablir la fonction masticatoire.",
+    "Assurer une esthétique satisfaisante.",
+    "Rétablir le confort du patient.",
+    "Prévenir la migration des dents adjacentes et antagonistes."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "92bbb0dca3",
+   "n": 2,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Une couronne coulée (CC) est définie comme :",
+   "options": [
+    "Une prothèse à recouvrement partiel.",
+    "Une prothèse unitaire recouvrant la totalité de la couronne clinique.",
+    "Une restauration uniquement esthétique.",
+    "Une prothèse réalisée par la technique de la cire perdue."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "4378cc8ecd",
+   "n": 3,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Le bridge est une prothèse plurale qui comprend obligatoirement :",
+   "options": [
+    "Des piliers uniquement.",
+    "Un ou plusieurs pontiques (intermédiaires de bridge).",
+    "Des éléments de liaison.",
+    "Des attaches de précision."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "49ef636c98",
+   "n": 4,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Quel principe mécanique assure l'opposition aux forces horizontales et obliques ?",
+   "options": [
+    "La rétention.",
+    "La stabilisation (ou sustentation).",
+    "La solidité structurale.",
+    "L'intégrité marginale."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "0fdedf2b70",
+   "n": 5,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Pour obtenir une rétention axiale optimale, l'angle de dépouille total (convergence des parois) doit être de :",
+   "options": [
+    "0 degré.",
+    "6 degrée à 10 degrée.",
+    "20 degrée à 30 degrée.",
+    "45 degrée."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "83e5fc00af",
+   "n": 6,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "La réduction occlusale pour une couronne coulée métallique doit être idéalement de :",
+   "options": [
+    "0,5 mm.",
+    "1,5 mm sur les cuspides d'appui.",
+    "1 mm sur les cuspides guides.",
+    "3 mm pour plus de solidité."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-03"
+   ]
+  },
+  {
+   "id": "3049572e28",
+   "n": 7,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Le biseau du cuspide fonctionnel (plan de morsure) sert à :",
+   "options": [
+    "Améliorer l'esthétique.",
+    "Créer l'espace nécessaire pour une épaisseur de métal suffisante sans surcontour.",
+    "Diminuer la rétention.",
+    "Faciliter la prise d'empreinte."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "ae1ab793e7",
+   "n": 8,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Quelle ligne de finition est considérée comme la \"limite de choix\" pour une CC ?",
+   "options": [
+    "L'épaulement à angle droit.",
+    "L'épaulement biseauté.",
+    "Le congé (ou chamfrein).",
+    "La limite en lame de couteau."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-04"
+   ]
+  },
+  {
+   "id": "09f9866809",
+   "n": 9,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Parmi les impératifs biologiques, on retrouve :",
+   "options": [
+    "La préservation de l'organe pulpaire.",
+    "La préservation de l'espace biologique (parodonte).",
+    "L'économie tissulaire (préparation a minima).",
+    "La suppression des contre-dépouilles."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "5db7e14a58",
+   "n": 10,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Une préparation \"en dépouille\" signifie :",
+   "options": [
+    "Que les parois sont divergentes vers l'occlusal.",
+    "Qu'il n'y a pas d'obstacles à l'insertion de la prothèse.",
+    "Que les parois sont convergentes vers l'occlusal.",
+    "Que la limite est sous-gingivale."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "3d79ab17e4",
+   "n": 11,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "L'inflammation gingivale observée chez un patient portant une couronne \"de charlatan\" peut être due à :",
+   "options": [
+    "Un dépassement de la limite cervicale (surcontour).",
+    "Un non-respect de l'espace biologique.",
+    "Un manque de polissage de la prothèse.",
+    "Une mauvaise hygiène facilitée par des joints ouverts."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "4d19017727",
+   "n": 12,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "La couronne provisoire a pour rôle :",
+   "options": [
+    "La protection dentinaire et pulpaire.",
+    "Le maintien des rapports d'occlusion.",
+    "La stabilisation de la position de la gencive marginale.",
+    "Le test de l'esthétique et du confort."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "9238c33caa",
+   "n": 13,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "La technique d'empreinte \"Double mélange\" utilise :",
+   "options": [
+    "Uniquement de l'alginate.",
+    "Un matériau de haute viscosité (Putty) et un de basse viscosité (Light) utilisés simultanément.",
+    "Du plâtre à empreinte.",
+    "Deux silicones mélangés l'un après l'autre (Wash technique)."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "8b9fc9696c",
+   "n": 14,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "L'essayage clinique d'une CC (avant scellement) doit vérifier :",
+   "options": [
+    "L'adaptation marginale (absence de \"gap\").",
+    "Les points de contact proximaux.",
+    "L'occlusion (statique et dynamique).",
+    "La teinte de l'alliage."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "f0634fb7ff",
+   "n": 15,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Une contre-indication à la couronne coulée métallique est :",
+   "options": [
+    "Une dent postérieure délabrée.",
+    "Une dent pilier de bridge.",
+    "Une forte exigence esthétique du patient (secteur antérieur).",
+    "Un patient jeune à chambre pulpaire volumineuse."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-03"
+   ]
+  },
+  {
+   "id": "29fe8d8b8e",
+   "n": 16,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Qu'est-ce qu'une \"contre-dépouille\" ?",
+   "options": [
+    "Une zone qui empêche l'insertion ou le retrait de la prothèse.",
+    "Une zone de concavité sur la paroi préparée.",
+    "Un angle de convergence de $6^ degrée.",
+    "Une rainure de stabilisation."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "5bdf25cb4c",
+   "n": 17,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Pour une molaire 46, la cuspide d'appui (ou fonctionnelle) est :",
+   "options": [
+    "La cuspide linguale.",
+    "La cuspide vestibulaire.",
+    "La cuspide mésiale.",
+    "La cuspide distale."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "90872a9084",
+   "n": 18,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "La solidité structurale d'une couronne est assurée par :",
+   "options": [
+    "L'épaisseur suffisante du matériau.",
+    "L'absence d'angles vifs sur la préparation.",
+    "Le choix d'un alliage noble ou non-noble approprié.",
+    "La hauteur du tenon radiculaire."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "e2a4e2dc56",
+   "n": 19,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "L'examen radiographique lors du bilan pré-prothétique sert à évaluer :",
+   "options": [
+    "La forme et le nombre de racines.",
+    "La qualité du traitement endodontique existant.",
+    "Le niveau de l'os alvéolaire.",
+    "La couleur des dents adjacentes."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "b085795846",
+   "n": 20,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-gemeni-restaurations-fixees",
+   "stem": "Les étapes cliniques de réalisation d'une CC sont, dans l'ordre :",
+   "options": [
+    "Empreinte -&gt; Préparation -&gt; Scellement.",
+    "Préparation -&gt; Provisoire -&gt; Empreinte -&gt; Essayage -&gt; Scellement.",
+    "Scellement -&gt; Préparation -&gt; Empreinte.",
+    "Examen -&gt; Empreinte -&gt; Préparation -&gt; Pose. CORRIGÉ DU QCM."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "PF-04"
+   ]
+  },
+  {
+   "id": "dfafaf26ca",
+   "n": 1,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Quels sont les impératifs biologiques d'une préparation pour prothèse fixée ?",
+   "options": [
+    "Économie des tissus dentaires (émail et dentine).",
+    "Respect de l'intégrité de la pulpe (éviter l'échauffement).",
+    "Respect du parodonte marginal (espace biologique).",
+    "Augmentation de la dépouille pour faciliter l'insertion."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "e0b28ef9e2",
+   "n": 2,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "La rétention d'une couronne est favorisée par :",
+   "options": [
+    "Une grande hauteur des parois axiales.",
+    "Un parallélisme relatif des parois (angle de 6° à 10°).",
+    "Une surface de préparation la plus lisse et polie possible.",
+    "Une grande surface de contact dent/prothèse."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "247bc75818",
+   "n": 3,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "La couronne coulée (CC) présente les avantages suivants :",
+   "options": [
+    "Excellente résistance mécanique.",
+    "Coût de réalisation peu élevé.",
+    "Intégration esthétique optimale en secteur antérieur.",
+    "Préparation moins mutilante qu'une couronne céramo-céramique."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-03"
+   ]
+  },
+  {
+   "id": "e4cff7095e",
+   "n": 4,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Les rôles d'une couronne provisoire sont :",
+   "options": [
+    "Assurer la protection pulpaire contre les agressions thermiques.",
+    "Maintenir les rapports d'occlusion et les points de contact.",
+    "Guider la cicatrisation gingivale.",
+    "Remplacer définitivement la dent en cas de succès clinique."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "bcf8ba77f8",
+   "n": 5,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Dans la technique d'empreinte \"Wash-technique\" (double mélange en 2 temps) :",
+   "options": [
+    "On utilise un silicone lourd (Putty) dans un premier temps.",
+    "On utilise un silicone fluide (Light) pour le ré-empreinte (rebasage).",
+    "L'empreinte antagoniste est obligatoirement réalisée au silicone.",
+    "Elle permet une lecture très précise des limites cervicales."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "83b31640dc",
+   "n": 6,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Les étapes de laboratoire pour la réalisation d'une couronne coulée sont :",
+   "options": [
+    "Coulée du modèle de travail en plâtre type IV.",
+    "Réalisation de la maquette en cire.",
+    "Mise en revêtement et coulée du métal.",
+    "Taille des dents piliers en bouche."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "4722989099",
+   "n": 7,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Un bridge (prothèse plurale) est indiqué pour :",
+   "options": [
+    "Remplacer une ou plusieurs dents manquantes.",
+    "Stabiliser des dents mobiles par effet de contention.",
+    "Remplacer une arcade complète sans appuis dentaires.",
+    "Fermer un diastème inesthétique."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "6ccf99460d",
+   "n": 8,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Quelles sont les caractéristiques d'une limite cervicale de type \"congé\" ?",
+   "options": [
+    "Elle présente un angle interne arrondi.",
+    "Elle est réalisée avec une fraise cylindro-conique à bout rond.",
+    "Elle est réservée uniquement aux facettes.",
+    "Elle offre une épaisseur de métal suffisante sur les bords."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "cce9c976d4",
+   "n": 9,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Le phénomène de bimétallisme (galvanisme) en bouche peut entraîner :",
+   "options": [
+    "Un goût métallique.",
+    "Des décharges électriques entre deux métaux différents.",
+    "Une accélération de la corrosion.",
+    "Une meilleure adhésion du ciment de scellement."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "cc9e47cff3",
+   "n": 10,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "La mise en revêtement dans la chaîne de fonderie :",
+   "options": [
+    "Utilise un matériau réfractaire résistant aux hautes températures.",
+    "Doit compenser la contraction du métal lors de son refroidissement.",
+    "Permet de créer le moule pour le métal en fusion.",
+    "Se fait après le sablage de la couronne."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-08"
+   ]
+  },
+  {
+   "id": "8bdc11f88f",
+   "n": 11,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Lors de l'essayage de la pièce métallique, on vérifie impérativement :",
+   "options": [
+    "La friction (rétention primaire).",
+    "L'absence de bascule (stabilisation).",
+    "La qualité du polissage interne.",
+    "L'occlusion statique (points de contact occlusaux)."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "48787326af",
+   "n": 12,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Le sablage de la couronne après la coulée permet :",
+   "options": [
+    "De nettoyer les restes de revêtement.",
+    "De créer une micro-rugosité favorable au scellement.",
+    "D'augmenter le volume de la couronne.",
+    "De vérifier l'intégrité de la coulée."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-08"
+   ]
+  },
+  {
+   "id": "e284a221d2",
+   "n": 13,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "La CFAO (Conception et Fabrication Assistées par Ordinateur) permet :",
+   "options": [
+    "La suppression de la maquette en cire manuelle.",
+    "L'usinage de blocs de céramique ou de métal.",
+    "Une précision souvent supérieure au travail manuel.",
+    "De se dispenser totalement de la préparation dentaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "0814f35e05",
+   "n": 14,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Les principes mécaniques de la préparation prothétique incluent :",
+   "options": [
+    "La rétention.",
+    "La stabilisation.",
+    "La rigidité structurelle.",
+    "L'esthétique de la teinte."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "de1214e24c",
+   "n": 15,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Un ancrage corono-radiculaire (type Inlay-core) est indiqué quand :",
+   "options": [
+    "La dent est trop délabrée pour retenir une couronne seule.",
+    "La dent est vivante (pulpe saine).",
+    "Le traitement endodontique est réalisé et de bonne qualité.",
+    "On veut augmenter la résistance de la racine."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "9b371e3b68",
+   "n": 16,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Les matériaux d'empreinte utilisés en prothèse fixée sont :",
+   "options": [
+    "Les élastomères (Silicones, Polyéthers).",
+    "Les hydrocolloïdes irréversibles (Alginates) pour les modèles d'étude.",
+    "Le plâtre à empreinte pour les couronnes unitaires.",
+    "Les cires à mordre pour l'enregistrement de l'occlusion."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "f222880246",
+   "n": 17,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "La stabilisation d'une couronne s'oppose à :",
+   "options": [
+    "L'arrachement selon l'axe d'insertion.",
+    "La rotation sous l'effet des forces obliques.",
+    "La bascule lors de la mastication.",
+    "La dérive mésiale des dents."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "50c252b211",
+   "n": 18,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Quelle est l'épaisseur minimale de réduction occlusale conseillée pour une couronne coulée en alliage non précieux ?",
+   "options": [
+    "0,5 mm.",
+    "1,5 mm.",
+    "3,0 mm.",
+    "Aucune réduction n'est nécessaire."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "696848f231",
+   "n": 19,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "L'angle de dépouille idéal (convergence totale) entre deux parois opposées d'une préparation est de :",
+   "options": [
+    "0° (parallélisme total).",
+    "6° à 10°.",
+    "25°.",
+    "45°."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "c8d29d68a6",
+   "n": 20,
+   "topic": "restaurations-fixees",
+   "source": "fmd-rev-chafii-walid-restaurations-fixees",
+   "stem": "Quel appareil de laboratoire permet de projeter le métal en fusion dans le moule par force centrifuge ?",
+   "options": [
+    "Le four à préchauffage.",
+    "La fronde (centrifugeuse).",
+    "Le taille-plâtre.",
+    "Le sablateur. CORRECTION A, B, C A, B, D A, B, D A, B, C A, B, D A, B, C A, B A, B, D A, B, C A, B, C A, B, D A, B, D A, B, C A, B, C A, C A, B, D B, C B B B."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
    ]
   },
   {

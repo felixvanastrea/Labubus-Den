@@ -1,0 +1,101 @@
+# Révision occ2a
+1 L'appareil manducateur est une unité fonctionnelle composée de :
+A L'unité articulaire (les ATM).
+B L'unité dentaire (les arcades et le parodonte).
+C L'unité neuromusculaire.
+D L'unité esthétique uniquement.
+2 Le disque articulaire de l'articulation temporo-mandibulaire (ATM) :
+A Est une structure biconcave.
+B Est dépourvu de vaisseaux et de nerfs dans sa zone centrale.
+C Assure la congruence entre les surfaces osseuses.
+D Est constitué de cartilage hyalin pur.
+3 Quels muscles participent à l'élévation de la mandibule ?
+A Le muscle masséter.
+B Le muscle temporal.
+C Le muscle ptérygoïdien médial.
+D Le muscle digastrique (chef antérieur).
+4 Les récepteurs desmodontaux (du ligament parodontal) permettent :
+A De détecter des surépaisseurs de 0,03 mm.
+B De déclencher des réflexes d'évitement (nociceptifs).
+C D'informer le système nerveux sur la pression exercée sur les dents.
+D De réguler la température de la pulpe.
+5 La courbe de Spee se définit comme :
+A Une courbe d'occlusion sagittale.
+B Une courbe à concavité supérieure.
+C Une courbe reliant les pointes cuspidiennes des dents postérieures.
+D Une courbe transversale reliant les dents droite et gauche.
+6 Concernant la courbe de Wilson :
+A Elle s'observe dans le plan frontal (transversal).
+B Elle présente une concavité supérieure.
+C Elle relie les pointes cuspidiennes vestibulaires et linguales des dents homologues.
+D Elle est identique à la courbe de Spee.
+7 Le point de contact interproximal a pour fonctions de :
+A Stabiliser les dents sur l'arcade.
+B Protéger la papille gingivale contre le tassement alimentaire.
+C Favoriser la migration mésiale physiologique.
+D Répartir les forces de mastication sur l'arcade.
+8 L'Occlusion en Intercuspidie Maximale (OIM) est :
+A La position où le nombre de contacts dentaires est maximum.
+B La position de calage de la mandibule.
+C Utilisée lors de la phase terminale de la déglutition.
+D Une position toujours identique à la Relation Centrée.
+9 Les cuspides d'appui (ou de support) sont les suivantes :
+A Cuspides vestibulaires supérieures.
+B Cuspides palatines supérieures.
+C Cuspides vestibulaires inférieures.
+D Cuspides linguales inférieures.
+10 Le surplomb (Overjet) se définit comme :
+A Une distance verticale.
+B Une distance horizontale.
+C L'écart entre le bord libre supérieur et la face vestibulaire de l'incisive inférieure.
+D Une mesure exprimée en millimètres.
+11 Le recouvrement (Overbite) se définit comme :
+A Une distance verticale.
+B La hauteur dont les incisives supérieures recouvrent les inférieures.
+C Une mesure prise dans le plan frontal.
+D Une mesure nulle dans le cas d'une béance.
+12 La Classe I molaire d'Angle est caractérisée par :
+A La cuspide mésio-vestibulaire de la 16/26 en face du sillon vestibulaire de la 36/46.
+B Un rapport d'engrènement normal dans le sens mésio-distal.
+C Un décalage de la molaire supérieure vers l'arrière.
+D Une relation de bout-à-bout molaire.
+13 La Relation Centrée (RC) est :
+A Une position articulaire de référence.
+B Reproductible et transférable sur articulateur.
+C Indépendante des contacts dentaires.
+D Une position de forcée vers l'arrière.
+14 Le mouvement d'ouverture buccale physiologiquement normal :
+A Commence par une rotation pure des condyles.
+B Comporte une phase secondaire de translation condylienne.
+C Est assuré par le muscle ptérygoïdien latéral.
+D Est un mouvement rectiligne simple.
+15 Lors d'un mouvement de propulsion :
+A Le guidage est assuré par les dents antérieures.
+B On observe idéalement une désocclusion des dents postérieures.
+C Les molaires doivent rester en contact.
+D Les condyles se déplacent vers le bas et l'avant.
+16 La "Fonction Canine" en latéralité (diduction) implique :
+A Un contact exclusif de la canine du côté travaillant.
+B Une désocclusion immédiate de toutes les autres dents.
+C Un contact du côté non-travaillant (équilibrage).
+D Une protection des dents postérieures contre les forces horizontales.
+17 L'espace libre de repos :
+A Est la différence entre la Dimension Verticale de Repos et celle d'Occlusion.
+B Mesure en moyenne 2 à 3 mm.
+C Est inexistant chez le sujet sain.
+D Est maintenu par le tonus des muscles.
+18 Les embrasures sont des espaces :
+A En forme de V s'ouvrant à partir du point de contact.
+B Servant de couloirs d'échappement aux aliments.
+C Contribuant à l'autonettoyage dentaire.
+D Uniquement situés du côté vestibulaire.
+19 Les cuspides de protection (ou guides) ont pour rôle de :
+A Maintenir la dimension verticale.
+B Écarter les tissus mous (joues, langue) pour éviter les morsures.
+C Participer au broyage des aliments.
+D Guider la mandibule vers l'OIM.
+20 Une occlusion pathologique peut provoquer :
+A Des facettes d'usure anormales.
+B Des myalgies (douleurs musculaires).
+C Des bruits articulaires (claquements).
+D Des mobilités dentaires RÉPONSES Question Réponses Correctes 1 A, B, C 2 A, B, C 3 A, B, C 4 A, B, C 5 A, B, C 6 A, B, C 7 A, B, D 8 A, B, C 9 B, C 10 B, C, D 11 A, B, D 12 A, B 13 A, B, C 14 A, B, C 15 A, B, D 16 A, B, D 17 A, B, D 18 A, B, C 19 B, D 20 A, B, C, D.

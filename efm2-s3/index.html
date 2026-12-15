@@ -4058,7 +4058,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '8ee077d86f7e', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '6c708f14eac7', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9574,6 +9574,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   const focusOn = () => finOn() && !(navigator.webdriver && !window.__focusTest);
   const finCountHTML = cls => focusOn() ? `<span class="fin-count mono num ${cls || ''}" title="${esc(finCountText())}">${esc(finCountText())}</span>` : '';
   const finToday = () => finExams().find(e => finDays(e.d) === 0) || null;
+  // the first exam still to sit whose module has questions (a module with none, e.g. a dental one, is skipped)
+  const finFirstUp = () => { const up = finExams().filter(e => !finSat(e)); return up.find(e => modLeads(e.m).length) || up[0]; };
   function finContinue(m, from) {
     const r = finRecent(), d = finNextLec(m, r && r.m === m ? r.id : null);
     if (d) { startLecture(d.id, from); return; }
@@ -9630,7 +9632,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (!finOn()) return '';
     const r = finRecent(), ex = finExams(), today = finToday();
     const mine = !today && r && !finSat(finOf(r.m));
-    const m = today ? today.m : mine ? r.m : ex.find(e => !finSat(e)).m;
+    const m = today ? today.m : mine ? r.m : finFirstUp().m;
     const t = TOPIC.get(m), e = finOf(m), st = finStats(modLeads(m)), ans = st.right + st.wrong, ma = mostAsked(m).length, days = finDays(e.d);
     const wn = finWrong(m).length, canExam = questionsFor('all', m).some(q => q.answer.length);
     const eyebrow = today ? 'Exam today' : `${mine ? 'Last worked on' : 'Start here'} · exam ${esc(finDate(e.d, true))}`;
@@ -9689,7 +9691,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   }
   function finCtaHTML(sess) {
     const next = finExams().find(e => !finSat(e)), days = finDays(next.d), r = finRecent();
-    const m = r && !finSat(finOf(r.m)) ? r.m : next.m;
+    const m = r && !finSat(finOf(r.m)) ? r.m : finFirstUp().m;
     return `<p class="cta-note">Finals: <b>${esc(finShort(TOPIC.get(next.m)))}</b> ${days <= 0 ? 'today' : days === 1 ? 'tomorrow' : `in ${days} days`}, ${esc(finDate(next.d, true))}.</p>
       <button class="btn primary" type="button" data-act="fin-continue" data-m="${esc(m)}">Continue ${esc(finShort(TOPIC.get(m)))} ${ICON.next}</button>
       ${sess ? `<button class="btn quiet resume-link" type="button" data-act="resume">or pick up where you left off</button>` : ''}`;

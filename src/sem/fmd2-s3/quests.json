@@ -1,4 +1,34 @@
 {
  "current": [],
- "quests": []
+ "quests": [],
+ "finals": {
+  "title": "Les partiels",
+  "session": "Premier semestre, décembre 2026",
+  "exams": [
+   {
+    "m": "embryo-radio-anatomie",
+    "d": "2026-12-21"
+   },
+   {
+    "m": "restaurations-fixees",
+    "d": "2026-12-23"
+   },
+   {
+    "m": "restaurations-posterieures",
+    "d": "2026-12-23"
+   },
+   {
+    "m": "histo-physio",
+    "d": "2026-12-25"
+   },
+   {
+    "m": "pathologies",
+    "d": "2026-12-28"
+   },
+   {
+    "m": "imagerie",
+    "d": "2026-12-30"
+   }
+  ]
+ }
 }
