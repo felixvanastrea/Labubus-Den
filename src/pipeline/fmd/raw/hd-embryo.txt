@@ -1,0 +1,125 @@
+# hd-embryo
+1 A propos du développement dentaire :
+A Le dédoublement épithélial donne 2 lames : une vestibulaire et une dentaire.
+B La lame dentaire primaire sera à l’origine de la formation du vestibule.
+C La lame vestibulaire évolue selon 3 stades, dans l’ordre : cupule, bourgeon, cloche.
+D La lame dentaire est une structure conjonctive.
+2 A propos de l’odontogenèse :
+A La formations de la lame vestibulaire précède celle de la lame dentaire secondaire.
+B Les placodes dentaires se forment à partir du tissu mésenchymateux.
+C Le germe dentaire se forme au stade bourgeon.
+D Le germe dentaire se forme au stade cupule.
+3 A propos des Aspects morphologiques de l’odontogenèse :
+A C'est au stade de cloche que se forme la lame dentaire secondaire.
+B Le NEP primitif disparaît lors du stade de cupule jeune.
+C Dès le stade de cupule la masse épithéliale devient organe de l’émail.
+D Le sac folliculaire apparaît au centre de la masse épithéliale.
+4 A propos des Aspects morphologiques de l’odontogenèse :
+A C'est au stade de cloche que la morphologie coronaire va s'établir.
+B Le sac folliculaire donnera le ligament alvéolo-dentaire ou parodonte.
+C C’est au stade de la cupule que se forme la condensation mésenchymateuse.
+D L’invagination épithéliale est responsable de la formation de l’organe de l’émail.
+5 A propos de la gaine de Hertwig :
+A La gaine de Hertwig est un accolement de l’EDI et de l’EDE.
+B Elle sera à l’origine de La formation du cément.
+C Elle se développe à la fin du stade de la cupule.
+D C’est la structure épithéliale annulaire qui prolonge le sac folliculaire.
+6 Concernant l’évolution de l’épithélium odontogène :
+A La lame dentaire secondaire se développe à partir de la lame dentaire primaire.
+B La lame vestibulaire est à l’origine du vestibule buccal.
+C Le vestibule buccal est formé par dégénérescence des cellules du sillon vestibulaire.
+D L’épaississement de l’épithélium odontogène est dû à une augmentation des mitoses par rapport à celles de l’épithélium oral.
+7 Concernant le stade de cloche :
+A Les cellules situées au centre de la condensation ectomésenchymateuse forment la «papille mésenchymateuse dentaire ».
+B Au niveau des futures cuspides il y a apparition des nœuds de l'émail secondaires.
+C L’épithélium dentaire interne et l’épithélium dentaire externe se rejoignent au niveau de la zone de réflexion.
+D Les phénomènes de différenciation cellulaire se produisent au niveau de l'organe de l'émail.
+8 A propos de l’innervation et la vascularisation du germe dentaire :
+A L'innervation est plus précoce que la vascularisation.
+B La vascularisation est plus précoce que l’innervation.
+C Dès le stade de la cupule, certains vx entrent dans la papille mésenchymateuse.
+D Dès le stade de la cupule, certaines fibres nerveuses entrent dans la papille mésenchymateuse.
+9 La sécrétion de l’émail débute :
+A Après la disparition de la membrane basale séparant les pré-améloblastes des odontoblastes.
+B Par La formation d'émail prismatique interne.
+C Avant le début de la formation de la dentine.
+D Après le début de la formation de la dentine.
+10 A propos de l’amélogenèse
+A La sécrétion de l'émail est centripète.
+B Le collagène de type I est la composante essentielle de l'émail.
+C La couche papillaire est formée par la réunion de l'EDE et du réticulum étoilé.
+D Les prismes d'émail sont sécrétés par le pôle proximal des prolongements de Tomes.
+11 A propos de l’amélogenèse :
+A Les améloblastes de protection forment avec la couche papillaire l’épithélium réduit de l’E.
+B Les amélogénines contrôlent la croissance en épaisseur et en largeur des cristaux d’émail.
+C Les protéases ont pour rôle de cliver les nanosphères d’amélogénines.
+D Les protéases sont produites en faible quantité par les améloblastes au stade de sécrétion.
+12 A propos de l’odontoblaste :
+A L’odontoblaste est composé d'un corps cellulaire, haut de 50 um, et d'un long prolongement.
+B Les odontoblastes sont reliés entre eux par des jonctions serrées et communicantes.
+C Le prolongement odontoblastique qui permettra la sécrétion de prédentine est situé au niveau de la partie basale de l’odontoblaste.
+D La toile terminale est située entre le corps de l’odontoblaste et le prolongement odontoblastique.
+13 A propos de la dentinogenèse :
+A La sécrétion de pré-dentine est secondaire à la minéralisation.
+B La formation de dentine est centripète.
+C Le type de collagène majoritaire dans la dentine est le type IL. D La matrice dentinaire contient des glycoprotéines et des protéoglycanes.
+14 A propos de la minéralisation de la dentine :
+A La minéralisation se fait grâce à la sécrétion de vésicules matricielles dans l’ensemble de la dentine.
+B Ces vésicules matricielles contiennent majoritairement des protéines et du collagène.
+C Ces vésicules matricielles sont issues du bourgeonnement de la mb plasmique des odontoblastes.
+D Les vésicules matricielles se fixent sur les fibres de collagène par l’annexine V.
+15 A propos de l’odongenèse :
+A La dentinogenèse précède l’amélogenèse.
+B L'amélogenèse précède la dentinogenèse.
+C L'amélogenèse précède l’éruption dentaire.
+D La dentinogenèse précède l’éruption dentaire.
+16 A propos du développement des germes dentaires :
+A La formation de la lame vestibulaire précède celle du mur plongeant.
+B Les cellules ectomésenchymateuses proviennent de la crête neurale.
+C La papille ectomésenchymateuse donnera naissance au cément et à la dentine.
+D Le stade de la cloche succèdera au stade de la cupule.
+17 A propos de l’histodifférenciation dans l'organe de l’émail :
+A Les cellules de l’épithélium dentaire interne font face au sac folliculaire.
+B Le réticulum étoilé est interposé entre le stratum interdedium et l’épithélium dent.Ex.
+C Les cellules de l’épithélium interne présentes une forme cubique.
+D Les cellules de l’épithélium externe présentes une forme prismatique.
+18 A propos des odontoblastes :
+A Dérivent des cellules folliculaires.
+B Se différencient à la périphérie de la papille ectomésenchymateuse.
+C Contiennent une quantité importante d’organites de synthèse.
+D Se polarisent après être accrochés aux fibrilles d'ancrage de la membrane basale.
+19 Dans un odontoblaste sécréteur :
+A Le prolongement odontoblastique est situé au pôle basal.
+B La toile terminale est située à la base du corps cellulaire.
+C Le cil primaire est situé à la base du prolongement.
+D Les vésicules de sécrétion et d'endocytose franchissent la toile terminale dans le même sens.
+20 A propos du cément :
+A Le cément est constitué essentiellement de collagène de type IV.
+B Le cément fibrillaire intrinsèque cellulaire est déposé selon un processus très lent.
+C Le cément fibrillaire extrinsèque acellulaire recouvre le tiers apical de la racine.
+D Le cément fibrillaire intrinsèque cellulaire contient de nombreux ostéocytes.
+21 A propos de la gaine d’Hertwig :
+A Résulte de l’accolement de l’épithélium dentaire externe et le stratum intermedium.
+B Disparaît avant la formation du cément intermédiaire.
+C Donne naissance à certains çcémentoblastes par transformation épithélio- mésenchymateuse.
+D Est responsable de la formation des débris de Malassez.
+22 A propos de la gaine d’Hertwig :
+A Est formée de trois couches.
+B Progresse et prolifère en direction apicale.
+C Les €. épithéliales en regard du mésenchyme pulpaire sont aplaties.
+D Les €. épithéliales en regard du mésenchyme folliculaire sécrètent le cément intermédiaire.
+23 A propos du cément intermédiaire :
+A Il est synthétisé par la couche interne de la gaine d’Hertwig.
+B Sa matrice contient la sialoprotéine dentinaire.
+C Il est déposé après le dépôt de la prédentine qui se minéralise en dentine.
+D Sa matrice contient l’ostéopontine et l’améloblastine.
+24 A propos de la différenciation des améloblastes :
+A Débute au niveau de la boucle cervicale de la cloche dentaire.
+B S’effectue avec un léger retard par rapport à la différenciation des odontoblastes.
+C S’effectue en cinq stades dont le deuxième est appelé stade de sécrétion.
+D Conduit, au cours du stade de maturation, à La formation de 90% d’améloblastes à bordure plissée.
+25 A propos de la matrice de l’émail :
+A Les amélogénines sont quantitativement les protéines les moins importantes dans la matrice de l’émail.
+B Les molécules d’amélogénines sont capables de s’auto-assembler pour former agrégats sphériques.
+C Ces agrégats d’amélogénines maintiennent l’espace entre les cristaux pour éviter la fusion prématurée de ces derniers.
+D La matrice de l'émail contient une grande quantité de protéases au stade de sécrétion.

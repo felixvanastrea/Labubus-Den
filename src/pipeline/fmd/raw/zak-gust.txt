@@ -1,0 +1,171 @@
+# zak-gust
+1 La gustation est :
+A Un sens mécanique.
+B Un sens chimique.
+C Un sens proprioceptif.
+D Un sens thermique.
+2 Pour être perçue, une substance gustative doit :
+A Être volatile.
+B Être dissoute dans la salive.
+C Être liposoluble.
+D Stimuler les bourgeons du goût.
+3 Le goût umami est principalement lié :
+A Aux lipides.
+B Au glutamate.
+C Au sodium.
+D Aux acides aminés.
+4 Le piquant (piment, menthol) dépend principalement :
+A Du nerf facial.
+B Du nerf glossopharyngien.
+C Du nerf vague.
+D Du nerf trijumeau.
+5 Concernant le goût sucré :
+A Il est déclenché uniquement par les sucres.
+B Il peut être provoqué par des édulcorants.
+C Tous les goûts sucrés ont la même intensité.
+D Il repose sur des récepteurs spécifiques.
+6 Le goût salé est principalement dû :
+A Au chlore.
+B Au sodium.
+C À la molécule NaCl.
+D Aux cations.
+7 Les goûts acides sont liés :
+A À des bases.
+B À des acides.
+C À la présence de H⁺.
+D À la présence de Na⁺.
+8 Le rôle biologique majeur du goût amer est :
+A Nutrition.
+B Protection.
+C Plaisir.
+D Digestion.
+9 Les papilles contenant des bourgeons gustatifs sont :
+A Filiformes.
+B Fungiformes.
+C Foliées.
+D Caliciformes.
+10 Les papilles filiformes :
+A Contiennent des bourgeons gustatifs.
+B Ont un rôle mécanique.
+C Participent à la rétention de la salive.
+D Ont un rôle gustatif majeur.
+11 Les bourgeons gustatifs :
+A Sont les véritables organes du goût.
+B Contiennent plusieurs types cellulaires.
+C Se trouvent uniquement sur la pointe de la langue.
+D Détectent directement les molécules sapides.
+12 Les cellules gustatives de type II :
+A Sont des cellules de soutien.
+B Possèdent des microvillosités.
+C Utilisent l’ATP comme médiateur.
+D Ont des synapses classiques.
+13 Les vraies cellules gustatives sont :
+A Les cellules de type I.
+B Les cellules de type II.
+C Les cellules de type III.
+D Les cellules de type IV.
+14 Les cellules gustatives de type IV :
+A Sont des cellules réceptrices.
+B Assurent le renouvellement cellulaire.
+C Ont une durée de vie de 1 à 2 semaines.
+D Donnent naissance aux autres cellules.
+15 Le goût des 2/3 antérieurs de la langue est véhiculé par :
+A Le nerf trijumeau.
+B Le nerf facial (VII bis).
+C Le nerf glossopharyngien.
+D Le nerf vague.
+16 Le nerf glossopharyngien (IX) innerve :
+A Les papilles fungiformes.
+B Les papilles caliciformes.
+C Le 1/3 postérieur de la langue.
+D L’épiglotte.
+17 Le nerf vague (X) participe à l’innervation gustative :
+A De la gorge.
+B Du pharynx.
+C De l’épiglotte.
+D De la pointe de la langue.
+18 Le premier relais central des voies gustatives est :
+A Le thalamus.
+B Le cortex gustatif.
+C Le noyau du faisceau solitaire.
+D L’hypothalamus.
+19 Les projections gustatives centrales comprennent :
+A Une voie thalamo-corticale.
+B Une voie hypothalamo-limbique.
+C Une seule voie unique.
+D Des relais sous-corticaux.
+20 La transduction gustative correspond :
+A À la perception consciente du goût.
+B À la conversion d’un signal chimique en signal électrique.
+C À l’activation des neurones corticaux.
+D À la stimulation des fibres nerveuses.
+21 La transduction du goût salé et acide se fait par :
+A Protéines G.
+B Canaux ioniques.
+C Passage de cations.
+D Seconds messagers.
+22 La transduction du sucré, de l’amer et de l’umami implique :
+A Des récepteurs couplés aux protéines G.
+B Une cascade intracellulaire.
+C Un passage direct d’ions.
+D Une amplification du signal.
+23 Quel que soit le goût, la transduction aboutit à :
+A Une dépolarisation.
+B Une augmentation du Ca²⁺ intracellulaire.
+C Une libération de neurotransmetteurs.
+D Une inhibition neuronale.
+24 Le codage quantitatif dépend :
+A De la nature de la saveur.
+B De la fréquence des potentiels d’action.
+C Du nombre de fibres recrutées.
+D Du plaisir associé.
+25 Le codage qualitatif du goût :
+A Repose sur une fibre spécifique par saveur.
+B Est basé sur un motif d’activation.
+C Est moins précis que le codage quantitatif.
+D Dépend du SNC.
+26 Le codage hédonique :
+A Correspond à l’intensité.
+B Correspond à la préférence.
+C Implique l’hypothalamus.
+D Implique l’amygdale.
+27 Concernant la localisation des saveurs sur la langue :
+A Chaque saveur a une zone exclusive.
+B Toutes les saveurs sont perçues sur toute la langue.
+C Certaines zones sont plus sensibles.
+D La carte classique est une simplification.
+28 Les récepteurs gustatifs présentent :
+A Les mêmes seuils de sensibilité.
+B Une grande sensibilité pour l’amer.
+C Une sensibilité intermédiaire pour l’acide.
+D Une sensibilité moindre pour le sucré et le salé.
+29 Les troubles de la gustation comprennent :
+A L’agueusie.
+B L’hypogueusie.
+C La dysgueusie.
+D L’épilepsie gustative.
+30 Une plainte de « perte du goût » correspond le plus souvent à :
+A Un trouble gustatif pur.
+B Un trouble olfactif.
+C Un trouble trigéminal.
+D Une atteinte psychologique.
+31 L’électrogustométrie permet :
+A De stimuler électriquement la langue.
+B D’évaluer la sensibilité aux cations.
+C De cartographier la sensibilité gustative.
+D De tester l’olfaction.
+32 Les causes possibles des troubles du goût incluent :
+A Infections.
+B Chirurgie.
+C Médicaments.
+D Atteintes neurologiques.
+33 Les troubles de la gustation peuvent entraîner :
+A Des troubles nutritionnels.
+B Une altération de la qualité de vie.
+C Une amélioration de l’appétit.
+D Une perte de plaisir alimentaire.
+34 Concernant le caractère hédonique du goût :
+A Il est uniquement génétique.
+B Il est uniquement acquis.
+C Il est influencé par l’expérience.
+D Il dépend aussi du contexte socio-culturel.

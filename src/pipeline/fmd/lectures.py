@@ -8,7 +8,8 @@ P_PT, P_EO, P_EN = 'Pathologie dentaire et parodontale', 'Écosystème oral', 'P
 MODULES = [
  ('embryo-radio-anatomie', 'Embryologie et radio anatomie crânio-facial', 'EA', [
    ('EA-01', 'Embryologie et développement crânio-facial', '', 'Embryologie et développement crânio-facial'),
-   ('EA-02', 'Anatomie tête et cou', '', 'Anatomie tête et cou')]),
+   ('EA-02', 'Anatomie tête et cou', '', 'Anatomie tête et cou'),
+   ('EA-03', 'Anatomie dentaire', '', 'Anatomie tête et cou')]),
  ('imagerie', 'Imagerie cranio-faciale et radioprotection', 'IM', [
    ('RX-01', 'Incidences radiologiques intra-orales', 'Pr Bouzoubaa', 'Imagerie crânio-faciale'),
    ('RX-02', 'Radioprotection', '', 'Radioprotection')]),
@@ -21,7 +22,7 @@ MODULES = [
    ('HE-09', 'Le parodonte : os alvéolaire, cément, desmodonte', 'Pr Sidqui', P_HE),
    ('PH-01', 'La cinématique mandibulaire', 'Pr Boujoual', P_PH), ('PH-02', 'La mastication', 'Pr Boujoual', P_PH),
    ('PH-03', 'La gustation', 'Pr Boujoual', P_PH), ('PH-04', 'La salivation', 'Pr Boujoual', P_PH),
-   ('PH-05', 'La déglutition', 'Pr Boujoual', P_PH),
+   ('PH-05', 'La déglutition', 'Pr Boujoual', P_PH), ('PH-06', 'La douleur oro-faciale', '', P_PH),
    ('OC-01', "Introduction à l'occlusodontie", 'Pr Jouhadi, Pr Benazouz', P_OC),
    ('OC-02', "L'appareil manducateur", 'Pr Jouhadi, Pr Benazouz', P_OC),
    ('OC-03', 'Agencement intra-arcade', 'Pr Moussaoui', P_OC), ('OC-04', 'OIM et agencement inter-arcades', 'Pr Moussaoui', P_OC)]),

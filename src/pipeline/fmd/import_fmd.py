@@ -10,7 +10,7 @@ os.makedirs(D, exist_ok=True)
 
 # Abi (15 December 2026): the section is for UM6SS dental students; other schools share professors, so their
 # exams are kept as their own sets, the school named in every set's label (SCHOOL).
-SCHOOL = {'um6ss': 'UM6SS', 'fmdc': 'FMD Hassan II', 'fpmdm': 'FPMDM', 'rev': 'Étudiants'}
+SCHOOL = {'um6ss': 'UM6SS', 'fmdc': 'FMD Hassan II', 'fpmdm': 'FPMDM', 'rev': 'Étudiants', 'fmdr': 'FMD Rabat', 'na': 'École non indiquée'}
 SETS = {   # key: (épreuve as printed on the paper, type, year, school, when)
  'um6-2022-01': ('Matériaux de restauration et de réplique', 'Finals', '2022', 'um6ss', 'Examen janvier 2022'),
  'um6-cc': ('Matériaux de restauration et de réplique', 'Midterms', '', 'um6ss', 'Contrôle continu'),
@@ -48,6 +48,27 @@ SETS = {   # key: (épreuve as printed on the paper, type, year, school, when)
  'oc-2026-01': ("Initiation à l'occlusodontie", 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
  'pt-2026-01': ('Pathologie des tissus durs de la dent', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
  'rx-2021-05': ('Incidences radiologiques intra-orales', 'Finals', '2021', 'fmdc', 'Examen mai 2021'),
+ 'hd-embryo': ('Histologie-embryologie dentaire et parodontale', 'Collected', '', 'rev', 'QCM du Pr Rhrich-Haddout, 1re partie (embryologie)'),
+ 'hd-histo': ('Histologie-embryologie dentaire et parodontale', 'Collected', '', 'rev', 'QCM du Pr Rhrich-Haddout, 2e partie (histologie)'),
+ 'ph-saliv': ('Physiologie oro-faciale', 'Collected', '', 'rev', 'QCM de révision sur la salivation'),
+ 'ph-gust': ('Physiologie oro-faciale', 'Collected', '', 'rev', 'QCM de révision sur la gustation'),
+ 'ph-um6-cc': ('Physiologie oro-faciale', 'Midterms', '', 'um6ss', 'Contrôle continu (année antérieure)'),
+ 'ph-um6-blanc': ('Physiologie oro-faciale', 'Mock', '', 'um6ss', 'Partiel blanc (année antérieure)'),
+ 'ph-rabat-2024': ('Physiologie oro-faciale', 'Finals', '2024', 'fmdr', 'Examen 2023-2024, 1re session'),
+ 'pt-elmerini-karami': ('Pathologie dentaire', 'Finals', '', 'fmdc', 'Examen (année non indiquée)'),
+ 'he-um6-cc2024': ('Histologie-embryologie dentaire', 'Midterms', '2024', 'um6ss', 'Contrôle continu 2024'),
+ 'he-um6-blanc2023': ('Histologie-embryologie dentaire', 'Mock', '2023', 'um6ss', 'Partiel blanc 2023'),
+ 'he-2020': ('Histologie-embryologie dentaire', 'Finals', '2020', 'fmdc', 'Examen 2020'),
+ 'he-um6-2019': ('Histologie-embryologie dentaire', 'Finals', '2019', 'um6ss', 'Examen 2018-2019'),
+ 'he-cc2019': ('Histologie-embryologie dentaire', 'Midterms', '2019', 'na', 'Contrôle continu 2018-2019 (Pr Rhrich-Haddout)'),
+ 'am-um6-blanc': ('Appareil manducateur', 'Mock', '', 'um6ss', 'Partiel blanc'),
+ 'zak-gust': ('Physiologie oro-faciale', 'Collected', '', 'rev', 'QCM de révision « Zak » sur la gustation'),
+ 'zak-cine': ('Physiologie oro-faciale', 'Collected', '', 'rev', 'QCM de révision « Zak » sur la cinématique mandibulaire'),
+ 'zak-saliv': ('Physiologie oro-faciale', 'Collected', '', 'rev', 'QCM de révision « Zak » sur la salivation'),
+ 'zak-mast': ('Physiologie oro-faciale', 'Collected', '', 'rev', 'QCM de révision « Zak » sur la mastication'),
+ 'ph-2025-01': ('Physiologie oro-faciale', 'Finals', '2025', 'fmdc', 'Examen 2024-2025'),
+ 'pt-2025-01': ('Pathologie dentaire', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
+ 'pt-2025-06': ('Pathologie dentaire', 'Second session', '2025', 'fmdc', 'Rattrapage juin 2025'),
 }
 OFFICIAL = {'um6-cc'}   # keys from the school's own platform
 SRC_NOTE = {   # where the key came from, shown as the question's note

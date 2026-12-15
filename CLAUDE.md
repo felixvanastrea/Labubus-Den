@@ -671,6 +671,19 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   OR, AH). The UM6SS online quiz's platform key is `official` (`OFFICIAL`). Nothing checked against the lectures yet.
 - The 18 MB "examen s3 janvier 2026.pdf" is over the connector's download limit: typed from Drive's text layer; its radiology
   part is a May 2021 paper whose Q16–20 need radiographs (left out). Search examples and hint are dental on this page.
+- 15 December 2026 (Abi: "forget corrections for now, just get me as many mcqs as you can"): volume first, no new keys; the
+  new sets are `key: none`. 1,411 questions in 64 sets. Added the Haddout QCMs, the "TOUT Haddout" compilation (UM6SS CC 2024,
+  partiel blanc 2023, 2018-2019; FMDC 2020; a CC 2018-2019 of unknown school, `na`), the UM6SS partiel blanc "Appareil
+  manducateur" (its Q41–60 are dental anatomy: new lecture `EA-03 Anatomie dentaire`, the only questions of the embryology
+  module), FMD Rabat physiology 2023-2024 (`fmdr`; its pain questions in new lecture `PH-06`), FMDC physiology 2024-2025,
+  FMDC pathology January and June 2025 and an undated El Merini/Karami paper, and students' revision sets (salivation,
+  gustation, Zak's four). Helpers in the session's work folder: `prep.py` (OCR clean-up), `evalparse.py` (Evalbox-style dumps),
+  `heplace.py` (histo-embryo placement). Open questions only, skipped: Haddout ratt 2024, the écosystème oral papers, the
+  physio 2e session 24/25, "Questions Histo Haddout 2". Duplicates skipped: Histo-Embryo 2017-2018 (= he-um6-2018, same gap
+  Q34–40), CamScanner 20-12-2023 (= he-um6-2023), "QCM td 2024" (= hd-embryo/hd-histo), Laslami's "qcm oc" (= or-2025-01).
+  Typed as printed except the FMDC physiology 2024-25 Q5 "glandes protides", typed "parotides".
+- Finals on the dental page: `finals` in its `quests.json` (FM6MD2 column of the schedule, 21–30 December). `finFirstUp`
+  skips an exam whose module has no questions for "Start here" and the hero's Continue.
 
 ## Weak spots: taken out (Abi, 21 November 2026)
 

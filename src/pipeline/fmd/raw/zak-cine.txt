@@ -1,0 +1,151 @@
+# zak-cine
+1 La cinématique mandibulaire étudie :
+A Les forces musculaires.
+B Les mouvements indépendamment des forces.
+C Les pathologies de l’ATM.
+D L’occlusion uniquement.
+2 L’ATM est :
+A Une diarthrose.
+B Une synarthrose.
+C Bicondylienne.
+D Mobile.
+3 L’appareil manducateur comprend :
+A Le système dentaire.
+B Le système ostéo-articulaire.
+C Le système neuromusculaire.
+D Le système digestif.
+4 La rotation mandibulaire se fait principalement au niveau :
+A Articulation disco-temporale.
+B Articulation condylo-discale.
+C Fosse mandibulaire.
+D Éminence temporale.
+5 La translation mandibulaire correspond à :
+A Une rotation du condyle dans le disque.
+B Un glissement du condyle seul.
+C Un glissement du complexe condylo-discal.
+D Une rotation autour du pôle médial.
+6 La translation se fait dans :
+A Le compartiment inférieur de l’ATM.
+B Le compartiment supérieur de l’ATM.
+C Les deux compartiments.
+D Aucun compartiment.
+7 La position de repos physiologique se caractérise par :
+A Absence de contact dentaire.
+B Espace libre inter-occlusal.
+C Position fonctionnelle.
+D Environ 2 mm entre les dents.
+8 La DVO correspond à :
+A La distance nez–menton au repos.
+B La distance nez–menton en occlusion.
+C La hauteur totale du visage.
+D La dimension verticale articulaire.
+9 La relation centrée (RC) est :
+A Une position articulaire.
+B Une position dentaire.
+C Stable et reproductible.
+D Indépendante des dents.
+10 L’OIM correspond à :
+A La position idéale des condyles.
+B La position de repos.
+C La position de contacts dentaires maximaux.
+D Une position sans contact dentaire.
+11 L’ouverture buccale est :
+A Une rotation pure.
+B Une translation pure.
+C Une roto-translation.
+D Une latéralité.
+12 La première phase de l’ouverture buccale est :
+A Translation.
+B Rotation pure.
+C Rétro-translation.
+D Diduction.
+13 La rotation pure lors de l’ouverture est possible jusqu’à environ :
+A 5 mm.
+B 10 mm.
+C 20 mm.
+D 40 mm.
+14 La phase de translation lors de l’ouverture est due principalement à
+A Le masséter.
+B Le temporal.
+C Le ptérygoïdien latéral.
+D Le ptérygoïdien médial.
+15 La fermeture buccale :
+A Est l’inverse de l’ouverture.
+B Est asymétrique.
+C Est arrêtée par l’occlusion dentaire.
+D Est une translation pure.
+16 La propulsion est :
+A Une rotation.
+B Une translation antérieure.
+C Une translation postérieure.
+D Une rotation autour du pôle médial.
+17 L’amplitude de la propulsion est environ :
+A < 1 mm.
+B 3 mm.
+C 10–15 mm.
+D 40 mm.
+18 La propulsion est arrêtée par :
+A Les contacts dentaires.
+B Les ligaments capsulaires.
+C La lame rétro-discale supérieure.
+D Les muscles antagonistes.
+19 La rétropulsion est :
+A Le retour de PM vers l’arrière.
+B Le mouvement de OIM vers RC.
+C Un mouvement < 1 mm.
+D Le mouvement de Ferrein.
+20 La rétraction correspond à :
+A Une propulsion inversée.
+B Une rotation pure.
+C Le mouvement de Ferrein.
+D Une translation de 10 mm.
+21 La latéralité est un mouvement :
+A Symétrique.
+B Asymétrique.
+C De rotation pure.
+D De translation pure.
+22 Lors d’une latéralité droite :
+A Le condyle droit est travaillant.
+B Le condyle gauche est orbitant.
+C Le condyle travaillant translate largement.
+D Le condyle non travaillant glisse en avant.
+23 Le condyle travaillant effectue principalement
+A Une translation.
+B Une rotation.
+C Une propulsion.
+D Une rétraction.
+24 Le condyle non travaillant se déplace :
+A En bas.
+B En arrière.
+C En avant.
+D En dedans.
+25 L’angle de Bennett correspond :
+A À la rotation du condyle travaillant.
+B À la pente incisive.
+C À la trajectoire du condyle non travaillant.
+D À la pente condylienne.
+26 Le mouvement de Bennett correspond à :
+A La translation du condyle non travaillant.
+B La rotation du condyle travaillant.
+C La légère translation latérale du condyle travaillant.
+D La propulsion.
+27 Le guidage canin entraîne :
+A Contacts postérieurs travaillants.
+B Désocclusion postérieure.
+C Contacts canins.
+D Protection de l’ATM.
+28 En guidage de groupe :
+A Les prémolaires participent.
+B Les molaires peuvent participer.
+C Il existe des contacts non travaillants.
+D Le côté non travaillant doit être désocclusé.
+29 En propulsion, le déterminant antérieur est :
+A La pente canine.
+B L’angle de Bennett.
+C La pente incisive.
+D La pente condylienne.
+30 L’intérêt clinique de la cinématique mandibulaire est :
+A Diagnostique.
+B Thérapeutique.
+C Uniquement orthodontique.
+D Utile chez l’enfant et l’adolescent.

@@ -1,0 +1,151 @@
+# zak-saliv
+1 La salive :
+A Est sécrétée par des glandes endocrines.
+B Joue un rôle dans la mastication.
+C Intervient dans la phonation.
+D N’a aucun rôle dans la gustation.
+2 Les glandes salivaires majeures :
+A Sont au nombre de 2.
+B Possèdent un canal excréteur principal.
+C Produisent la majorité de la salive.
+D Sont diffuses dans la muqueuse buccale.
+3 Concernant la glande parotide :
+A C’est la plus volumineuse.
+B Elle est essentiellement muqueuse.
+C Son canal s’ouvre en regard des molaires supérieures.
+D Elle est située sous la langue.
+4 Le canal de Sténon :
+A Est le canal de la glande submandibulaire.
+B Traverse la joue.
+C S’abouche sur la face interne de la joue.
+D S’ouvre au niveau de la caroncule linguale.
+5 La glande submandibulaire :
+A Est de type séreux pur.
+B A un canal long de plusieurs centimètres.
+C S’abouche au sommet de la caroncule linguale.
+D Est située sous la mandibule.
+6 La glande sublinguale :
+A Est allongée et aplatie.
+B Est principalement muqueuse.
+C S’abouche sur la papille sublinguale.
+D S’abouche sur la caroncule linguale.
+7 La caroncule linguale :
+A Est située près du frein de la langue.
+B Reçoit le canal submandibulaire.
+C Reçoit le canal sublingual.
+D Est située en dehors de la papille sublinguale.
+8 Les glandes salivaires mineures :
+A Sont présentes sur les gencives.
+B Sont absentes du vermillon des lèvres.
+C Sécrètent une quantité négligeable de salive.
+D Possèdent un canal excréteur principal.
+9 Histologiquement, une glande salivaire est :
+A Endocrine.
+B Exocrine.
+C Lobulaire.
+D Dépourvue d’acini.
+10 Un acinus :
+A Est un amas de cellules excrétrices.
+B Produit la salive primaire.
+C Est uniquement présent dans les canaux.
+D Peut être séreux ou muqueux.
+11 L’acinus séreux :
+A Produit le mucus.
+B Est sphérique.
+C Est riche en enzymes.
+D Est majoritaire dans la parotide.
+12 L’acinus muqueux :
+A A une lumière large.
+B Produit des enzymes digestives.
+C Est riche en mucines.
+D Est majoritaire dans la glande sublinguale.
+13 L’acinus mixte :
+A Est présent dans la submandibulaire.
+B Possède un croissant séreux périphérique.
+C Est composé uniquement de cellules muqueuses.
+D Associe sécrétion muqueuse et séreuse.
+14 Les canaux intra-lobulaires :
+A Sont de simples conduits.
+B Ont une activité métabolique importante.
+C Modifient la salive primaire.
+D Sont excréteurs purs.
+15 Les canaux inter-lobulaires :
+A Participent au remaniement ionique.
+B Contiennent des cellules myoépithéliales.
+C Ont un rôle de transport.
+D Régulent le débit salivaire.
+16 La salive :
+A Est composée à 99,5 % d’eau.
+B Contient du glucose en grande quantité.
+C Contient des électrolytes.
+D A un pH toujours acide.
+17 Le bicarbonate salivaire :
+A Augmente le pH.
+B Favorise les caries.
+C A un rôle tampon.
+D Protège les dents.
+18 Le lysozyme :
+A A une action antibactérienne.
+B A une action protéolytique.
+C Participe à la digestion des lipides.
+D Joue un rôle protecteur.
+19 L’EGF salivaire :
+A Favorise la cicatrisation.
+B Est une enzyme digestive.
+C Intervient dans la réparation des muqueuses.
+D Est un facteur endocrinien.
+20 La formation de la salive :
+A Se fait en une seule phase.
+B Comporte une phase acinaire.
+C Comporte une phase canalaire.
+D Aboutit toujours à une salive isotonique.
+21 La salive primaire :
+A Est produite par les acini.
+B Est isotonique au plasma.
+C Varie selon le débit salivaire.
+D Subit peu de modifications ioniques.
+22 Lors de la phase canalaire :
+A Le Na⁺ est réabsorbé.
+B Le Cl⁻ est réabsorbé.
+C Le K⁺ est sécrété.
+D La salive devient hypertonique.
+23 La salive définitive :
+A Est hypotonique.
+B Est plus alcaline quand le débit augmente.
+C Protège les dents.
+D Est identique au plasma.
+24 La régulation de la salivation :
+A Est principalement hormonale.
+B Dépend du système nerveux autonome.
+C Dépend du parasympathique.
+D Dépend du sympathique.
+25 Le parasympathique :
+A Stimule une salive abondante.
+B Donne une salive fluide.
+C Provoque une vasodilatation.
+D Diminue la sécrétion salivaire.
+26 Le sympathique :
+A Provoque une salive épaisse.
+B Est responsable de la bouche sèche en cas de stress.
+C Induit une vasoconstriction.
+D Stimule une salive riche en eau.
+27 Les centres salivaires :
+A Sont situés dans le bulbe rachidien.
+B Reçoivent des stimulations gustatives.
+C Reçoivent des stimulations psychiques.
+D Sont situés dans le cortex cérébral.
+28 L’hyposialie :
+A Correspond à une hypersécrétion.
+B Peut entraîner une xérostomie.
+C Favorise les caries.
+D Peut être médicamenteuse.
+29 Le syndrome de Gougerot-Sjögren :
+A Est une cause d’hypersalivation.
+B Est une maladie auto-immune.
+C Atteint les glandes salivaires.
+D Provoque une sécheresse buccale.
+30 L’hypersalivation :
+A Est toujours due à une hypersécrétion.
+B Peut être liée à des troubles neurologiques.
+C Peut être liée à une difficulté de déglutition.
+D Est fréquente dans la maladie de Parkinson.

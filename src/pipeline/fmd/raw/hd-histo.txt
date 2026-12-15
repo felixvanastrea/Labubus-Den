@@ -1,0 +1,106 @@
+# hd-histo
+1 A propos de l'email dentaire
+A Est la structure la plus dure de l'organisme.
+B Contient du collagène.
+C Est sécrété par les améloblastes.
+D Est formé de cristaux de carbonate de calcium.
+2 A propos de l'améloblastine
+A Est localisée au niveau des gaines prismatiques.
+B Est localisé à proximité de la membrane du prolongement.
+C Forme des nanosphères.
+D Est localisée au niveau des buissons de l'E.
+3 A propos de la 1ère couche de matrice de l'email
+A Est sécrétée directement au contact de la gaine d'Hertwig.
+B Est sécrétée par les améloblastes.
+C Est une couche prismatique.
+D Contient des cristaux d'hydroxyapatite.
+4 A propos des bandes de Hunter-Schreger
+A Correspond à la quantité d'email formé par un améloblaste en une journée.
+B Ce sont des stries de Retzius qui traduisent la formation par couches de l'email.
+C Représentent des rangées de prismes sectionnées soit transversalement soit longitudinalement.
+D Sont visibles sur des coupes longitudinales de dents vues en microscope à balayage.
+5 A propos des périkymaties
+A Ce sont des stries de Retzius causées par le stress de la naissance.
+B Ce sont des ondulations observées à la surface de l'email.
+C Elles se forment lorsque les stries de Retzius arrivent à la surface de l'email.
+D Ce sont des défauts linéaires qui partent de la surface de l'E et se dirigent vers la JAD.
+6 A propos de la dentine
+A Plus la dent vieillit plus la dentine se déminéralise.
+B Elle est moins minéralisée que l'email.
+C Elle est composée de plus 85% par du collagène de type II.
+D Elle est plus minéralisée que l'email.
+7 A propos de la structure histologique de la dentine
+A Le manteau dentinaire est recouvert par la dentine circumpulpaire.
+B La dentine circumpulpaire est constituée de tubules, de dentine prétubulaire et intertubulaire.
+C La dentine primaire est élaborée jusqu'à la formation de l'apex.
+D La dentine secondaire est élaborée en cas d'agression pathologique.
+8 A propos du manteau dentinaire
+A Il est atubulaire.
+B Riche en protéoglycanes.
+C Ne contient pas de phosphophorynes.
+D Moins minéralisée que la dentine circumpulpaire.
+9 A propos de la dentine péritubulaire
+A C'est la dentine qui forme la paroi des tubules.
+B Les cristaux d'hydroxyapatite ont leur axe (c) aligné //ment à celui de la fibre de collagène.
+C Les cristaux d'hydroxyapatite ne présentent pas d'orientation préférentielle.
+D Est plus minéralisée que la dentine intertubulaire.
+10 A propos de la dentine intertubulaire
+A Sépare les unités métaboliques dentinaires.
+B Les cristaux d'hydroxyapatite ont leur axe (c) aligné //ment à celui de la fibre de collagène |.
+C Ne contient pas du collagène.
+D Les fibres de collagène y sont orientées //ment au front de minéralisation dentinaire.
+11 Dans la pulpe dentaire
+A Les cellules dendritiques sont responsables des propriétés dentinogénétiques.
+B La dentine réparatrice est formée par les odontoblastes embryonnaires.
+C Les cellules dendritiques sont responsables des propriétés sensorielles.
+D La dentine réactionnelle est formée par les odontoblastes de remplacement.
+12 Dans la pulpe dentaire
+A Les cellules dendritiques fixent les antigènes protéiques étrangers de manière spécifique.
+B Les anastomoses artério-veineuses permettent la propagation du processus inflammatoire.
+C La vascularisation est assurée par des branches issues de L'artère pulmonaire.
+D Le réseau lymphatique est formé par de petits vaisseaux issus de L'artère alvéolaire.
+13 Dans la pulpe dentaire
+A Les fibres sensitives sont issues du ganglion cervical supérieur.
+B Les fibres nerveuses sympathiques sécrètent la substance P.
+C Le plexus de Raschkow est formé par des fibres myélinisées.
+D Le plexus marginal prédentinaire se forme au moment de l'éruption de la dent.
+14 A propos de la sensibilité pulpodentinaire
+A L'hypothèse neurophysiologique stipule l'excitation de l'odontoblaste par le stimulus.
+B Le déplacement du fluide intratubulaire exciteraient les fibres nerveuses intratubulaires.
+C L'hypothèse hydrodynamique stipule l'excitation de l'odontoblaste par le stimulus.
+D Les odontoblastes se comporteraient comme des récepteurs neurosensoriels.
+15 Dans la matrice extracellulaire pulpaire on trouve
+A Des glycoprotéines.
+B Des macrophages.
+C Des fibres de collagène.
+D Des enzymes.
+16 A propos de la gencive
+A C'est une muqueuse de recouvrement.
+B Recouvre la face dorsale de la langue.
+C La gencive libre recouvre la région du collet.
+D Le sillon gingivo-dentaire est situé entre les dents et la gencive libre.
+17 Dans la gencive
+A Les cellules non kératinocytes forment des squames.
+B Les cellules de langerhans sont des cellules dendritiques.
+C Les cellules de Merckel ont un rôle immunologique fondamental.
+D L'epithelium gingival est constitué par 90% de kératinocytes.
+18 A propos de l'épithélium buccal
+A Fait face à la cavité buccale du côté lingual et vestibulaire.
+B Présente des digitations épithéliales dans le chorion gingival.
+C C'est un Épithélium pavimenteux stratifié non kératinisé.
+D C'est une mince couche épithéliale située sous le fond du sillon gingival.
+19 A propos de l'attache épithéliale
+A Conditionne l'intégrité des structures parodontales sous-jacentes.
+B Ces cellules migrent en direction de la base de l'attache conjonctive.
+C Bordée d'une lame basale interne s'interposant entre les cellules et la dent.
+D C'est une mince couche épithéliale située sous le fond du sillon gingival.
+20 A propos des fibres de collagène gingivales
+A Les fibres alvéolo-gingivales assurent l'adhérence de la gencive sur les plans osseux.
+B Les fibres cémento-gingivales prolongent le ligament desmodontal.
+C Les fibres cémento-alvéolaires constituent la partie la + superficielle du ligament desmodontal.
+D Les fibres cémento-cémentaires entourent le collet des dents en formant des boucles d'une dent à l'autre.
+21 A propos de L'innervation sensitive gingivale
+A Elle est assurée par les branches maxillaire et mandibulaire du nerf trijumeau.
+B A la mandibule, le nerf lingual innerve la gencive du côté lingual de toutes les dents.
+C Au maxillaire, les nerfs alvéolaires supérieurs innervent des dents postérieures.
+D Au maxillaire, du côté palatin la région incisivo-canine est innervée par le nerf naso-palatin.

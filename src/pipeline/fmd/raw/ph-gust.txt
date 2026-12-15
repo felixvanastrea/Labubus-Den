@@ -1,0 +1,171 @@
+# ph-gust
+1 La gustation est : 
+A Une fonction sensorielle chimique .
+B Une fonction motrice .
+C Une fonction dépendant uniquement de l’odorat .
+D Une fonction impliquant des capteurs spécifiques sur la langue.
+2 Les substances sapides doivent être : 
+A Solides pour être perçues .
+B Dissoutes dans la salive .
+C Volatiles .
+D Directement absorbées par le sang.
+3 La gustation est importante pour : 
+A La nutrition .
+B La détection des toxines .
+C Le plaisir alimentaire .
+D La vision des aliments.
+4 La saveur perçue par un individu résulte de l’interaction entre : 
+A Gustation .
+B Olfaction .
+C Sensibilité trigéminale .
+D Vision uniquement.
+5 Les sensations suivantes relèvent du système somesthésique : 
+A Texture .
+B Chaud / froid .
+C Sucré .
+D Proprioception.
+6 La sensation de piquant est liée : 
+A À la gustation .
+B Au nerf trijumeau .
+C À l’olfaction .
+D À une sensation chimique irritative.
+7 Le codage qualitatif du goût correspond à : 
+A L’intensité de la saveur .
+B La nature de la saveur .
+C Le caractère agréable ou désagréable .
+D Le type de goût perçu.
+8 Le caractère hédonique d’un goût correspond : 
+A À sa nature .
+B À son intensité .
+C À la préférence ou au rejet .
+D À son origine chimique.
+9 Parmi les goûts suivants, lesquels sont considérés comme fondamentaux ? 
+A Sucré .
+B Salé .
+C Umami .
+D Gras.
+10 Le goût umami est principalement lié : 
+A Au sodium .
+B Au glutamate .
+C Aux lipides .
+D Aux acides aminés.
+11 Les édulcorants : 
+A Sont des sucres naturels .
+B Stimulent les récepteurs du goût sucré .
+C Apportent toujours beaucoup de calories .
+D Peuvent être d’origine naturelle ou synthétique.
+12 Le goût amer : 
+A Est souvent associé aux substances toxiques .
+B Joue un rôle protecteur .
+C Est le moins sensible des goûts .
+D Est fréquemment lié aux végétaux.
+13 Les papilles filiformes : 
+A Contiennent des bourgeons gustatifs .
+B Ont un rôle mécanique .
+C Participent à la perception du goût .
+D Retiennent la salive.
+14 Les papilles circumvallées : 
+A Sont disposées en V lingual .
+B Contiennent de nombreux bourgeons gustatifs .
+C Sont situées sur la pointe de la langue .
+D Sont impliquées dans la gustation.
+15 Les bourgeons gustatifs sont composés de : 
+A Cellules réceptrices .
+B Cellules de soutien .
+C Cellules basales .
+D Fibres musculaires.
+16 Les cellules gustatives de type III : 
+A Sont des cellules de soutien .
+B Sont de vraies cellules réceptrices .
+C Possèdent des synapses avec les fibres nerveuses .
+D Sont responsables du renouvellement cellulaire.
+17 La durée de vie moyenne d’une cellule gustative est : 
+A Quelques heures .
+B Quelques jours .
+C 1 à 2 semaines .
+D Plusieurs mois.
+18 Les informations gustatives empruntent : 
+A Le nerf facial (VII bis) .
+B Le nerf glosso-pharyngien (IX) .
+C Le nerf vague (X) .
+D Le nerf optique (II).
+19 Le nerf glosso-pharyngien innerve principalement : 
+A Les 2/3 antérieurs de la langue .
+B Le 1/3 postérieur de la langue .
+C L’épiglotte .
+D Le pharynx.
+20 Le premier relais central des voies gustatives est : 
+A Le thalamus .
+B Le cortex gustatif .
+C Le noyau du faisceau solitaire .
+D L’hypothalamus.
+21 Les réflexes gusto-salivaires sont liés : 
+A Aux noyaux salivaires .
+B À la protubérance .
+C À la moelle épinière .
+D Aux deutoneurones gustatifs.
+22 La voie hypothalamo-limbique est impliquée dans : 
+A Le codage qualitatif .
+B Le codage quantitatif .
+C Le codage hédonique .
+D Les émotions liées au goût.
+23 La transduction gustative correspond : 
+A À la transformation d’un stimulus chimique en signal électrique .
+B À une conduction mécanique .
+C À une transmission hormonale .
+D À un mécanisme cellulaire.
+24 La transduction ionique concerne principalement : 
+A Le sucré .
+B L’amer .
+C Le salé .
+D L’acide.
+25 La transduction via protéine G concerne : 
+A Le sucré .
+B L’amer .
+C L’umami .
+D Le salé.
+26 Le codage quantitatif dépend : 
+A De la fréquence des potentiels d’action .
+B Du nombre de fibres recrutées .
+C Du type de papille .
+D De la concentration en molécules sapides.
+27 Le codage qualitatif repose sur : 
+A Une fibre spécifique pour chaque goût .
+B Un motif d’activation des récepteurs .
+C La reconnaissance centrale par le SNC .
+D Une carte fixe de la langue.
+28 Concernant la carte de la langue : 
+A Elle est scientifiquement exacte .
+B Chaque saveur est perçue sur toute la langue .
+C Les sensibilités varient selon les zones .
+D Elle est un mythe.
+29 Les récepteurs les plus sensibles sont ceux : 
+A Du sucré .
+B Du salé .
+C De l’acide .
+D De l’amer.
+30 L’agueusie correspond à : 
+A Une diminution du goût .
+B Une absence totale du goût .
+C Une altération qualitative du goût .
+D Un trouble olfactif.
+31 La dysgueusie se caractérise par : 
+A Une perte complète du goût .
+B Un goût métallique ou déformé .
+C Une perception normale des saveurs .
+D Une altération qualitative.
+32 L’électrogustométrie permet : 
+A De tester l’odorat .
+B De stimuler électriquement la langue .
+C D’évaluer la sensibilité aux cations .
+D De cartographier la sensibilité gustative.
+33 Les causes possibles des troubles gustatifs incluent : 
+A Les infections .
+B Les médicaments .
+C Les atteintes neurologiques .
+D Les facteurs socio-culturels.
+34 Les troubles de la gustation peuvent entraîner : 
+A Des troubles nutritionnels .
+B Une perte du plaisir alimentaire .
+C Une amélioration de la qualité de vie .
+D Un retentissement psychologique.

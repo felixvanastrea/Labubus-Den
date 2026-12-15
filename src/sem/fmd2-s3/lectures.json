@@ -28,6 +28,19 @@
       "t": "Anatomie tête et cou"
      }
     ]
+   },
+   {
+    "id": "EA-03",
+    "name": "Anatomie dentaire",
+    "p": "Anatomie tête et cou",
+    "take": [
+     "EA-03"
+    ],
+    "lectures": [
+     {
+      "t": "Anatomie dentaire"
+     }
+    ]
    }
   ],
   "imagerie": [
@@ -238,6 +251,19 @@
     "lectures": [
      {
       "t": "La déglutition (Pr Boujoual)"
+     }
+    ]
+   },
+   {
+    "id": "PH-06",
+    "name": "La douleur oro-faciale",
+    "p": "Physiologie oro-faciale",
+    "take": [
+     "PH-06"
+    ],
+    "lectures": [
+     {
+      "t": "La douleur oro-faciale"
      }
     ]
    },

@@ -23,6 +23,16 @@
   "rx": ""
  },
  {
+  "id": "EA-03",
+  "m": "embryo-radio-anatomie",
+  "n": "Anatomie dentaire",
+  "s": [
+   "anatomie dentaire"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
   "id": "RX-01",
   "m": "imagerie",
   "n": "Incidences radiologiques intra-orales",
@@ -186,6 +196,16 @@
   "n": "La déglutition",
   "s": [
    "la déglutition"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PH-06",
+  "m": "histo-physio",
+  "n": "La douleur oro-faciale",
+  "s": [
+   "la douleur oro-faciale"
   ],
   "ab": [],
   "rx": ""

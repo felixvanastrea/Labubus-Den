@@ -1,0 +1,181 @@
+# ph-saliv
+1 La salive intervient dans :
+A La mastication.
+B La phonation.
+C La déglutition.
+D La gustation.
+E La respiration.
+2 La sécrétion salivaire est :
+A Un phénomène passif.
+B Soumise à une régulation nerveuse.
+C Soumise à une régulation hormonale.
+D Indépendante du système nerveux.
+E Continue et constante.
+3 Les glandes salivaires sont des glandes :
+A Endocrines.
+B Exocrines.
+C Annexées à la cavité buccale.
+D Sécrétant directement dans le sang.
+E Sécrétant un fluide appelé salive.
+4 On distingue :
+A Des glandes majeures et mineures.
+B Des glandes séreuses uniquement.
+C Des glandes muqueuses uniquement.
+D Des glandes dispersées et des glandes bien délimitées.
+E Trois glandes majeures.
+5 Concernant la glande parotide :
+A C’est la plus volumineuse.
+B Elle est située en arrière du ramus.
+C Elle est située sous la langue.
+D Elle a une forme pyramidale.
+E Son canal débouche en regard des molaires supérieures.
+6 Le canal de Sténon :
+A Est le canal submandibulaire.
+B Est le canal parotidien.
+C S’ouvre sur la caroncule linguale.
+D S’ouvre dans la joue.
+E Possède un ostium visible dans la cavité buccale.
+7 La glande submandibulaire :
+A A la taille d’une grosse amande.
+B Est située dans la région sus-hyoïdienne.
+C Longe la base du corps de la mandibule.
+D Possède un canal long de 5 à 6 cm.
+E Est exclusivement muqueuse.
+8 Le canal submandibulaire (Wharton) :
+A Chemine entre la glande sublinguale et le muscle génioglosse.
+B S’ouvre sur la caroncule linguale.
+C S’ouvre sur la papille sublinguale.
+D Est un canal parotidien.
+E Est unique.
+9 La glande sublinguale :
+A Est allongée et aplatie.
+B Est située sous la langue.
+C Est de part et d’autre du frein lingual.
+D S’abouche sur la caroncule linguale.
+E Possède des canaux s’ouvrant sur les papilles sublinguales.
+10 Les glandes salivaires mineures :
+A Sont disséminées dans la muqueuse buccale.
+B Sont absentes des gencives.
+C Sont absentes du vermillon des lèvres.
+D Sécrètent la majorité de la salive.
+E Ont une localisation variable selon les individus L'« ostium de la parotide » est l'orifice du canal de Sténon (ou canal parotidien mixte : seromuqueux negligeabe.
+11 Les glandes salivaires sont constituées :
+A De lobules.
+B D’acini.
+C De glomérules.
+D De canaux excréteurs.
+E De neurones.
+12 L’acinus séreux :
+A Sécrète des enzymes.
+B Produit une salive aqueuse.
+C Est dominant dans la parotide.
+D A une lumière large.
+E Est de petite taille et sphérique.
+13 L’acinus muqueux :
+A Sécrète du mucus.
+B Produit une salive épaisse.
+C Est dominant dans la sublinguale.
+D Possède une lumière étroite.
+E Est allongé.
+14 L’acinus mixte :
+A Est composé uniquement de cellules séreuses.
+B Présente des cellules muqueuses centrales.
+C Présente un croissant séreux périphérique.
+D Est typique de la glande submandibulaire.
+E Est absent chez l’homme.
+15 Les canaux intra-lobulaires :
+A Sont situés entre les lobules.
+B Modifient la salive primaire.
+C Sont sécréto-excréteurs etroite.
+D Ont une activité métabolique élevée.
+E Participent au remaniement ionique.
+16 Les canaux inter-lobulaires :
+A Sont excréteurs purs.
+B Contiennent des cellules myoépithéliales.
+C Modifient la composition ionique.
+D Régulent le débit salivaire.
+E Sont situés à l’intérieur de l’acinus.
+17 Les rôles digestifs de la salive comprennent :
+A Fragmentation des aliments.
+B Dissolution des molécules sapides.
+C Action de l’amylase.
+D Lubrification du bol alimentaire.
+E Sécrétion de bile.
+18 Les rôles protecteurs de la salive comprennent :
+A Action antibactérienne du lysozyme.
+B Action hydratante des mucines.
+C Action cicatrisante de l’EGF.
+D Protection contre la déminéralisation.
+E Destruction directe des dents.
+19 Concernant la composition de la salive :
+A Elle est constituée à 99,5 % d’eau.
+B Elle contient du glucose.
+C Elle contient des électrolytes.
+D Son pH est compris entre 6,7 et 8,5.
+E Elle est acide en permanence.
+20 Les protéines extrinsèques de la salive :
+A Sont produites par les acini.
+B Proviennent du plasma sanguin.
+C Incluent l’albumine ph.
+D Incluent les immunoglobulines.
+E Ont un rôle immunitaire.
+21 La formation de la salive se fait en :
+A Une seule étape.
+B Deux étapes.
+C Une phase acinaire.
+D Une phase canalaire.
+E Une phase hormonale.
+22 La salive primaire :
+A Est formée au niveau des acini.
+B Est isotonique au plasma.
+C Dépend du débit salivaire.
+D Subit peu de modifications ioniques.
+E Est la salive finale.
+23 Lors de la phase canalaire :
+A Le sodium est réabsorbé.
+B Le chlorure est réabsorbé.
+C Le potassium est sécrété.
+D Le bicarbonate est sécrété.
+E L’eau est fortement réabsorbée.
+24 La salive finale :
+A Est hypotonique.
+B Est plus concentrée que le plasma.
+C Devient moins hypotonique quand le débit augmente.
+D A un pH qui augmente avec les bicarbonates.
+E Est identique à la salive primaire.
+25 La salivation est régulée principalement par :
+A Le système nerveux autonome.
+B Le système parasympathique.
+C Le système sympathique.
+D Le système somatique.
+E Le système endocrinien seul.
+26 Le système parasympathique :
+A Stimule une salive abondante.
+B Produit une salive fluide.
+C Provoque une vasodilatation.
+D Est médié par les nerfs VII et IX.
+E Inhibe la salivation.
+27 Le système sympathique :
+A Est médié par des nerfs adrénergiques.
+B Produit une salive épaisse.
+C Provoque une vasoconstriction.
+D Produit une salive riche en eau.
+E Est dominant au repos.
+28 L’hyposialie (xérostomie) se caractérise par :
+A Une bouche sèche.
+B Une hypersécrétion salivaire.
+C Des difficultés à parler.
+D Une augmentation des caries.
+E Une salive abondante.
+29 Les causes d’hyposialie incluent :
+A Certains médicaments.
+B Le syndrome de Gougerot-Sjögren.
+C La radiothérapie tête et cou.
+D La déshydratation.
+E La grossesse.
+30 L’hypersalivation :
+A Correspond à un excès de salive.
+B Peut être liée à des maladies neurologiques.
+C Peut être liée à des infections ORL.
+D Est toujours d’origine médicamenteuse.
+E Peut s’accompagner de difficultés à avaler.
