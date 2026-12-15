@@ -197,3 +197,14 @@ mrr-2024-01 37 ABCDE
 mrr-2024-01 38 AC
 mrr-2024-01 39 AE
 mrr-2024-01 40 CE
+# pt-um6-2018: a student's pencil circles on the UM6SS paper
+pt-um6-2018 1 ABCE
+pt-um6-2018 2 BD
+pt-um6-2018 3 ADE
+pt-um6-2018 4 BCDE?  # D (lacune en coin) is abfraction, E (bruxisme) attrition
+pt-um6-2018 5 ABCDE?  # every option circled; C (occlusal) and D (asymmetric) look wrong for abfraction
+pt-um6-2018 6 ACD
+pt-um6-2018 7 ABCE
+pt-um6-2018 8 ACDE
+pt-um6-2018 9 ABD
+pt-um6-2018 10 BCDE

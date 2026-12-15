@@ -83,6 +83,33 @@
    "added": "2026-12-15"
   },
   {
+   "id": "fmd-ph-um6-histo-physio",
+   "topic": "histo-physio",
+   "type": "Finals",
+   "year": "",
+   "label": "Examen en ligne · UM6SS · Physiologie oro-faciale",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-pt-um6-2018-pathologies",
+   "topic": "pathologies",
+   "type": "Finals",
+   "year": "2019",
+   "label": "Examen final 2018–2019 · UM6SS · Pathologie dentaire",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-rx-um6-cc2025-imagerie",
+   "topic": "imagerie",
+   "type": "Midterms",
+   "year": "2025",
+   "label": "Contrôle continu 2025 · UM6SS · Imagerie",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
    "id": "fmd-mrr-2025-01-restaurations-posterieures",
    "topic": "restaurations-posterieures",
    "type": "Finals",
@@ -1946,6 +1973,997 @@
    "key": "claude",
    "c": [
     "EO-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8f9bbed67f",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "La formation de la salive finale fait intervenir, au niveau des canaux striés :",
+   "options": [
+    "Une réabsorption d'eau.",
+    "Une réabsorption de Na+.",
+    "Une sécrétion d'ions bicarbonate.",
+    "Une réabsorption d'ions potassium."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PH-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1ea2372d6d",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Les principaux déterminants permettant l'étude et la programmation de la latéralité sont :",
+   "options": [
+    "La pente incisive.",
+    "Le mouvement du condyle travaillant.",
+    "L'angle formé par la courbure que prend le condyle non travaillant.",
+    "La pente canine."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "723ee8005c",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "À propos de la salive finale :",
+   "options": [
+    "Elle est hypotonique et riche en ions K+ par rapport au plasma.",
+    "Elle est riche en Na+.",
+    "Elle est isotonique au plasma.",
+    "Elle est hypertonique au plasma."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "PH-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "9ebcf7b28e",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "La relation centrée :",
+   "options": [
+    "Est forcée et non simultanée.",
+    "Est une relation articulaire.",
+    "Est une relation dento-dentaire.",
+    "N'est pas réitérative."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "PH-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "3aeed22821",
+   "n": 5,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Le premier relais des afférences gustatives primaires s'effectue au niveau :",
+   "options": [
+    "Du thalamus.",
+    "Du noyau ambigu.",
+    "Du noyau gustatif pontique.",
+    "Du noyau du faisceau solitaire."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e7da0acd69",
+   "n": 6,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Quel(s) nerf(s) véhicule(nt) l'information gustative ?",
+   "options": [
+    "Le X.",
+    "Le IX.",
+    "Le V.",
+    "Le VII bis."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "fcb52cbce1",
+   "n": 7,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "L'articulation temporo-mandibulaire est constituée de :",
+   "options": [
+    "Deux compartiments dont l'inférieur est le siège de la roto-translation et le supérieur le siège de la latéralité.",
+    "Deux compartiments dont l'inférieur est le siège de la rotation et le supérieur le siège de la translation.",
+    "Condyle, ménisque et cavité glénoïde.",
+    "Condyle et disque seulement."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PH-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ba2339d648",
+   "n": 8,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Le différentiel entre l'occlusion d'intercuspidie maximale (OIM) et la relation centrée (RC) :",
+   "options": [
+    "S'effectue lors d'un mouvement de rétraction/protraction.",
+    "Est physiologiquement sagittal.",
+    "Est nul chez certains patients.",
+    "Doit dépasser un millimètre."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PH-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "dcf2130e9b",
+   "n": 9,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Le mouvement de Bennett :",
+   "options": [
+    "Est un déterminant postérieur de l'occlusion.",
+    "S'effectue par le condyle orbitant.",
+    "Est effectué par le condyle travaillant lors d'une latéralité.",
+    "Est une courbure en bas et en dedans."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "PH-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "2561b69e2f",
+   "n": 10,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "La mastication :",
+   "options": [
+    "Sa coordination neurologique n'est pas simultanée avec d'autres fonctions.",
+    "Est une fonction labile.",
+    "Est indépendante de la salivation.",
+    "Se fait grâce à l'activité coordonnée des muscles masticateurs, faciaux et linguaux."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "a1bc9bee3f",
+   "n": 11,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Concernant le codage quantitatif :",
+   "options": [
+    "Il est réalisé par la voie thalamo-corticale.",
+    "Il se fait grâce à un motif spécifique du stimulus, reconnu par le SNC.",
+    "Il est réalisé par la fréquence d'émission des potentiels d'action au niveau de chaque fibre gustative.",
+    "Il est assuré par la voie hypothalamo-limbique."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PH-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8785d30468",
+   "n": 13,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Le cycle masticatoire au niveau des molaires :",
+   "options": [
+    "Est plus ample qu'au niveau des incisives.",
+    "Est moins ample qu'au niveau des incisives.",
+    "A une tendance rectiligne.",
+    "A une forme circulaire."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "PH-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e46f3cd624",
+   "n": 14,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Les papilles gustatives fongiformes sont principalement situées au niveau :",
+   "options": [
+    "Du V lingual.",
+    "Du voile du palais.",
+    "Du larynx.",
+    "Des 2/3 antérieurs de la langue."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "7ebf738441",
+   "n": 15,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "À propos des glandes salivaires majeures :",
+   "options": [
+    "Il existe trois paires de glandes salivaires majeures à l'origine de 95 % des sécrétions salivaires.",
+    "La glande parotide se trouve sur la face interne de la mandibule, dans le plancher de la bouche.",
+    "L'enzyme principale de la salive est l'α-amylase.",
+    "Les glandes salivaires sont des glandes acineuses."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "59247b5e22",
+   "n": 16,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Lors de la mastication :",
+   "options": [
+    "Le dosage précis des forces se fait grâce aux mécanorécepteurs.",
+    "Les pressions s'exercent essentiellement sur le condyle travaillant.",
+    "Les pressions s'exercent essentiellement sur le condyle non travaillant.",
+    "Le cycle est identique entre condyle travaillant et non travaillant."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PH-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "61d459cf1f",
+   "n": 17,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "Les mouvements mandibulaires :",
+   "options": [
+    "Englobent les mouvements élémentaires et les mouvements fondamentaux.",
+    "S'inscrivent tous dans le diagramme de Posselt.",
+    "Sont tous formés à partir de deux mouvements élémentaires : la rotation et la translation.",
+    "S'inscrivent dans une enveloppe fonctionnelle plus réduite que celle de la mastication."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PH-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "446ac096b6",
+   "n": 18,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "La transduction :",
+   "options": [
+    "A lieu au niveau de n'importe quelle cellule du bourgeon gustatif.",
+    "Permet la libération du neurotransmetteur.",
+    "Produit une dépolarisation de la cellule sensorielle.",
+    "Conduit à l'ouverture des canaux calciques voltage-dépendants."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "cac91a064e",
+   "n": 19,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "La transduction de la saveur salée s'effectue grâce à :",
+   "options": [
+    "Des canaux potassiques.",
+    "La phospholipase C.",
+    "L'adénylcyclase.",
+    "Des canaux sodiques sensibles à l'amiloride."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "79f961eed1",
+   "n": 20,
+   "topic": "histo-physio",
+   "source": "fmd-ph-um6-histo-physio",
+   "stem": "La force maximale est développée entre les arcades lors de :",
+   "options": [
+    "L'OIM passive.",
+    "La relation centrée.",
+    "La phase d'intercuspidation.",
+    "L'OIM active."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PH-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "fd05845da1",
+   "n": 1,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "Parmi les facteurs étiologiques des caries corono-radiculaires, on cite :",
+   "options": [
+    "La mauvaise hygiène bucco-dentaire.",
+    "La récession gingivale.",
+    "L'hyposialie pathologique.",
+    "L'hypersialie physiologique.",
+    "Les prothèses inadaptées."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "5a95cbe981",
+   "n": 2,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "Suivant l'état parodontal du patient, la lésion corono-radiculaire supra-gingivale :",
+   "options": [
+    "Est cervicale par rapport à la gencive marginale.",
+    "Est occlusale par rapport à la gencive marginale.",
+    "Est à ras de la gencive marginale.",
+    "A un accès facile.",
+    "Intéresse le cément uniquement."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-05"
+   ]
+  },
+  {
+   "id": "4f24737aaa",
+   "n": 3,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "L'érosion d'origine intrinsèque est une perte de substance dentaire évolutive :",
+   "options": [
+    "Liée à une dissolution chimique.",
+    "Liée à une usure mécanique.",
+    "Située coronairement par rapport à la jonction émail-cément.",
+    "Qui peut être liée à une régurgitation acide chronique.",
+    "Qui peut être localisée au niveau des faces palatines."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "d6be203a49",
+   "n": 4,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "L'abrasion est :",
+   "options": [
+    "Une perte de tissus dentaires par contact dento-dentaire.",
+    "Une perte de tissus dentaires par contacts répétés avec un corps étranger.",
+    "Sous forme de cannelures horizontales.",
+    "Peut être sous forme de lacune en coin.",
+    "Peut être liée à un bruxisme ou au stress."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "623cc426a1",
+   "n": 5,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "L'abfraction :",
+   "options": [
+    "Est causée par une contrainte cyclique d'origine occlusale.",
+    "Est une lacune cunéiforme.",
+    "Intéresse l'émail et la dentine au niveau occlusal.",
+    "A une distribution asymétrique.",
+    "Se présente sous forme d'un sillon fin qui va s'approfondir en coup de hache."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "3df3f746f3",
+   "n": 6,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "L'attrition :",
+   "options": [
+    "Peut toucher les faces proximales.",
+    "Peut concerner les faces vestibulaires.",
+    "Peut être physiologique.",
+    "Est une usure suite à des contacts dento-dentaires.",
+    "Peut évoluer en créant des surfaces de contact en proximal."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-02"
+   ]
+  },
+  {
+   "id": "37174118b0",
+   "n": 7,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "Les tubuli dentinaires :",
+   "options": [
+    "Sont des microcanaux siégeant au niveau de la dentine.",
+    "Ont un diamètre de 1 à 3 µm.",
+    "Renferment les prolongements odontoblastiques.",
+    "N'assurent aucun rôle dans la perméabilité dentinaire.",
+    "Sont entourés par la dentine péritubulaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-04"
+   ]
+  },
+  {
+   "id": "86bbf974fe",
+   "n": 8,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "La perméabilité amélaire :",
+   "options": [
+    "Peut être influencée par le phénomène de déminéralisation.",
+    "Peut être influencée par le phénomène de reminéralisation.",
+    "Est liée à la présence des pores au niveau de l'émail.",
+    "Est augmentée en présence d'acide et de micro-organismes.",
+    "Est diminuée pendant la reminéralisation."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-04"
+   ]
+  },
+  {
+   "id": "114a3fd14a",
+   "n": 9,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "Sur une radiographie rétro-alvéolaire :",
+   "options": [
+    "L'émail apparaît radio-opaque.",
+    "La dentine cariée apparaît radioclaire.",
+    "Le cément carié apparaît radio-opaque.",
+    "La pulpe saine apparaît radioclaire.",
+    "La racine dentaire n'est pas visible."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-03"
+   ]
+  },
+  {
+   "id": "246f95bfe5",
+   "n": 10,
+   "topic": "pathologies",
+   "source": "fmd-pt-um6-2018-pathologies",
+   "stem": "Parmi les techniques radiologiques intra-orales, on cite :",
+   "options": [
+    "La radiographie panoramique.",
+    "La radiographie rétro-alvéolaire.",
+    "La radiographie rétro-coronaire.",
+    "Le mordu occlusal.",
+    "Le bite-wing."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PT-03"
+   ]
+  },
+  {
+   "id": "36768e3e18",
+   "n": 30,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "L'incidence standard est caractérisée par :",
+   "options": [
+    "Une source fixe, un objet fixe et un détecteur de film mobile.",
+    "Une source fixe, un objet fixe et un détecteur de film fixe.",
+    "Une source mobile, un objet fixe et un détecteur de film mobile.",
+    "Une source mobile, un objet fixe et un détecteur de film fixe."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "7e99e94358",
+   "n": 31,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "Les capteurs ERLM (écran radio-luminescent à mémoire) :",
+   "options": [
+    "Sont plus rapides que la RVG (radiovisiographie).",
+    "Nécessitent un lecteur du capteur ERLM de type Vistascan.",
+    "Sont flexibles.",
+    "Sont des capteurs réutilisables."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "48e093503b",
+   "n": 32,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "La technique du parallélisme :",
+   "options": [
+    "Est une technique moins précise que la technique de la bissectrice.",
+    "Nécessite un angulateur.",
+    "Permet au faisceau initial de rayons X d'être perpendiculaire par rapport à l'axe du film et de la dent.",
+    "Peut être réalisée avec n'importe quel capteur ou film de rétro-alvéolaire."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "5f74fe8e6f",
+   "n": 33,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "Les angulateurs :",
+   "options": [
+    "Permettent de positionner le tube radiogène.",
+    "Présentent des formes différentes en fonction du secteur antérieur ou postérieur.",
+    "Présentent des formes différentes en fonction du capteur RVG ou ERLM.",
+    "Permettent de positionner le capteur ou le film au niveau de la cavité buccale."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "d22a1f678a",
+   "n": 36,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "Pour la prise d'une rétro-alvéolaire par la technique de la bissectrice, le faisceau initial de rayons X est :",
+   "options": [
+    "Perpendiculaire à l'axe de la dent.",
+    "Perpendiculaire au plan bissecteur qui passe entre l'axe de la dent et l'axe du film.",
+    "Perpendiculaire au plan bissecteur qui passe entre l'axe de deux dents adjacentes.",
+    "Perpendiculaire à l'axe du film."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "be7ffcc937",
+   "n": 37,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "Les capteurs RVG (radiovisiographie) :",
+   "options": [
+    "Sont des capteurs numériques.",
+    "Sont plus rapides que le film analogique.",
+    "Permettent une transmission instantanée de l'image vers l'ordinateur.",
+    "Sont rigides."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8117ed0eb7",
+   "n": 38,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "La radiographie rétro-alvéolaire est une incidence :",
+   "options": [
+    "Volumétrique.",
+    "Standard.",
+    "Qui génère des superpositions de structures dans le sens vestibulo-lingual.",
+    "Tomographique."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "50122c64bb",
+   "n": 39,
+   "topic": "imagerie",
+   "source": "fmd-rx-um6-cc2025-imagerie",
+   "stem": "Au cours de la mise en place de la radiographie rétro-alvéolaire, le film est placé :",
+   "options": [
+    "Du côté vestibulaire de la dent.",
+    "Du côté mésial ou distal de la dent.",
+    "Du côté lingual de la dent.",
+    "Du côté occlusal de la dent."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "RX-01"
    ],
    "qNotes": [
     {

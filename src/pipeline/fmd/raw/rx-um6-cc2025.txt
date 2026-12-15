@@ -1,0 +1,41 @@
+# UM6SS · Contrôle continu 2025 · Imagerie (photos de l'écran : Q30–33 et Q36–39 sur 39)
+30 L'incidence standard est caractérisée par :
+A Une source fixe, un objet fixe et un détecteur de film mobile.
+B Une source fixe, un objet fixe et un détecteur de film fixe.
+C Une source mobile, un objet fixe et un détecteur de film mobile.
+D Une source mobile, un objet fixe et un détecteur de film fixe.
+31 Les capteurs ERLM (écran radio-luminescent à mémoire) :
+A Sont plus rapides que la RVG (radiovisiographie).
+B Nécessitent un lecteur du capteur ERLM de type Vistascan.
+C Sont flexibles.
+D Sont des capteurs réutilisables.
+32 La technique du parallélisme :
+A Est une technique moins précise que la technique de la bissectrice.
+B Nécessite un angulateur.
+C Permet au faisceau initial de rayons X d'être perpendiculaire par rapport à l'axe du film et de la dent.
+D Peut être réalisée avec n'importe quel capteur ou film de rétro-alvéolaire.
+33 Les angulateurs :
+A Permettent de positionner le tube radiogène.
+B Présentent des formes différentes en fonction du secteur antérieur ou postérieur.
+C Présentent des formes différentes en fonction du capteur RVG ou ERLM.
+D Permettent de positionner le capteur ou le film au niveau de la cavité buccale.
+36 Pour la prise d'une rétro-alvéolaire par la technique de la bissectrice, le faisceau initial de rayons X est :
+A Perpendiculaire à l'axe de la dent.
+B Perpendiculaire au plan bissecteur qui passe entre l'axe de la dent et l'axe du film.
+C Perpendiculaire au plan bissecteur qui passe entre l'axe de deux dents adjacentes.
+D Perpendiculaire à l'axe du film.
+37 Les capteurs RVG (radiovisiographie) :
+A Sont des capteurs numériques.
+B Sont plus rapides que le film analogique.
+C Permettent une transmission instantanée de l'image vers l'ordinateur.
+D Sont rigides.
+38 La radiographie rétro-alvéolaire est une incidence :
+A Volumétrique.
+B Standard.
+C Qui génère des superpositions de structures dans le sens vestibulo-lingual.
+D Tomographique.
+39 Au cours de la mise en place de la radiographie rétro-alvéolaire, le film est placé :
+A Du côté vestibulaire de la dent.
+B Du côté mésial ou distal de la dent.
+C Du côté lingual de la dent.
+D Du côté occlusal de la dent.

@@ -422,6 +422,230 @@
   "set": "eco-um6-2018",
   "n": 20
  },
+ "HP1": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 1
+ },
+ "HP2": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 2
+ },
+ "HP3": {
+  "key": "A",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 3
+ },
+ "HP4": {
+  "key": "B",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 4
+ },
+ "HP5": {
+  "key": "D",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 5
+ },
+ "HP6": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 6
+ },
+ "HP7": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 7
+ },
+ "HP8": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 8
+ },
+ "HP9": {
+  "key": "AB",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 9
+ },
+ "HP10": {
+  "key": "BD",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 10
+ },
+ "HP11": {
+  "key": "C",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 11
+ },
+ "HP12": {
+  "key": "B",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 13
+ },
+ "HP13": {
+  "key": "D",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 14
+ },
+ "HP14": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 15
+ },
+ "HP15": {
+  "key": "AC",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 16
+ },
+ "HP16": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 17
+ },
+ "HP17": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 18
+ },
+ "HP18": {
+  "key": "D",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 19
+ },
+ "HP19": {
+  "key": "D",
+  "by": "claude",
+  "set": "ph-um6",
+  "n": 20
+ },
+ "PT21": {
+  "key": "ABCE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 1
+ },
+ "PT22": {
+  "key": "BD",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 2
+ },
+ "PT23": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 3
+ },
+ "PT24": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 4,
+  "flag": "D (lacune en coin) is abfraction, E (bruxisme) attrition"
+ },
+ "PT25": {
+  "key": "ABCDE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 5,
+  "flag": "every option circled; C (occlusal) and D (asymmetric) look wrong for abfraction"
+ },
+ "PT26": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 6
+ },
+ "PT27": {
+  "key": "ABCE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 7
+ },
+ "PT28": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 8
+ },
+ "PT29": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 9
+ },
+ "PT30": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "pt-um6-2018",
+  "n": 10
+ },
+ "IM1": {
+  "key": "B",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 30
+ },
+ "IM2": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 31
+ },
+ "IM3": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 32
+ },
+ "IM4": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 33
+ },
+ "IM5": {
+  "key": "B",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 36
+ },
+ "IM6": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 37
+ },
+ "IM7": {
+  "key": "BC",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 38
+ },
+ "IM8": {
+  "key": "C",
+  "by": "claude",
+  "set": "rx-um6-cc2025",
+  "n": 39
+ },
  "OR27": {
   "key": "ACDE",
   "by": "corr",
@@ -1290,481 +1514,481 @@
   "set": "or-2025-01",
   "n": 20
  },
- "PT21": {
+ "PT31": {
   "key": "CE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 1
  },
- "PT22": {
+ "PT32": {
   "key": "BCD",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 2
  },
- "PT23": {
+ "PT33": {
   "key": "AB",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 3
  },
- "PT24": {
+ "PT34": {
   "key": "CE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 4
  },
- "PT25": {
+ "PT35": {
   "key": "ABD",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 5
  },
- "PT26": {
+ "PT36": {
   "key": "ABE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 6
  },
- "PT27": {
+ "PT37": {
   "key": "B",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 7
  },
- "PT28": {
+ "PT38": {
   "key": "ABC",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 8
  },
- "PT29": {
+ "PT39": {
   "key": "AB",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 9
  },
- "PT30": {
+ "PT40": {
   "key": "CDE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 10
  },
- "PT31": {
+ "PT41": {
   "key": "ABE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 11
  },
- "PT32": {
+ "PT42": {
   "key": "AC",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 12
  },
- "PT33": {
+ "PT43": {
   "key": "ABC",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 13
  },
- "PT34": {
+ "PT44": {
   "key": "BE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 14
  },
- "PT35": {
+ "PT45": {
   "key": "AB",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 15
  },
- "PT36": {
+ "PT46": {
   "key": "CDE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 16
  },
- "PT37": {
+ "PT47": {
   "key": "ACE",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 17
  },
- "PT38": {
+ "PT48": {
   "key": "AD",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 18
  },
- "PT39": {
+ "PT49": {
   "key": "ACD",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 19
  },
- "PT40": {
+ "PT50": {
   "key": "ABD",
   "by": "claude",
   "set": "eco-2024-01",
   "n": 20
  },
- "PT41": {
+ "PT51": {
   "key": "BCDE",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 1
  },
- "PT42": {
+ "PT52": {
   "key": "ABCDE",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 2
- },
- "PT43": {
-  "key": "BC",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 3
- },
- "PT44": {
-  "key": "AD",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 4
- },
- "PT45": {
-  "key": "ABC",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 5
- },
- "PT46": {
-  "key": "CE",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 6
- },
- "PT47": {
-  "key": "BCE",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 7
- },
- "PT48": {
-  "key": "ACD",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 8
- },
- "PT49": {
-  "key": "CDE",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 9
- },
- "PT50": {
-  "key": "ABCD",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 10
- },
- "PT51": {
-  "key": "D",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 11
- },
- "PT52": {
-  "key": "BCE",
-  "by": "claude",
-  "set": "eco-2026-01",
-  "n": 12
  },
  "PT53": {
   "key": "BC",
   "by": "claude",
   "set": "eco-2026-01",
-  "n": 13
+  "n": 3
  },
  "PT54": {
   "key": "AD",
   "by": "claude",
   "set": "eco-2026-01",
-  "n": 14
+  "n": 4
  },
  "PT55": {
   "key": "ABC",
   "by": "claude",
   "set": "eco-2026-01",
-  "n": 15
+  "n": 5
  },
  "PT56": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 6
+ },
+ "PT57": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 7
+ },
+ "PT58": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 8
+ },
+ "PT59": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 9
+ },
+ "PT60": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 10
+ },
+ "PT61": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 11
+ },
+ "PT62": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 12
+ },
+ "PT63": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 13
+ },
+ "PT64": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 14
+ },
+ "PT65": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 15
+ },
+ "PT66": {
   "key": "BCE",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 16
  },
- "PT57": {
+ "PT67": {
   "key": "ACE",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 17
  },
- "PT58": {
+ "PT68": {
   "key": "CDE",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 18
  },
- "PT59": {
+ "PT69": {
   "key": "ABCD",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 19
  },
- "PT60": {
+ "PT70": {
   "key": "AE",
   "by": "claude",
   "set": "eco-2026-01",
   "n": 20
  },
- "PT61": {
+ "PT71": {
   "key": "BCDE",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 1
  },
- "PT62": {
+ "PT72": {
   "key": "ABCDE",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 2
  },
- "PT63": {
-  "key": "BC",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 3
- },
- "PT64": {
-  "key": "AD",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 4
- },
- "PT65": {
-  "key": "ABC",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 5
- },
- "PT66": {
-  "key": "CE",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 6
- },
- "PT67": {
-  "key": "BCE",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 7
- },
- "PT68": {
-  "key": "ACD",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 8
- },
- "PT69": {
-  "key": "CDE",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 9
- },
- "PT70": {
-  "key": "ABCD",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 10
- },
- "PT71": {
-  "key": "D",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 11
- },
- "PT72": {
-  "key": "BCE",
-  "by": "claude",
-  "set": "eco-2023-01",
-  "n": 12
- },
  "PT73": {
   "key": "BC",
   "by": "claude",
   "set": "eco-2023-01",
-  "n": 13
+  "n": 3
  },
  "PT74": {
   "key": "AD",
   "by": "claude",
   "set": "eco-2023-01",
-  "n": 14
+  "n": 4
  },
  "PT75": {
   "key": "ABC",
   "by": "claude",
   "set": "eco-2023-01",
-  "n": 15
+  "n": 5
  },
  "PT76": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 6
+ },
+ "PT77": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 7
+ },
+ "PT78": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 8
+ },
+ "PT79": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 9
+ },
+ "PT80": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 10
+ },
+ "PT81": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 11
+ },
+ "PT82": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 12
+ },
+ "PT83": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 13
+ },
+ "PT84": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 14
+ },
+ "PT85": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 15
+ },
+ "PT86": {
   "key": "BCE",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 16
  },
- "PT77": {
+ "PT87": {
   "key": "ACE",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 17
  },
- "PT78": {
+ "PT88": {
   "key": "CDE",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 18
  },
- "PT79": {
+ "PT89": {
   "key": "ABCD",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 19
  },
- "PT80": {
+ "PT90": {
   "key": "ABE",
   "by": "claude",
   "set": "eco-2023-01",
   "n": 20
  },
- "PT81": {
+ "PT91": {
   "key": "CE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 1
  },
- "PT82": {
+ "PT92": {
   "key": "BCD",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 2
  },
- "PT83": {
+ "PT93": {
   "key": "AB",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 3
  },
- "PT84": {
+ "PT94": {
   "key": "CE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 4
  },
- "PT85": {
+ "PT95": {
   "key": "ABD",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 5
  },
- "PT86": {
+ "PT96": {
   "key": "BE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 6
  },
- "PT87": {
+ "PT97": {
   "key": "B",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 7
  },
- "PT88": {
+ "PT98": {
   "key": "ABC",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 8
  },
- "PT89": {
+ "PT99": {
   "key": "AB",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 9
  },
- "PT90": {
+ "PT100": {
   "key": "CDE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 10
  },
- "PT91": {
+ "PT101": {
   "key": "AE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 11
  },
- "PT92": {
+ "PT102": {
   "key": "AC",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 12
  },
- "PT93": {
+ "PT103": {
   "key": "ABC",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 13
  },
- "PT94": {
+ "PT104": {
   "key": "BE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 14
  },
- "PT95": {
+ "PT105": {
   "key": "AB",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 15
  },
- "PT96": {
+ "PT106": {
   "key": "CDE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 16
  },
- "PT97": {
+ "PT107": {
   "key": "ACE",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 17
  },
- "PT98": {
+ "PT108": {
   "key": "AD",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 18
  },
- "PT99": {
+ "PT109": {
   "key": "ACD",
   "by": "claude",
   "set": "eco-2022-01",
   "n": 19
  },
- "PT100": {
+ "PT110": {
   "key": "ABD",
   "by": "claude",
   "set": "eco-2022-01",
@@ -2250,703 +2474,703 @@
   "set": "pf-2026-01",
   "n": 40
  },
- "HP1": {
+ "HP20": {
   "key": "AE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 1
  },
- "HP2": {
+ "HP21": {
   "key": "CD",
   "by": "claude",
   "set": "he-2025-01",
   "n": 2
  },
- "HP3": {
+ "HP22": {
   "key": "C",
   "by": "claude",
   "set": "he-2025-01",
   "n": 3
  },
- "HP4": {
+ "HP23": {
   "key": "AD",
   "by": "claude",
   "set": "he-2025-01",
   "n": 4
  },
- "HP5": {
+ "HP24": {
   "key": "ABD",
   "by": "claude",
   "set": "he-2025-01",
   "n": 5
  },
- "HP6": {
+ "HP25": {
   "key": "ACD",
   "by": "claude",
   "set": "he-2025-01",
   "n": 6
  },
- "HP7": {
+ "HP26": {
   "key": "B",
   "by": "claude",
   "set": "he-2025-01",
   "n": 7
  },
- "HP8": {
+ "HP27": {
   "key": "BDE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 8
  },
- "HP9": {
+ "HP28": {
   "key": "BE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 9
  },
- "HP10": {
+ "HP29": {
   "key": "CD",
   "by": "claude",
   "set": "he-2025-01",
   "n": 10
  },
- "HP11": {
+ "HP30": {
   "key": "ADE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 11
  },
- "HP12": {
+ "HP31": {
   "key": "AC",
   "by": "claude",
   "set": "he-2025-01",
   "n": 12
  },
- "HP13": {
+ "HP32": {
   "key": "B",
   "by": "claude",
   "set": "he-2025-01",
   "n": 13
  },
- "HP14": {
+ "HP33": {
   "key": "BE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 14
  },
- "HP15": {
+ "HP34": {
   "key": "ACE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 15
  },
- "HP16": {
+ "HP35": {
   "key": "D",
   "by": "claude",
   "set": "he-2025-01",
   "n": 16
  },
- "HP17": {
+ "HP36": {
   "key": "BCDE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 17
  },
- "HP18": {
+ "HP37": {
   "key": "BDE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 18
  },
- "HP19": {
+ "HP38": {
   "key": "BDE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 19
  },
- "HP20": {
+ "HP39": {
   "key": "D",
   "by": "claude",
   "set": "he-2025-01",
   "n": 20
  },
- "HP21": {
+ "HP40": {
   "key": "A",
   "by": "claude",
   "set": "he-2025-01",
   "n": 21
  },
- "HP22": {
+ "HP41": {
   "key": "BD",
   "by": "claude",
   "set": "he-2025-01",
   "n": 22
  },
- "HP23": {
+ "HP42": {
   "key": "AC",
   "by": "claude",
   "set": "he-2025-01",
   "n": 23
  },
- "HP24": {
+ "HP43": {
   "key": "BCE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 24
  },
- "HP25": {
+ "HP44": {
   "key": "CDE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 25
  },
- "HP26": {
+ "HP45": {
   "key": "BE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 26
  },
- "HP27": {
+ "HP46": {
   "key": "CDE",
   "by": "claude",
   "set": "he-2025-01",
   "n": 27
  },
- "HP28": {
+ "HP47": {
   "key": "C",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 1
  },
- "HP29": {
+ "HP48": {
   "key": "C",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 2
  },
- "HP30": {
+ "HP49": {
   "key": "BCD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 3
  },
- "HP31": {
+ "HP50": {
   "key": "C",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 4
  },
- "HP32": {
+ "HP51": {
   "key": "ACD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 5
  },
- "HP33": {
+ "HP52": {
   "key": "BCD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 6
  },
- "HP34": {
+ "HP53": {
   "key": "AB",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 7
  },
- "HP35": {
+ "HP54": {
   "key": "ACD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 8
  },
- "HP36": {
+ "HP55": {
   "key": "BD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 9
  },
- "HP37": {
+ "HP56": {
   "key": "BD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 10
  },
- "HP38": {
+ "HP57": {
   "key": "CD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 11
  },
- "HP39": {
+ "HP58": {
   "key": "AC",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 12
  },
- "HP40": {
+ "HP59": {
   "key": "AD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 13
  },
- "HP41": {
+ "HP60": {
   "key": "BC",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 14
  },
- "HP42": {
+ "HP61": {
   "key": "BC",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 15
  },
- "HP43": {
+ "HP62": {
   "key": "BC",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 16
  },
- "HP44": {
+ "HP63": {
   "key": "ABD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 17
  },
- "HP45": {
+ "HP64": {
   "key": "AD",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 18
  },
- "HP46": {
+ "HP65": {
   "key": "BC",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 19
  },
- "HP47": {
+ "HP66": {
   "key": "B",
   "by": "claude",
   "set": "ph-2026-01",
   "n": 20
  },
- "HP48": {
+ "HP67": {
   "key": "BCDE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 1
  },
- "HP49": {
+ "HP68": {
   "key": "AB",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 2
  },
- "HP50": {
+ "HP69": {
   "key": "ABC",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 3
  },
- "HP51": {
+ "HP70": {
   "key": "BC",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 4
  },
- "HP52": {
+ "HP71": {
   "key": "BD",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 5
  },
- "HP53": {
+ "HP72": {
   "key": "BE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 6
  },
- "HP54": {
+ "HP73": {
   "key": "ABC",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 7
  },
- "HP55": {
+ "HP74": {
   "key": "ABCDE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 8
  },
- "HP56": {
+ "HP75": {
   "key": "C",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 9
  },
- "HP57": {
+ "HP76": {
   "key": "D",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 10
  },
- "HP58": {
+ "HP77": {
   "key": "",
   "by": "none",
   "set": "oc-2026-01",
   "n": 11
  },
- "HP59": {
+ "HP78": {
   "key": "ABDE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 12
  },
- "HP60": {
+ "HP79": {
   "key": "B",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 13
  },
- "HP61": {
+ "HP80": {
   "key": "D",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 14
  },
- "HP62": {
+ "HP81": {
   "key": "CDE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 15
  },
- "HP63": {
+ "HP82": {
   "key": "BCD",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 16
  },
- "HP64": {
+ "HP83": {
   "key": "DE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 17
  },
- "HP65": {
+ "HP84": {
   "key": "ABC",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 18
  },
- "HP66": {
+ "HP85": {
   "key": "D",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 19
  },
- "HP67": {
+ "HP86": {
   "key": "ACD",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 20
  },
- "HP68": {
+ "HP87": {
   "key": "ADE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 21
  },
- "HP69": {
+ "HP88": {
   "key": "BE",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 22
  },
- "HP70": {
+ "HP89": {
   "key": "ACD",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 23
  },
- "HP71": {
+ "HP90": {
   "key": "",
   "by": "none",
   "set": "oc-2026-01",
   "n": 24
  },
- "HP72": {
+ "HP91": {
   "key": "ACD",
   "by": "claude",
   "set": "oc-2026-01",
   "n": 25
  },
- "PT101": {
+ "PT111": {
   "key": "ACD",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 1
  },
- "PT102": {
+ "PT112": {
   "key": "AE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 2
  },
- "PT103": {
+ "PT113": {
   "key": "ACDE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 3
  },
- "PT104": {
+ "PT114": {
   "key": "CE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 4
  },
- "PT105": {
+ "PT115": {
   "key": "BCD",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 5
- },
- "PT106": {
-  "key": "BDE",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 6
- },
- "PT107": {
-  "key": "BE",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 7
- },
- "PT108": {
-  "key": "ABDE",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 8
- },
- "PT109": {
-  "key": "ACD",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 9
- },
- "PT110": {
-  "key": "BCD",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 10
- },
- "PT111": {
-  "key": "CDE",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 11
- },
- "PT112": {
-  "key": "ABCDE",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 12
- },
- "PT113": {
-  "key": "ABD",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 13
- },
- "PT114": {
-  "key": "BCE",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 14
- },
- "PT115": {
-  "key": "ABCD",
-  "by": "claude",
-  "set": "pt-2026-01",
-  "n": 15
  },
  "PT116": {
   "key": "BDE",
   "by": "claude",
   "set": "pt-2026-01",
-  "n": 16
+  "n": 6
  },
  "PT117": {
+  "key": "BE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 7
+ },
+ "PT118": {
+  "key": "ABDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 8
+ },
+ "PT119": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 9
+ },
+ "PT120": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 10
+ },
+ "PT121": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 11
+ },
+ "PT122": {
+  "key": "ABCDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 12
+ },
+ "PT123": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 13
+ },
+ "PT124": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 14
+ },
+ "PT125": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 15
+ },
+ "PT126": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 16
+ },
+ "PT127": {
   "key": "ABE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 17
  },
- "PT118": {
+ "PT128": {
   "key": "BCE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 18
  },
- "PT119": {
+ "PT129": {
   "key": "ABC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 19
  },
- "PT120": {
+ "PT130": {
   "key": "BD",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 20
  },
- "PT121": {
+ "PT131": {
   "key": "ABE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 21
  },
- "PT122": {
+ "PT132": {
   "key": "ABC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 22
  },
- "PT123": {
+ "PT133": {
   "key": "ABC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 23
  },
- "PT124": {
+ "PT134": {
   "key": "ABC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 24
  },
- "PT125": {
+ "PT135": {
   "key": "ACE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 25
  },
- "PT126": {
+ "PT136": {
   "key": "ABC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 26
  },
- "PT127": {
+ "PT137": {
   "key": "ABCD",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 27
  },
- "PT128": {
+ "PT138": {
   "key": "BC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 28
  },
- "PT129": {
+ "PT139": {
   "key": "BC",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 29
  },
- "PT130": {
+ "PT140": {
   "key": "ACE",
   "by": "claude",
   "set": "pt-2026-01",
   "n": 30
  },
- "IM1": {
+ "IM9": {
   "key": "ACD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 1
  },
- "IM2": {
+ "IM10": {
   "key": "ABCD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 2
  },
- "IM3": {
+ "IM11": {
   "key": "AE",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 3
  },
- "IM4": {
+ "IM12": {
   "key": "BCE",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 4
  },
- "IM5": {
+ "IM13": {
   "key": "ACD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 5
  },
- "IM6": {
+ "IM14": {
   "key": "ABCD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 6
  },
- "IM7": {
+ "IM15": {
   "key": "ABCD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 7
  },
- "IM8": {
+ "IM16": {
   "key": "ABC",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 8
  },
- "IM9": {
+ "IM17": {
   "key": "BCD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 9
  },
- "IM10": {
+ "IM18": {
   "key": "CDE",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 10
  },
- "IM11": {
+ "IM19": {
   "key": "ABCDE",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 11
  },
- "IM12": {
+ "IM20": {
   "key": "ABCE",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 12
  },
- "IM13": {
+ "IM21": {
   "key": "BDE",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 13
  },
- "IM14": {
+ "IM22": {
   "key": "BCD",
   "by": "claude",
   "set": "rx-2021-05",
   "n": 14
  },
- "IM15": {
+ "IM23": {
   "key": "ABCE",
   "by": "claude",
   "set": "rx-2021-05",
