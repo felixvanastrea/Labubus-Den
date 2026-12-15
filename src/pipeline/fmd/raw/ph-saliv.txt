@@ -58,7 +58,7 @@ A Sont disséminées dans la muqueuse buccale.
 B Sont absentes des gencives.
 C Sont absentes du vermillon des lèvres.
 D Sécrètent la majorité de la salive.
-E Ont une localisation variable selon les individus L'« ostium de la parotide » est l'orifice du canal de Sténon (ou canal parotidien mixte : seromuqueux negligeabe.
+E Ont une localisation variable selon les individus.
 11 Les glandes salivaires sont constituées :
 A De lobules.
 B D’acini.
@@ -86,7 +86,7 @@ E Est absent chez l’homme.
 15 Les canaux intra-lobulaires :
 A Sont situés entre les lobules.
 B Modifient la salive primaire.
-C Sont sécréto-excréteurs etroite.
+C Sont sécréto-excréteurs.
 D Ont une activité métabolique élevée.
 E Participent au remaniement ionique.
 16 Les canaux inter-lobulaires :
@@ -116,7 +116,7 @@ E Elle est acide en permanence.
 20 Les protéines extrinsèques de la salive :
 A Sont produites par les acini.
 B Proviennent du plasma sanguin.
-C Incluent l’albumine ph.
+C Incluent l’albumine.
 D Incluent les immunoglobulines.
 E Ont un rôle immunitaire.
 21 La formation de la salive se fait en :

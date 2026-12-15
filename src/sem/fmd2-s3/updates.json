@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "2026-12-15-dentaire-s3",
+    "date": "2026-12-15",
+    "title": "Médecine dentaire S3 : 1 411 questions",
+    "types": [
+      "Midterms",
+      "Finals",
+      "Second session",
+      "Mock",
+      "Collected"
+    ],
+    "items": [
+      "Les QCM des examens passés de l’UM6SS, de la FMD Hassan II, de la FPMDM et de la FMD Rabat, classés selon les modules de l’UM6SS. Chaque examen indique son école.",
+      "Presque toutes les questions ont maintenant une réponse : corrections d’étudiants ou réponses proposées par Claude. Vérifiez-les avec vos cours.",
+      "Les partiels de décembre sur l’accueil : chaque module dans l’ordre des examens, avec sa progression."
+    ]
+  }
+]

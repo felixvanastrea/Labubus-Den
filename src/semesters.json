@@ -46,6 +46,7 @@
   "store": "den-fmd2-s3-v1",
   "sync": "s_fmd2s3",
   "sky": false,
-  "group": "dent"
+  "group": "dent",
+  "lang": "fr"
  }
 ]

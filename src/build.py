@@ -425,6 +425,10 @@ sem_js['all'] = [{'id': s['id'], 'name': s['name'], 'year': s['year'], 'sem': s[
                   'href': up + s['path'] or './', 'live': live(s)} for s in SEMS if s.get('group', 'med') == sem_js['group']]
 assert page.count('/*__SEM__*/{}') == 1
 page = page.replace('/*__SEM__*/{}', json.dumps(sem_js, ensure_ascii=False))
+# the French interface (Abi, 15 December 2026): a semester with "lang": "fr" gets src/i18n/fr.json, applied as the page renders
+_fr = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'i18n', 'fr.json'), encoding='utf8')) if SEM.get('lang') == 'fr' else None
+assert page.count('/*__FR__*/null') == 1
+page = page.replace('/*__FR__*/null', json.dumps(_fr, ensure_ascii=False).replace('</', '<\\/') if _fr else 'null')
 if up:   # a semester in a folder: the shared figures and sounds are one level up
     page = re.sub(r'([\'"(`])(img|snd)/', r'\1' + up + r'\2/', page)
 print('semester', SEM['id'], '|', 'live' if live(SEM) else 'hidden until it has questions', '| switch:', ', '.join(s['id'] for s in sem_js['all'] if s['live'] or s['id'] == SEM['id']))

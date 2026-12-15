@@ -22,7 +22,7 @@ A L’application sur la surface de l’émail d’un agent mouillant sans appli
 B Principalement, une adhérence mécanique.
 C Sur un mordançage acide qui crée des anfractuosités de 20 µm au niveau des coeurs des prismes.
 D Sur l’application sur la surface de l’émail d’une solution aqueuse acide puis d’un agent mouillant.
-E Sur un mordançage acide qui crée des anfractuosités de 20 µm au niveau de la gaine des prismes. 5. **La toxicité directe des matériaux composites :** A. Peut être liée au manque d’étanchéité. B. C’est l’élément résineux qui est responsable de cette toxicité. C. Est plus considérable quand le fond de la cavité est à proximité pulpaire. D. Les composites pauvres en charges sont les moins dangereux. E. Est présente quand la polymérisation est insuffisante.
+E Sur un mordançage acide qui crée des anfractuosités de 20 µm au niveau de la gaine des prismes.
 5 La toxicité directe des matériaux composites :
 A Peut être liée au manque d’étanchéité.
 B C’est l’élément résineux qui est responsable de cette toxicité.
@@ -69,7 +69,7 @@ E Aucune réponse n’est juste.
 A Une destruction de l’os alvéolaire.
 B Une nécrose de la couche superficielle pulpaire.
 C Une nécrose de tout le tissu pulpaire.
-D Une zone de nécrose de coagulation de \(1 \div 1,5 \, \text{mm}) d’épaisseur.
+D Une zone de nécrose de coagulation de 1 à 1,5 mm d’épaisseur.
 E Une matrice fibro-cicatricielle induite par le fibroblaste.
 13 Le ZOE ou Oxyde de zinc eugénol :
 A Est un ciment d’obturation organo-minéral.
@@ -99,7 +99,7 @@ E On doit observer une étape de polissage après sa mise en place.
 A Présente une bioactivité.
 B Induit la stimulation du tissu pulpaire et a un pouvoir dentinogène.
 C Peut stimuler la formation du tissu osseux.
-D Va durcir selon une réaction de chélation. ✓.
+D Va durcir selon une réaction de chélation.
 E Va libérer, au cours de sa réaction de prise des ions d’hydroxyde de calcium.
 18 Parmi les propriétés du MTA, on retrouve :
 A Un pH neutre.
@@ -118,4 +118,4 @@ A Une résistance à la dissolution avant sa prise.
 B Une résistance à la compression suffisante 253,2 Mpa.
 C Une étanchéité insuffisante.
 D Une résistance à la flexion importante.
-E Une biocompatibilité démontrée. ---.
+E Une biocompatibilité démontrée.

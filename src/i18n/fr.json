@@ -1,0 +1,1127 @@
+{
+ "exact": {
+  "About this bank": "À propos de cette banque",
+  "✦ About this bank": "✦ À propos de cette banque",
+  "All exams": "Tous les examens",
+  "All modules": "Tous les modules",
+  "Ambience": "Ambiance",
+  "An archive of past Médecine dentaire exam questions, sorted by module and by exam.": "Les QCM des examens passés de médecine dentaire, classés par module et par examen.",
+  "Anonymous stats": "Statistiques anonymes",
+  "Anonymous stats:": "Statistiques anonymes :",
+  "Answers can contain mistakes. A study tool, not medical advice.": "Les réponses peuvent contenir des erreurs. C’est un outil de révision, pas un avis médical.",
+  "Answers can still contain mistakes: report anything that looks wrong. This is a study tool, not medical advice.": "Les réponses peuvent encore contenir des erreurs : signalez tout ce qui vous semble faux. C’est un outil de révision, pas un avis médical.",
+  "Anything else: write to the Labubu through": "Autre chose ? Écrivez au Labubu via",
+  "Ask the Labubu": "Écrire au Labubu",
+  "Back": "Retour",
+  "Back to Home": "Retour à l’accueil",
+  "Back to Modules": "Retour aux modules",
+  "By exam": "Par examen",
+  "By lecture": "Par cours",
+  "Check answer": "Corriger",
+  "Clear search": "Effacer la recherche",
+  "Close": "Fermer",
+  "Continue": "Continuer",
+  "Copy the question": "Copier la question",
+  "Correct": "Juste",
+  "Den": "Den",
+  "Every module, in exam order. Each question counts once: a question asked again with the same propositions is one.": "Chaque module, dans l’ordre des examens. Chaque question compte une fois : une question reposée avec les mêmes propositions n’en fait qu’une.",
+  "Every question done": "Toutes les questions faites",
+  "Every question here comes from past dental school exams: UM6SS first, and FMD Hassan II, whose professors often teach the same courses. Each exam set names its school. Most answers come from students’ corrections and are being checked against the lectures.": "Toutes les questions viennent d’examens passés de médecine dentaire : d’abord l’UM6SS, puis la FMD Hassan II, dont les professeurs enseignent souvent les mêmes cours. Chaque examen indique son école. Les réponses viennent des corrections d’étudiants ou ont été proposées par Claude : vérifiez-les avec vos cours.",
+  "Exam": "Examen",
+  "Exam mode": "Mode examen",
+  "Exam type": "Type d’examen",
+  "Figure from the notes, enlarged": "Figure agrandie",
+  "Finals": "Partiels",
+  "Finals:": "Partiels :",
+  "Finals modules": "Modules des partiels",
+  "Final tomorrow": "Partiel demain",
+  "Final today": "Partiel aujourd’hui",
+  "Exam today": "Examen aujourd’hui",
+  "Finish": "Terminer",
+  "High yield": "Les plus tombées",
+  "Home": "Accueil",
+  "How sure are you?": "Êtes-vous sûr·e ?",
+  "How sure?": "Sûr·e ?",
+  "Sure": "Sûr·e",
+  "Not sure": "Pas sûr·e",
+  "In course order, each question once, like in the quest: a question asked again with the same propositions is one constellation. The hourglass on the right takes a lecture as a timed exam.": "Dans l’ordre du cours, chaque question une seule fois : une question reposée avec les mêmes propositions ne compte qu’une fois. Le sablier à droite lance le cours en examen chronométré.",
+  "Keys: A–E to pick, Shift + a letter to cross it out, M to mark, Enter to check or go on, ← → to move": "Clavier : A–E pour cocher, Maj + une lettre pour barrer, M pour marquer, Entrée pour corriger ou continuer, ← → pour naviguer",
+  "Labubu’s": "Labubu’s",
+  "Labubu’s Den": "Labubu’s Den",
+  "Labubu’s Den, back to top": "Labubu’s Den, retour en haut",
+  "Lectures": "Cours",
+  "Les partiels": "Les partiels",
+  "List the questions by": "Classer les questions par",
+  "Made by": "Fait par",
+  "Made by the Labubu": "Fait par le Labubu",
+  "the Labubu": "le Labubu",
+  "Mark": "Marquer",
+  "Mark it to practise again (M)": "La marquer pour la refaire (M)",
+  "Marked": "Marquée",
+  "Missed": "Oubliée",
+  "Mistakes": "Erreurs",
+  "Mock final": "Partiel blanc",
+  "Modules": "Modules",
+  "More": "Plus",
+  "More: about, class sky, themes": "Plus : à propos, thèmes",
+  "Show less": "Moins",
+  "Most repeated": "Les plus répétées",
+  "Most asked": "Les plus tombées",
+  "Next": "Suivante",
+  "Prev": "Précédente",
+  "Previous question": "Question précédente",
+  "Next question": "Question suivante",
+  "No answer marked yet, so these can't be graded yet": "Pas encore de réponse pour celles-ci : elles ne peuvent pas être corrigées",
+  "No questions yet": "Pas encore de questions",
+  "No key": "Sans réponse",
+  "Notes & explanations": "Notes et explications",
+  "Notes and explanations": "Notes et explications",
+  "Official": "Officielle",
+  "Official answer key.": "Corrigé officiel.",
+  "Proposed": "Proposée",
+  "Proposed answers. Not official, so double-check.": "Réponses proposées par des étudiants. Pas officielles : vérifiez-les.",
+  "Claude": "Claude",
+  "Claude's suggested answer": "Réponse proposée par Claude",
+  "Claude's suggested answer:": "Réponse proposée par Claude :",
+  "Claude's suggested answers. Check them against your course.": "Réponses proposées par Claude. Vérifiez-les avec votre cours.",
+  "Claude's reasoning, not from the doc": "Raisonnement de Claude",
+  "Réponse de Claude.": "Réponse de Claude.",
+  "Open the list": "Ouvrir la liste",
+  "Open the map": "Ouvrir la carte",
+  "Open the module": "Ouvrir le module",
+  "Partly right": "Partiellement juste",
+  "Pick a module, tick every answer you think is right, then check it.": "Choisissez un module, cochez toutes les réponses que vous pensez justes, puis corrigez.",
+  "Practice all": "Tout pratiquer",
+  "Preview": "Aperçu",
+  "Privacy": "Confidentialité",
+  "Question number in this exam set": "Numéro de la question dans cet examen",
+  "Questions": "Questions",
+  "Report a mistake": "Signaler une erreur",
+  "Reset all answers": "Effacer toutes les réponses",
+  "Reset this module": "Réinitialiser ce module",
+  "Review questions": "Revoir les questions",
+  "Search": "Recherche",
+  "Search a word or a topic:": "Cherchez un mot ou un thème :",
+  "Search questions by topic": "Chercher des questions par thème",
+  "Search the questions": "Chercher dans les questions",
+  "Select all that apply": "Cochez toutes les réponses justes",
+  "Semestre 3": "Semestre 3",
+  "Share": "Partager",
+  "Share a link to it": "Partager un lien",
+  "Shuffle": "Mélanger",
+  "Shuffle question order": "Mélanger l’ordre des questions",
+  "Site": "Site",
+  "Sounds": "Sons",
+  "Sounds:": "Sons :",
+  "Sounds on": "Sons activés",
+  "Sounds off": "Sons coupés",
+  "Start over": "Recommencer",
+  "Take it as a timed exam, out of 20": "La passer en examen chronométré, noté sur 20",
+  "Tap the figure to see it full size": "Touchez la figure pour l’agrandir",
+  "The questions of this module you got wrong last time": "Les questions de ce module ratées la dernière fois",
+  "The questions you marked in this module": "Les questions marquées dans ce module",
+  "Themes": "Thèmes",
+  "They're ranked by how many sets they appear in, and every question in the bank shows how many times it was asked.": "Elles sont classées selon le nombre d’examens où elles apparaissent, et chaque question indique combien de fois elle est tombée.",
+  "Try again": "Réessayer",
+  "Update log": "Journal des nouveautés",
+  "Updates": "Nouveautés",
+  "Want the Den to do something new?": "Une idée pour le Den ?",
+  "Wear it": "Le porter",
+  "Wearing": "Porté",
+  "Where the answers come from": "D’où viennent les réponses",
+  "Wrong": "Faux",
+  "Right": "Juste",
+  "Your answers are saved in this browser only.": "Vos réponses sont enregistrées dans ce navigateur uniquement.",
+  "Your pick": "Votre choix",
+  "Your weakest:": "Vos points faibles :",
+  "asked again": "retombée",
+  "lecture": "cours",
+  "off": "non",
+  "on": "oui",
+  "or pick up where you left off": "ou reprendre là où vous en étiez",
+  "· right-click one to cross it out": "· clic droit sur une proposition pour la barrer",
+  "· long-press one to cross it out": "· appui long sur une proposition pour la barrer",
+  "… Typos are fine.": "… Les fautes de frappe passent.",
+  "(crossed out)": "(barrée)",
+  "Search a topic, e.g. composite": "Chercher un thème, par ex. composite",
+  "Midterms": "Contrôles continus",
+  "Second session": "Rattrapages",
+  "Mock": "Examens blancs",
+  "Mock exams": "Examens blancs",
+  "Collected": "QCM de révision",
+  "Dress the Den": "Habiller le Den",
+  "Each theme is earned by studying, not by clicking. Once it’s yours, wear it on every device you sign in on. Tap a locked one for a short preview.": "Chaque thème se gagne en révisant, pas en cliquant. Une fois gagné, portez-le sur tous vos appareils connectés. Touchez un thème verrouillé pour un court aperçu.",
+  "Blood moon": "Lune de sang",
+  "Codex": "Codex",
+  "Golden phase": "Phase dorée",
+  "Christmas": "Noël",
+  "Constellation gothic": "Gothique étoilé",
+  "Bone ink on charcoal, the stars": "Encre d’os sur charbon, les étoiles",
+  "Crimson, castles and bats": "Pourpre, châteaux et chauves-souris",
+  "Parchment, gold leaf, old masters": "Parchemin, feuille d’or, maîtres anciens",
+  "Klimt’s lovers in gold leaf, in daylight": "Les amants de Klimt à la feuille d’or, en plein jour",
+  "A sleigh across the moon, the tree lit, snow on every card": "Un traîneau devant la lune, le sapin illuminé, la neige sur chaque carte",
+  "Get 15/20 or more on a lecture exam: on a module page, list it by lecture and press the hourglass beside a lecture.": "Obtenez 15/20 ou plus à l’examen d’un cours : sur la page d’un module, classez par cours et touchez le sablier à côté d’un cours.",
+  "Hand in a golden exam: 16/20 or more in exam mode, on 20 questions or more.": "Rendez un examen en or : 16/20 ou plus en mode examen, sur 20 questions ou plus.",
+  "Play your first duel: open any exam’s rules page and press Duel someone.": "Jouez votre premier duel : ouvrez la page des règles d’un examen et touchez « Défier quelqu’un ».",
+  "No duel played yet.": "Aucun duel joué pour l’instant.",
+  "No exam of 20 questions or more yet.": "Pas encore d’examen de 20 questions ou plus.",
+  "No lecture exam yet.": "Pas encore d’examen de cours.",
+  "The moon over Casablanca": "La lune sur Casablanca",
+  "A mock exam drawn from every past question of this module": "Un examen blanc tiré de toutes les questions de ce module",
+  "A timed mock of the module, out of 20": "Un examen blanc chronométré du module, noté sur 20",
+  "Good morning.": "Bonjour.",
+  "Good afternoon.": "Bon après-midi.",
+  "Good evening.": "Bonsoir.",
+  "Good night.": "Bonne nuit.",
+  "Late night.": "Il est tard.",
+  "Exam day.": "Jour d’examen.",
+  "\"Anonymous stats: off\" at the bottom of every page stops it. Browsers set to \"Do not track\" are never counted.": "« Statistiques anonymes : non » en bas de chaque page les arrête. Les navigateurs réglés sur « Ne pas suivre » ne sont jamais comptés.",
+  "\"Delete my data\" in your account erases your study data, your name, your messages and sparks, then your account.": "« Supprimer mes données » dans votre compte efface vos données de révision, votre nom, vos messages, puis votre compte.",
+  "\"Reset all answers\" at the bottom of the homepage erases them.": "« Effacer toutes les réponses » en bas de l’accueil les efface.",
+  "Deleting your data": "Supprimer vos données",
+  "Duels and parties: your name and mark, to the people in it.": "Duels et parties : votre nom et votre note, pour les participants.",
+  "GIPHY: only when you open the GIF picker; your searches go to GIPHY.": "GIPHY : seulement quand vous ouvrez le choix de GIF ; vos recherches partent chez GIPHY.",
+  "Google Firebase: accounts and the synced data.": "Google Firebase : les comptes et les données synchronisées.",
+  "Google Fonts: the typefaces load from Google.": "Google Fonts : les polices sont chargées depuis Google.",
+  "Google Forms: \"Ask the Labubu\" and \"Report a mistake\" open a Google Form.": "Google Forms : « Écrire au Labubu » et « Signaler une erreur » ouvrent un formulaire Google.",
+  "How the class did on a question: only counts and percentages, never who answered what.": "Les résultats de la promo sur une question : seulement des nombres et des pourcentages, jamais qui a répondu quoi.",
+  "Last updated 12 November 2026": "Dernière mise à jour : 12 novembre 2026",
+  "Messages you write as fireflies, with your name, and who starred them.": "Les messages que vous publiez en lucioles, avec votre nom, et qui les a étoilés.",
+  "Other services": "Autres services",
+  "PostHog: the anonymous stats.": "PostHog : les statistiques anonymes.",
+  "Sign-in is handled by Google Firebase. Firebase keeps the email you signed in with (or your Google account's), so you can sign in again.": "La connexion passe par Google Firebase. Firebase garde l’e-mail utilisé pour vous connecter (ou celui de votre compte Google), pour que vous puissiez vous reconnecter.",
+  "The Den counts visits and which features get used, with PostHog (in the EU). No names, no answers, no marks, and no cookie: nothing is stored on your device.": "Le Den compte les visites et les fonctions utilisées, avec PostHog (dans l’UE). Pas de noms, pas de réponses, pas de notes et pas de cookie : rien n’est stocké sur votre appareil.",
+  "The Den is a free study site made by a student for the class. It sells nothing and shows no ads. This page says what it keeps, who can see it, and how to delete it.": "Le Den est un site de révision gratuit, fait par une étudiante pour la promo. Il ne vend rien et n’affiche aucune publicité. Cette page dit ce qu’il garde, qui peut le voir et comment l’effacer.",
+  "The Den keeps your chosen name and your study data (answers, first tries, marks, exam marks, the moon, themes, duels) in your own account, so it follows you across devices. Only you can read it.": "Le Den garde le nom choisi et vos données de révision (réponses, premiers essais, marques, notes d’examen, thèmes, duels) dans votre propre compte, pour vous suivre d’un appareil à l’autre. Vous seul·e pouvez les lire.",
+  "The Labubu, who runs the Den, can see in Firebase which accounts exist, their names, how many questions they've answered, and when they last studied. Never your answers to any question.": "Le Labubu, qui gère le Den, voit dans Firebase quels comptes existent, leurs noms, combien de questions ils ont faites et quand ils ont révisé pour la dernière fois. Jamais vos réponses.",
+  "The answers": "Les réponses",
+  "The class sky: your name and roughly how many questions you did today, once you've done 10. \"Hide my star\" in your account takes you out.": "Le ciel de la promo : votre nom et à peu près combien de questions vous avez faites aujourd’hui, à partir de 10. « Cacher mon étoile » dans votre compte vous en retire.",
+  "The questions come from past exams. Their answers come from official keys where there are some, and otherwise from students or checks against the lectures, so some can be wrong. Report anything that looks off. The Den is a study tool, not medical advice.": "Les questions viennent d’examens passés. Les réponses viennent des corrigés officiels quand il y en a, sinon d’étudiants ou de Claude : certaines peuvent être fausses. Signalez ce qui vous semble faux. Le Den est un outil de révision, pas un avis médical.",
+  "What the class can see": "Ce que la promo peut voir",
+  "Who's studying now: your name and the module you're on, for a few minutes.": "Qui révise en ce moment : votre nom et votre module, pendant quelques minutes.",
+  "With an account": "Avec un compte",
+  "Without an account": "Sans compte",
+  "Your answers, marks and settings are saved in this browser only. Nothing about you leaves your device, apart from the anonymous stats below.": "Vos réponses, notes et réglages sont enregistrés dans ce navigateur uniquement. Rien sur vous ne quitte votre appareil, à part les statistiques anonymes ci-dessous.",
+  "Final": "Partiel",
+  "Mistakes 0": "Erreurs 0",
+  "Started": "Commencé",
+  "Not started": "Pas commencé",
+  "Done": "Fini",
+  "The map": "La carte",
+  "Tap a lecture to practise it. Tap a module’s name to open it.": "Touchez un cours pour le pratiquer. Touchez le nom d’un module pour l’ouvrir.",
+  "No finals set for this semester.": "Pas de partiels prévus pour ce semestre.",
+  "Last look before the exam: the questions the exams keep asking, then your mistakes.": "Dernier coup d’œil avant l’examen : les questions qui reviennent le plus, puis vos erreurs.",
+  "Every question asked in two or more exams, the most asked first": "Chaque question tombée dans au moins deux examens, les plus tombées d’abord",
+  "Asked in two or more exam sets": "Tombées dans au moins deux examens",
+  "One minute per question.": "Une minute par question.",
+  "One point per question.": "Un point par question.",
+  "No answers until the end.": "Pas de correction avant la fin.",
+  "The clock starts right away.": "Le chrono démarre tout de suite.",
+  "One go: the clock starts right away.": "Une seule fois : le chrono démarre tout de suite.",
+  "Or challenge the class to it.": "Ou défiez la promo.",
+  "Hand in": "Rendre",
+  "Hand in your exam?": "Rendre votre copie ?",
+  "Keep going": "Continuer",
+  "Keys: ← → to move": "Clavier : ← → pour naviguer",
+  "New exam": "Nouvel examen",
+  "How long": "Durée",
+  "Your exams": "Vos examens",
+  "your best mark, out of 20": "votre meilleure note, sur 20",
+  "exam day, good luck": "jour d’examen, bon courage",
+  "see the results": "voir les résultats",
+  "Exam mode: last": "Mode examen : dernière note",
+  "✦ best": "✦ meilleure",
+  "Finish the exam you’ve started first.": "Terminez d’abord l’examen commencé.",
+  "Finish the exam you’ve started first": "Terminez d’abord l’examen commencé",
+  "My results": "Mes résultats",
+  "Question by question": "Question par question",
+  "Time left": "Temps restant",
+  "Exam review": "Correction de l’examen",
+  "Back to the results": "Retour aux résultats",
+  "Other questions": "Autres questions",
+  "By topic": "Par thème",
+  "Correct answer": "Bonne réponse",
+  "Not in the answer": "Ne fait pas partie de la réponse",
+  "Nothing ticked, so no point.": "Rien de coché, donc pas de point.",
+  "No point": "Aucun point",
+  "The right answer, and nothing else.": "La bonne réponse, et rien d’autre.",
+  "Half a point": "Un demi-point",
+  "Time’s up: your exam was handed in": "Temps écoulé : votre copie a été rendue",
+  "Five minutes left": "Plus que cinq minutes",
+  "One minute left": "Plus qu’une minute",
+  "Esc to keep going": "Échap pour continuer",
+  "Keys: A–E to pick, Shift + a letter to cross it out, M to mark, Enter for the next question, ← → to move": "Clavier : A–E pour cocher, Maj + une lettre pour barrer, M pour marquer, Entrée pour la question suivante, ← → pour naviguer",
+  "This past exam as it was set, in its own order, against the clock and graded out of 20.": "Cet examen tel qu’il a été donné, dans son ordre, chronométré et noté sur 20.",
+  "Exam mode needs an account": "Le mode examen demande un compte",
+  "Exam in progress:": "Examen en cours :",
+  "left": "restantes",
+  ". The clock keeps running while you’re away.": ". Le chrono continue pendant votre absence.",
+  "Number of questions": "Nombre de questions",
+  "Tick every right answer for the full point, or at least half of them for half a point. A single wrong tick and that question scores nothing, but your other questions keep their points.": "Cochez toutes les bonnes réponses pour le point entier, ou au moins la moitié pour un demi-point. Une seule case fausse et la question vaut zéro, mais les autres gardent leurs points.",
+  "Hand in when you’re done. When the time runs out, the exam is handed in as it is, even if you left the page. Then you get your mark out of 20 and every question with its answer.": "Rendez quand vous avez fini. À la fin du temps, la copie est rendue telle quelle, même si vous avez quitté la page. Vous recevez alors votre note sur 20 et chaque question avec sa réponse.",
+  "Duel someone": "Défier quelqu’un",
+  "Start a party": "Lancer une partie",
+  "You were sure, and right.": "Vous étiez sûr·e, et c’est juste.",
+  "You were sure, but only partly right.": "Vous étiez sûr·e, mais c’est partiellement juste.",
+  "You were sure, and wrong.": "Vous étiez sûr·e, et c’est faux.",
+  "You weren’t sure, but you were right.": "Vous n’étiez pas sûr·e, et c’est juste.",
+  "You weren’t sure: partly right.": "Vous n’étiez pas sûr·e : partiellement juste.",
+  "You weren’t sure, and it was wrong.": "Vous n’étiez pas sûr·e, et c’est faux.",
+  "No answer key": "Pas de réponse",
+  "No answer is marked for this one yet, so it can't be graded.": "Cette question n’a pas encore de réponse : elle ne peut pas être corrigée.",
+  "Also in": "Aussi dans",
+  "Marked red": "Marquée en rouge",
+  "This question was marked red, with no explanation": "Cette question était marquée en rouge, sans explication",
+  "Show more": "Voir plus",
+  "On the question": "Sur la question",
+  "Notes": "Notes",
+  "No answer key for these yet": "Pas encore de réponse pour celles-ci",
+  "Case": "Cas",
+  "Show the case": "Voir le cas",
+  "Case: ": "Cas : ",
+  "Figure from the notes": "Figure",
+  "Enlarge figure": "Agrandir la figure",
+  "Figure for this question": "Figure de la question",
+  "Question copied, with its answer": "Question copiée, avec sa réponse",
+  "Question copied": "Question copiée",
+  "Question copied, and the form opens in a new tab": "Question copiée, le formulaire s’ouvre dans un nouvel onglet",
+  "When you’re not sure of a proposition, leave it out: on the exam, half a point beats zero.": "Quand vous n’êtes pas sûr·e d’une proposition, ne la cochez pas : à l’examen, un demi-point vaut mieux que zéro.",
+  "One tick too many": "Une case de trop",
+  "You often have the right answers, then tick one more. On the exam, that one wrong tick makes the whole question 0.": "Vous avez souvent les bonnes réponses, puis vous en cochez une de plus. À l’examen, cette case fausse met toute la question à 0.",
+  "Got it": "Compris",
+  "Redo them": "Les refaire",
+  "A word from the Labubu": "Un mot du Labubu",
+  "No mistakes left. Go to bed.": "Plus d’erreurs. Au lit.",
+  "Practise it again": "La refaire",
+  "Practise it": "La pratiquer",
+  "Constellation": "Constellation",
+  "Asked in": "Tombée dans",
+  "Search by topic, not just by word:": "Cherchez par thème, pas seulement par mot :",
+  "No questions found": "Aucune question trouvée",
+  "Nothing found. Try another word.": "Rien trouvé. Essayez un autre mot.",
+  "What’s new in Labubu’s Den": "Quoi de neuf dans le Labubu’s Den",
+  "New questions and new features, newest first. When new questions come in, they show up here with their date and where they come from.": "Nouvelles questions et nouvelles fonctions, les plus récentes d’abord. Les nouvelles questions apparaissent ici avec leur date et leur origine.",
+  "new since your last visit": "nouvelles depuis votre dernière visite",
+  "New on the site": "Nouveau sur le site",
+  "Ask the Labubu for a feature": "Proposer une idée au Labubu",
+  "Only questions that came up in 2 or more exam sets": "Seulement les questions tombées dans au moins 2 examens",
+  "Repeated only": "Seulement les répétées",
+  "All": "Toutes",
+  "Module": "Module",
+  "Filter by what the question asks": "Filtrer selon ce que demande la question",
+  "Your account": "Votre compte",
+  "Account:": "Compte :",
+  "Sign in": "Se connecter",
+  "Sign out": "Se déconnecter",
+  "Signed in": "Connecté·e",
+  "Signed in as": "Connecté·e en tant que",
+  "Keep your progress everywhere": "Gardez votre progression partout",
+  "It’s free and takes a few seconds.": "C’est gratuit et ça prend quelques secondes.",
+  "Continue with Google": "Continuer avec Google",
+  "Or create an account with your email": "Ou créez un compte avec votre e-mail",
+  "Or sign in with your email": "Ou connectez-vous avec votre e-mail",
+  "Create my account": "Créer mon compte",
+  "Email": "E-mail",
+  "Password": "Mot de passe",
+  "Forgot your password?": "Mot de passe oublié ?",
+  "Your name": "Votre nom",
+  "Your name, yours alone on the Den": "Votre nom, unique sur le Den",
+  "Pick a name": "Choisissez un nom",
+  "Save my name": "Enregistrer mon nom",
+  "One last thing: your name": "Une dernière chose : votre nom",
+  "Your new name": "Votre nouveau nom",
+  "Save": "Enregistrer",
+  "Cancel": "Annuler",
+  "Your name on the Den:": "Votre nom sur le Den :",
+  "Change it": "Le changer",
+  "Delete": "Supprimer",
+  "Delete my data": "Supprimer mes données",
+  "Delete your account and its saved progress? This device keeps its answers.": "Supprimer votre compte et sa progression ? Cet appareil garde ses réponses.",
+  "Not now": "Pas maintenant",
+  "No name yet": "Pas encore de nom",
+  "No connection right now. Try again in a moment.": "Pas de connexion pour l’instant. Réessayez dans un moment.",
+  "That email doesn’t look right.": "Cet e-mail ne semble pas correct.",
+  "Wrong email or password.": "E-mail ou mot de passe incorrect.",
+  "There’s already an account with this email. Sign in instead, or reset its password.": "Un compte existe déjà avec cet e-mail. Connectez-vous, ou réinitialisez son mot de passe.",
+  "Choose a password of at least 6 characters.": "Choisissez un mot de passe d’au moins 6 caractères.",
+  "Type your password.": "Tapez votre mot de passe.",
+  "Too many tries. Wait a few minutes, or reset your password.": "Trop d’essais. Attendez quelques minutes, ou réinitialisez votre mot de passe.",
+  "That didn’t work": "Ça n’a pas marché",
+  "Your name: 2 to 24 letters. Spaces, dashes and dots are fine; numbers aren’t.": "Votre nom : 2 à 24 lettres. Espaces, tirets et points acceptés ; pas de chiffres.",
+  "Use 2 to 24 letters. Spaces, dashes and dots are fine; numbers aren’t.": "2 à 24 lettres. Espaces, tirets et points acceptés ; pas de chiffres.",
+  "Type your email above first, then tap “Forgot your password?” again.": "Tapez d’abord votre e-mail ci-dessus, puis touchez à nouveau « Mot de passe oublié ? ».",
+  "Your account and its saved progress are deleted": "Votre compte et sa progression sont supprimés",
+  "Your answers won’t be kept after you close this page.": "Vos réponses ne seront pas gardées après la fermeture de cette page.",
+  "Exam mode needs an account.": "Le mode examen demande un compte.",
+  "Themes are earned with an account.": "Les thèmes se gagnent avec un compte.",
+  "Install the app": "Installer l’application",
+  "Use the Den as an app.": "Utilisez le Den comme une application.",
+  "Install app": "Installer l’application",
+  "Add to Home Screen": "Sur l’écran d’accueil",
+  "Labubu’s Den as an app": "Le Labubu’s Den en application",
+  "It opens full screen from its own icon, without the browser around it.": "Il s’ouvre en plein écran depuis sa propre icône, sans le navigateur autour.",
+  "A new version of the Den is here.": "Une nouvelle version du Den est là.",
+  "Refresh": "Actualiser",
+  "Opening animation": "Animation d’ouverture",
+  "Opening animation:": "Animation d’ouverture :",
+  "replay": "revoir",
+  "Vibration": "Vibration",
+  "Vibration:": "Vibration :",
+  "Messages": "Messages",
+  "Messages:": "Messages :",
+  "Erase": "Effacer",
+  "Reset all answers?": "Effacer toutes les réponses ?",
+  "Link copied": "Lien copié",
+  "Link copied: ": "Lien copié : ",
+  "Saved: ": "Enregistré : ",
+  "Something broke: ": "Un problème est survenu : ",
+  "Ambience off": "Ambiance coupée",
+  "Fireplace": "Cheminée",
+  "Counts visits and which features get used, with no cookie, never names or answers": "Compte les visites et les fonctions utilisées, sans cookie, jamais de noms ni de réponses",
+  "The fireflies with messages from the class on the homepage": "Les lucioles avec les messages de la promo sur l’accueil",
+  "Up in daylight": "Visible en plein jour",
+  "New moon": "Nouvelle lune",
+  "Waxing crescent": "Premier croissant",
+  "First quarter": "Premier quartier",
+  "Waxing gibbous": "Gibbeuse croissante",
+  "Full moon": "Pleine lune",
+  "Waning gibbous": "Gibbeuse décroissante",
+  "Last quarter": "Dernier quartier",
+  "Waning crescent": "Dernier croissant",
+  "Pick a module to see its lectures. Their past questions come next.": "Choisissez un module pour voir ses cours.",
+  "No lectures yet": "Pas encore de cours",
+  "No answers yet": "Pas encore de réponses",
+  "Start here": "Commencer ici",
+  "Last worked on": "Dernier travaillé",
+  "The finals": "Les partiels",
+  "The finals map": "La carte des partiels",
+  "First session": "Première session",
+  "Done · ": "Fait · ",
+  "Start the exam": "Commencer l’examen",
+  "of 20": "sur 20",
+  "full points": "points entiers",
+  "full point": "point entier",
+  "half point": "demi-point",
+  "half points": "demi-points",
+  "no point": "aucun point",
+  "blank": "vide",
+  "Blank": "Vide",
+  "1 point": "1 point",
+  "Review your answers": "Revoir vos réponses",
+  "Results": "Résultats",
+  "Official answer": "Réponse officielle",
+  "Checked against lecture": "Vérifiée avec le cours",
+  "Proposed answer": "Réponse proposée",
+  "Checked against the lectures.": "Vérifiées avec les cours.",
+  "Collected questions": "QCM de révision",
+  "Every question asked in two or more exams, one version each, the most asked first": "Chaque question tombée dans au moins deux examens, une version chacune, les plus tombées d’abord",
+  "Tick every right answer for the full point, or at least half of them for half a point. A single wrong tick and that question scores nothing, but your other points stay. With three right answers: all three give 1, two give 0.5, one gives 0.": "Cochez toutes les bonnes réponses pour le point entier, ou au moins la moitié pour un demi-point. Une seule case fausse et la question vaut zéro, mais vos autres points restent. Avec trois bonnes réponses : les trois donnent 1, deux donnent 0,5, une donne 0.",
+  "Hand in when you’re done. When the time runs out, the exam is handed in as it is, even if you left the page. Then you get your mark out of 20 and every question with its answer and explanation.": "Rendez quand vous avez fini. À la fin du temps, la copie est rendue telle quelle, même si vous avez quitté la page. Vous recevez alors votre note sur 20 et chaque question avec sa réponse et son explication.",
+  "There’s": "Il reste",
+  "left.": "de temps.",
+  "Time’s up: the exam was handed in as it was.": "Temps écoulé : la copie a été rendue telle quelle.",
+  "the time ran out": "le temps s’est écoulé",
+  "The same questions for each of you: a duel for a colour in the class sky, or a party of up to 8 for a ranking.": "Les mêmes questions pour chacun : un duel, ou une partie jusqu’à 8 pour un classement."
+ },
+ "patterns": [
+  [
+   "Exam mode · (.+)",
+   "Mode examen · $1"
+  ],
+  [
+   "Exam mode: last (.+)",
+   "Mode examen : dernière note $1"
+  ],
+  [
+   "(.+) is wrong, so this question scores nothing, even with the right ones ticked\\.",
+   "$1 est fausse : la question vaut zéro, même avec les bonnes réponses cochées."
+  ],
+  [
+   "(.+) are wrong, so this question scores nothing, even with the right ones ticked\\.",
+   "$1 sont fausses : la question vaut zéro, même avec les bonnes réponses cochées."
+  ],
+  [
+   "(.+) is wrong, so this question scores nothing\\.",
+   "$1 est fausse : la question vaut zéro."
+  ],
+  [
+   "(.+) are wrong, so this question scores nothing\\.",
+   "$1 sont fausses : la question vaut zéro."
+  ],
+  [
+   "A mock exam drawn at random from all (\\d+) (.+) questions, graded out of 20\\.",
+   "Un examen blanc tiré au hasard parmi les $1 questions du module « $2 », noté sur 20."
+  ],
+  [
+   "(\\d+) minutes for all (\\d+), in a random order\\. Move between them and change your picks until you hand in\\.",
+   "$1 minutes pour les $2, dans un ordre aléatoire. Naviguez entre elles et changez vos réponses jusqu’à rendre la copie."
+  ],
+  [
+   "(\\d+) minutes for all (\\d+), in the order they were set\\. Move between them and change your picks until you hand in\\.",
+   "$1 minutes pour les $2, dans l’ordre de l’examen. Naviguez entre elles et changez vos réponses jusqu’à rendre la copie."
+  ],
+  [
+   "(\\d+) minutes for all (\\d+), (.+)\\. Move between them and change your picks until you hand in\\.",
+   "$1 minutes pour les $2. Naviguez entre elles et changez vos réponses jusqu’à rendre la copie."
+  ],
+  [
+   "(.+) · mock exam · (\\d+) questions · (\\d+) minutes",
+   "{{1}} · examen blanc · $2 questions · $3 minutes"
+  ],
+  [
+   "(.+) · mock exam",
+   "{{1}} · examen blanc"
+  ],
+  [
+   "Exam · (.+)",
+   "Examen · {{1}}"
+  ],
+  [
+   "(\\d+) of (\\d+) answered",
+   "$1 sur $2 répondues"
+  ],
+  [
+   "(\\d+) questions are still blank, and there’s",
+   "$1 questions sont encore vides, et il reste"
+  ],
+  [
+   "1 question is still blank, and there’s",
+   "1 question est encore vide, et il reste"
+  ],
+  [
+   "left\\. You marked one question to come back to\\.",
+   ". Vous avez marqué une question à revoir."
+  ],
+  [
+   "left\\. You marked (\\d+) questions to come back to\\.",
+   ". Vous avez marqué $1 questions à revoir."
+  ],
+  [
+   "([\\d.,]+) of (\\d+) points?, handed in after (.+)\\.",
+   "$1 sur $2 points, rendue après $3."
+  ],
+  [
+   "([\\d.,]+) of (\\d+) points?, with all (.+) used\\.",
+   "$1 sur $2 points, avec tout le temps ($3) utilisé."
+  ],
+  [
+   "([\\d.,]+) of (\\d+) points? · handed in after (.+)",
+   "$1 sur $2 points · rendue après $3"
+  ],
+  [
+   "([\\d.,]+) of (\\d+) points? · the time ran out",
+   "$1 sur $2 points · temps écoulé"
+  ],
+  [
+   "(.+) · Q(\\d+)",
+   "{{1}} · Q$2"
+  ],
+  [
+   "Only (\\d+) of the (\\d+) right answers ticked: half a point needs at least (\\d+)\\.",
+   "Seulement $1 des $2 bonnes réponses cochées : le demi-point en demande au moins $3."
+  ],
+  [
+   "(\\d+) of the (\\d+) right answers ticked, and no wrong one\\.",
+   "$1 des $2 bonnes réponses cochées, et aucune fausse."
+  ],
+  [
+   "All (\\d+) right answers ticked, and nothing else\\.",
+   "Les $1 bonnes réponses cochées, et rien d’autre."
+  ],
+  [
+   "A wrong tick: (.+)",
+   "Une case fausse : {{1}}"
+  ],
+  [
+   "Back to the exam · (.+)",
+   "Retour à l’examen · $1"
+  ],
+  [
+   "(\\d+) questions? ",
+   "$1 questions "
+  ],
+  [
+   "(\\d+) s",
+   "$1 s"
+  ],
+  [
+   "(\\d[\\d,  ]*) of (\\d[\\d,  ]*) done · (\\d+)% right",
+   "$1 sur $2 faites · $3 % justes"
+  ],
+  [
+   "(\\d[\\d,  ]*) of (\\d[\\d,  ]*) done",
+   "$1 sur $2 faites"
+  ],
+  [
+   "(\\d[\\d,  ]*) right · (\\d[\\d,  ]*) wrong · (\\d[\\d,  ]*) left",
+   "$1 justes · $2 fausses · $3 restantes"
+  ],
+  [
+   "(\\d[\\d,  ]*) questions · (\\d[\\d,  ]*) right · (\\d[\\d,  ]*) wrong · (\\d[\\d,  ]*) left",
+   "$1 questions · $2 justes · $3 fausses · $4 restantes"
+  ],
+  [
+   "(\\d[\\d,  ]*) questions · (\\d[\\d,  ]*) to answer",
+   "$1 questions · $2 à faire"
+  ],
+  [
+   "(\\d[\\d,  ]*) to answer",
+   "$1 à faire"
+  ],
+  [
+   "(\\d[\\d,  ]*) checked, (\\d+)% right\\.",
+   "$1 corrigées, $2 % justes."
+  ],
+  [
+   "(\\d[\\d,  ]*) questions came up in two or more exam sets, word for word or reworded\\.",
+   "$1 questions sont tombées dans au moins deux examens, mot pour mot ou reformulées."
+  ],
+  [
+   "(\\d[\\d,  ]*) questions",
+   "$1 questions"
+  ],
+  [
+   "(\\d[\\d,  ]*) question",
+   "$1 question"
+  ],
+  [
+   "(\\d[\\d,  ]*) Qs",
+   "$1 questions"
+  ],
+  [
+   "(\\d[\\d,  ]*) exam sets?",
+   "$1 examens"
+  ],
+  [
+   "(\\d[\\d,  ]*) modules?",
+   "$1 modules"
+  ],
+  [
+   "questions · (\\d+) sets?",
+   "questions · $1 examens"
+  ],
+  [
+   "A constellation of 1 star",
+   "Une constellation d’une étoile"
+  ],
+  [
+   "A constellation of (\\d+) stars",
+   "Une constellation de $1 étoiles"
+  ],
+  [
+   "Constellation · (\\d+) stars",
+   "Constellation · $1 étoiles"
+  ],
+  [
+   "Do all (\\d+) stars",
+   "Faire les $1 étoiles"
+  ],
+  [
+   "([A-E])\\. (.*?)\\.? ?\\.? Correct answer, you picked it",
+   "$1. $2. Bonne réponse, cochée"
+  ],
+  [
+   "([A-E])\\. (.*?)\\.? ?\\.? Correct answer",
+   "$1. $2. Bonne réponse"
+  ],
+  [
+   "([A-E])\\. (.*?)\\.? ?\\.? Not in the answer, you picked it",
+   "$1. $2. Ne fait pas partie de la réponse, cochée"
+  ],
+  [
+   "([A-E])\\. (.*?)\\.? ?\\.? Not in the answer",
+   "$1. $2. Ne fait pas partie de la réponse"
+  ],
+  [
+   "Exam (\\w{3} \\d+ \\w{3}) · (.+)",
+   "Examen $1 · {{2}}"
+  ],
+  [
+   "Sat (\\w{3} \\d+ \\w{3}) · (.+)",
+   "Passé le $1 · {{2}}"
+  ],
+  [
+   "Start here · exam (.+)",
+   "Commencer ici · examen $1"
+  ],
+  [
+   "Last worked on · exam (.+)",
+   "Dernier travaillé · examen $1"
+  ],
+  [
+   "Exam today · (.+)",
+   "Examen aujourd’hui · {{1}}"
+  ],
+  [
+   "done, 1 day left",
+   "fait, plus qu’un jour"
+  ],
+  [
+   "done, (\\d+) days left",
+   "fait, plus que $1 jours"
+  ],
+  [
+   "done, exam today",
+   "fait, examen aujourd’hui"
+  ],
+  [
+   "Module · 1 exam set · final (.+)",
+   "Module · 1 examen · partiel le $1"
+  ],
+  [
+   "Module · (\\d+) exam sets · final (.+)",
+   "Module · $1 examens · partiel le $2"
+  ],
+  [
+   "Module · (\\d+) exam sets?",
+   "Module · $1 examens"
+  ],
+  [
+   "Finals · (.+)",
+   "Partiels · $1"
+  ],
+  [
+   "Finals in (\\d+) d",
+   "Partiels dans $1 j"
+  ],
+  [
+   "Next final in (\\d+) d",
+   "Prochain partiel dans $1 j"
+  ],
+  [
+   "(.+)\\. Update log",
+   "{{1}}. Journal des nouveautés"
+  ],
+  [
+   "in (\\d+) days, (.+)\\.",
+   "dans $1 jours, $2."
+  ],
+  [
+   "tomorrow, (.+)\\.",
+   "demain, $1."
+  ],
+  [
+   "today, (.+)\\.",
+   "aujourd’hui, $1."
+  ],
+  [
+   "days to (.+)",
+   "jours avant {{1}}"
+  ],
+  [
+   "day to (.+)",
+   "jour avant {{1}}"
+  ],
+  [
+   "(.+), good luck",
+   "{{1}}, bon courage"
+  ],
+  [
+   "Continue: (.+)",
+   "Continuer : $1"
+  ],
+  [
+   "Continue ([A-ZÉ].+)",
+   "Continuer {{1}}"
+  ],
+  [
+   "Redo the (\\d+) wrong",
+   "Refaire les $1 fausses"
+  ],
+  [
+   "Retry the (\\d+) you got wrong",
+   "Refaire les $1 ratées"
+  ],
+  [
+   "Practice all (\\d+)",
+   "Tout pratiquer ($1)"
+  ],
+  [
+   "Practise all (\\d+)",
+   "Tout pratiquer ($1)"
+  ],
+  [
+   "Practice these (\\d+)",
+   "Pratiquer ces $1"
+  ],
+  [
+   "Share a link to (.+)",
+   "Partager un lien vers $1"
+  ],
+  [
+   "Take (.+) as an exam, best mark (.+) out of 20",
+   "Passer « $1 » en examen, meilleure note $2 sur 20"
+  ],
+  [
+   "Take (.+) as an exam",
+   "Passer « $1 » en examen"
+  ],
+  [
+   "Question (\\d+), not answered",
+   "Question $1, non faite"
+  ],
+  [
+   "Question (\\d+), wrong",
+   "Question $1, fausse"
+  ],
+  [
+   "Question (\\d+), right",
+   "Question $1, juste"
+  ],
+  [
+   "Question (\\d+), partly right",
+   "Question $1, partiellement juste"
+  ],
+  [
+   "Question (\\d+), started",
+   "Question $1, commencée"
+  ],
+  [
+   "Question (\\d+), answered, marked",
+   "Question $1, répondue, marquée"
+  ],
+  [
+   "Question (\\d+), blank, marked",
+   "Question $1, vide, marquée"
+  ],
+  [
+   "Question (\\d+), answered",
+   "Question $1, répondue"
+  ],
+  [
+   "Question (\\d+), blank",
+   "Question $1, vide"
+  ],
+  [
+   "Question (\\d+), (.+)",
+   "Question $1, {{2}}"
+  ],
+  [
+   "Question (\\d+) of (\\d+)",
+   "Question $1 sur $2"
+  ],
+  [
+   "Question (\\d+)",
+   "Question $1"
+  ],
+  [
+   "Your session as a constellation: (\\d+) of (\\d+) lit",
+   "Votre session en constellation : $1 sur $2 allumées"
+  ],
+  [
+   "The moon over Casablanca right now: (.+)",
+   "La lune sur Casablanca en ce moment : {{1}}"
+  ],
+  [
+   "(.+), (\\d+)% lit · sets at (.+)",
+   "{{1}}, éclairée à $2 % · se couche à $3"
+  ],
+  [
+   "(.+), (\\d+)% lit · rises at (.+)",
+   "{{1}}, éclairée à $2 % · se lève à $3"
+  ],
+  [
+   "(.+), (\\d+)% lit",
+   "{{1}}, éclairée à $2 %"
+  ],
+  [
+   "Good morning, (.+)\\.",
+   "Bonjour, $1."
+  ],
+  [
+   "Good afternoon, (.+)\\.",
+   "Bon après-midi, $1."
+  ],
+  [
+   "Good evening, (.+)\\.",
+   "Bonsoir, $1."
+  ],
+  [
+   "Good night, (.+)\\.",
+   "Bonne nuit, $1."
+  ],
+  [
+   "/ (\\d+) right",
+   "/ $1 justes"
+  ],
+  [
+   "(\\d+) checked, (\\d+)% right, (\\d+) skipped\\.",
+   "$1 corrigées, $2 % justes, $3 passées."
+  ],
+  [
+   "(\\d+) new",
+   "$1 nouvelles"
+  ],
+  [
+   "\\+(\\d+) new",
+   "+$1 nouvelles"
+  ],
+  [
+   "Asked in (\\d+) different exam sets",
+   "Tombée dans $1 examens différents"
+  ],
+  [
+   "Asked (\\d+) times",
+   "Tombée $1 fois"
+  ],
+  [
+   "Also in (\\d+) exams",
+   "Aussi dans $1 examens"
+  ],
+  [
+   "(.+) out of 20",
+   "$1 sur 20"
+  ],
+  [
+   "All (\\d+) questions in (\\d+) minutes, graded out of 20",
+   "Les $1 questions en $2 minutes, notées sur 20"
+  ],
+  [
+   "(\\d+) questions in (\\d+) minutes",
+   "$1 questions en $2 minutes"
+  ],
+  [
+   "(\\d+) min",
+   "$1 min"
+  ],
+  [
+   "(\\d+)% of the class ticked it on their first try",
+   "$1 % de la promo l’a cochée du premier coup"
+  ],
+  [
+   "(\\d+)% of the class got this right on their first try",
+   "$1 % de la promo l’a eue juste du premier coup"
+  ],
+  [
+   "(.+) · mistakes",
+   "{{1}} · erreurs"
+  ],
+  [
+   "(.+) · most asked",
+   "{{1}} · les plus tombées"
+  ],
+  [
+   "(.+) · marked",
+   "{{1}} · marquées"
+  ],
+  [
+   "(.+) · mock final",
+   "{{1}} · partiel blanc"
+  ],
+  [
+   "Semester: (.+)\\. Change semester",
+   "Semestre : $1. Changer de semestre"
+  ],
+  [
+   "Back to (.+)",
+   "Retour : {{1}}"
+  ],
+  [
+   "Tomorrow: (.+)\\. (\\d+) mistakes left\\.",
+   "Demain : $1. Encore $2 erreurs."
+  ],
+  [
+   "Tomorrow: (.+)\\. 1 mistake left\\.",
+   "Demain : $1. Encore 1 erreur."
+  ],
+  [
+   "Tomorrow: (.+)\\.",
+   "Demain : $1."
+  ],
+  [
+   "(\\d+) mistakes?",
+   "$1 erreurs"
+  ],
+  [
+   "Mistakes (\\d+)",
+   "Erreurs $1"
+  ],
+  [
+   "Most asked (\\d+)",
+   "Les plus tombées $1"
+  ],
+  [
+   "Marked (\\d+)",
+   "Marquées $1"
+  ],
+  [
+   "By lecture (\\d+)",
+   "Par cours $1"
+  ],
+  [
+   "(\\d+) of (\\d+)",
+   "$1 sur $2"
+  ],
+  [
+   "Case: (.+)",
+   "Cas : $1"
+  ],
+  [
+   "(\\d+) sets?",
+   "$1 examens"
+  ],
+  [
+   "(\\d+) days?",
+   "$1 jours"
+  ],
+  [
+   "(\\d+)% right",
+   "$1 % justes"
+  ],
+  [
+   "(\\d+)% done",
+   "$1 % faites"
+  ]
+ ],
+ "words": [
+  [
+   "Monday",
+   "lundi"
+  ],
+  [
+   "Tuesday",
+   "mardi"
+  ],
+  [
+   "Wednesday",
+   "mercredi"
+  ],
+  [
+   "Thursday",
+   "jeudi"
+  ],
+  [
+   "Friday",
+   "vendredi"
+  ],
+  [
+   "Saturday",
+   "samedi"
+  ],
+  [
+   "Sunday",
+   "dimanche"
+  ],
+  [
+   "January",
+   "janvier"
+  ],
+  [
+   "February",
+   "février"
+  ],
+  [
+   "March",
+   "mars"
+  ],
+  [
+   "April",
+   "avril"
+  ],
+  [
+   "June",
+   "juin"
+  ],
+  [
+   "July",
+   "juillet"
+  ],
+  [
+   "August",
+   "août"
+  ],
+  [
+   "September",
+   "septembre"
+  ],
+  [
+   "October",
+   "octobre"
+  ],
+  [
+   "November",
+   "novembre"
+  ],
+  [
+   "December",
+   "décembre"
+  ],
+  [
+   "Mon(?= \\d)",
+   "lun."
+  ],
+  [
+   "Tue(?= \\d)",
+   "mar."
+  ],
+  [
+   "Wed(?= \\d)",
+   "mer."
+  ],
+  [
+   "Thu(?= \\d)",
+   "jeu."
+  ],
+  [
+   "Fri(?= \\d)",
+   "ven."
+  ],
+  [
+   "Sat(?= \\d)",
+   "sam."
+  ],
+  [
+   "Sun(?= \\d)",
+   "dim."
+  ],
+  [
+   "(?<=\\d )Jan",
+   "janv."
+  ],
+  [
+   "(?<=\\d )Feb",
+   "févr."
+  ],
+  [
+   "(?<=\\d )Mar",
+   "mars"
+  ],
+  [
+   "(?<=\\d )Apr",
+   "avr."
+  ],
+  [
+   "(?<=\\d )Jun",
+   "juin"
+  ],
+  [
+   "(?<=\\d )Jul",
+   "juil."
+  ],
+  [
+   "(?<=\\d )Aug",
+   "août"
+  ],
+  [
+   "(\\d),(\\d{3})",
+   "$1 $2"
+  ],
+  [
+   "(?<=\\d )Sep",
+   "sept."
+  ],
+  [
+   "(?<=\\d )Oct",
+   "oct."
+  ],
+  [
+   "(?<=\\d )Nov",
+   "nov."
+  ],
+  [
+   "(?<=\\d )Dec",
+   "déc."
+  ]
+ ]
+}

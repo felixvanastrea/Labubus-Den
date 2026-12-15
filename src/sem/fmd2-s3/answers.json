@@ -42,8 +42,8 @@
   "n": 7
  },
  "OR8": {
-  "key": "B",
-  "by": "corr",
+  "key": "DE",
+  "by": "claude",
   "set": "um6-2022-01",
   "n": 8,
   "flag": "\"can remove\": only the sealed amalgam B highlighted; D (leaking, secondary caries) looks like the indication"
@@ -115,8 +115,8 @@
   "n": 19
  },
  "OR20": {
-  "key": "E",
-  "by": "corr",
+  "key": "AD",
+  "by": "claude",
   "set": "um6-2022-01",
   "n": 20,
   "flag": "corrector wrote \"?\"; the 2024 Hassan II copy keys D"
@@ -200,8 +200,8 @@
   "n": 33
  },
  "PF14": {
-  "key": "A",
-  "by": "corr",
+  "key": "BE",
+  "by": "claude",
   "set": "um6-2022-01",
   "n": 34,
   "flag": "A highlighted (a form of plaster): the transus β is titanium's allotropic temperature, B E"
@@ -891,15 +891,15 @@
   "n": 3
  },
  "PT24": {
-  "key": "BCDE",
-  "by": "corr",
+  "key": "BC",
+  "by": "claude",
   "set": "pt-um6-2018",
   "n": 4,
   "flag": "D (lacune en coin) is abfraction, E (bruxisme) attrition"
  },
  "PT25": {
-  "key": "ABCDE",
-  "by": "corr",
+  "key": "ABE",
+  "by": "claude",
   "set": "pt-um6-2018",
   "n": 5,
   "flag": "every option circled; C (occlusal) and D (asymmetric) look wrong for abfraction"
@@ -1103,8 +1103,8 @@
   "n": 20
  },
  "PF25": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "mrr-2025-01",
   "n": 21,
   "flag": "B ticked, C circled: unclear, check plâtres deck"
@@ -1152,15 +1152,15 @@
   "n": 28
  },
  "PF33": {
-  "key": "ACDE",
-  "by": "corr",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "mrr-2025-01",
   "n": 29,
   "flag": "E faint"
  },
  "PF34": {
   "key": "ACDE",
-  "by": "corr",
+  "by": "claude",
   "set": "mrr-2025-01",
   "n": 30,
   "flag": ""
@@ -1238,8 +1238,8 @@
   "n": 2
  },
  "OR49": {
-  "key": "ABCE",
-  "by": "corr",
+  "key": "BCE",
+  "by": "claude",
   "set": "mrr-2025-ratt",
   "n": 3,
   "flag": "A dashed with a \"?\" beside it: the adhesion to dentine is mostly micromechanical"
@@ -1293,8 +1293,8 @@
   "n": 11
  },
  "OR58": {
-  "key": "BE",
-  "by": "corr",
+  "key": "BDE",
+  "by": "claude",
   "set": "mrr-2025-ratt",
   "n": 12,
   "flag": "D (antibacterial) circled but not dashed"
@@ -1624,242 +1624,242 @@
   "n": 15
  },
  "OR67": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 1
  },
  "OR68": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 2
  },
  "OR69": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 3
  },
  "OR70": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 4
  },
  "OR71": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 5
  },
  "OR72": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 6
  },
  "OR73": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 7
  },
  "OR74": {
-  "key": "",
-  "by": "none",
+  "key": "ABDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 8
  },
  "OR75": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 9
  },
  "OR76": {
-  "key": "",
-  "by": "none",
+  "key": "DE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 10
  },
  "OR77": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 11
  },
  "OR78": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 12
  },
  "OR79": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 13
  },
  "OR80": {
-  "key": "",
-  "by": "none",
+  "key": "CDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 14
  },
  "OR81": {
-  "key": "",
-  "by": "none",
+  "key": "ABDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 15
  },
  "OR82": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 16
  },
  "OR83": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 17
  },
  "OR84": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 18
  },
  "OR85": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 19
  },
  "OR86": {
-  "key": "",
-  "by": "none",
+  "key": "BE",
+  "by": "claude",
   "set": "mrr-2022-01",
   "n": 20
  },
  "OR87": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 1
  },
  "OR88": {
-  "key": "",
-  "by": "none",
+  "key": "ABDE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 2
  },
  "OR89": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 3
  },
  "OR90": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 4
  },
  "OR91": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 5
  },
  "OR92": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 6
  },
  "OR93": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 7
  },
  "OR94": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 8
  },
  "OR95": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 9
  },
  "OR96": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 10
  },
  "OR97": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 11
  },
  "OR98": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 12
  },
  "OR99": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 13
  },
  "OR100": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 14
  },
  "OR101": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 15
  },
  "OR102": {
-  "key": "",
-  "by": "none",
+  "key": "CDE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 16
  },
  "OR103": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 17
  },
  "OR104": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 18
  },
  "OR105": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 19
  },
  "OR106": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "mrr-2022-06",
   "n": 20
  },
@@ -1936,8 +1936,8 @@
   "n": 2
  },
  "OR109": {
-  "key": "ABD",
-  "by": "corr",
+  "key": "ABC",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 3,
   "flag": "blue reads ABD, red X on A B C; D \"la patiente allaite\" reads odd: verify"
@@ -2003,8 +2003,8 @@
   "n": 13
  },
  "OR120": {
-  "key": "A",
-  "by": "corr",
+  "key": "AB",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 14,
   "flag": "blue A only; Portland cement is a calcium silicate too: verify"
@@ -2022,8 +2022,8 @@
   "n": 16
  },
  "OR123": {
-  "key": "CDE",
-  "by": "corr",
+  "key": "ACE",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 17,
   "flag": "blue CDE leaves out tricalcium silicate (A) and keeps zinc oxide (D): looks wrong, verify on deck"
@@ -2035,8 +2035,8 @@
   "n": 18
  },
  "OR125": {
-  "key": "BD",
-  "by": "corr",
+  "key": "BE",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 19,
   "flag": "D (under composites) looks wrong (eugenol inhibits resin setting), E (under amalgams) right: verify"
@@ -2090,8 +2090,8 @@
   "n": 27
  },
  "PF108": {
-  "key": "A",
-  "by": "corr",
+  "key": "D",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 28,
   "flag": "blue A (plâtre), but silica (D) gives the thermal expansion (Jan 2025 Q29 keys C): likely D, verify on revêtements deck"
@@ -2103,8 +2103,8 @@
   "n": 29
  },
  "PF110": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 30,
   "flag": "blue \"?\"; red X on A, B, C"
@@ -2122,8 +2122,8 @@
   "n": 32
  },
  "PF113": {
-  "key": "ACDE",
-  "by": "corr",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 33,
   "flag": "B (2 allotropic forms) looks true for titanium: verify"
@@ -2135,8 +2135,8 @@
   "n": 34
  },
  "PF115": {
-  "key": "ABCD",
-  "by": "corr",
+  "key": "ABC",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 35,
   "flag": "zinc as a main constituent of precious alloys looks wrong: verify"
@@ -2148,8 +2148,8 @@
   "n": 36
  },
  "PF117": {
-  "key": "ABCD",
-  "by": "corr",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 37,
   "flag": "E (allergies) left out though red X has it: verify"
@@ -2161,8 +2161,8 @@
   "n": 38
  },
  "PF119": {
-  "key": "CD",
-  "by": "corr",
+  "key": "BCD",
+  "by": "claude",
   "set": "mrr-2024-06",
   "n": 39,
   "flag": "blue \"? CD\"; methyl methacrylate (B) is the classic one: verify"
@@ -2210,8 +2210,8 @@
   "n": 6
  },
  "OR133": {
-  "key": "BDE",
-  "by": "corr",
+  "key": "BE",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 7,
   "flag": "X on D (an indication to redo, not a contra-indication); circles B E"
@@ -2241,8 +2241,8 @@
   "n": 11
  },
  "OR138": {
-  "key": "CDE",
-  "by": "corr",
+  "key": "DE",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 12,
   "flag": "C: ZOE softer than Ca(OH)2? circles D E"
@@ -2260,8 +2260,8 @@
   "n": 14
  },
  "OR141": {
-  "key": "ACDE",
-  "by": "corr",
+  "key": "CDE",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 15,
   "flag": "circles only, no X; A doubtful (MTA radio-opacity)"
@@ -2286,7 +2286,7 @@
  },
  "OR145": {
   "key": "ACDE",
-  "by": "corr",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 19,
   "flag": "X on D E only; ticks on A C"
@@ -2352,8 +2352,8 @@
   "n": 29
  },
  "PF130": {
-  "key": "ABCD",
-  "by": "corr",
+  "key": "ABCE",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 30,
   "flag": "E circled, not crossed; phosphate-bonded investments do expand thermally"
@@ -2384,14 +2384,14 @@
  },
  "PF135": {
   "key": "ABC",
-  "by": "corr",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 35,
   "flag": "\"chat Gpt\" written beside it"
  },
  "PF136": {
-  "key": "ABC",
-  "by": "corr",
+  "key": "AB",
+  "by": "claude",
   "set": "mrr-2024-01",
   "n": 36,
   "flag": "revêtements are no impression material; circle on D"
@@ -2421,68 +2421,68 @@
   "n": 40
  },
  "PT31": {
-  "key": "",
-  "by": "none",
+  "key": "CDE",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 1
  },
  "PT32": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 2
  },
  "PT33": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 3
  },
  "PT34": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 4
  },
  "PT35": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 5
  },
  "PT36": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 6
  },
  "PT37": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-karami-corr",
   "n": 7
  },
  "PT38": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-karami-ex",
   "n": 1
  },
  "PT39": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-karami-ex",
   "n": 2
  },
  "PT40": {
-  "key": "",
-  "by": "none",
+  "key": "ACDE",
+  "by": "claude",
   "set": "pt-karami-ex",
   "n": 3
  },
  "PT41": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-karami-ex",
   "n": 4
  },
@@ -2847,368 +2847,368 @@
   "n": 40
  },
  "HP136": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 1
  },
  "HP137": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 2
  },
  "HP138": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 3
  },
  "HP139": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 4
  },
  "HP140": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 5
  },
  "HP141": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 6
  },
  "HP142": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-am41",
   "n": 7
  },
  "HP143": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 8
  },
  "HP144": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-am41",
   "n": 9
  },
  "HP145": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 10
  },
  "HP146": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 11
  },
  "HP147": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 12
  },
  "HP148": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 13
  },
  "HP149": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 14
  },
  "HP150": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 15
  },
  "HP151": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 16
  },
  "HP152": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 17
  },
  "HP153": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "rev-am41",
   "n": 18
  },
  "HP154": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 19
  },
  "HP155": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 20
  },
  "HP156": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 21
  },
  "HP157": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "rev-am41",
   "n": 22
  },
  "HP158": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-am41",
   "n": 23
  },
  "HP159": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 24
  },
  "HP160": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 25
  },
  "HP161": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 26
  },
  "HP162": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 27
  },
  "HP163": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-am41",
   "n": 28
  },
  "HP164": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 29
  },
  "HP165": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 30
  },
  "HP166": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 31
  },
  "HP167": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 32
  },
  "HP168": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 33
  },
  "HP169": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 34
  },
  "HP170": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 35
  },
  "HP171": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "rev-am41",
   "n": 36
  },
  "HP172": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 37
  },
  "HP173": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 38
  },
  "HP174": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "rev-am41",
   "n": 39
  },
  "HP175": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 40
  },
  "HP176": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "rev-am41",
   "n": 41
  },
  "PF141": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 1
  },
  "PF142": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 2
  },
  "PF143": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 3
  },
  "PF144": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 4
  },
  "PF145": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 5
  },
  "PF146": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 6
  },
  "PF147": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 7
  },
  "PF148": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 8
  },
  "PF149": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 9
  },
  "PF150": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 10
  },
  "PF151": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 11
  },
  "PF152": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 12
  },
  "PF153": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 13
  },
  "PF154": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 14
  },
  "PF155": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 15
  },
  "PF156": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 16
  },
  "PF157": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 17
  },
  "PF158": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 18
  },
  "PF159": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 19
  },
  "PF160": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "rev-chafii-gemeni",
   "n": 20
  },
@@ -3363,15 +3363,15 @@
   "n": 5
  },
  "OR152": {
-  "key": "D",
-  "by": "corr",
+  "key": "AD",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 6,
   "flag": "only D marked; A (3 sites, 5 stades) looks true too: check SiSta lecture"
  },
  "OR153": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 7,
   "flag": "nothing marked, only underlines"
@@ -3383,15 +3383,15 @@
   "n": 8
  },
  "OR155": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 9,
   "flag": "\"1\" and \"?\" scribbles, unclear"
  },
  "OR156": {
-  "key": "C",
-  "by": "corr",
+  "key": "CDE",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 10,
   "flag": "only C marked; D/E underlined"
@@ -3409,8 +3409,8 @@
   "n": 12
  },
  "OR159": {
-  "key": "",
-  "by": "none",
+  "key": "CE",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 13,
   "flag": "only underlines"
@@ -3422,8 +3422,8 @@
   "n": 14
  },
  "OR161": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 15,
   "flag": "only underlines"
@@ -3441,15 +3441,15 @@
   "n": 17
  },
  "OR164": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 18,
   "flag": "bracket over B..D roughly"
  },
  "OR165": {
-  "key": "",
-  "by": "none",
+  "key": "AE",
+  "by": "claude",
   "set": "or-2025-01",
   "n": 19,
   "flag": ""
@@ -4193,8 +4193,8 @@
   "n": 2
  },
  "PF183": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "pf-2026-01",
   "n": 3
  },
@@ -4211,8 +4211,8 @@
   "n": 5
  },
  "PF186": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "pf-2026-01",
   "n": 6
  },
@@ -4343,8 +4343,8 @@
   "n": 27
  },
  "PF208": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pf-2026-01",
   "n": 28
  },
@@ -4763,8 +4763,8 @@
   "n": 10
  },
  "HP234": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "oc-2026-01",
   "n": 11
  },
@@ -5123,116 +5123,116 @@
   "n": 15
  },
  "HP249": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 1
  },
  "HP250": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 2
  },
  "HP251": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 3
  },
  "HP252": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 4
  },
  "HP253": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 5
  },
  "HP254": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 6
  },
  "HP255": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 7
  },
  "HP256": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 8
  },
  "HP257": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 9
  },
  "HP258": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 10
  },
  "HP259": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 11
  },
  "HP260": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 12
  },
  "HP261": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 13
  },
  "HP262": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 14
  },
  "HP263": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 15
  },
  "HP264": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 16
  },
  "HP265": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 17
  },
  "HP266": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 18
  },
  "HP267": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 19
  },
@@ -5243,92 +5243,92 @@
   "n": 20
  },
  "HP269": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 21
  },
  "HP270": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 22
  },
  "HP271": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 23
  },
  "HP272": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 24
  },
  "HP273": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "hd-embryo",
   "n": 25
  },
  "HP274": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "hd-histo",
   "n": 1
  },
  "HP275": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "hd-histo",
   "n": 2
  },
  "HP276": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 3
  },
  "HP277": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 4
  },
  "HP278": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "hd-histo",
   "n": 5
  },
  "HP279": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "hd-histo",
   "n": 6
  },
  "HP280": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "hd-histo",
   "n": 7
  },
  "HP281": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 8
  },
  "HP282": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 9
  },
  "HP283": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 10
  },
@@ -5339,1124 +5339,1124 @@
   "n": 11
  },
  "HP285": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "hd-histo",
   "n": 12
  },
  "HP286": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "hd-histo",
   "n": 13
  },
  "HP287": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 14
  },
  "HP288": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 15
  },
  "HP289": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 16
  },
  "HP290": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 17
  },
  "HP291": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "hd-histo",
   "n": 18
  },
  "HP292": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 19
  },
  "HP293": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "hd-histo",
   "n": 20
  },
  "HP294": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "hd-histo",
   "n": 21
  },
  "HP295": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 1
  },
  "HP296": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 2
  },
  "HP297": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 3
  },
  "HP298": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 4
  },
  "HP299": {
-  "key": "",
-  "by": "none",
+  "key": "ABDE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 5
  },
  "HP300": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 6
  },
  "HP301": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 7
  },
  "HP302": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 8
  },
  "HP303": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 9
  },
  "HP304": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 10
  },
  "HP305": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 11
  },
  "HP306": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 12
  },
  "HP307": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 13
  },
  "HP308": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 14
  },
  "HP309": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 15
  },
  "HP310": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 16
  },
  "HP311": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 17
  },
  "HP312": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 18
  },
  "HP313": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 19
  },
  "HP314": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 20
  },
  "HP315": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 21
  },
  "HP316": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 22
  },
  "HP317": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 23
  },
  "HP318": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 24
  },
  "HP319": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 25
  },
  "HP320": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 26
  },
  "HP321": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 27
  },
  "HP322": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 28
  },
  "HP323": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 29
  },
  "HP324": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "ph-saliv",
   "n": 30
  },
  "HP325": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 1
  },
  "HP326": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-gust",
   "n": 2
  },
  "HP327": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 3
  },
  "HP328": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 4
  },
  "HP329": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 5
  },
  "HP330": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 6
  },
  "HP331": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 7
  },
  "HP332": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-gust",
   "n": 8
  },
  "HP333": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 9
  },
  "HP334": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 10
  },
  "HP335": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 11
  },
  "HP336": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 12
  },
  "HP337": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-gust",
   "n": 13
  },
  "HP338": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 14
  },
  "HP339": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 15
  },
  "HP340": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 16
  },
  "HP341": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-gust",
   "n": 17
  },
  "HP342": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 18
  },
  "HP343": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 19
  },
  "HP344": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-gust",
   "n": 20
  },
  "HP345": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 21
  },
  "HP346": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 22
  },
  "HP347": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 23
  },
  "HP348": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 24
  },
  "HP349": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 25
  },
  "HP350": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 26
  },
  "HP351": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 27
  },
  "HP352": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 28
  },
  "HP353": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "ph-gust",
   "n": 29
  },
  "HP354": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-gust",
   "n": 30
  },
  "HP355": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 31
  },
  "HP356": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 32
  },
  "HP357": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-gust",
   "n": 33
  },
  "HP358": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-gust",
   "n": 34
  },
  "HP359": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 1
  },
  "HP360": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 2
  },
  "HP361": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 3
  },
  "HP362": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 4
  },
  "HP363": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 5
  },
  "HP364": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 6
  },
  "HP365": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 7
  },
  "HP366": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 8
  },
  "HP367": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 9
  },
  "HP368": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 10
  },
  "HP369": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 11
  },
  "HP370": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 12
  },
  "HP371": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 13
  },
  "HP372": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 14
  },
  "HP373": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 15
  },
  "HP374": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 16
  },
  "HP375": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 17
  },
  "HP376": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 18
  },
  "HP377": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-um6-cc",
   "n": 19
  },
  "HP378": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 1
  },
  "HP379": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 2
  },
  "HP380": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 3
  },
  "HP381": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 4
  },
  "HP382": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 5
  },
  "HP383": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 6
  },
  "HP384": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 7
  },
  "HP385": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 8
  },
  "HP386": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 9
  },
  "HP387": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 10
  },
  "HP388": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 11
  },
  "HP389": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 12
  },
  "HP390": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 13
  },
  "HP391": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "ph-um6-blanc",
   "n": 14
  },
  "HP392": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 1
  },
  "HP393": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 2
  },
  "HP394": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 3
  },
  "HP395": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 4
  },
  "HP396": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 5
  },
  "HP397": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 6
  },
  "HP398": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 7
  },
  "HP399": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 8
  },
  "HP400": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 9
  },
  "HP401": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 10
  },
  "HP402": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 11
  },
  "HP403": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 12
  },
  "HP404": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 13
  },
  "HP405": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 14
  },
  "HP406": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 15
  },
  "HP407": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 16
  },
  "HP408": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 17
  },
  "HP409": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 18
  },
  "HP410": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 19
  },
  "HP411": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "ph-rabat-2024",
   "n": 20
  },
  "PT152": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 1
  },
  "PT153": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 2
  },
  "PT154": {
-  "key": "",
-  "by": "none",
+  "key": "CE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 3
  },
  "PT155": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 4
  },
  "PT156": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 5
  },
  "PT157": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 6
  },
  "PT158": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 7
  },
  "PT159": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 8
  },
  "PT160": {
-  "key": "",
-  "by": "none",
+  "key": "ACDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 9
  },
  "PT161": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 10
  },
  "PT162": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 11
  },
  "PT163": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 12
  },
  "PT164": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 13
  },
  "PT165": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 14
  },
  "PT166": {
-  "key": "",
-  "by": "none",
+  "key": "CDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 15
  },
  "PT167": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 16
  },
  "PT168": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 17
  },
  "PT169": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 18
  },
  "PT170": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 19
  },
  "PT171": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 20
  },
  "PT172": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 21
  },
  "PT173": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 22
  },
  "PT174": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 23
  },
  "PT175": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 24
  },
  "PT176": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 25
  },
  "PT177": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 26
  },
  "PT178": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 27
  },
  "PT179": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 28
  },
  "PT180": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 29
  },
  "PT181": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 30
  },
  "PT182": {
-  "key": "",
-  "by": "none",
+  "key": "ABDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 31
  },
  "PT183": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 32
  },
  "PT184": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 33
  },
  "PT185": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 34
  },
  "PT186": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 35
  },
  "PT187": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 36
  },
  "PT188": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 37
  },
  "PT189": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 38
  },
  "PT190": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 39
  },
  "PT191": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-elmerini-karami",
   "n": 40
  },
  "HP412": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 1
  },
  "HP413": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 2
  },
  "HP414": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 3
  },
  "HP415": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 4
  },
  "HP416": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 5
  },
  "HP417": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 6
  },
  "HP418": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 7
  },
  "HP419": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 8
  },
  "HP420": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 9
  },
  "HP421": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 10
  },
  "HP422": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 11
  },
  "HP423": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 12
  },
  "HP424": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 13
  },
  "HP425": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 14
  },
  "HP426": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "he-um6-cc2024",
   "n": 15
  },
  "HP427": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 1
  },
  "HP428": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 2
  },
  "HP429": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 3
  },
  "HP430": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 4
  },
  "HP431": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 5
  },
@@ -6467,104 +6467,104 @@
   "n": 6
  },
  "HP433": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 7
  },
  "HP434": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 8
  },
  "HP435": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 9
  },
  "HP436": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 10
  },
  "HP437": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 11
  },
  "HP438": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 12
  },
  "HP439": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 13
  },
  "HP440": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 14
  },
  "HP441": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 15
  },
  "HP442": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 16
  },
  "HP443": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 17
  },
  "HP444": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 18
  },
  "HP445": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 19
  },
  "HP446": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "he-um6-blanc2023",
   "n": 20
  },
  "HP447": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "he-2020",
   "n": 1
  },
  "HP448": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-2020",
   "n": 2
  },
  "HP449": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "he-2020",
   "n": 3
  },
@@ -6575,176 +6575,176 @@
   "n": 4
  },
  "HP451": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-2020",
   "n": 5
  },
  "HP452": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-2020",
   "n": 6
  },
  "HP453": {
-  "key": "",
-  "by": "none",
+  "key": "E",
+  "by": "claude",
   "set": "he-2020",
   "n": 7
  },
  "HP454": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-2020",
   "n": 8
  },
  "HP455": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-2020",
   "n": 9
  },
  "HP456": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "he-2020",
   "n": 10
  },
  "HP457": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "he-2020",
   "n": 11
  },
  "HP458": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-2020",
   "n": 12
  },
  "HP459": {
-  "key": "",
-  "by": "none",
+  "key": "E",
+  "by": "claude",
   "set": "he-2020",
   "n": 13
  },
  "HP460": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-2020",
   "n": 14
  },
  "HP461": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "he-2020",
   "n": 15
  },
  "HP462": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-2020",
   "n": 16
  },
  "HP463": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "he-2020",
   "n": 17
  },
  "HP464": {
-  "key": "",
-  "by": "none",
+  "key": "CE",
+  "by": "claude",
   "set": "he-2020",
   "n": 18
  },
  "HP465": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-2020",
   "n": 19
  },
  "HP466": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "he-2020",
   "n": 20
  },
  "HP467": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-2020",
   "n": 21
  },
  "HP468": {
-  "key": "",
-  "by": "none",
+  "key": "CE",
+  "by": "claude",
   "set": "he-2020",
   "n": 22
  },
  "HP469": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-2020",
   "n": 23
  },
  "HP470": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "he-2020",
   "n": 24
  },
  "HP471": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "he-2020",
   "n": 25
  },
  "HP472": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-2020",
   "n": 26
  },
  "HP473": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 1
  },
  "HP474": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 2
  },
  "HP475": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 3
  },
  "HP476": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 4
  },
  "HP477": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 5
  },
  "HP478": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 6
  },
  "HP479": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 7
  },
@@ -6755,134 +6755,134 @@
   "n": 8
  },
  "HP481": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 9
  },
  "HP482": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "he-um6-2019",
   "n": 10
  },
  "HP483": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "he-cc2019",
   "n": 1
  },
  "HP484": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "he-cc2019",
   "n": 2
  },
  "HP485": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "he-cc2019",
   "n": 3
  },
  "HP486": {
-  "key": "",
-  "by": "none",
+  "key": "CE",
+  "by": "claude",
   "set": "he-cc2019",
   "n": 4
  },
  "HP487": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "he-cc2019",
   "n": 5
  },
  "HP488": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 1
  },
  "HP489": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 2
  },
  "HP490": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 3
  },
  "HP491": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 4
  },
  "HP492": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 5
  },
  "HP493": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 6
  },
  "HP494": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 7
  },
  "HP495": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 8
  },
  "HP496": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 9
  },
  "HP497": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 10
  },
  "HP498": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 11
  },
  "HP499": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 12
  },
  "HP500": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 13
  },
  "HP501": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 14
  },
  "HP502": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 15
  },
@@ -6893,1610 +6893,1610 @@
   "n": 16
  },
  "HP504": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 17
  },
  "HP505": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 18
  },
  "HP506": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 19
  },
  "HP507": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 20
  },
  "HP508": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 21
  },
  "HP509": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 22
  },
  "HP510": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 23
  },
  "HP511": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 24
  },
  "HP512": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 25
  },
  "HP513": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 26
  },
  "HP514": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 27
  },
  "HP515": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 28
  },
  "HP516": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 29
  },
  "HP517": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 30
  },
  "HP518": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 31
  },
  "HP519": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 32
  },
  "HP520": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 33
  },
  "HP521": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 34
  },
  "HP522": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 35
  },
  "HP523": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 36
  },
  "HP524": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 37
  },
  "HP525": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 38
  },
  "HP526": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 39
  },
  "HP527": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 40
  },
  "EA1": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 41
  },
  "EA2": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 42
  },
  "EA3": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 43
  },
  "EA4": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 44
  },
  "EA5": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 45
  },
  "EA6": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 46
  },
  "EA7": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 47
  },
  "EA8": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 48
  },
  "EA9": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 49
  },
  "EA10": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 50
  },
  "EA11": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 51
  },
  "EA12": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 52
  },
  "EA13": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 53
  },
  "EA14": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 54
  },
  "EA15": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 55
  },
  "EA16": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 56
  },
  "EA17": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 57
  },
  "EA18": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 58
  },
  "EA19": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 59
  },
  "EA20": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "am-um6-blanc",
   "n": 60
  },
  "HP528": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-gust",
   "n": 1
  },
  "HP529": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 2
  },
  "HP530": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 3
  },
  "HP531": {
-  "key": "",
-  "by": "none",
+  "key": "D",
+  "by": "corr",
   "set": "zak-gust",
   "n": 4
  },
  "HP532": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 5
  },
  "HP533": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 6
  },
  "HP534": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 7
  },
  "HP535": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-gust",
   "n": 8
  },
  "HP536": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 9
  },
  "HP537": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 10
  },
  "HP538": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 11
  },
  "HP539": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 12
  },
  "HP540": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-gust",
   "n": 13
  },
  "HP541": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 14
  },
  "HP542": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-gust",
   "n": 15
  },
  "HP543": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 16
  },
  "HP544": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 17
  },
  "HP545": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-gust",
   "n": 18
  },
  "HP546": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 19
  },
  "HP547": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 20
  },
  "HP548": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 21
  },
  "HP549": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 22
  },
  "HP550": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 23
  },
  "HP551": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 24
  },
  "HP552": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 25
  },
  "HP553": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 26
  },
  "HP554": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 27
  },
  "HP555": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 28
  },
  "HP556": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 29
  },
  "HP557": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-gust",
   "n": 30
  },
  "HP558": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-gust",
   "n": 31
  },
  "HP559": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 32
  },
  "HP560": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 33
  },
  "HP561": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "corr",
   "set": "zak-gust",
   "n": 34
  },
  "HP562": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 1
  },
  "HP563": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 2
  },
  "HP564": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-cine",
   "n": 3
  },
  "HP565": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 4
  },
  "HP566": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 5
  },
  "HP567": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 6
  },
  "HP568": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 7
  },
  "HP569": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 8
  },
  "HP570": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 9
  },
  "HP571": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 10
  },
  "HP572": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 11
  },
  "HP573": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 12
  },
  "HP574": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 13
  },
  "HP575": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 14
  },
  "HP576": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "corr",
   "set": "zak-cine",
   "n": 15
  },
  "HP577": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 16
  },
  "HP578": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 17
  },
  "HP579": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 18
  },
  "HP580": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "corr",
   "set": "zak-cine",
   "n": 19
  },
  "HP581": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 20
  },
  "HP582": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 21
  },
  "HP583": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 22
  },
  "HP584": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-cine",
   "n": 23
  },
  "HP585": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 24
  },
  "HP586": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 25
  },
  "HP587": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-cine",
   "n": 26
  },
  "HP588": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 27
  },
  "HP589": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 28
  },
  "HP590": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-cine",
   "n": 29
  },
  "HP591": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-cine",
   "n": 30
  },
  "HP592": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 1
  },
  "HP593": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 2
  },
  "HP594": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 3
  },
  "HP595": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 4
  },
  "HP596": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 5
  },
  "HP597": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 6
  },
  "HP598": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 7
  },
  "HP599": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 8
  },
  "HP600": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 9
  },
  "HP601": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 10
  },
  "HP602": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 11
  },
  "HP603": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 12
  },
  "HP604": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 13
  },
  "HP605": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 14
  },
  "HP606": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 15
  },
  "HP607": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 16
  },
  "HP608": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 17
  },
  "HP609": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 18
  },
  "HP610": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 19
  },
  "HP611": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 20
  },
  "HP612": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 21
  },
  "HP613": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 22
  },
  "HP614": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 23
  },
  "HP615": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 24
  },
  "HP616": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 25
  },
  "HP617": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 26
  },
  "HP618": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 27
  },
  "HP619": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 28
  },
  "HP620": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 29
  },
  "HP621": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "corr",
   "set": "zak-saliv",
   "n": 30
  },
  "HP622": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 1
  },
  "HP623": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 2
  },
  "HP624": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 3
  },
  "HP625": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-mast",
   "n": 4
  },
  "HP626": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "corr",
   "set": "zak-mast",
   "n": 5
  },
  "HP627": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 6
  },
  "HP628": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-mast",
   "n": 7
  },
  "HP629": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 8
  },
  "HP630": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 9
  },
  "HP631": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 10
  },
  "HP632": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 11
  },
  "HP633": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-mast",
   "n": 12
  },
  "HP634": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 13
  },
  "HP635": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 14
  },
  "HP636": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 15
  },
  "HP637": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "corr",
   "set": "zak-mast",
   "n": 16
  },
  "HP638": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-mast",
   "n": 17
  },
  "HP639": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 18
  },
  "HP640": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 19
  },
  "HP641": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 20
  },
  "HP642": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 21
  },
  "HP643": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 22
  },
  "HP644": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 23
  },
  "HP645": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "corr",
   "set": "zak-mast",
   "n": 24
  },
  "HP646": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "corr",
   "set": "zak-mast",
   "n": 25
  },
  "HP647": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "corr",
   "set": "zak-mast",
   "n": 26
  },
  "HP648": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 27
  },
  "HP649": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "corr",
   "set": "zak-mast",
   "n": 28
  },
  "HP650": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 29
  },
  "HP651": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "corr",
   "set": "zak-mast",
   "n": 30
  },
  "HP652": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 1
  },
  "HP653": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 2
  },
  "HP654": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 3
  },
  "HP655": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 4
  },
  "HP656": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 5
  },
  "HP657": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 6
  },
  "HP658": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 7
  },
  "HP659": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 8
  },
  "HP660": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 9
  },
  "HP661": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 10
  },
  "HP662": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 11
  },
  "HP663": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 12
  },
  "HP664": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 13
  },
  "HP665": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 14
  },
  "HP666": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 15
  },
  "HP667": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 16
  },
  "HP668": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 17
  },
  "HP669": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 18
  },
  "HP670": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 19
  },
  "HP671": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "ph-2025-01",
   "n": 20
  },
  "PT192": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 1
  },
  "PT193": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 2
  },
  "PT194": {
-  "key": "",
-  "by": "none",
+  "key": "AE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 3
  },
  "PT195": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 4
  },
  "PT196": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 5
  },
  "PT197": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 6
  },
  "PT198": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 7
  },
  "PT199": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 8
  },
  "PT200": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 9
  },
  "PT201": {
-  "key": "",
-  "by": "none",
+  "key": "CDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 10
  },
  "PT202": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 11
  },
  "PT203": {
-  "key": "",
-  "by": "none",
+  "key": "BE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 12
  },
  "PT204": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 13
  },
  "PT205": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 14
  },
  "PT206": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 15
  },
  "PT207": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 16
  },
  "PT208": {
-  "key": "",
-  "by": "none",
+  "key": "ACDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 17
  },
  "PT209": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 18
  },
  "PT210": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 19
  },
  "PT211": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 20
  },
  "PT212": {
-  "key": "",
-  "by": "none",
+  "key": "ABDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 21
  },
  "PT213": {
-  "key": "",
-  "by": "none",
+  "key": "E",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 22
  },
  "PT214": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 23
  },
  "PT215": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 24
  },
  "PT216": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 25
  },
  "PT217": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 26
  },
  "PT218": {
-  "key": "",
-  "by": "none",
+  "key": "ABE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 27
  },
  "PT219": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 28
  },
  "PT220": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 29
  },
  "PT221": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 30
  },
  "PT222": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 31
  },
  "PT223": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 32
  },
  "PT224": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 33
  },
  "PT225": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 34
  },
  "PT226": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 35
  },
  "PT227": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 36
  },
  "PT228": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 37
  },
  "PT229": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 38
  },
  "PT230": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 39
  },
  "PT231": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "pt-2025-01",
   "n": 40
  },
  "PT232": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 1
  },
  "PT233": {
-  "key": "",
-  "by": "none",
+  "key": "BE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 2
  },
  "PT234": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 3
  },
  "PT235": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 4
  },
  "PT236": {
-  "key": "",
-  "by": "none",
+  "key": "ADE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 5
  },
  "PT237": {
-  "key": "",
-  "by": "none",
+  "key": "B",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 6
  },
  "PT238": {
-  "key": "",
-  "by": "none",
+  "key": "C",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 7
  },
  "PT239": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 8
  },
  "PT240": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 9
  },
  "PT241": {
-  "key": "",
-  "by": "none",
+  "key": "BE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 10
  },
  "PT242": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 11
  },
  "PT243": {
-  "key": "",
-  "by": "none",
+  "key": "BE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 12
  },
  "PT244": {
-  "key": "",
-  "by": "none",
+  "key": "BC",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 13
  },
  "PT245": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 14
  },
  "PT246": {
-  "key": "",
-  "by": "none",
+  "key": "BDE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 15
  },
  "PT247": {
-  "key": "",
-  "by": "none",
+  "key": "CD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 16
  },
  "PT248": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 17
  },
  "PT249": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 18
  },
  "PT250": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 19
  },
  "PT251": {
-  "key": "",
-  "by": "none",
+  "key": "AC",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 20
  },
  "PT252": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 21
  },
  "PT253": {
-  "key": "",
-  "by": "none",
+  "key": "ABD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 22
  },
  "PT254": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 23
  },
  "PT255": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 24
  },
  "PT256": {
-  "key": "",
-  "by": "none",
+  "key": "BCD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 25
  },
  "PT257": {
-  "key": "",
-  "by": "none",
+  "key": "BCE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 26
  },
  "PT258": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 27
  },
  "PT259": {
-  "key": "",
-  "by": "none",
+  "key": "ABCD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 28
  },
  "PT260": {
-  "key": "",
-  "by": "none",
+  "key": "ACD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 29
  },
  "PT261": {
-  "key": "",
-  "by": "none",
+  "key": "AB",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 30
  },
  "PT262": {
-  "key": "",
-  "by": "none",
+  "key": "BD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 31
  },
  "PT263": {
-  "key": "",
-  "by": "none",
+  "key": "BCDE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 32
  },
  "PT264": {
-  "key": "",
-  "by": "none",
+  "key": "ACE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 33
  },
  "PT265": {
-  "key": "",
-  "by": "none",
+  "key": "AD",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 34
  },
  "PT266": {
-  "key": "",
-  "by": "none",
+  "key": "ABCE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 35
  },
  "PT267": {
-  "key": "",
-  "by": "none",
+  "key": "ABCDE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 36
  },
  "PT268": {
-  "key": "",
-  "by": "none",
+  "key": "AE",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 37
  },
  "PT269": {
-  "key": "",
-  "by": "none",
+  "key": "A",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 38
  },
  "PT270": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 39
  },
  "PT271": {
-  "key": "",
-  "by": "none",
+  "key": "ABC",
+  "by": "claude",
   "set": "pt-2025-06",
   "n": 40
  }

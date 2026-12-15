@@ -1,6 +1,6 @@
 # Karami exemple
-1 Exemple QCM : Pathologie dentaire La lésion carieuse corono-radiculaire:
-A Peut ntéresser l’émail et la dentine.
+1 La lésion carieuse corono-radiculaire:
+A Peut intéresser l’émail et la dentine.
 B Peut être juxta ou sous gingivale.
 C Peut être à ras de la gencive marginale.
 D A toujours un accès facile.
@@ -17,7 +17,7 @@ B Est liée à la présence des pores au niveau de l’émail.
 C Permet des échanges hydro-ioniques entre la pulpe et la dentine.
 D Fait appel au phénomène de diffusion.
 E Fait appel au phénomène de filtration.
-4 Parmi les structures apparaissant radio claires sur une rétro-alvéoalmire, on cite :
+4 Parmi les structures apparaissant radio claires sur une rétro-alvéolaire, on cite :
 A La pulpe.
 B La dentine.
 C La carie amélaire.

@@ -684,6 +684,22 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Typed as printed except the FMDC physiology 2024-25 Q5 "glandes protides", typed "parotides".
 - Finals on the dental page: `finals` in its `quests.json` (FM6MD2 column of the schedule, 21–30 December). `finFirstUp`
   skips an exam whose module has no questions for "Start here" and the hero's Continue.
+- 15 December 2026, evening (Abi: "add answers for the questions now, and make the website for them fully in French"):
+  - Answers: the Zak revision sets' own answer tables went into `keys.txt`; every other question without a key got Claude's
+    answer in `claude.txt` (`key: claude`, "Réponse de Claude."), aligned with the older copies' keys where the build found
+    a clash. 1,403 of 1,411 keyed. Left without one (no proposition looks right, or the options are cut): he-um6-2018 15,
+    hd-embryo 20, hd-histo 11, he-um6-blanc2023 6, he-2020 4, he-um6-2019 8, am-um6-blanc 16, oc-2026-01 24. The build still
+    prints key conflicts between copies: some are different questions with the same options (intra- vs extra-orales, liant
+    plâtre vs phosphate, provisoires vs modèles), the others are students' corrections that disagree (OR15/OR126, PF3/PF22,
+    PF8/PF69/PF106/PF127, PF29, PF32, PF35): show Abi before changing them.
+  - French interface: a semester with `"lang": "fr"` in `semesters.json` (only `fmd2-s3`) gets `src/i18n/fr.json` (`FR` in
+    `template.html`, the `fr` block after `DENT`): every text node, `title`, `aria-label`, `placeholder` and `alt` the page
+    shows goes through it as it lands (a MutationObserver): exact sentences, then patterns (`^…$`, `{{n}}` = group n
+    translated too) for texts built from numbers, dates and names, then day and month names and `1,411` → `1 411`. The page's
+    code stays English; questions are French and match nothing. Edit `src/i18n/exact*.py` and rerun `src/i18n/build_fr.py`.
+    `src/tests/fr_crawl.js` walks the dental page's screens and prints what's still English (`window.__frMiss`): run it after
+    adding a feature. `<html lang="fr">` on that page.
+  - Fixed on the way: exam mode bounced back home on any page with no quest (`renderExam`: only a quest exam needs one).
 
 ## Weak spots: taken out (Abi, 21 November 2026)
 

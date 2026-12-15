@@ -80,6 +80,63 @@
   const STORE_KEY = SEM.store;
   const DENT = SEM.group === 'dent';   // dentistry (Abi, 15 December 2026): its own world, no link to medicine or back
   if (!DENT) { try { localStorage.setItem('den-sem', SEM.id); } catch (e) {} }   // the main address opens on the last semester picked
+  // French interface (Abi, 15 December 2026: the dental page "fully in French"). The page is written in English; on a
+  // semester with lang "fr" the build puts src/i18n/fr.json here and every text the page shows (text nodes, title,
+  // aria-label, placeholder, alt) goes through it as it lands: exact sentences first, then patterns for the ones built from
+  // numbers and names (anchored ^…$), then day and month names. Questions are French already and match nothing.
+  // window.__frMiss lists what it met and couldn't translate (the crawler src/tests/fr_crawl.js reads it).
+  const FR = /*__FR__*/null;
+  const fr = (() => {
+    if (!FR) return null;
+    document.documentElement.lang = 'fr';
+    const ex = new Map(Object.entries(FR.exact || {}));
+    const pats = (FR.patterns || []).map(([r, o]) => [new RegExp('^' + r + '$', 's'), o]);
+    // a replacement's {{n}} is group n translated in turn (a name or a sentence inside a pattern)
+    const fill = (m, o) => o.replace(/\{\{(\d)\}\}/g, (_, i) => { const g = m[+i] || ''; return tr(g) || g; }).replace(/\$(\d)/g, (_, i) => m[+i] || '');
+    const words = (FR.words || []).map(([r, o]) => [new RegExp('\\b' + r + '\\b', 'g'), o]);
+    const out = new Set(ex.values()), miss = new Set(); window.__frMiss = miss;
+    const tr = t => {
+      let o = ex.get(t);
+      if (o == null) for (const [r, rep] of pats) { const m = t.match(r); if (m) { o = fill(m, rep); break; } }
+      if (o != null) { for (const [r, rep] of words) o = o.replace(r, rep); return o; }
+      let w = t; for (const [r, rep] of words) w = w.replace(r, rep);
+      return w !== t ? w : null;
+    };
+    const one = s => {
+      const t = s.replace(/\s+/g, ' ').trim();
+      if (!t || !/[A-Za-z]{2}/.test(t) || out.has(t)) return s;
+      const o = tr(t);
+      if (o == null) { miss.add(t); return s; }
+      out.add(o);
+      const lead = s.match(/^\s*/)[0], tail = s.match(/\s*$/)[0];
+      return lead + o + tail;
+    };
+    const SKIP = /^(SCRIPT|STYLE|TEXTAREA|CODE|svg|SVG)$/;
+    const ATTRS = ['title', 'aria-label', 'placeholder', 'alt', 'data-tip'];
+    const el = e => { for (const a of ATTRS) { const v = e.getAttribute && e.getAttribute(a); if (v) { const n = one(v); if (n !== v) e.setAttribute(a, n); } } };
+    const walk = root => {
+      if (root.nodeType === 3) { const n = one(root.data); if (n !== root.data) root.data = n; return; }
+      if (root.nodeType !== 1 || SKIP.test(root.nodeName) || root.closest && root.closest('[data-nofr]')) return;
+      el(root);
+      const it = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, { acceptNode: n =>
+        n.nodeType === 1 && SKIP.test(n.nodeName) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+      let n; while ((n = it.nextNode())) {
+        if (n.nodeType === 3) { const v = one(n.data); if (v !== n.data) n.data = v; } else el(n);
+      }
+    };
+    const title = () => { const n = one(document.title); if (n !== document.title) document.title = n; };
+    new MutationObserver(ms => {
+      for (const m of ms) {
+        if (m.type === 'childList') m.addedNodes.forEach(walk);
+        else if (m.type === 'characterData') walk(m.target);
+        else if (m.type === 'attributes') el(m.target);
+      }
+      title();
+    }).observe(document.documentElement, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
+    const all = () => { walk(document.body || document.documentElement); title(); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+    return { tr: t => tr(t) || t, all };
+  })();
   const ICON = {
     bubble: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 16 13.5H9.5L6 16.5v-3H4A1.5 1.5 0 0 1 2.5 12V6A1.5 1.5 0 0 1 4 4.5z"/></svg>',
     lock: '<svg class="lk" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.6"/><path d="M7 9V6.6a3 3 0 0 1 6 0V9"/></svg>',
@@ -6105,7 +6162,8 @@
   // ---------- exam screens ----------
   function renderExam(focusWhat) {
     const scr = examScreen();
-    if (scr === 'intro' && !QUEST) { S.view = 'home'; document.body.dataset.view = 'home'; renderHome(); return; }
+    if (scr === 'intro' && !QUEST && (!S.examScope || S.examScope.kind === 'quest')) { S.view = 'home';   // only a quest exam needs a quest (the dental page has none)
+      document.body.dataset.view = 'home'; renderHome(); return; }
     if (scr === 'run') renderExamRun(focusWhat);
     else if (scr === 'review') renderExamReview(focusWhat);
     else if (scr === 'results') renderExamResults();

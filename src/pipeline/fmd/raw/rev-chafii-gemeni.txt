@@ -21,9 +21,9 @@ C La solidité structurale.
 D L'intégrité marginale.
 5 Pour obtenir une rétention axiale optimale, l'angle de dépouille total (convergence des parois) doit être de :
 A 0 degré.
-B 6 degrée à 10 degrée.
-C 20 degrée à 30 degrée.
-D 45 degrée.
+B 6 à 10 degrés.
+C 20 à 30 degrés.
+D 45 degrés.
 6 La réduction occlusale pour une couronne coulée métallique doit être idéalement de :
 A 0,5 mm.
 B 1,5 mm sur les cuspides d'appui.
@@ -77,7 +77,7 @@ D Un patient jeune à chambre pulpaire volumineuse.
 16 Qu'est-ce qu'une "contre-dépouille" ?
 A Une zone qui empêche l'insertion ou le retrait de la prothèse.
 B Une zone de concavité sur la paroi préparée.
-C Un angle de convergence de $6^ degrée.
+C Un angle de convergence de 6 degrés.
 D Une rainure de stabilisation.
 17 Pour une molaire 46, la cuspide d'appui (ou fonctionnelle) est :
 A La cuspide linguale.
@@ -98,4 +98,4 @@ D La couleur des dents adjacentes.
 A Empreinte -> Préparation -> Scellement.
 B Préparation -> Provisoire -> Empreinte -> Essayage -> Scellement.
 C Scellement -> Préparation -> Empreinte.
-D Examen -> Empreinte -> Préparation -> Pose. CORRIGÉ DU QCM.
+D Examen -> Empreinte -> Préparation -> Pose.

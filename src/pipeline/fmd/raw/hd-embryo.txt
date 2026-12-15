@@ -37,7 +37,7 @@ D Les phénomènes de différenciation cellulaire se produisent au niveau de l'o
 8 A propos de l’innervation et la vascularisation du germe dentaire :
 A L'innervation est plus précoce que la vascularisation.
 B La vascularisation est plus précoce que l’innervation.
-C Dès le stade de la cupule, certains vx entrent dans la papille mésenchymateuse.
+C Dès le stade de la cupule, certains vaisseaux entrent dans la papille mésenchymateuse.
 D Dès le stade de la cupule, certaines fibres nerveuses entrent dans la papille mésenchymateuse.
 9 La sécrétion de l’émail débute :
 A Après la disparition de la membrane basale séparant les pré-améloblastes des odontoblastes.
@@ -62,13 +62,14 @@ D La toile terminale est située entre le corps de l’odontoblaste et le prolon
 13 A propos de la dentinogenèse :
 A La sécrétion de pré-dentine est secondaire à la minéralisation.
 B La formation de dentine est centripète.
-C Le type de collagène majoritaire dans la dentine est le type IL. D La matrice dentinaire contient des glycoprotéines et des protéoglycanes.
+C Le type de collagène majoritaire dans la dentine est le type II.
+D La matrice dentinaire contient des glycoprotéines et des protéoglycanes.
 14 A propos de la minéralisation de la dentine :
 A La minéralisation se fait grâce à la sécrétion de vésicules matricielles dans l’ensemble de la dentine.
 B Ces vésicules matricielles contiennent majoritairement des protéines et du collagène.
-C Ces vésicules matricielles sont issues du bourgeonnement de la mb plasmique des odontoblastes.
+C Ces vésicules matricielles sont issues du bourgeonnement de la membrane plasmique des odontoblastes.
 D Les vésicules matricielles se fixent sur les fibres de collagène par l’annexine V.
-15 A propos de l’odongenèse :
+15 A propos de l’odontogenèse :
 A La dentinogenèse précède l’amélogenèse.
 B L'amélogenèse précède la dentinogenèse.
 C L'amélogenèse précède l’éruption dentaire.
@@ -80,9 +81,9 @@ C La papille ectomésenchymateuse donnera naissance au cément et à la dentine.
 D Le stade de la cloche succèdera au stade de la cupule.
 17 A propos de l’histodifférenciation dans l'organe de l’émail :
 A Les cellules de l’épithélium dentaire interne font face au sac folliculaire.
-B Le réticulum étoilé est interposé entre le stratum interdedium et l’épithélium dent.Ex.
-C Les cellules de l’épithélium interne présentes une forme cubique.
-D Les cellules de l’épithélium externe présentes une forme prismatique.
+B Le réticulum étoilé est interposé entre le stratum intermedium et l’épithélium dentaire externe.
+C Les cellules de l’épithélium interne présentent une forme cubique.
+D Les cellules de l’épithélium externe présentent une forme prismatique.
 18 A propos des odontoblastes :
 A Dérivent des cellules folliculaires.
 B Se différencient à la périphérie de la papille ectomésenchymateuse.
@@ -101,13 +102,13 @@ D Le cément fibrillaire intrinsèque cellulaire contient de nombreux ostéocyte
 21 A propos de la gaine d’Hertwig :
 A Résulte de l’accolement de l’épithélium dentaire externe et le stratum intermedium.
 B Disparaît avant la formation du cément intermédiaire.
-C Donne naissance à certains çcémentoblastes par transformation épithélio- mésenchymateuse.
+C Donne naissance à certains cémentoblastes par transformation épithélio-mésenchymateuse.
 D Est responsable de la formation des débris de Malassez.
 22 A propos de la gaine d’Hertwig :
 A Est formée de trois couches.
 B Progresse et prolifère en direction apicale.
-C Les €. épithéliales en regard du mésenchyme pulpaire sont aplaties.
-D Les €. épithéliales en regard du mésenchyme folliculaire sécrètent le cément intermédiaire.
+C Les cellules épithéliales en regard du mésenchyme pulpaire sont aplaties.
+D Les cellules épithéliales en regard du mésenchyme folliculaire sécrètent le cément intermédiaire.
 23 A propos du cément intermédiaire :
 A Il est synthétisé par la couche interne de la gaine d’Hertwig.
 B Sa matrice contient la sialoprotéine dentinaire.

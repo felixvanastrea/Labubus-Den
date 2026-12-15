@@ -118,4 +118,4 @@ A Est un matériau d'obturation définitive.
 B Peut être utilisé comme obturation provisoire.
 C L'IRM est un ZOE auquel on a ajouté des accélérateurs de prise.
 D Peut être utilisé comme ciment d'obturation canalaire.
-E Peut être utilisé comme pansement chirurgical..
+E Peut être utilisé comme pansement chirurgical.
