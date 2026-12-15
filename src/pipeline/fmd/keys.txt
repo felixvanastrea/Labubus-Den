@@ -208,3 +208,55 @@ pt-um6-2018 7 ABCE
 pt-um6-2018 8 ACDE
 pt-um6-2018 9 ABD
 pt-um6-2018 10 BCDE
+# mrr-2025-ratt Q1-20: blue dashes on the correction copy (Q21-36 from "Tous exams PC", no correction)
+mrr-2025-ratt 1 ABD
+mrr-2025-ratt 2 BCE
+mrr-2025-ratt 3 ABCE?  # A dashed with a "?" beside it: the adhesion to dentine is mostly micromechanical
+mrr-2025-ratt 4 ACD
+mrr-2025-ratt 5 CD
+mrr-2025-ratt 6 AC
+mrr-2025-ratt 7 CDE
+mrr-2025-ratt 8 ABCE
+mrr-2025-ratt 9 CD
+mrr-2025-ratt 10 BCE
+mrr-2025-ratt 11 ABC
+mrr-2025-ratt 12 BE?  # D (antibacterial) circled but not dashed
+mrr-2025-ratt 13 ABC
+mrr-2025-ratt 14 C
+mrr-2025-ratt 15 BCE
+mrr-2025-ratt 16 ABC
+mrr-2025-ratt 17 BE
+mrr-2025-ratt 18 ADE
+mrr-2025-ratt 19 ABC
+mrr-2025-ratt 20 ABCD
+# FPMDM CC 2025: answer lines printed at the foot of the copies
+cc-fpmdm-2025-mrr 1 DE
+cc-fpmdm-2025-mrr 2 E
+cc-fpmdm-2025-mrr 3 ABCE
+cc-fpmdm-2025-mrr 4 A
+cc-fpmdm-2025-mrr 5 BCDE
+cc-fpmdm-2025-mrr 6 ABDE
+cc-fpmdm-2025-mrr 7 B
+cc-fpmdm-2025-mrr 8 C
+cc-fpmdm-2025-mrr 9 CD
+cc-fpmdm-2025-mrr 10 C
+cc-fpmdm-2025-mrr 11 BCE
+cc-fpmdm-2025-mrr 12 D
+cc-fpmdm-2025-mrr 13 ABC
+cc-fpmdm-2025-mrr 14 E
+cc-fpmdm-2025-mrr 15 B
+cc-fpmdm-2025-pc 1 ABC
+cc-fpmdm-2025-pc 2 ABC
+cc-fpmdm-2025-pc 3 ABCDE
+cc-fpmdm-2025-pc 4 AE
+cc-fpmdm-2025-pc 5 ACE
+cc-fpmdm-2025-pc 6 ABCE
+cc-fpmdm-2025-pc 7 BCDE
+cc-fpmdm-2025-pc 8 ABDE
+cc-fpmdm-2025-pc 9 AB
+cc-fpmdm-2025-pc 10 C
+cc-fpmdm-2025-pc 11 ADE
+cc-fpmdm-2025-pc 12 ACDE
+cc-fpmdm-2025-pc 13 A
+cc-fpmdm-2025-pc 14 ABC
+cc-fpmdm-2025-pc 15 ACDE

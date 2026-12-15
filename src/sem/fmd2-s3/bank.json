@@ -83,6 +83,15 @@
    "added": "2026-12-15"
   },
   {
+   "id": "fmd-he-um6-2023-histo-physio",
+   "topic": "histo-physio",
+   "type": "Finals",
+   "year": "2023",
+   "label": "Examen décembre 2023 · UM6SS · Histologie-embryologie dentaire",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
    "id": "fmd-ph-um6-histo-physio",
    "topic": "histo-physio",
    "type": "Finals",
@@ -125,6 +134,42 @@
    "year": "2025",
    "label": "Examen janvier 2025 · FMD Hassan II · Matériaux de restauration et de réplique (partie Pr Benfaida)",
    "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "topic": "restaurations-posterieures",
+   "type": "Second session",
+   "year": "2025",
+   "label": "Rattrapage 2025 · FMD Hassan II · Matériaux de restauration et de réplique (partie Pr El Merini)",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "topic": "restaurations-fixees",
+   "type": "Second session",
+   "year": "2025",
+   "label": "Rattrapage 2025 · FMD Hassan II · Matériaux de restauration et de réplique (partie Pr Benfaida)",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "topic": "restaurations-fixees",
+   "type": "Midterms",
+   "year": "2025",
+   "label": "Contrôle continu 2025 · FPMDM · Matériaux de restauration et de réplique",
+   "school": "fpmdm",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "topic": "restaurations-fixees",
+   "type": "Midterms",
+   "year": "2025",
+   "label": "Contrôle continu 2025 · FPMDM · Prothèse conjointe",
+   "school": "fpmdm",
    "added": "2026-12-15"
   },
   {
@@ -1973,6 +2018,521 @@
    "key": "claude",
    "c": [
     "EO-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "a1af5f92f8",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de la minéralisation du manteau dentinaire :",
+   "options": [
+    "Les vésicules matricielles sont issues du bourgeonnement de la membrane plasmique des améloblastes.",
+    "Les vésicules matricielles sont issues du bourgeonnement de la membrane plasmique des odontoblastes.",
+    "Elle fait appel à des vésicules matricielles.",
+    "Les vésicules matricielles contiennent des phosphoesters (ATP, ADP, pyrophosphates)."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "20c8d4f1d6",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "Le cément intermédiaire contient :",
+   "options": [
+    "La sialoprotéine osseuse (BSP).",
+    "Une protéine de la matrice de l'émail : l'améloblastine.",
+    "Une protéine d'adhésion : l'ostéopontine.",
+    "Le collagène de type III."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ff8ac8e3bc",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos des lamelles :",
+   "options": [
+    "Elles représentent des rangées de prismes sectionnées transversalement.",
+    "Ce sont des stries de Retzius causées par le stress de la naissance.",
+    "Ce sont des défauts linéaires qui partent de la surface de l'émail et se dirigent vers la JAD.",
+    "Ce sont des ondulations observées à la surface de l'émail."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "59c90265bb",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "Au cours de l'amélogenèse :",
+   "options": [
+    "Le calcium provient des vaisseaux sanguins pulpaires.",
+    "Le calcium provient des vaisseaux du sac folliculaire.",
+    "L'essentiel du calcium passe par le cytoplasme des améloblastes à bordure plissée.",
+    "L'essentiel du calcium passe par le cytoplasme des améloblastes à bordure lisse."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8180f22e0c",
+   "n": 6,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos des bandes de Hunter-Schreger :",
+   "options": [
+    "Elles représentent des rangées de prismes sectionnées soit transversalement, soit longitudinalement.",
+    "Elles correspondent à la quantité d'émail formée par un améloblaste en une journée.",
+    "Elles reflètent le dépôt de l'émail par couches.",
+    "Ce sont des stries de Retzius qui traduisent la formation par couches de l'émail."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6cfeb067d5",
+   "n": 7,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de la minéralisation de la dentine circumpulpaire :",
+   "options": [
+    "Elle fait appel à des vésicules matricielles.",
+    "Elle ne fait pas appel à des vésicules matricielles.",
+    "Elle se fait à la fois au niveau des fibres de collagène et dans les espaces intercollagéniques.",
+    "Les phosphoprotéines et les protéoglycanes régulent la croissance des cristaux d'hydroxyapatite."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "11b5287bee",
+   "n": 8,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de la différenciation odontoblastique :",
+   "options": [
+    "Les odontoblastes se différencient à partir des cellules ectomésenchymateuses.",
+    "Les odontoblastes se différencient à partir des cellules de l'épithélium dentaire interne.",
+    "La jonction de la toile terminale apparaît à la limite entre le corps cellulaire et le prolongement odontoblastique.",
+    "Les pré-odontoblastes se différencient ensuite en odontoblastes."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "0c1ae4d8ea",
+   "n": 9,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "Au niveau du cément :",
+   "options": [
+    "La formation du cément fibrillaire extrinsèque acellulaire (AEFC) est rapide.",
+    "Le cément stratifié mixte cellulaire (CMSC) recouvre la portion apicale de la racine.",
+    "Le cément fibrillaire extrinsèque acellulaire (AEFC) recouvre les tiers cervical et moyen de la racine.",
+    "Le cément stratifié mixte cellulaire (CMSC) recouvre les tiers cervical et moyen de la racine."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "bad4045efa",
+   "n": 10,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de l'émail :",
+   "options": [
+    "Il est d'origine épithéliale.",
+    "C'est une structure acellulaire.",
+    "Il n'est pas innervé.",
+    "Il est avasculaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e7845f49d7",
+   "n": 11,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "La sécrétion de l'émail débute :",
+   "options": [
+    "Par la formation d'une couche d'émail aprismatique interne.",
+    "Par la formation d'une couche d'émail prismatique interne.",
+    "Après le début de la formation du cément.",
+    "Après la disparition de la membrane basale séparant les pré-améloblastes des odontoblastes."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "27579a6d90",
+   "n": 12,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos des prismes :",
+   "options": [
+    "Ils ont un trajet sinueux dans les deux tiers internes de l'émail.",
+    "Ils ont un trajet rectiligne dans le tiers externe de l'émail.",
+    "Leur épaisseur augmente en allant de la jonction émail-dentine vers la surface externe.",
+    "Ils se forment dans l'espace précédemment occupé par le prolongement de Tomes."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-05"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c5c5f44a74",
+   "n": 13,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de la gaine de Hertwig :",
+   "options": [
+    "Elle se développe à partir de la boucle cervicale (zone de réflexion).",
+    "Elle se développe à la fin du stade de la cloche.",
+    "C'est la structure épithéliale annulaire qui prolonge l'organe de l'émail.",
+    "C'est un accolement de l'EDI et de l'EDE."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1ecac2d5f4",
+   "n": 14,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de la première couche de matrice de l'émail :",
+   "options": [
+    "Elle est sécrétée directement au contact de la gaine d'Hertwig.",
+    "C'est une couche aprismatique.",
+    "Elle contient des cristaux d'hydroxyapatite.",
+    "Elle est sécrétée par les améloblastes."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "5768fa3016",
+   "n": 15,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de l'innervation et de la vascularisation du germe dentaire :",
+   "options": [
+    "Les fibres nerveuses proviennent du ganglion trigéminal.",
+    "Les vaisseaux sanguins proviennent de l'artère pulmonaire.",
+    "Les vaisseaux sanguins proviennent de l'artère alvéolaire.",
+    "La vascularisation est plus précoce que l'innervation."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "a0f1cc71bb",
+   "n": 16,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos des aspects morphologiques de l'odontogenèse :",
+   "options": [
+    "À la fin du stade de la cupule, le germe dentaire se forme.",
+    "C'est au stade du bourgeon que se forment les placodes dentaires.",
+    "C'est au stade de la cupule que se forme la condensation mésenchymateuse.",
+    "C'est au stade de la cloche que se forme la lame dentaire secondaire."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "09bb2c156d",
+   "n": 17,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de l'améloblastine :",
+   "options": [
+    "Elle est localisée au niveau des gaines prismatiques.",
+    "Elle est localisée au niveau des prismes.",
+    "Elle est localisée au niveau des buissons de l'émail.",
+    "Elle forme des nanosphères."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "9911d401ad",
+   "n": 18,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "La dentinogenèse :",
+   "options": [
+    "Démarre avant le démarrage de l'amélogenèse.",
+    "Est centripète.",
+    "Fait intervenir les odontoblastes fonctionnels.",
+    "Démarre après le démarrage de l'amélogenèse."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "2018476470",
+   "n": 19,
+   "topic": "histo-physio",
+   "source": "fmd-he-um6-2023-histo-physio",
+   "stem": "À propos de la formation du cément :",
+   "options": [
+    "Les cémentoblastes produisent les protéoglycanes.",
+    "Les cémentoblastes produisent les glycoprotéines.",
+    "Les cémentoblastes produisent le collagène de types I et III.",
+    "Les cémentoblastes se différencient à partir des fibroblastes folliculaires."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-04"
    ],
    "qNotes": [
     {
@@ -3865,6 +4425,1597 @@
    "key": "proposed",
    "c": [
     "PF-10"
+   ]
+  },
+  {
+   "id": "5ebcffebd9",
+   "n": 1,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi les familles des composites, on retrouve :",
+   "options": [
+    "Les composites macrochargés.",
+    "Les composites hybrides.",
+    "L'oxyde de zinc eugénol.",
+    "Les composites microchargés.",
+    "Les ciments verres ionomères conventionnels."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "d6b95fff41",
+   "n": 2,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi les composants d'un matériau composite, on retrouve :",
+   "options": [
+    "Des particules d'oxyde de zinc.",
+    "Une matrice résineuse.",
+    "Des charges inorganiques.",
+    "De l'hydroxyde de calcium.",
+    "Des inhibiteurs de prise."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "098aa72dbd",
+   "n": 3,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "L'adhésion du composite à la dentine :",
+   "options": [
+    "Repose essentiellement sur une adhérence chimique.",
+    "Fait appel à un système adhésif.",
+    "Se fait par l'intermédiaire de la couche hybride.",
+    "Le mordançage crée des anfractuosités de 20 µm de profondeur.",
+    "Le mordançage se fait avec de l'acide orthophosphorique pendant 15 secondes."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "3bbecfaf9c",
+   "n": 4,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Quels sont les éléments qui peuvent être responsables de la toxicité directe du matériau composite ?",
+   "options": [
+    "Le manque de polymérisation.",
+    "La présence d'un hiatus.",
+    "L'élément résineux.",
+    "Les substances irritantes comme les polyuréthanes.",
+    "Les charges minérales."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "cc9f7c6553",
+   "n": 5,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Vous réalisez une obturation au composite pour restaurer une lésion site 1 stade 3. Que pouvez-vous proposer comme substitut dentinaire ?",
+   "options": [
+    "L'oxyde de zinc eugénol.",
+    "L'amalgame d'argent.",
+    "Le Biodentine.",
+    "Les ciments verres ionomères.",
+    "Le composite fluide."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "bd52bb337f",
+   "n": 6,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "L'amalgame dentaire est un matériau composé de :",
+   "options": [
+    "Argent, étain, cuivre et mercure.",
+    "Argent, étain, cuivre et plomb.",
+    "Argent, étain, cuivre, indium ou palladium et mercure.",
+    "Oxyde de zinc et mercure.",
+    "Verres d'alumino-silicates et eugénol."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "2defb4f6a7",
+   "n": 7,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Un patient présente une restauration à l'amalgame d'argent sur la 47 et désire refaire son polissage. L'amalgame a une surface lisse, ne présente pas de défaut de joint, et la dent ne présente pas de pathologie pulpaire. Quelle est votre conduite à tenir ?",
+   "options": [
+    "Vous acceptez et vous refaites le polissage de l'amalgame.",
+    "Vous lui conseillez de remplacer l'amalgame par un composite.",
+    "La surface dentaire est lisse, il ne faut pas toucher pour polir.",
+    "Vous lui expliquez que le polissage est une procédure qui va libérer des vapeurs de mercure.",
+    "Le mercure risque d'être absorbé par le patient, il ne faut pas polir."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "d4bd76570b",
+   "n": 8,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Pour réaliser une obturation à l'amalgame dentaire, la prise de précautions s'impose. Lesquelles sont correctes ?",
+   "options": [
+    "Porter des gants.",
+    "Porter un masque.",
+    "Mettre en place la digue.",
+    "Jeter les déchets d'amalgame dans la poubelle.",
+    "Aérer la salle après l'acte."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "7186e5ffd8",
+   "n": 9,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Quels sont les composants du ZOE ?",
+   "options": [
+    "Les charges de silice.",
+    "Les verres de fluoro-alumino-silicates.",
+    "L'oxyde de zinc.",
+    "L'eugénol.",
+    "L'hydroxyde de calcium."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "9ee1148e46",
+   "n": 10,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi les propriétés de l'oxyde de zinc eugénol :",
+   "options": [
+    "Un pH moyen de 13.",
+    "C'est un matériau agressif pour la gencive, car il contient de l'eugénol.",
+    "C'est un matériau germicide par la fonction phénol.",
+    "C'est un mauvais isolant thermique.",
+    "C'est un sédatif pulpaire car il contient de l'eugénol."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "0030ffad05",
+   "n": 11,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "La poudre d'hydroxyde de calcium peut être mélangée à :",
+   "options": [
+    "De l'eau.",
+    "De l'anesthésique sans vasoconstricteur.",
+    "Du sérum physiologique.",
+    "De l'acide orthophosphorique.",
+    "Du mercure."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "a9d7d13bd1",
+   "n": 12,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "L'hydroxyde de calcium est un matériau utilisé en dentisterie :",
+   "options": [
+    "Pour sa lutte contre la corrosion.",
+    "Pour son action de stimulation des cellules odontoblastiques.",
+    "Car il résiste au fluage.",
+    "Pour son activité antibactérienne : il peut détruire jusqu'à 99,8 % des bactéries.",
+    "Il a une action hémostatique et peut être utilisé en cas de perforation du plancher."
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "1b2a1bbdd8",
+   "n": 13,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi les propriétés de l'hydroxyde de calcium :",
+   "options": [
+    "Un pH moyen de 13.",
+    "Il neutralise l'acidité du milieu en cas d'inflammation.",
+    "Un pouvoir désinfectant en présence d'une infection canalaire.",
+    "Il empêche la réparation tissulaire.",
+    "Des propriétés mécaniques supérieures à celles des composites."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "f4aa0ff2e2",
+   "n": 14,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "La poudre de Biodentine peut être mélangée à :",
+   "options": [
+    "De l'anesthésique sans vasoconstricteur.",
+    "De l'eau.",
+    "Un liquide de chlorure de calcium et d'eau.",
+    "De l'acide polyalcénoïque.",
+    "Du sérum physiologique."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "0c51b94879",
+   "n": 15,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi les propriétés du Biodentine, on retrouve :",
+   "options": [
+    "Une radio-opacité supérieure à celle du MTA.",
+    "Un temps de prise moyen de 10 minutes.",
+    "Une faible résistance à la flexion.",
+    "Une activité mutagène importante.",
+    "Un effet antibactérien intéressant."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "46d3ea735b",
+   "n": 16,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi ses indications, le Biodentine peut être utilisé dans les situations cliniques suivantes :",
+   "options": [
+    "Thérapeutique d'apexification.",
+    "Coiffage pulpaire indirect.",
+    "Perforation cervicale.",
+    "Éclaircissement dentaire.",
+    "Extraction dentaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "caf312108c",
+   "n": 17,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Le MTA (Mineral Trioxide Aggregate) est un matériau qui se présente :",
+   "options": [
+    "En capsules.",
+    "Sous forme de poudre grise.",
+    "Sous forme de poudre de métal.",
+    "En flacon.",
+    "Sous forme de poudre blanche."
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-06"
+   ]
+  },
+  {
+   "id": "b4f291c54a",
+   "n": 18,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Les ciments verres ionomères sont des matériaux qui se présentent sous forme de :",
+   "options": [
+    "Capsules.",
+    "Sachets.",
+    "Seringue.",
+    "Flacon de poudre et flacon de liquide.",
+    "Flacon de poudre et flacon d'eau."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-05"
+   ]
+  },
+  {
+   "id": "58eab30e15",
+   "n": 19,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Les ciments verres ionomères sont des matériaux composés de :",
+   "options": [
+    "Charges de fluoro-alumino-silicates.",
+    "Acide polyalcénoïque.",
+    "Acide acrylique et acide itaconique.",
+    "Alliage d'argent, cuivre et zinc.",
+    "Acide orthophosphorique."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-05"
+   ]
+  },
+  {
+   "id": "a956325cce",
+   "n": 20,
+   "topic": "restaurations-posterieures",
+   "source": "fmd-mrr-2025-ratt-restaurations-posterieures",
+   "stem": "Parmi les propriétés des ciments verres ionomères conventionnels, on retrouve :",
+   "options": [
+    "La libération de fluor.",
+    "Une adhérence spontanée à l'émail et à la dentine.",
+    "Une faible cytotoxicité.",
+    "Une bonne étanchéité.",
+    "Des propriétés optiques similaires à celles des composites."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-05"
+   ]
+  },
+  {
+   "id": "29ed620164",
+   "n": 21,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quel est le constituant principal du plâtre ?",
+   "options": [
+    "Le borate.",
+    "La silice.",
+    "Le phosphate d'ammonium primaire.",
+    "Le dihydrate de sulfate de calcium."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PF-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "5cf1baa374",
+   "n": 22,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quel type de plâtre est utilisé pour la prise d'empreinte chez l'édenté total ?",
+   "options": [
+    "Plâtre type I.",
+    "Plâtre type II.",
+    "Plâtre type III.",
+    "Plâtre type IV.",
+    "Plâtre type V."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "PF-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "417f97df2c",
+   "n": 23,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelle cire est utilisée pour la réalisation des châssis de prothèses adjointes ?",
+   "options": [
+    "La cire collante.",
+    "La cire à inlay.",
+    "La cire d'occlusion.",
+    "La cire à couler.",
+    "Le Stent's."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PF-07"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "4fad95bae9",
+   "n": 24,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quel type de revêtement compensateur est utilisé lors de la coulée des alliages précieux ?",
+   "options": [
+    "Le revêtement à liant plâtre.",
+    "Le revêtement à liant phosphate.",
+    "Le revêtement contenant de l'alumine.",
+    "Le revêtement contenant de la magnésie.",
+    "Le revêtement à liant silicique."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "PF-08"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "97cf84fbc0",
+   "n": 25,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quel alliage ne peut être utilisé pour la confection des couronnes ?",
+   "options": [
+    "Le titane.",
+    "Le NiCr.",
+    "Le CoCr.",
+    "Le laiton.",
+    "L'alliage précieux."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PF-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6a19376b0b",
+   "n": 26,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "À quelle température se produit la transformation allotropique du titane ?",
+   "options": [
+    "582 °C.",
+    "682 °C.",
+    "782 °C.",
+    "882 °C.",
+    "982 °C."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PF-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "027ced1ab7",
+   "n": 27,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quel alliage utilisé en prothèse dentaire présente la masse volumique la plus faible ?",
+   "options": [
+    "Le titane.",
+    "Le NiCr.",
+    "Le CoCr.",
+    "L'or-palladium.",
+    "L'or-platine."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "claude",
+   "c": [
+    "PF-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6a2f7a2200",
+   "n": 28,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelle proposition concernant les températures de fusion (Tf) des alliages est juste ?",
+   "options": [
+    "Tf alliages précieux &gt; Tf titane &gt; Tf alliages non précieux.",
+    "Tf alliages non précieux &gt; Tf titane &gt; Tf alliages précieux.",
+    "Tf alliages précieux &gt; Tf alliages non précieux &gt; Tf titane.",
+    "Tf titane &gt; Tf alliages précieux &gt; Tf alliages non précieux.",
+    "Tf titane &gt; Tf alliages non précieux &gt; Tf alliages précieux."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "PF-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "37d6b471df",
+   "n": 29,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelle est la caractéristique de la réaction de prise du plâtre ?",
+   "options": [
+    "La réversibilité.",
+    "L'exothermie.",
+    "La réduction.",
+    "La déshydratation.",
+    "La calcination."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "PF-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "80a61fb5a9",
+   "n": 30,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Parmi ces propriétés mécaniques, une seule est supérieure pour les alliages précieux par rapport aux alliages non précieux. Laquelle ?",
+   "options": [
+    "La dureté.",
+    "La ductilité.",
+    "Le module de Young.",
+    "La limite élastique.",
+    "La limite de rupture en traction."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "PF-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "9bb9e310a0",
+   "n": 31,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelles cires peuvent être utilisées pour la confection des bourrelets d'occlusion ?",
+   "options": [
+    "Les cires collantes.",
+    "La pâte de Kerr.",
+    "La cire Moyco.",
+    "La cire à modeler."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PF-07"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1ab29e1b93",
+   "n": 32,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelles sont les indications des cires à modeler ?",
+   "options": [
+    "La réalisation de joints périphériques en prothèse adjointe.",
+    "Le coffrage pour modèles de travail.",
+    "Les maquettes de prothèse adjointe.",
+    "L'enregistrement de la relation centrée.",
+    "Les empreintes unitaires de prothèse conjointe."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "PF-07"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "98aef3308b",
+   "n": 33,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Les caractéristiques du plâtre à empreinte (Pβ) et du plâtre à coulée (Pα) sont différentes. Quelles sont les propositions justes ?",
+   "options": [
+    "Le temps de prise du Pα est supérieur à celui du Pβ.",
+    "Le Pβ est utilisé avec un rapport eau/poudre diminué.",
+    "Le Pα est utilisé en consistance plus épaisse que le Pβ.",
+    "Le Pα présente de plus gros cristaux que le Pβ.",
+    "Le Pβ présente une élévation thermique moins élevée que celle du Pα."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PF-06"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "fc985340f3",
+   "n": 34,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelles sont les propositions justes concernant la silice ?",
+   "options": [
+    "C'est un des constituants des revêtements compensateurs.",
+    "C'est un substrat résistant à une température supérieure à 1500 °C.",
+    "Elle est responsable de l'expansion thermique du revêtement.",
+    "Elle est retrouvée dans la nature sous forme de quartz.",
+    "Elle est caractérisée par des réactions d'inversion et de conversion."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "PF-08"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6278023b4f",
+   "n": 35,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quelles sont les caractéristiques des revêtements à liant phosphate ?",
+   "options": [
+    "Utilisation pour la coulée des alliages précieux.",
+    "Utilisation pour la coulée des alliages dont la température de fusion est supérieure à 1100 °C.",
+    "Réaction de prise exothermique.",
+    "Expansion de prise.",
+    "Expansion thermique."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "PF-08"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1f457719e3",
+   "n": 36,
+   "topic": "restaurations-fixees",
+   "source": "fmd-mrr-2025-ratt-restaurations-fixees",
+   "stem": "Quels sont les constituants des revêtements compensateurs à liant phosphate ?",
+   "options": [
+    "Le quartz.",
+    "La cristobalite.",
+    "L'oxyde de magnésium.",
+    "Le plâtre.",
+    "Le sulfate de calcium."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "PF-08"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "76d5f14b5b",
+   "n": 1,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Lesquels de ces matériaux sont des matériaux de restauration ?",
+   "options": [
+    "Les plâtres.",
+    "Les cires.",
+    "Les revêtements.",
+    "Les résines.",
+    "Les alliages."
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-05"
+   ]
+  },
+  {
+   "id": "782a63387e",
+   "n": 2,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Quel est le constituant principal du plâtre dentaire ?",
+   "options": [
+    "L'hémihydrate de sulfate de potassium.",
+    "L'hémihydrate de sulfate de sodium.",
+    "L'hémihydrate de sulfate de magnésium.",
+    "L'hémihydrate de sulfate d'aluminium.",
+    "L'hémihydrate de sulfate de calcium."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "c0159d767d",
+   "n": 3,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Le plâtre dentaire peut être utilisé comme :",
+   "options": [
+    "Matériau à empreinte.",
+    "Matériau pour le montage sur articulateur.",
+    "Matériau de réplique ou de moulage.",
+    "Matériau d'assemblage.",
+    "Liant dans les revêtements."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "9336cf1d7d",
+   "n": 4,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Quel type de plâtre est utilisé pour la prise d'empreinte chez un patient édenté complet ?",
+   "options": [
+    "Plâtre type I.",
+    "Plâtre type II.",
+    "Plâtre type III.",
+    "Plâtre type IV.",
+    "Plâtre type V."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "c28f22f200",
+   "n": 5,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Pour préparer correctement le plâtre pierre, il est recommandé de :",
+   "options": [
+    "Verser la poudre en premier, puis ajouter l'eau.",
+    "Laisser la poudre s'imbiber pendant 15 à 30 secondes.",
+    "Rechercher lors du malaxage une consistance de type mastic.",
+    "Ne pas ajouter de poudre en excès pour accélérer la prise.",
+    "Malaxer sur vibreur."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-06"
+   ]
+  },
+  {
+   "id": "e5693628b1",
+   "n": 6,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Les cires dentaires présentent les propriétés suivantes :",
+   "options": [
+    "Un caractère insipide.",
+    "Une thermoplasticité.",
+    "Une expansion lors du refroidissement.",
+    "L'absence de toxicité.",
+    "Une inertie chimique."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "e4e1e3b986",
+   "n": 7,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Quelle cire est utilisée pour la réalisation des chapes de couronnes ?",
+   "options": [
+    "La cire collante.",
+    "La cire à inlay.",
+    "La cire d'occlusion.",
+    "La pâte de Kerr.",
+    "Le Stent's."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "65868d7146",
+   "n": 8,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Quel type de revêtement compensateur est utilisé lors de la coulée des alliages Ni-Cr ?",
+   "options": [
+    "À liant plâtre.",
+    "À liant silicique.",
+    "À liant phosphate.",
+    "À liant magnésique.",
+    "À liant alumine."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-08"
+   ]
+  },
+  {
+   "id": "015da449c9",
+   "n": 9,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Les cires utilisées pour la réalisation des bourrelets d'occlusion sont :",
+   "options": [
+    "Les cires collantes.",
+    "Les cires de fonderie.",
+    "Les cires d'occlusion.",
+    "Les mélanges à empreinte thermoplastiques réversibles anciens.",
+    "Les mélanges à empreinte thermoplastiques réversibles modernes."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-07"
+   ]
+  },
+  {
+   "id": "1bd872096a",
+   "n": 10,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Le rôle principal du substrat réfractaire dans un revêtement compensateur est :",
+   "options": [
+    "De favoriser la fluidité du métal en fusion.",
+    "D'assurer l'expansion thermique du revêtement.",
+    "D'augmenter la résistance du revêtement aux hautes températures.",
+    "De réduire la porosité du moule.",
+    "De faciliter le démoulage de la pièce métallique."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-08"
+   ]
+  },
+  {
+   "id": "8d106d2b55",
+   "n": 11,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Quelles étapes sont à respecter lors de la mise en œuvre des revêtements compensateurs ?",
+   "options": [
+    "Un mélange sur vibreur.",
+    "Un mélange manuel suivi d'un mélange sous vide.",
+    "Un repos du mélange quelques secondes sous pression atmosphérique.",
+    "Un mélange supplémentaire sur vibreur.",
+    "Un remplissage du coffrage à 1 cm au-dessus des maquettes."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-08"
+   ]
+  },
+  {
+   "id": "491f64ff74",
+   "n": 12,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "À quelle température se produit la transformation allotropique du titane ?",
+   "options": [
+    "582 °C.",
+    "682 °C.",
+    "782 °C.",
+    "882 °C.",
+    "982 °C."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "0ffda47d25",
+   "n": 13,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Les alliages à base de cobalt-chrome :",
+   "options": [
+    "Présentent une excellente rigidité même sous faible épaisseur.",
+    "Offrent une bonne tolérance biologique.",
+    "Permettent la réalisation de châssis métalliques.",
+    "Ont une faible dureté par rapport aux autres alliages à base de nickel-chrome.",
+    "Sont caractérisés par une faible résistance mécanique par rapport aux alliages précieux."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "3f4a3efa2e",
+   "n": 14,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Quelle proposition concernant les températures de fusion (Tf) des alliages est juste ?",
+   "options": [
+    "Tf alliages précieux &gt; Tf titane &gt; Tf alliages non précieux.",
+    "Tf alliages non précieux &gt; Tf titane &gt; Tf alliages précieux.",
+    "Tf alliages précieux &gt; Tf alliages non précieux &gt; Tf titane.",
+    "Tf titane &gt; Tf alliages précieux &gt; Tf alliages non précieux.",
+    "Tf titane &gt; Tf alliages non précieux &gt; Tf alliages précieux."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "0caa31b79f",
+   "n": 15,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-mrr-restaurations-fixees",
+   "stem": "Parmi ces propriétés mécaniques, une seule est supérieure pour les alliages précieux par rapport aux alliages non précieux. Laquelle ?",
+   "options": [
+    "La dureté.",
+    "La ductilité.",
+    "Le module de Young.",
+    "La limite élastique.",
+    "La limite de rupture en traction."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-09"
+   ]
+  },
+  {
+   "id": "f08d33ff4a",
+   "n": 1,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La prothèse conjointe :",
+   "options": [
+    "Permet de restaurer la forme et la fonction.",
+    "Permet de restaurer les dents dyschromiées.",
+    "Peut être dento- ou implanto-portée.",
+    "Permet d'immobiliser les dents absentes.",
+    "Est unitaire seulement."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "d66be475d4",
+   "n": 2,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La préparation dentaire :",
+   "options": [
+    "Permet de ménager l'espace pour le futur artifice prothétique.",
+    "Doit être homothétique.",
+    "Doit être guidée.",
+    "Est réalisée en utilisant des fraises en acier.",
+    "Doit être réalisée sans irrigation pour améliorer la visibilité."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "64c9ca48a5",
+   "n": 3,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La dépouille :",
+   "options": [
+    "Correspond à la convergence des parois axiales.",
+    "Permet une prise d'empreinte sans déformation du matériau.",
+    "Facilite l'insertion et la désinsertion de la prothèse fixée.",
+    "Participe à la rétention de la future restauration.",
+    "Peut atteindre jusqu'à 16° en clinique."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "18a2b4606c",
+   "n": 4,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "L'inlay :",
+   "options": [
+    "Est une incrustation intracoronaire.",
+    "Est une préparation à recouvrement total.",
+    "Exige une préparation périphérique.",
+    "Exige un recouvrement cuspidien.",
+    "Peut être réalisé en métal."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "de1d75b113",
+   "n": 5,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "Les principes mécaniques régissant la préparation en prothèse conjointe sont :",
+   "options": [
+    "La dépouille.",
+    "Le respect du parodonte.",
+    "La rétention.",
+    "Le bilan pulpaire systématique.",
+    "La stabilisation."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "5683cf2453",
+   "n": 6,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "Un excès de dépouille :",
+   "options": [
+    "Réduit la rétention.",
+    "Réduit la stabilité.",
+    "Augmente le risque de descellement.",
+    "Améliore la rétention.",
+    "Peut rendre la préparation moins résistante aux forces latérales."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "712588a819",
+   "n": 7,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "Pour avoir une préparation rétentive :",
+   "options": [
+    "Le moignon doit avoir une hauteur d'au moins 5 mm.",
+    "Le moignon doit avoir une largeur réduite.",
+    "Il faut jouer sur l'état de surface.",
+    "On doit avoir des parois opposées deux à deux.",
+    "On peut rajouter des rainures."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "ae7838d182",
+   "n": 8,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "L'artifice prothétique :",
+   "options": [
+    "Doit s'encastrer sur le moignon avec un maximum de précision.",
+    "Ne doit pas présenter de surcontour cervical.",
+    "Doit comprimer légèrement la papille interdentaire.",
+    "Doit rétablir les points de contact avec les dents adjacentes.",
+    "Doit s'engrener parfaitement avec les dents antagonistes en statique et en dynamique."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "a075f8c561",
+   "n": 9,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "Une prothèse conjointe sur un parodonte réduit :",
+   "options": [
+    "Exige des limites cervicales plus apicales.",
+    "Nécessite des limites cervicales peu mutilantes mais suffisantes.",
+    "Exige une majoration de la dépouille.",
+    "Nécessite une limite cervicale sous forme de congé large.",
+    "Ne doit pas être réalisée."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-02"
+   ]
+  },
+  {
+   "id": "7c445d8f43",
+   "n": 10,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La dent de Richmond est indiquée :",
+   "options": [
+    "Parce qu'elle est plus esthétique que l'inlay-core.",
+    "Parce qu'elle est plus résistante.",
+    "Pour pallier le problème de l'espace prothétique.",
+    "Parce qu'elle est plus facile à déposer en cas de réintervention.",
+    "Pour permettre une meilleure rétention mécanique sur le moignon."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "bf357f8bb0",
+   "n": 11,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La facette :",
+   "options": [
+    "Est une reconstruction partielle.",
+    "Est une reconstruction cavitaire.",
+    "Nécessite une préparation périphérique sur toutes les faces.",
+    "Permet de restaurer l'esthétique.",
+    "Peut être réalisée en composite."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "6903f34a53",
+   "n": 12,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La limite cervicale :",
+   "options": [
+    "Est la zone de transition entre la partie préparée de la dent et la partie non préparée.",
+    "Est toujours sous-gingivale.",
+    "Peut se présenter sous différentes formes.",
+    "Doit être continue et lisible.",
+    "Permet de loger le bord prothétique."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-01"
+   ]
+  },
+  {
+   "id": "57fc582437",
+   "n": 13,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La valeur de réduction de la face vestibulaire d'une couronne coulée :",
+   "options": [
+    "Est de 1 mm.",
+    "Est de 1,2 à 1,5 mm.",
+    "Est de 0,8 à 1 mm.",
+    "Est de 2 mm.",
+    "Est de 0,6 mm."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-04"
+   ]
+  },
+  {
+   "id": "d410dc74e7",
+   "n": 14,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La couronne coulée :",
+   "options": [
+    "Est une couronne creuse de revêtement.",
+    "Exige une préparation respectant la double convergence.",
+    "Peut être réalisée en utilisant un alliage non précieux à base de nickel-chrome.",
+    "Nécessite un montage de la céramique cosmétique au niveau de sa face vestibulaire.",
+    "Est indiquée pour restaurer un délabrement coronaire sur une dent antérieure."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-04"
+   ]
+  },
+  {
+   "id": "5c735993d8",
+   "n": 15,
+   "topic": "restaurations-fixees",
+   "source": "fmd-cc-fpmdm-2025-pc-restaurations-fixees",
+   "stem": "La coulée métallique dans la chaîne de fonderie :",
+   "options": [
+    "Doit être précédée par une mise en revêtement.",
+    "Peut se faire uniquement de façon mécanique.",
+    "Peut se faire mécaniquement ou électriquement.",
+    "Est débutée par une préchauffe du cylindre.",
+    "Est suivie d'un démoulage de la pièce coulée."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "PF-03"
    ]
   },
   {
@@ -10533,6 +12684,7 @@
    "answer": [
     0,
     1,
+    2,
     3,
     4
    ],

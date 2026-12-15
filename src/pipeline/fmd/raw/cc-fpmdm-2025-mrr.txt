@@ -1,0 +1,91 @@
+# FPMDM · Contrôle continu 2025 · Matériaux de restauration et de réplique (Pr Benfaida)
+1 Lesquels de ces matériaux sont des matériaux de restauration ?
+A Les plâtres.
+B Les cires.
+C Les revêtements.
+D Les résines.
+E Les alliages.
+2 Quel est le constituant principal du plâtre dentaire ?
+A L'hémihydrate de sulfate de potassium.
+B L'hémihydrate de sulfate de sodium.
+C L'hémihydrate de sulfate de magnésium.
+D L'hémihydrate de sulfate d'aluminium.
+E L'hémihydrate de sulfate de calcium.
+3 Le plâtre dentaire peut être utilisé comme :
+A Matériau à empreinte.
+B Matériau pour le montage sur articulateur.
+C Matériau de réplique ou de moulage.
+D Matériau d'assemblage.
+E Liant dans les revêtements.
+4 Quel type de plâtre est utilisé pour la prise d'empreinte chez un patient édenté complet ?
+A Plâtre type I.
+B Plâtre type II.
+C Plâtre type III.
+D Plâtre type IV.
+E Plâtre type V.
+5 Pour préparer correctement le plâtre pierre, il est recommandé de :
+A Verser la poudre en premier, puis ajouter l'eau.
+B Laisser la poudre s'imbiber pendant 15 à 30 secondes.
+C Rechercher lors du malaxage une consistance de type mastic.
+D Ne pas ajouter de poudre en excès pour accélérer la prise.
+E Malaxer sur vibreur.
+6 Les cires dentaires présentent les propriétés suivantes :
+A Un caractère insipide.
+B Une thermoplasticité.
+C Une expansion lors du refroidissement.
+D L'absence de toxicité.
+E Une inertie chimique.
+7 Quelle cire est utilisée pour la réalisation des chapes de couronnes ?
+A La cire collante.
+B La cire à inlay.
+C La cire d'occlusion.
+D La pâte de Kerr.
+E Le Stent's.
+8 Quel type de revêtement compensateur est utilisé lors de la coulée des alliages Ni-Cr ?
+A À liant plâtre.
+B À liant silicique.
+C À liant phosphate.
+D À liant magnésique.
+E À liant alumine.
+9 Les cires utilisées pour la réalisation des bourrelets d'occlusion sont :
+A Les cires collantes.
+B Les cires de fonderie.
+C Les cires d'occlusion.
+D Les mélanges à empreinte thermoplastiques réversibles anciens.
+E Les mélanges à empreinte thermoplastiques réversibles modernes.
+10 Le rôle principal du substrat réfractaire dans un revêtement compensateur est :
+A De favoriser la fluidité du métal en fusion.
+B D'assurer l'expansion thermique du revêtement.
+C D'augmenter la résistance du revêtement aux hautes températures.
+D De réduire la porosité du moule.
+E De faciliter le démoulage de la pièce métallique.
+11 Quelles étapes sont à respecter lors de la mise en œuvre des revêtements compensateurs ?
+A Un mélange sur vibreur.
+B Un mélange manuel suivi d'un mélange sous vide.
+C Un repos du mélange quelques secondes sous pression atmosphérique.
+D Un mélange supplémentaire sur vibreur.
+E Un remplissage du coffrage à 1 cm au-dessus des maquettes.
+12 À quelle température se produit la transformation allotropique du titane ?
+A 582 °C.
+B 682 °C.
+C 782 °C.
+D 882 °C.
+E 982 °C.
+13 Les alliages à base de cobalt-chrome :
+A Présentent une excellente rigidité même sous faible épaisseur.
+B Offrent une bonne tolérance biologique.
+C Permettent la réalisation de châssis métalliques.
+D Ont une faible dureté par rapport aux autres alliages à base de nickel-chrome.
+E Sont caractérisés par une faible résistance mécanique par rapport aux alliages précieux.
+14 Quelle proposition concernant les températures de fusion (Tf) des alliages est juste ?
+A Tf alliages précieux > Tf titane > Tf alliages non précieux.
+B Tf alliages non précieux > Tf titane > Tf alliages précieux.
+C Tf alliages précieux > Tf alliages non précieux > Tf titane.
+D Tf titane > Tf alliages précieux > Tf alliages non précieux.
+E Tf titane > Tf alliages non précieux > Tf alliages précieux.
+15 Parmi ces propriétés mécaniques, une seule est supérieure pour les alliages précieux par rapport aux alliages non précieux. Laquelle ?
+A La dureté.
+B La ductilité.
+C Le module de Young.
+D La limite élastique.
+E La limite de rupture en traction.
