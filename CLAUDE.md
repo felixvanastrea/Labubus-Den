@@ -703,6 +703,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - 15 December 2026 (Abi: "put the normal gothic theme for them"): no Christmas on the dental page. `XMAS_LIVE = !DENT`, `canWear('xmas')`
   is false there (the Labubu account too; only `window.__xmasTest`), and the theme list hides it (`gift: DENT`). A saved `xmas`
   look falls back to the gothic there; medicine pages are unchanged.
+- 15 December 2026, night (Abi shared the "S3" folder of the UM6SS dental students' bureau, 2017–2019 papers): three MCQ papers
+  added (74 questions, 1,485 in all): `atc-um6-2018` Anatomie tête et cou final 2017–2018 (44; Q2's figure is missing, left out)
+  → EA-02; `cd-um6-cc2018` Croissance et développement CC 2017–2018 (25; Q20 and Q21 are the same question, as printed) → EA-01;
+  `hcc-um6-2018` 1er contrôle d'histologie 2017–2018 (5) with its corrigé, whose grid kept only how many answers each question
+  has: Claude's keys fit those counts, and its Q5 made `he-cc2019` Q5 ABCE. All `key: claude`. Already in: the histo-embryo
+  final and the écosystème final 2017–2018. Open questions only: physiology, pathology, prothèse conjointe, OC, materials,
+  dental anatomy (2017–18 and Lautrou 2018–19). Info médicale 2017–18 (27 MCQs) and Anglais left out: no UM6SS S3 module.
+  The "Fiches" folders are course notes; the two "Questions Écosystème" files are open questions.
 
 ## Weak spots: taken out (Abi, 21 November 2026)
 

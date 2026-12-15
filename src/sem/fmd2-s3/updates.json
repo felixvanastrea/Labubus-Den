@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-15-dentaire-s3-2018",
+    "date": "2026-12-15",
+    "title": "UM6SS 2017–2018 : anatomie tête et cou, croissance et développement, histologie",
+    "sets": [
+      "fmd-hcc-um6-2018-histo-physio",
+      "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+      "fmd-atc-um6-2018-embryo-radio-anatomie"
+    ],
+    "items": [
+      "L’examen final d’anatomie tête et cou, le contrôle de croissance et développement et le 1er contrôle d’histologie-embryologie de 2017–2018, tous de l’UM6SS."
+    ]
+  },
+  {
     "id": "2026-12-15-dentaire-s3",
     "date": "2026-12-15",
     "title": "Médecine dentaire S3 : 1 411 questions",

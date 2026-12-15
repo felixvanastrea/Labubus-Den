@@ -92,6 +92,33 @@
    "added": "2026-12-15"
   },
   {
+   "id": "fmd-hcc-um6-2018-histo-physio",
+   "topic": "histo-physio",
+   "type": "Midterms",
+   "year": "2018",
+   "label": "1er contrôle continu 2017–2018 (Pr Rhrich-Haddout) · UM6SS · Histologie / embryologie dentaire",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "topic": "embryo-radio-anatomie",
+   "type": "Midterms",
+   "year": "2018",
+   "label": "Contrôle continu 2017–2018 · UM6SS · Croissance et développement",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "topic": "embryo-radio-anatomie",
+   "type": "Finals",
+   "year": "2018",
+   "label": "Examen final 2017–2018 · UM6SS · Anatomie tête et cou",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
    "id": "fmd-he-um6-2023-histo-physio",
    "topic": "histo-physio",
    "type": "Finals",
@@ -3394,6 +3421,2200 @@
    "key": "claude",
    "c": [
     "HE-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8502c6c402",
+   "n": 1,
+   "topic": "histo-physio",
+   "source": "fmd-hcc-um6-2018-histo-physio",
+   "stem": "À propos des aspects morphologiques de l'odontogenèse :",
+   "options": [
+    "C'est au stade de la cloche que se forme la lame dentaire secondaire.",
+    "Dès le stade bourgeon, la masse épithéliale devient organe de l'émail.",
+    "L'invagination épithéliale est responsable de la formation de l'organe de l'émail.",
+    "Le stade de la cloche précède le stade de la cupule.",
+    "Le sac folliculaire donnera le parodonte."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c744b1f52b",
+   "n": 2,
+   "topic": "histo-physio",
+   "source": "fmd-hcc-um6-2018-histo-physio",
+   "stem": "À propos de l'amélogenèse :",
+   "options": [
+    "La sécrétion de la matrice de l'émail est centripète.",
+    "Le collagène de type I est la composante essentielle de l'émail.",
+    "Elle débute avant la différenciation odontoblastique.",
+    "Les prismes d'émail sont sécrétés par le pôle distal des prolongements de Tomes.",
+    "L'émail interprismatique est synthétisé par un seul améloblaste."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-03"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "9d115aa6f6",
+   "n": 3,
+   "topic": "histo-physio",
+   "source": "fmd-hcc-um6-2018-histo-physio",
+   "stem": "À propos de la dentinogenèse :",
+   "options": [
+    "La sécrétion de prédentine précède la minéralisation.",
+    "La matrice dentinaire contient des glycoprotéines et des protéoglycanes.",
+    "Le type de collagène majoritaire dans la dentine est le type I.",
+    "La sécrétion de la prédentine se fait au niveau du pôle apical.",
+    "La sécrétion de la prédentine se fait au niveau du pôle basal."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "815449c348",
+   "n": 4,
+   "topic": "histo-physio",
+   "source": "fmd-hcc-um6-2018-histo-physio",
+   "stem": "À propos de la minéralisation de la dentine :",
+   "options": [
+    "La minéralisation fait appel aux vésicules matricielles dans l'ensemble de la dentine.",
+    "Les vésicules matricielles contiennent majoritairement des protéines et du collagène.",
+    "Les vésicules matricielles sont issues du bourgeonnement de la membrane plasmique des odontoblastes.",
+    "Les vésicules matricielles se fixent sur les fibres de collagène par les protéases.",
+    "La minéralisation du manteau dentinaire fait appel à des vésicules matricielles."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "504dd2bd8d",
+   "n": 5,
+   "topic": "histo-physio",
+   "source": "fmd-hcc-um6-2018-histo-physio",
+   "stem": "À propos du cément :",
+   "options": [
+    "Le cément est constitué essentiellement de collagène de type IV.",
+    "Le cément fibrillaire intrinsèque cellulaire est déposé selon un processus très rapide.",
+    "Le cément fibrillaire extrinsèque acellulaire recouvre les tiers cervical et moyen de la racine.",
+    "Le cément fibrillaire intrinsèque cellulaire contient de nombreux ostéocytes.",
+    "Sa minéralisation fait appel aux vésicules matricielles."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "HE-09"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "42faf13243",
+   "n": 1,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Le développement :",
+   "options": [
+    "Est le résultat de transformations quantitatives.",
+    "Est le résultat de transformations qualitatives.",
+    "Se fait selon deux étapes : prénatale et post-natale.",
+    "S'accélère à la puberté.",
+    "Se termine à l'âge adulte."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "36851be422",
+   "n": 2,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La croissance :",
+   "options": [
+    "Est l'aspect qualitatif du développement.",
+    "Est une grandeur mesurable.",
+    "Peut se faire par apposition.",
+    "Peut être interstitielle.",
+    "Intéresse seulement le système squelettique."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "433bcbd88f",
+   "n": 3,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La période pubertaire de la croissance :",
+   "options": [
+    "Succède à la phase infantile.",
+    "Est plus précoce chez les filles.",
+    "Est caractérisée par une transformation des caractères sexuels.",
+    "Permet d'atteindre un pic repérable sur une courbe de croissance.",
+    "Est une période idéale pour les traitements orthopédiques."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "59475836d5",
+   "n": 4,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La croissance crânio-faciale :",
+   "options": [
+    "Suit le même rythme que la croissance staturale.",
+    "Peut être suivie par la courbe de croissance.",
+    "Suit un rythme continu.",
+    "Suit un rythme saltatoire.",
+    "Se fait par des phénomènes d'accélération et de stagnation."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "3445baf5bd",
+   "n": 5,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La neurulation permet l'individualisation :",
+   "options": [
+    "Du tube neural seulement.",
+    "Du tube neural et des placodes olfactives seulement.",
+    "Du tube neural et de l'ectomésenchyme.",
+    "Du tube neural et du mésoblaste.",
+    "Du tube neural, de l'épiblaste et des crêtes neurales."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "11f26b8198",
+   "n": 6,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Pendant le phénomène de neurulation :",
+   "options": [
+    "L'ectoblaste se transforme en plaque neurale.",
+    "Les modifications morphologiques sont obtenues par multiplication cellulaire.",
+    "Les modifications morphologiques sont obtenues par déformation cyto-squelettique.",
+    "La plaque neurale s'allonge dans le sens antéro-postérieur.",
+    "La plaque neurale s'élargit dans sa partie antérieure."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "db046d9ec6",
+   "n": 7,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les crêtes neurales :",
+   "options": [
+    "Se forment à partir du mésoblaste.",
+    "Peuvent être tronculaires ou céphaliques.",
+    "Deviennent mobiles dans la partie céphalique.",
+    "Restent jointives dans la partie céphalique.",
+    "Participent à la formation du tissu ecto-mésenchymateux."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e53dab537d",
+   "n": 8,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les cellules des crêtes neurales peuvent se différencier en :",
+   "options": [
+    "Neuroblastes.",
+    "Cellules musculaires.",
+    "Cellules adipeuses.",
+    "Cellules osseuses.",
+    "Odontoblastes."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6d6b5c2af6",
+   "n": 9,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les bourgeons faciaux :",
+   "options": [
+    "Se développent à partir de l'ectomésenchyme.",
+    "Se développent selon deux courants.",
+    "Permettent la formation du massif facial.",
+    "Nécessitent un développement suffisant pour se mettre en contact.",
+    "Sont le siège de l'odontogenèse."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1e7f193aa6",
+   "n": 10,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Trois conditions sont nécessaires pour la fusion des bourgeons faciaux :",
+   "options": [
+    "Des bourgeons de petit volume.",
+    "La compétence de l'ectoderme pour la mort cellulaire.",
+    "Des bourgeons de volume suffisant.",
+    "Des propriétés adéquates du liquide amniotique.",
+    "La compétence de l'ectoderme pour la différenciation."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "74548c7f5e",
+   "n": 11,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Le palais secondaire :",
+   "options": [
+    "Se forme à partir de la 4e semaine.",
+    "Se forme à partir du bourgeon naso-frontal.",
+    "Se forme à partir des bourgeons maxillaires.",
+    "Se forme à partir du deuxième arc de l'appareil branchial.",
+    "Transforme les fosses nasales primitives en fosses nasales définitives."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "d2644f5384",
+   "n": 12,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les fosses nasales définitives :",
+   "options": [
+    "Se forment en postérieur des fosses nasales primitives.",
+    "Se forment avec la fusion des lames palatines du maxillaire.",
+    "S'ouvrent en postérieur par les choanes primitives.",
+    "Présentent sur leurs parois latérales des reliefs appelés cornets.",
+    "Sont cloisonnées par une lame verticale qui provient du bourgeon naso-frontal."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "d057674bba",
+   "n": 13,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "L'appareil branchial :",
+   "options": [
+    "Forme le plancher de la cavité buccale.",
+    "Est formé de huit arcs.",
+    "Présente des poches entoblastiques sur sa face externe.",
+    "Présente des poches ectoblastiques sur sa face interne.",
+    "Forme la mandibule sur son premier arc."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "f1bd85b700",
+   "n": 14,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Au niveau céphalique :",
+   "options": [
+    "Toutes les structures osseuses ont une origine cartilagineuse.",
+    "Certaines zones ont une ossification mixte.",
+    "L'ossification membraneuse est précédée par une maquette cartilagineuse.",
+    "Les structures osseuses sont issues de l'ectomésenchyme.",
+    "Les sutures peuvent être des syndesmoses ou des synchondroses."
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1d1fb9133d",
+   "n": 15,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Le neurocrâne comprend :",
+   "options": [
+    "La voûte.",
+    "La base.",
+    "La face.",
+    "L'appareil masticatoire.",
+    "Le cou."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "489a19fc51",
+   "n": 16,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La base du crâne :",
+   "options": [
+    "N'est pas précédée par une maquette cartilagineuse.",
+    "Augmente en épaisseur grâce au phénomène de remodelage.",
+    "Augmente de volume grâce aux syndesmoses.",
+    "Passe par une ossification membraneuse.",
+    "Passe par une ossification cartilagineuse."
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1c2ec5c3bb",
+   "n": 17,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La croissance verticale de la base du crâne dépend :",
+   "options": [
+    "Des sutures transversales.",
+    "Des sutures sagittales.",
+    "De la croissance de la suture sphéno-occipitale.",
+    "De la fermeture de l'angle Nasion – Centre sellaire – Basion.",
+    "De la croissance du maxillaire."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ecd35a899a",
+   "n": 18,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Parmi les pathologies de la croissance de la voûte et de la base du crâne, on retrouve :",
+   "options": [
+    "L'hydrocéphalie.",
+    "L'achondroplasie.",
+    "Les crâniosténoses.",
+    "L'acromégalie.",
+    "Les déformations crâniennes intentionnelles."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "23dc419ada",
+   "n": 19,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "L'ossification du maxillaire dépend :",
+   "options": [
+    "Du centre d'ossification pré-maxillaire.",
+    "Du centre d'ossification de la base du crâne.",
+    "Du centre d'ossification de la mandibule.",
+    "Du centre d'ossification de la voûte du crâne.",
+    "Du centre d'ossification post-maxillaire."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "7cc8c736d6",
+   "n": 20,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La croissance antéro-inférieure du maxillaire dépend :",
+   "options": [
+    "Du système des sutures périmaxillaires.",
+    "De la croissance du septum nasal.",
+    "De la croissance en épaisseur de la voûte du crâne.",
+    "De la croissance en largeur de la base du crâne.",
+    "Est indépendante de son environnement."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "57e2b082a0",
+   "n": 21,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La croissance antéro-inférieure du maxillaire dépend :",
+   "options": [
+    "Du système des sutures périmaxillaires.",
+    "De la croissance du septum nasal.",
+    "De la croissance en épaisseur de la voûte du crâne.",
+    "De la croissance en largeur de la base du crâne.",
+    "Est indépendante de son environnement."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e29bf4e9b8",
+   "n": 22,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "La croissance mandibulaire post-natale :",
+   "options": [
+    "Se fait en partie par croissance modelante.",
+    "Se fait en partie par croissance condylienne.",
+    "Se fait de manière synchrone avec la croissance staturale.",
+    "S'arrête avant le pic pubertaire.",
+    "S'arrête après le pic pubertaire."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "9739dd3d90",
+   "n": 23,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les théories de la croissance crânio-faciale peuvent être :",
+   "options": [
+    "Explicatives.",
+    "Expérimentales.",
+    "Descriptives.",
+    "Anatomiques.",
+    "Analytiques."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "9432f35903",
+   "n": 24,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les 3 facteurs essentiels qui contrôlent la croissance crânio-faciale sont :",
+   "options": [
+    "Les facteurs génétiques.",
+    "Les facteurs cellulaires.",
+    "Les facteurs épigénétiques.",
+    "Les facteurs environnementaux.",
+    "Les facteurs extra-cellulaires."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "b93f8f2d2d",
+   "n": 25,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-cd-um6-cc2018-embryo-radio-anatomie",
+   "stem": "Les facteurs génétiques de la croissance :",
+   "options": [
+    "Sont intrinsèques et inhérents aux tissus.",
+    "Exercent leurs influences à l'extérieur des cellules.",
+    "Déterminent la spécificité de chaque type de cellules et leurs potentialités.",
+    "Existent sur les gènes et régulent directement le devenir de la cellule.",
+    "N'agissent pas sur le comportement fonctionnel."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-01"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "0b35f28c98",
+   "n": 1,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "La fissure orbitaire supérieure :",
+   "options": [
+    "Est comprise entre les racines antérieure et moyenne de la grande aile.",
+    "Livre passage à l'artère maxillaire.",
+    "Livre passage aux III, IV et VI.",
+    "Fait communiquer la fosse crânienne moyenne avec la cavité nasale.",
+    "Fait communiquer la fosse crânienne moyenne avec l'orbite."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "fab924d918",
+   "n": 3,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "La paroi latérale de la cavité nasale :",
+   "options": [
+    "Contient le vomer.",
+    "Est formée par deux plans osseux superposés : un plan latéral et un plan médial.",
+    "Est formée par le maxillaire, le palatin, le lacrymal, le sphénoïde, l'ethmoïde et le temporal.",
+    "Est constituée par le maxillaire et l'os hyoïde.",
+    "Est formée par trois plans osseux superposés."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "2fd9328c04",
+   "n": 4,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Les muscles masticateurs :",
+   "options": [
+    "Sont tous des abaisseurs de la mandibule.",
+    "S'insèrent tous sur le maxillaire.",
+    "S'insèrent tous sur la mandibule.",
+    "Sont tous élévateurs de la mandibule.",
+    "Sont tous innervés par le trijumeau."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "3d16b2a991",
+   "n": 5,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Le muscle masséter :",
+   "options": [
+    "Ne s'insère pas sur la mandibule.",
+    "Présente une insertion sur la branche de la mandibule.",
+    "Présente une structure penniforme.",
+    "Présente une insertion sur l'os maxillaire.",
+    "Présente une insertion sur le disque articulaire."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "996ba8b2de",
+   "n": 6,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "L'articulation temporo-mandibulaire :",
+   "options": [
+    "Relie la mandibule au maxillaire.",
+    "Est une articulation fibreuse.",
+    "Est une articulation bi-condylaire discordante à disque interposé.",
+    "Est séparée en trois articulations par le disque articulaire.",
+    "Est une articulation synoviale."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "7448aeeff1",
+   "n": 7,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Le ptérygoïdien médial :",
+   "options": [
+    "Est un muscle élévateur de la mandibule.",
+    "S'insère sur l'ethmoïde.",
+    "S'insère sur l'os sphénoïde.",
+    "Est un muscle abaisseur de la mandibule.",
+    "Est un muscle peaucier de la face."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "b67563f882",
+   "n": 8,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "La cavité orbitaire communique :",
+   "options": [
+    "Avec la cavité nasale par la fissure orbitaire inférieure.",
+    "Avec la fosse crânienne moyenne par la fissure orbitaire supérieure.",
+    "Avec la cavité orale par le foramen ovale.",
+    "Avec la cavité nasale par le canal lacrymo-nasal.",
+    "Avec la fosse temporale par le canal zygomatique."
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c136780fed",
+   "n": 9,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Le muscle oblique supérieur (orbite) :",
+   "options": [
+    "Est innervé par le VII.",
+    "Est un muscle élévateur de la paupière.",
+    "Est un muscle digastrique.",
+    "Est un muscle rotateur du bulbe oculaire.",
+    "Se fixe sur l'os temporal."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "79ec03297a",
+   "n": 10,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "L'artère carotide interne :",
+   "options": [
+    "Se termine par la carotide externe.",
+    "Naît de la bifurcation de la carotide commune.",
+    "Pénètre le crâne en traversant l'os temporal.",
+    "Sur son trajet cervical, donne l'artère maxillaire.",
+    "Se termine par l'artère temporale."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "36bbaf14bd",
+   "n": 11,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "L'anneau tendineux commun (Zinn) :",
+   "options": [
+    "Est traversé par le nerf optique et l'artère ophtalmique.",
+    "Occupe le fond de l'orbite.",
+    "S'insère sur le maxillaire.",
+    "Est inséré sur la petite aile de l'os sphénoïde.",
+    "Est une formation cartilagineuse."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "00964738a7",
+   "n": 12,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Les artères carotides communes :",
+   "options": [
+    "Naissent du tronc brachio-céphalique droit.",
+    "Sont les artères terminales de la carotide interne.",
+    "Partagent la même gaine avec la veine jugulaire interne.",
+    "S'appellent aussi carotides externes.",
+    "Se terminent en bifurcation à hauteur de l'ethmoïde."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "f648c9851c",
+   "n": 13,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "L'artère carotide externe :",
+   "options": [
+    "Pénètre le crâne en traversant l'os occipital.",
+    "Se termine par l'artère ophtalmique.",
+    "Naît de la bifurcation de la carotide commune.",
+    "Traverse la glande sublinguale.",
+    "Se termine en artères temporale superficielle et maxillaire."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "41d432df86",
+   "n": 14,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "La paroi supérieure de l'orbite :",
+   "options": [
+    "Forme le plancher de la cavité nasale.",
+    "Sépare l'orbite de la cavité nasale.",
+    "Est composée par l'os maxillaire et l'os lacrymal.",
+    "Est composée par l'os frontal et l'os sphénoïde.",
+    "Sépare l'orbite de l'étage antérieur de la base du crâne."
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "3133bfba7a",
+   "n": 15,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Le cornet nasal inférieur :",
+   "options": [
+    "Appartient à l'ethmoïde.",
+    "Appartient à la cloison nasale.",
+    "S'articule avec l'os maxillaire.",
+    "Appartient à l'os vomer.",
+    "Appartient au toit de la cavité nasale."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "d680622e81",
+   "n": 16,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Le globe oculaire :",
+   "options": [
+    "Occupe la partie antérieure de l'orbite.",
+    "A la forme d'une sphère régulière.",
+    "Est formé par 3 parois : fibreuse, vasculaire et nerveuse.",
+    "Est formé par 2 parois : vasculaire et nerveuse.",
+    "Contient le cristallin."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "d65105bc98",
+   "n": 17,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Le muscle occipito-frontal :",
+   "options": [
+    "Arme le cuir chevelu dans le sens antéro-postérieur.",
+    "Arme le cuir chevelu dans le sens transversal.",
+    "Est un muscle digastrique.",
+    "Est un muscle masticateur.",
+    "Est innervé par le VII."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "18a25ada59",
+   "n": 18,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "L'orbiculaire des lèvres :",
+   "options": [
+    "Est situé dans l'épaisseur des lèvres.",
+    "Est composé de l'orbiculaire interne et de l'orbiculaire externe.",
+    "Est un muscle masticateur.",
+    "Est innervé par le V.",
+    "Est appelé aussi muscle buccinateur."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "1f11f1348a",
+   "n": 19,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "La loge parotidienne contient :",
+   "options": [
+    "La glande parotide.",
+    "Le nerf facial (VII).",
+    "L'artère carotide externe.",
+    "L'artère carotide interne.",
+    "Le nerf auriculo-temporal."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c25daf523d",
+   "n": 20,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "La loge submandibulaire :",
+   "options": [
+    "A la forme générale d'un prisme quadrangulaire.",
+    "Présente 4 parois.",
+    "Contient la glande sublinguale.",
+    "Contient l'artère faciale.",
+    "Contient l'artère maxillaire."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "2c850b84c6",
+   "n": 21,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi ces propositions concernant la langue, lesquelles sont vraies ?",
+   "options": [
+    "Elle n'intervient pas dans la phonation.",
+    "Elle est l'organe principal du goût.",
+    "Elle est formée principalement par la base de langue.",
+    "Elle comporte une partie buccale et une partie pharyngée.",
+    "Ses papilles foliées se trouvent autour de la base de langue."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "be09e04cc1",
+   "n": 22,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi ces propositions concernant l'os hyoïde, lesquelles sont vraies ?",
+   "options": [
+    "Il constitue le squelette osseux de la langue.",
+    "Il est en forme de fer à cheval.",
+    "Il donne insertion au septum lingual au niveau de ses grandes cornes.",
+    "Il est situé entre la mandibule et le larynx.",
+    "Il se projette en avant de C6."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "be20199ad0",
+   "n": 23,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les muscles suivants, lesquels sont intrinsèques ?",
+   "options": [
+    "Le muscle stylo-glosse.",
+    "Le muscle génio-glosse.",
+    "Le muscle longitudinal supérieur.",
+    "Le muscle transverse.",
+    "Le muscle oblique."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "e3e5daf9c8",
+   "n": 24,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les muscles suivants, lesquels sont extrinsèques ?",
+   "options": [
+    "Le muscle hyo-glosse.",
+    "Le muscle palato-glosse.",
+    "Le muscle longitudinal inférieur.",
+    "Le muscle chondro-glosse.",
+    "Le muscle vertical."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ab9d43f35a",
+   "n": 25,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant les muscles de la langue, lesquelles sont vraies ?",
+   "options": [
+    "Le principal muscle extrinsèque est le génio-glosse.",
+    "Le muscle hyo-glosse, à sa contraction, tire la langue vers l'arrière.",
+    "Le muscle transverse, à sa contraction, aplatit et allonge la langue.",
+    "Le muscle stylo-glosse, à sa contraction, élargit la langue.",
+    "Le muscle longitudinal supérieur, à sa contraction, élève et rétracte la langue."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "270495aac8",
+   "n": 26,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant la langue, lesquelles sont vraies ?",
+   "options": [
+    "Son innervation motrice est assurée par le XII.",
+    "Son innervation sensitive est assurée essentiellement par le nerf lingual.",
+    "Le muscle transverse est le seul muscle impair.",
+    "La contraction des génio-glosses permet de tirer la langue en avant.",
+    "Les bourgeons du goût sucré se trouvent en arrière du « V » lingual."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "828ce8228d",
+   "n": 27,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le nerf trijumeau, lesquelles sont vraies ?",
+   "options": [
+    "Il est le plus gros nerf crânien.",
+    "Il est sensitivo-moteur.",
+    "Sa racine motrice va toute dans le nerf maxillaire inférieur.",
+    "Sa racine sensitive est grêle.",
+    "Sa troisième terminaison est cervicale."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "64953ab3fa",
+   "n": 28,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant les terminaisons du nerf trijumeau, lesquelles sont vraies ?",
+   "options": [
+    "Le nerf ophtalmique est moteur.",
+    "Le nerf maxillaire est exclusivement sensitif.",
+    "Le nerf mandibulaire est sensitivo-moteur.",
+    "Le nerf maxillaire se termine en nerf infra-orbitaire.",
+    "Le nerf ophtalmique se termine en 2 branches."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "089b8549ef",
+   "n": 29,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le ganglion ptérygo-palatin, lesquelles sont vraies ?",
+   "options": [
+    "Il est placé sous le nerf maxillaire.",
+    "Il est situé dans la fosse ptérygo-maxillaire.",
+    "Il est en connexion avec le nerf facial.",
+    "Il donne très peu de collatérales.",
+    "Il donne des rameaux méningés."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "557ac00d83",
+   "n": 30,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le nerf trijumeau, lesquelles sont vraies ?",
+   "options": [
+    "Le ganglion de Gasser est exclusivement sensitif.",
+    "Sa racine sensitive s'épanouit sur la face endocrânienne du rocher.",
+    "Sa racine motrice est en dessous de la sensitive.",
+    "Sa première branche passe par le foramen rotundum.",
+    "Sa seconde branche passe par la fissure orbitaire supérieure."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "ee3bc645d5",
+   "n": 31,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le nerf mandibulaire, lesquelles sont vraies ?",
+   "options": [
+    "Il est mixte.",
+    "Il se termine à l'émergence du trou infra-orbitaire.",
+    "Il se termine en nerf lingual et en nerf alvéolaire inférieur.",
+    "Il innerve les muscles masticateurs par le nerf lingual.",
+    "Il est responsable de la sensibilité de l'aile du nez."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8b242ca774",
+   "n": 32,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le nerf maxillaire, lesquelles sont vraies ?",
+   "options": [
+    "Il est sensitivo-moteur.",
+    "Il se termine à l'émergence du foramen mentonnier.",
+    "Il donne des rameaux méningés et orbitaires.",
+    "Il innerve les dents maxillaires.",
+    "Il est responsable de la sensibilité de la région sous-orbitaire."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "eaac54722f",
+   "n": 33,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le nerf facial, lesquelles sont vraies ?",
+   "options": [
+    "C'est le nerf mixte le plus complet.",
+    "Il comporte deux segments : intra-crânien et extra-crânien.",
+    "Son segment intra-pétreux comporte trois portions.",
+    "Sa seconde portion se trouve au niveau de l'oreille interne.",
+    "Il est responsable de la mimique."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "21a1f38023",
+   "n": 34,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant le nerf facial, lesquelles sont vraies ?",
+   "options": [
+    "Il pénètre dans la parotide en sortant du trou stylo-mastoïdien.",
+    "Il se termine dans les muscles peauciers de la face.",
+    "Il est responsable de la sensibilité de la face.",
+    "Il clive la glande parotide en lobe superficiel et profond.",
+    "Il est responsable de la névralgie faciale."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "f42f5b698e",
+   "n": 35,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant les os du crâne, lesquelles sont vraies ?",
+   "options": [
+    "La voûte et la face sont réunies par l'os ethmoïdal.",
+    "Les os du crâne sont unis par des synostoses.",
+    "L'os frontal ne participe pas à la formation du toit de l'orbite.",
+    "La lame criblée de l'ethmoïde livre passage aux filets olfactifs.",
+    "L'os sphénoïdal s'articule avec tous les os du crâne."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "b62b1a6685",
+   "n": 36,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant les os du crâne, lesquelles sont vraies ?",
+   "options": [
+    "L'os pariétal forme la calvaria.",
+    "L'os pariétal participe à la formation de la base du crâne.",
+    "L'os sphénoïdal est articulé à l'os occipital.",
+    "La suture frontale sépare les deux os pariétaux.",
+    "L'os occipital renferme l'organe cochléo-vestibulaire."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "5c4447a539",
+   "n": 37,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant la base du crâne, lesquelles sont vraies ?",
+   "options": [
+    "La lame criblée se trouve dans l'étage moyen de la base du crâne.",
+    "La fissure orbitaire se situe entre la petite et la grande aile du sphénoïde.",
+    "L'étage postérieur loge le tronc cérébral et le cervelet.",
+    "Le nerf mandibulaire (V3) passe par le foramen ovale.",
+    "Le nerf maxillaire (V2) passe par le foramen magnum."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "0dcdc3688b",
+   "n": 38,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant les os de la face, lesquelles sont vraies ?",
+   "options": [
+    "Les os de la face sont creux.",
+    "L'os maxillaire comporte le processus frontal et alvéolaire.",
+    "L'os maxillaire limite le canal lacrymo-nasal.",
+    "La suture inter-maxillaire délimite l'os maxillaire de l'os palatin.",
+    "L'os maxillaire forme la pommette."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "231ed2d8c9",
+   "n": 39,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant les os de la face, lesquelles sont vraies ?",
+   "options": [
+    "L'arcade zygomatique livre passage aux muscles masticateurs.",
+    "Les os propres du nez se situent entre les processus frontaux des maxillaires.",
+    "L'os lacrymal a un rapport anatomique avec le cornet inférieur.",
+    "L'os ethmoïdal n'a aucun rapport avec l'os lacrymal.",
+    "Les os palatins forment les parois latérales des fosses nasales."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "d52440f201",
+   "n": 40,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Les os suivants participent à la formation de l'orbite :",
+   "options": [
+    "Le cornet moyen.",
+    "Les os propres du nez.",
+    "L'os lacrymal.",
+    "L'os maxillaire.",
+    "L'os sphénoïdal."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "81c701b0cd",
+   "n": 41,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes concernant la mandibule, lesquelles sont vraies ?",
+   "options": [
+    "Elle constitue le seul os mobile de la face.",
+    "Son corps porte les foramens mentonniers.",
+    "L'angle mandibulaire constitue une zone de faiblesse.",
+    "La fracture angulaire peut être responsable d'une anesthésie de la joue.",
+    "Sa symphyse laisse passer le nerf alvéolaire inférieur."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "afda70aba4",
+   "n": 42,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes, lesquelles sont vraies ?",
+   "options": [
+    "Le traumatisme maxillaire peut causer un affaissement de la pommette.",
+    "La fracture du plancher de l'orbite peut causer un trouble de la vision.",
+    "Une fracture mandibulaire ne s'accompagne jamais de limitation de l'ouverture buccale.",
+    "La fracture du ramus mandibulaire peut générer un trouble occlusal.",
+    "Le cornet inférieur participe à la formation de la face."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "c514967792",
+   "n": 43,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes, lesquelles sont vraies ?",
+   "options": [
+    "La fracture du plancher orbitaire peut induire une atteinte du V2.",
+    "Une fracture de l'étage antérieur ne peut pas causer de brèche méningée.",
+    "Une extraction de la « 37 » peut causer un trouble de la sensibilité labiale.",
+    "Une fracture de l'os malaire peut causer un affaissement de la pommette.",
+    "Le massif facial reste peu exposé aux traumatismes."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "3b0498515b",
+   "n": 44,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes, lesquelles sont vraies ?",
+   "options": [
+    "Le nerf alvéolo-dentaire donne des branches pour le muscle digastrique.",
+    "Le nerf lingual donne des rameaux dentaires et gingivaux.",
+    "Le nerf alvéolo-dentaire chemine dans le canal mandibulaire.",
+    "Le nerf alvéolo-dentaire longe le bord antérieur du nerf lingual.",
+    "Le nerf lingual est une branche du nerf mandibulaire (V3)."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
+   ],
+   "qNotes": [
+    {
+     "by": "claude",
+     "anchor": null,
+     "html": "<p>Réponse de Claude.</p>"
+    }
+   ]
+  },
+  {
+   "id": "8c483f3bbd",
+   "n": 45,
+   "topic": "embryo-radio-anatomie",
+   "source": "fmd-atc-um6-2018-embryo-radio-anatomie",
+   "stem": "Parmi les propositions suivantes, lesquelles sont vraies ?",
+   "options": [
+    "La langue est vascularisée par une branche de l'artère carotide externe.",
+    "Le nerf facial est couplé au nerf cochléaire dans le méat auditif interne.",
+    "La sensibilité de la paupière inférieure est assurée par le V.",
+    "Le nerf trijumeau n'intervient pas dans le contrôle des sécrétions nasales.",
+    "Le nerf facial intervient dans le goût par l'intermédiaire de la corde du tympan."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "claude",
+   "c": [
+    "EA-02"
    ],
    "qNotes": [
     {
@@ -31290,7 +33511,8 @@
    "answer": [
     0,
     1,
-    2
+    2,
+    4
    ],
    "key": "claude",
    "c": [
