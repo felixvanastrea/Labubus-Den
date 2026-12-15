@@ -2592,7 +2592,7 @@
 
   // ---------- themes: earned with real study milestones, worn on every device you sign in on ----------
   const THEMES = [
-    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card' },   // gift: true hides it from the list while XMAS_LIVE is off
+    { id: 'xmas', name: 'Christmas', sub: 'A sleigh across the moon, the tree lit, snow on every card', gift: DENT },   // gift: true hides it from the list while XMAS_LIVE is off
     { id: 'gothic', name: 'Constellation gothic', sub: 'Bone ink on charcoal, the stars' },
     { id: 'codex', name: 'Codex', sub: 'Parchment, gold leaf, old masters' },
     { id: 'blood', name: 'Blood moon', sub: 'Crimson, castles and bats' },
@@ -2766,11 +2766,12 @@
     // a theme can be worn once earned (signed in: themes belong to accounts); the Labubu account has them all, and a
     // gift from her brings its themes
     // El Psy Kongroo (the secret code, S.unlocks.psy, synced): every theme, the ones to come and the given ones too
-    const canWear = id => id === 'xmas' ? XMAS_LIVE || vip() || !!window.__xmasTest : id === 'gothic' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
+    const canWear = id => id === 'xmas' ? (DENT ? !!window.__xmasTest : XMAS_LIVE || vip() || !!window.__xmasTest) : id === 'gothic' || vip() || !!giftOf(id) || (member() && (here ? state !== 'off' : true) && (!!S.unlocks.psy || psyElsewhere() || themeGoal(id).done || earnedElsewhere(id)));
     let pv = null;   // a preview running
     // XMAS_LIVE (Abi, 7 December 2026, the same night: "disable the theme for everyone until the bugs are fixed"): false =
     // Christmas is off for everyone but the Labubu account (to check the fixes); whoever was switched goes back to their default.
-    const XMAS_LIVE = true;
+    // The dental page (Abi, 15 December 2026: "put the normal gothic theme for them"): no Christmas there, gothic by default.
+    const XMAS_LIVE = !DENT;
     // Christmas is the default look (Abi, 7 December 2026), and everyone was switched to it once: on this device
     // (XMAS_ONCE '1'), then on the account too the first time it loads ('2'). The other themes stay a tap away.
     // Automated browsers (the tests) keep the constellation gothic unless window.__xmasTest is set.

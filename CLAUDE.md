@@ -700,6 +700,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
     `src/tests/fr_crawl.js` walks the dental page's screens and prints what's still English (`window.__frMiss`): run it after
     adding a feature. `<html lang="fr">` on that page.
   - Fixed on the way: exam mode bounced back home on any page with no quest (`renderExam`: only a quest exam needs one).
+- 15 December 2026 (Abi: "put the normal gothic theme for them"): no Christmas on the dental page. `XMAS_LIVE = !DENT`, `canWear('xmas')`
+  is false there (the Labubu account too; only `window.__xmasTest`), and the theme list hides it (`gift: DENT`). A saved `xmas`
+  look falls back to the gothic there; medicine pages are unchanged.
 
 ## Weak spots: taken out (Abi, 21 November 2026)
 
