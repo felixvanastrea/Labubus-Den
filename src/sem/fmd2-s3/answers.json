@@ -1,1173 +1,2955 @@
 {
- "MR1": {
+ "OR1": {
   "key": "CE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 1
  },
- "MR2": {
+ "OR2": {
   "key": "BD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 2
  },
- "MR3": {
+ "OR3": {
   "key": "ABC",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 3
  },
- "MR4": {
+ "OR4": {
   "key": "ACDE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 4
  },
- "MR5": {
+ "OR5": {
   "key": "ABC",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 5
  },
- "MR6": {
+ "OR6": {
   "key": "BD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 6
  },
- "MR7": {
+ "OR7": {
   "key": "ACE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 7
  },
- "MR8": {
+ "OR8": {
   "key": "B",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 8,
   "flag": "\"can remove\": only the sealed amalgam B highlighted; D (leaking, secondary caries) looks like the indication"
  },
- "MR9": {
+ "OR9": {
   "key": "BCD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 9
  },
- "MR10": {
+ "OR10": {
   "key": "AE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 10
  },
- "MR11": {
+ "OR11": {
   "key": "BD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 11
  },
- "MR12": {
+ "OR12": {
   "key": "ACD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 12
  },
- "MR13": {
+ "OR13": {
   "key": "BCE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 13
  },
- "MR14": {
+ "OR14": {
   "key": "AD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 14
  },
- "MR15": {
+ "OR15": {
   "key": "BCDE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 15
  },
- "MR16": {
+ "OR16": {
   "key": "AE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 16
  },
- "MR17": {
+ "OR17": {
   "key": "BCD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 17
  },
- "MR18": {
+ "OR18": {
   "key": "AC",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 18
  },
- "MR19": {
+ "OR19": {
   "key": "CDE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 19
  },
- "MR20": {
+ "OR20": {
   "key": "E",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 20,
   "flag": "corrector wrote \"?\"; the 2024 Hassan II copy keys D"
  },
- "MR21": {
+ "PF1": {
   "key": "E",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 21
  },
- "MR22": {
+ "PF2": {
   "key": "ACD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 22
  },
- "MR23": {
+ "PF3": {
   "key": "E",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 23
  },
- "MR24": {
+ "PF4": {
   "key": "C",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 24
  },
- "MR25": {
+ "PF5": {
   "key": "BDE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 25
  },
- "MR26": {
+ "PF6": {
   "key": "E",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 26
  },
- "MR27": {
+ "PF7": {
   "key": "ABE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 27
  },
- "MR28": {
+ "PF8": {
   "key": "D",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 28
  },
- "MR29": {
+ "PF9": {
   "key": "CD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 29
  },
- "MR30": {
+ "PF10": {
   "key": "E",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 30
  },
- "MR31": {
+ "PF11": {
   "key": "BE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 31
  },
- "MR32": {
+ "PF12": {
   "key": "ABD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 32
  },
- "MR33": {
+ "PF13": {
   "key": "ABC",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 33
  },
- "MR34": {
+ "PF14": {
   "key": "A",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 34,
   "flag": "A highlighted (a form of plaster): the transus β is titanium's allotropic temperature, B E"
  },
- "MR35": {
+ "PF15": {
   "key": "D",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 35
  },
- "MR36": {
+ "PF16": {
   "key": "C",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 36
  },
- "MR37": {
+ "PF17": {
   "key": "ABC",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 37
  },
- "MR38": {
+ "PF18": {
   "key": "CD",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 38
  },
- "MR39": {
+ "PF19": {
   "key": "ABCE",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 39
  },
- "MR40": {
+ "PF20": {
   "key": "AB",
   "by": "corr",
   "set": "um6-2022-01",
   "n": 40
  },
- "MR41": {
+ "PF21": {
   "key": "ADE",
   "by": "corr",
   "set": "um6-cc",
   "n": 1
  },
- "MR42": {
+ "PF22": {
   "key": "BCDE",
   "by": "corr",
   "set": "um6-cc",
   "n": 2
  },
- "MR43": {
+ "PF23": {
   "key": "AB",
   "by": "corr",
   "set": "um6-cc",
   "n": 3
  },
- "MR44": {
+ "PF24": {
   "key": "CDE",
   "by": "corr",
   "set": "um6-cc",
   "n": 4
  },
- "MR45": {
+ "OR21": {
   "key": "AC",
   "by": "corr",
   "set": "um6-cc",
   "n": 5
  },
- "MR46": {
+ "OR22": {
   "key": "ACE",
   "by": "corr",
   "set": "um6-cc",
   "n": 6
  },
- "MR47": {
+ "OR23": {
   "key": "ADE",
   "by": "corr",
   "set": "um6-cc",
   "n": 7
  },
- "MR48": {
+ "OR24": {
   "key": "ABE",
   "by": "corr",
   "set": "um6-cc",
   "n": 8
  },
- "MR49": {
+ "OR25": {
   "key": "ABDE",
   "by": "corr",
   "set": "um6-cc",
   "n": 9
  },
- "MR50": {
+ "OR26": {
   "key": "AC",
   "by": "corr",
   "set": "um6-cc",
   "n": 10
  },
- "MR51": {
+ "PT1": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 1
+ },
+ "PT2": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 2
+ },
+ "PT3": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 3
+ },
+ "PT4": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 4
+ },
+ "PT5": {
+  "key": "E",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 5
+ },
+ "PT6": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 6
+ },
+ "PT7": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 7
+ },
+ "PT8": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 8
+ },
+ "PT9": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 9
+ },
+ "PT10": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 10
+ },
+ "PT11": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 11
+ },
+ "PT12": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 12
+ },
+ "PT13": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 13
+ },
+ "PT14": {
+  "key": "CD",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 14
+ },
+ "PT15": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 15
+ },
+ "PT16": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 16
+ },
+ "PT17": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 17
+ },
+ "PT18": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 18
+ },
+ "PT19": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 19
+ },
+ "PT20": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-um6-2018",
+  "n": 20
+ },
+ "OR27": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 1
  },
- "MR52": {
+ "OR28": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 2
  },
- "MR53": {
+ "OR29": {
   "key": "E",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 3
  },
- "MR54": {
+ "OR30": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 4
  },
- "MR55": {
+ "OR31": {
   "key": "AB",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 5
  },
- "MR56": {
+ "OR32": {
   "key": "CE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 6
  },
- "MR57": {
+ "OR33": {
   "key": "BCE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 7
  },
- "MR58": {
+ "OR34": {
   "key": "DE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 8
  },
- "MR59": {
+ "OR35": {
   "key": "BD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 9
  },
- "MR60": {
+ "OR36": {
   "key": "ACE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 10
  },
- "MR61": {
+ "OR37": {
   "key": "BCE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 11
  },
- "MR62": {
+ "OR38": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 12
  },
- "MR63": {
+ "OR39": {
   "key": "ABCD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 13
  },
- "MR64": {
+ "OR40": {
   "key": "BCD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 14
  },
- "MR65": {
+ "OR41": {
   "key": "ABDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 15
  },
- "MR66": {
+ "OR42": {
   "key": "CD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 16
  },
- "MR67": {
+ "OR43": {
   "key": "ABD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 17
  },
- "MR68": {
+ "OR44": {
   "key": "BDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 18
  },
- "MR69": {
+ "OR45": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 19
  },
- "MR70": {
+ "OR46": {
   "key": "BCE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 20
  },
- "MR71": {
+ "PF25": {
   "key": "",
   "by": "none",
   "set": "mrr-2025-01",
   "n": 21,
   "flag": "B ticked, C circled: unclear, check plâtres deck"
  },
- "MR72": {
+ "PF26": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 22
  },
- "MR73": {
+ "PF27": {
   "key": "AB",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 23
  },
- "MR74": {
+ "PF28": {
   "key": "BCE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 24
  },
- "MR75": {
+ "PF29": {
   "key": "CE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 25
  },
- "MR76": {
+ "PF30": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 26
  },
- "MR77": {
+ "PF31": {
   "key": "BCD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 27
  },
- "MR78": {
+ "PF32": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 28
  },
- "MR79": {
+ "PF33": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 29,
   "flag": "E faint"
  },
- "MR80": {
+ "PF34": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 30,
   "flag": ""
  },
- "MR81": {
+ "PF35": {
   "key": "CE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 31
  },
- "MR82": {
+ "PF36": {
   "key": "C",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 32
  },
- "MR83": {
+ "PF37": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 33
  },
- "MR84": {
+ "PF38": {
   "key": "A",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 34
  },
- "MR85": {
+ "PF39": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 35
  },
- "MR86": {
+ "PF40": {
   "key": "DE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 36
  },
- "MR87": {
+ "PF41": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 37
  },
- "MR88": {
+ "PF42": {
   "key": "C",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 38
  },
- "MR89": {
+ "PF43": {
   "key": "D",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 39
  },
- "MR90": {
+ "PF44": {
   "key": "ACE",
   "by": "corr",
   "set": "mrr-2025-01",
   "n": 40
  },
- "MR91": {
+ "OR47": {
   "key": "ADE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 1
  },
- "MR92": {
+ "OR48": {
   "key": "ABD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 2
  },
- "MR93": {
+ "OR49": {
   "key": "ABD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 3,
   "flag": "blue reads ABD, red X on A B C; D \"la patiente allaite\" reads odd: verify"
  },
- "MR94": {
+ "OR50": {
   "key": "CDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 4
  },
- "MR95": {
+ "OR51": {
   "key": "AB",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 5
  },
- "MR96": {
+ "OR52": {
   "key": "AE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 6
  },
- "MR97": {
+ "OR53": {
   "key": "C",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 7
  },
- "MR98": {
+ "OR54": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 8
  },
- "MR99": {
+ "OR55": {
   "key": "ABCE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 9
  },
- "MR100": {
+ "OR56": {
   "key": "ABCD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 10
  },
- "MR101": {
+ "OR57": {
   "key": "ADE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 11
  },
- "MR102": {
+ "OR58": {
   "key": "BC",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 12
  },
- "MR103": {
+ "OR59": {
   "key": "BDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 13
  },
- "MR104": {
+ "OR60": {
   "key": "A",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 14,
   "flag": "blue A only; Portland cement is a calcium silicate too: verify"
  },
- "MR105": {
+ "OR61": {
   "key": "BCDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 15
  },
- "MR106": {
+ "OR62": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 16
  },
- "MR107": {
+ "OR63": {
   "key": "CDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 17,
   "flag": "blue CDE leaves out tricalcium silicate (A) and keeps zinc oxide (D): looks wrong, verify on deck"
  },
- "MR108": {
+ "OR64": {
   "key": "ABE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 18
  },
- "MR109": {
+ "OR65": {
   "key": "BD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 19,
   "flag": "D (under composites) looks wrong (eugenol inhibits resin setting), E (under amalgams) right: verify"
  },
- "MR110": {
+ "OR66": {
   "key": "BDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 20
  },
- "MR111": {
+ "PF45": {
   "key": "E",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 21
  },
- "MR112": {
+ "PF46": {
   "key": "A",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 22
  },
- "MR113": {
+ "PF47": {
   "key": "ABC",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 23
  },
- "MR114": {
+ "PF48": {
   "key": "BCDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 24
  },
- "MR115": {
+ "PF49": {
   "key": "ABDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 25
  },
- "MR116": {
+ "PF50": {
   "key": "CE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 26
  },
- "MR117": {
+ "PF51": {
   "key": "C",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 27
  },
- "MR118": {
+ "PF52": {
   "key": "A",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 28,
   "flag": "blue A (plâtre), but silica (D) gives the thermal expansion (Jan 2025 Q29 keys C): likely D, verify on revêtements deck"
  },
- "MR119": {
+ "PF53": {
   "key": "BCE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 29
  },
- "MR120": {
+ "PF54": {
   "key": "",
   "by": "none",
   "set": "mrr-2024-06",
   "n": 30,
   "flag": "blue \"?\"; red X on A, B, C"
  },
- "MR121": {
+ "PF55": {
   "key": "ABCDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 31
  },
- "MR122": {
+ "PF56": {
   "key": "C",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 32
  },
- "MR123": {
+ "PF57": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 33,
   "flag": "B (2 allotropic forms) looks true for titanium: verify"
  },
- "MR124": {
+ "PF58": {
   "key": "A",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 34
  },
- "MR125": {
+ "PF59": {
   "key": "ABCD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 35,
   "flag": "zinc as a main constituent of precious alloys looks wrong: verify"
  },
- "MR126": {
+ "PF60": {
   "key": "AC",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 36
  },
- "MR127": {
+ "PF61": {
   "key": "ABCD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 37,
   "flag": "E (allergies) left out though red X has it: verify"
  },
- "MR128": {
+ "PF62": {
   "key": "AC",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 38
  },
- "MR129": {
+ "PF63": {
   "key": "CD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 39,
   "flag": "blue \"? CD\"; methyl methacrylate (B) is the classic one: verify"
  },
- "MR130": {
+ "PF64": {
   "key": "CD",
   "by": "corr",
   "set": "mrr-2024-06",
   "n": 40
  },
- "MR131": {
+ "OR67": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 1
  },
- "MR132": {
+ "OR68": {
   "key": "CDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 2
  },
- "MR133": {
+ "OR69": {
   "key": "ABC",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 3
  },
- "MR134": {
+ "OR70": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 4
  },
- "MR135": {
+ "OR71": {
   "key": "AC",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 5
  },
- "MR136": {
+ "OR72": {
   "key": "ABDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 6
  },
- "MR137": {
+ "OR73": {
   "key": "BDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 7,
   "flag": "X on D (an indication to redo, not a contra-indication); circles B E"
  },
- "MR138": {
+ "OR74": {
   "key": "BCE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 8
  },
- "MR139": {
+ "OR75": {
   "key": "BCDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 9
  },
- "MR140": {
+ "OR76": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 10
  },
- "MR141": {
+ "OR77": {
   "key": "ACD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 11
  },
- "MR142": {
+ "OR78": {
   "key": "CDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 12,
   "flag": "C: ZOE softer than Ca(OH)2? circles D E"
  },
- "MR143": {
+ "OR79": {
   "key": "ADE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 13
  },
- "MR144": {
+ "OR80": {
   "key": "AD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 14
  },
- "MR145": {
+ "OR81": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 15,
   "flag": "circles only, no X; A doubtful (MTA radio-opacity)"
  },
- "MR146": {
+ "OR82": {
   "key": "D",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 16
  },
- "MR147": {
+ "OR83": {
   "key": "ACE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 17
  },
- "MR148": {
+ "OR84": {
   "key": "AD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 18
  },
- "MR149": {
+ "OR85": {
   "key": "ACDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 19,
   "flag": "X on D E only; ticks on A C"
  },
- "MR150": {
+ "OR86": {
   "key": "BCD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 20
  },
- "MR151": {
+ "PF65": {
   "key": "CDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 21
  },
- "MR152": {
+ "PF66": {
   "key": "BCDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 22
  },
- "MR153": {
+ "PF67": {
   "key": "E",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 23
  },
- "MR154": {
+ "PF68": {
   "key": "B",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 24
  },
- "MR155": {
+ "PF69": {
   "key": "BD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 25
  },
- "MR156": {
+ "PF70": {
   "key": "ABD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 26
  },
- "MR157": {
+ "PF71": {
   "key": "D",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 27
  },
- "MR158": {
+ "PF72": {
   "key": "BDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 28
  },
- "MR159": {
+ "PF73": {
   "key": "ABDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 29
  },
- "MR160": {
+ "PF74": {
   "key": "ABCD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 30,
   "flag": "E circled, not crossed; phosphate-bonded investments do expand thermally"
  },
- "MR161": {
+ "PF75": {
   "key": "ABDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 31
  },
- "MR162": {
+ "PF76": {
   "key": "BC",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 32
  },
- "MR163": {
+ "PF77": {
   "key": "BCD",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 33
  },
- "MR164": {
+ "PF78": {
   "key": "A",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 34
  },
- "MR165": {
+ "PF79": {
   "key": "ABC",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 35,
   "flag": "\"chat Gpt\" written beside it"
  },
- "MR166": {
+ "PF80": {
   "key": "ABC",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 36,
   "flag": "revêtements are no impression material; circle on D"
  },
- "MR167": {
+ "PF81": {
   "key": "ABCDE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 37
  },
- "MR168": {
+ "PF82": {
   "key": "AC",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 38
  },
- "MR169": {
+ "PF83": {
   "key": "AE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 39
  },
- "MR170": {
+ "PF84": {
   "key": "CE",
   "by": "corr",
   "set": "mrr-2024-01",
   "n": 40
  },
- "OR1": {
+ "OR87": {
   "key": "BC",
   "by": "corr",
   "set": "or-2025-01",
   "n": 1
  },
- "OR2": {
+ "OR88": {
   "key": "ABD",
   "by": "corr",
   "set": "or-2025-01",
   "n": 2
  },
- "OR3": {
+ "OR89": {
   "key": "AD",
   "by": "corr",
   "set": "or-2025-01",
   "n": 3
  },
- "OR4": {
+ "OR90": {
   "key": "ACE",
   "by": "corr",
   "set": "or-2025-01",
   "n": 4
  },
- "OR5": {
+ "OR91": {
   "key": "ABD",
   "by": "corr",
   "set": "or-2025-01",
   "n": 5
  },
- "OR6": {
+ "OR92": {
   "key": "D",
   "by": "corr",
   "set": "or-2025-01",
   "n": 6,
   "flag": "only D marked; A (3 sites, 5 stades) looks true too: check SiSta lecture"
  },
- "OR7": {
+ "OR93": {
   "key": "",
   "by": "none",
   "set": "or-2025-01",
   "n": 7,
   "flag": "nothing marked, only underlines"
  },
- "OR8": {
+ "OR94": {
   "key": "ADE",
   "by": "corr",
   "set": "or-2025-01",
   "n": 8
  },
- "OR9": {
+ "OR95": {
   "key": "",
   "by": "none",
   "set": "or-2025-01",
   "n": 9,
   "flag": "\"1\" and \"?\" scribbles, unclear"
  },
- "OR10": {
+ "OR96": {
   "key": "C",
   "by": "corr",
   "set": "or-2025-01",
   "n": 10,
   "flag": "only C marked; D/E underlined"
  },
- "OR11": {
+ "OR97": {
   "key": "ABCD",
   "by": "corr",
   "set": "or-2025-01",
   "n": 11
  },
- "OR12": {
+ "OR98": {
   "key": "ABDE",
   "by": "corr",
   "set": "or-2025-01",
   "n": 12
  },
- "OR13": {
+ "OR99": {
   "key": "",
   "by": "none",
   "set": "or-2025-01",
   "n": 13,
   "flag": "only underlines"
  },
- "OR14": {
+ "OR100": {
   "key": "AC",
   "by": "corr",
   "set": "or-2025-01",
   "n": 14
  },
- "OR15": {
+ "OR101": {
   "key": "",
   "by": "none",
   "set": "or-2025-01",
   "n": 15,
   "flag": "only underlines"
  },
- "OR16": {
+ "OR102": {
   "key": "CE",
   "by": "corr",
   "set": "or-2025-01",
   "n": 16
  },
- "OR17": {
+ "OR103": {
   "key": "BCDE",
   "by": "corr",
   "set": "or-2025-01",
   "n": 17
  },
- "OR18": {
+ "OR104": {
   "key": "",
   "by": "none",
   "set": "or-2025-01",
   "n": 18,
   "flag": "bracket over B..D roughly"
  },
- "OR19": {
+ "OR105": {
   "key": "",
   "by": "none",
   "set": "or-2025-01",
   "n": 19,
   "flag": ""
  },
- "OR20": {
+ "OR106": {
   "key": "BD",
   "by": "corr",
   "set": "or-2025-01",
   "n": 20
+ },
+ "PT21": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 1
+ },
+ "PT22": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 2
+ },
+ "PT23": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 3
+ },
+ "PT24": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 4
+ },
+ "PT25": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 5
+ },
+ "PT26": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 6
+ },
+ "PT27": {
+  "key": "B",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 7
+ },
+ "PT28": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 8
+ },
+ "PT29": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 9
+ },
+ "PT30": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 10
+ },
+ "PT31": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 11
+ },
+ "PT32": {
+  "key": "AC",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 12
+ },
+ "PT33": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 13
+ },
+ "PT34": {
+  "key": "BE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 14
+ },
+ "PT35": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 15
+ },
+ "PT36": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 16
+ },
+ "PT37": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 17
+ },
+ "PT38": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 18
+ },
+ "PT39": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 19
+ },
+ "PT40": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "eco-2024-01",
+  "n": 20
+ },
+ "PT41": {
+  "key": "BCDE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 1
+ },
+ "PT42": {
+  "key": "ABCDE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 2
+ },
+ "PT43": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 3
+ },
+ "PT44": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 4
+ },
+ "PT45": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 5
+ },
+ "PT46": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 6
+ },
+ "PT47": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 7
+ },
+ "PT48": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 8
+ },
+ "PT49": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 9
+ },
+ "PT50": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 10
+ },
+ "PT51": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 11
+ },
+ "PT52": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 12
+ },
+ "PT53": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 13
+ },
+ "PT54": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 14
+ },
+ "PT55": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 15
+ },
+ "PT56": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 16
+ },
+ "PT57": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 17
+ },
+ "PT58": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 18
+ },
+ "PT59": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 19
+ },
+ "PT60": {
+  "key": "AE",
+  "by": "claude",
+  "set": "eco-2026-01",
+  "n": 20
+ },
+ "PT61": {
+  "key": "BCDE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 1
+ },
+ "PT62": {
+  "key": "ABCDE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 2
+ },
+ "PT63": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 3
+ },
+ "PT64": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 4
+ },
+ "PT65": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 5
+ },
+ "PT66": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 6
+ },
+ "PT67": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 7
+ },
+ "PT68": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 8
+ },
+ "PT69": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 9
+ },
+ "PT70": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 10
+ },
+ "PT71": {
+  "key": "D",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 11
+ },
+ "PT72": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 12
+ },
+ "PT73": {
+  "key": "BC",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 13
+ },
+ "PT74": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 14
+ },
+ "PT75": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 15
+ },
+ "PT76": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 16
+ },
+ "PT77": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 17
+ },
+ "PT78": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 18
+ },
+ "PT79": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 19
+ },
+ "PT80": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "eco-2023-01",
+  "n": 20
+ },
+ "PT81": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 1
+ },
+ "PT82": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 2
+ },
+ "PT83": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 3
+ },
+ "PT84": {
+  "key": "CE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 4
+ },
+ "PT85": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 5
+ },
+ "PT86": {
+  "key": "BE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 6
+ },
+ "PT87": {
+  "key": "B",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 7
+ },
+ "PT88": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 8
+ },
+ "PT89": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 9
+ },
+ "PT90": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 10
+ },
+ "PT91": {
+  "key": "AE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 11
+ },
+ "PT92": {
+  "key": "AC",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 12
+ },
+ "PT93": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 13
+ },
+ "PT94": {
+  "key": "BE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 14
+ },
+ "PT95": {
+  "key": "AB",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 15
+ },
+ "PT96": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 16
+ },
+ "PT97": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 17
+ },
+ "PT98": {
+  "key": "AD",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 18
+ },
+ "PT99": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 19
+ },
+ "PT100": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "eco-2022-01",
+  "n": 20
+ },
+ "OR107": {
+  "key": "AC",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 1
+ },
+ "OR108": {
+  "key": "BD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 2
+ },
+ "OR109": {
+  "key": "CD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 3
+ },
+ "OR110": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 4
+ },
+ "OR111": {
+  "key": "B",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 5
+ },
+ "OR112": {
+  "key": "BE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 6
+ },
+ "OR113": {
+  "key": "ABDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 7
+ },
+ "OR114": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 8
+ },
+ "OR115": {
+  "key": "CE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 9
+ },
+ "OR116": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 10
+ },
+ "OR117": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 11
+ },
+ "OR118": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 12
+ },
+ "OR119": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 13
+ },
+ "OR120": {
+  "key": "B",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 14
+ },
+ "OR121": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 15
+ },
+ "OR122": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 16
+ },
+ "OR123": {
+  "key": "ADE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 17
+ },
+ "OR124": {
+  "key": "BCDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 18
+ },
+ "OR125": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 19
+ },
+ "OR126": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 20
+ },
+ "OR127": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 21
+ },
+ "OR128": {
+  "key": "CE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 22
+ },
+ "OR129": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 23
+ },
+ "OR130": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 24
+ },
+ "OR131": {
+  "key": "DE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 25
+ },
+ "OR132": {
+  "key": "D",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 26
+ },
+ "OR133": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 27
+ },
+ "OR134": {
+  "key": "AC",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 28
+ },
+ "OR135": {
+  "key": "D",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 29
+ },
+ "OR136": {
+  "key": "ABCE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 30
+ },
+ "OR137": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 31
+ },
+ "OR138": {
+  "key": "ADE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 32
+ },
+ "OR139": {
+  "key": "D",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 33
+ },
+ "OR140": {
+  "key": "C",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 34
+ },
+ "OR141": {
+  "key": "ACDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 35
+ },
+ "OR142": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 36
+ },
+ "OR143": {
+  "key": "ACDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 37
+ },
+ "OR144": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 38
+ },
+ "OR145": {
+  "key": "CE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 39
+ },
+ "OR146": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "or-2026-01",
+  "n": 40
+ },
+ "PF85": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 1
+ },
+ "PF86": {
+  "key": "D",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 2
+ },
+ "PF87": {
+  "key": "",
+  "by": "none",
+  "set": "pf-2026-01",
+  "n": 3
+ },
+ "PF88": {
+  "key": "D",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 4
+ },
+ "PF89": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 5
+ },
+ "PF90": {
+  "key": "",
+  "by": "none",
+  "set": "pf-2026-01",
+  "n": 6
+ },
+ "PF91": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 7
+ },
+ "PF92": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 8
+ },
+ "PF93": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 9
+ },
+ "PF94": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 10
+ },
+ "PF95": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 11
+ },
+ "PF96": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 12
+ },
+ "PF97": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 13
+ },
+ "PF98": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 14
+ },
+ "PF99": {
+  "key": "CE",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 15
+ },
+ "PF100": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 16
+ },
+ "PF101": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 17
+ },
+ "PF102": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 18
+ },
+ "PF103": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 19
+ },
+ "PF104": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 20
+ },
+ "PF105": {
+  "key": "ACDE",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 21
+ },
+ "PF106": {
+  "key": "AB",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 22
+ },
+ "PF107": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 23
+ },
+ "PF108": {
+  "key": "DE",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 24
+ },
+ "PF109": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 25
+ },
+ "PF110": {
+  "key": "C",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 26
+ },
+ "PF111": {
+  "key": "A",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 27
+ },
+ "PF112": {
+  "key": "",
+  "by": "none",
+  "set": "pf-2026-01",
+  "n": 28
+ },
+ "PF113": {
+  "key": "D",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 29
+ },
+ "PF114": {
+  "key": "BC",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 30
+ },
+ "PF115": {
+  "key": "A",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 31
+ },
+ "PF116": {
+  "key": "ABDE",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 32
+ },
+ "PF117": {
+  "key": "A",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 33
+ },
+ "PF118": {
+  "key": "D",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 34
+ },
+ "PF119": {
+  "key": "AD",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 35
+ },
+ "PF120": {
+  "key": "A",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 36
+ },
+ "PF121": {
+  "key": "D",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 37
+ },
+ "PF122": {
+  "key": "B",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 38
+ },
+ "PF123": {
+  "key": "D",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 39
+ },
+ "PF124": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "pf-2026-01",
+  "n": 40
+ },
+ "HP1": {
+  "key": "AE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 1
+ },
+ "HP2": {
+  "key": "CD",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 2
+ },
+ "HP3": {
+  "key": "C",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 3
+ },
+ "HP4": {
+  "key": "AD",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 4
+ },
+ "HP5": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 5
+ },
+ "HP6": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 6
+ },
+ "HP7": {
+  "key": "B",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 7
+ },
+ "HP8": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 8
+ },
+ "HP9": {
+  "key": "BE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 9
+ },
+ "HP10": {
+  "key": "CD",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 10
+ },
+ "HP11": {
+  "key": "ADE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 11
+ },
+ "HP12": {
+  "key": "AC",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 12
+ },
+ "HP13": {
+  "key": "B",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 13
+ },
+ "HP14": {
+  "key": "BE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 14
+ },
+ "HP15": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 15
+ },
+ "HP16": {
+  "key": "D",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 16
+ },
+ "HP17": {
+  "key": "BCDE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 17
+ },
+ "HP18": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 18
+ },
+ "HP19": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 19
+ },
+ "HP20": {
+  "key": "D",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 20
+ },
+ "HP21": {
+  "key": "A",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 21
+ },
+ "HP22": {
+  "key": "BD",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 22
+ },
+ "HP23": {
+  "key": "AC",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 23
+ },
+ "HP24": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 24
+ },
+ "HP25": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 25
+ },
+ "HP26": {
+  "key": "BE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 26
+ },
+ "HP27": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "he-2025-01",
+  "n": 27
+ },
+ "HP28": {
+  "key": "C",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 1
+ },
+ "HP29": {
+  "key": "C",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 2
+ },
+ "HP30": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 3
+ },
+ "HP31": {
+  "key": "C",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 4
+ },
+ "HP32": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 5
+ },
+ "HP33": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 6
+ },
+ "HP34": {
+  "key": "AB",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 7
+ },
+ "HP35": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 8
+ },
+ "HP36": {
+  "key": "BD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 9
+ },
+ "HP37": {
+  "key": "BD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 10
+ },
+ "HP38": {
+  "key": "CD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 11
+ },
+ "HP39": {
+  "key": "AC",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 12
+ },
+ "HP40": {
+  "key": "AD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 13
+ },
+ "HP41": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 14
+ },
+ "HP42": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 15
+ },
+ "HP43": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 16
+ },
+ "HP44": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 17
+ },
+ "HP45": {
+  "key": "AD",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 18
+ },
+ "HP46": {
+  "key": "BC",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 19
+ },
+ "HP47": {
+  "key": "B",
+  "by": "claude",
+  "set": "ph-2026-01",
+  "n": 20
+ },
+ "HP48": {
+  "key": "BCDE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 1
+ },
+ "HP49": {
+  "key": "AB",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 2
+ },
+ "HP50": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 3
+ },
+ "HP51": {
+  "key": "BC",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 4
+ },
+ "HP52": {
+  "key": "BD",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 5
+ },
+ "HP53": {
+  "key": "BE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 6
+ },
+ "HP54": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 7
+ },
+ "HP55": {
+  "key": "ABCDE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 8
+ },
+ "HP56": {
+  "key": "C",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 9
+ },
+ "HP57": {
+  "key": "D",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 10
+ },
+ "HP58": {
+  "key": "",
+  "by": "none",
+  "set": "oc-2026-01",
+  "n": 11
+ },
+ "HP59": {
+  "key": "ABDE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 12
+ },
+ "HP60": {
+  "key": "B",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 13
+ },
+ "HP61": {
+  "key": "D",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 14
+ },
+ "HP62": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 15
+ },
+ "HP63": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 16
+ },
+ "HP64": {
+  "key": "DE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 17
+ },
+ "HP65": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 18
+ },
+ "HP66": {
+  "key": "D",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 19
+ },
+ "HP67": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 20
+ },
+ "HP68": {
+  "key": "ADE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 21
+ },
+ "HP69": {
+  "key": "BE",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 22
+ },
+ "HP70": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 23
+ },
+ "HP71": {
+  "key": "",
+  "by": "none",
+  "set": "oc-2026-01",
+  "n": 24
+ },
+ "HP72": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "oc-2026-01",
+  "n": 25
+ },
+ "PT101": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 1
+ },
+ "PT102": {
+  "key": "AE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 2
+ },
+ "PT103": {
+  "key": "ACDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 3
+ },
+ "PT104": {
+  "key": "CE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 4
+ },
+ "PT105": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 5
+ },
+ "PT106": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 6
+ },
+ "PT107": {
+  "key": "BE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 7
+ },
+ "PT108": {
+  "key": "ABDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 8
+ },
+ "PT109": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 9
+ },
+ "PT110": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 10
+ },
+ "PT111": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 11
+ },
+ "PT112": {
+  "key": "ABCDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 12
+ },
+ "PT113": {
+  "key": "ABD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 13
+ },
+ "PT114": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 14
+ },
+ "PT115": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 15
+ },
+ "PT116": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 16
+ },
+ "PT117": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 17
+ },
+ "PT118": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 18
+ },
+ "PT119": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 19
+ },
+ "PT120": {
+  "key": "BD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 20
+ },
+ "PT121": {
+  "key": "ABE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 21
+ },
+ "PT122": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 22
+ },
+ "PT123": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 23
+ },
+ "PT124": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 24
+ },
+ "PT125": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 25
+ },
+ "PT126": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 26
+ },
+ "PT127": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 27
+ },
+ "PT128": {
+  "key": "BC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 28
+ },
+ "PT129": {
+  "key": "BC",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 29
+ },
+ "PT130": {
+  "key": "ACE",
+  "by": "claude",
+  "set": "pt-2026-01",
+  "n": 30
+ },
+ "IM1": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 1
+ },
+ "IM2": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 2
+ },
+ "IM3": {
+  "key": "AE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 3
+ },
+ "IM4": {
+  "key": "BCE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 4
+ },
+ "IM5": {
+  "key": "ACD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 5
+ },
+ "IM6": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 6
+ },
+ "IM7": {
+  "key": "ABCD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 7
+ },
+ "IM8": {
+  "key": "ABC",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 8
+ },
+ "IM9": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 9
+ },
+ "IM10": {
+  "key": "CDE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 10
+ },
+ "IM11": {
+  "key": "ABCDE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 11
+ },
+ "IM12": {
+  "key": "ABCE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 12
+ },
+ "IM13": {
+  "key": "BDE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 13
+ },
+ "IM14": {
+  "key": "BCD",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 14
+ },
+ "IM15": {
+  "key": "ABCE",
+  "by": "claude",
+  "set": "rx-2021-05",
+  "n": 15
  }
 }

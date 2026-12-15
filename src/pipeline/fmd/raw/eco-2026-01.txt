@@ -1,0 +1,121 @@
+# FMD Hassan II · Examen S3 janvier 2026 · Écosystème oral (Pr Rochd)
+1 Le biofilm dentaire :
+A Il se forme uniquement sur l'émail.
+B Il contient une partie appelée matrice.
+C Il contient des bactéries mortes.
+D Il contient des bactéries vivantes.
+E La PAE fait partie du biofilm dentaire.
+2 Lesquels de ces facteurs influencent la croissance et la composition bactérienne buccale ?
+A Le système immunitaire.
+B Le pH.
+C Le régime alimentaire.
+D Le potentiel redox.
+E La présence de prothèses et/ou de restaurations.
+3 Le biofilm :
+A L'unité de base du biofilm est la cellule bactérienne.
+B L'unité de base du biofilm est la microcolonie.
+C Dans la nature, la grande majorité des bactéries est sous forme de biofilm.
+D Dans la nature, la grande majorité des bactéries sont à l'état planctonique.
+E Une microcolonie est un amas de bactéries de même genre mais d'espèces différentes.
+4 La ou lesquelles de ces propositions maintiennent l'équilibre sain de l'écosystème oral ?
+A L'hygiène bucco-dentaire.
+B Un système immunitaire défaillant.
+C Un traitement antibiotique.
+D Un système immunitaire efficace.
+E Une utilisation régulière sur une longue période de bain de bouche.
+5 Le potentiel redox :
+A En aérobiose, il est positif.
+B En anaérobiose, il est négatif.
+C La pression partielle en oxygène peut tomber à -1 voire -2 % dans les poches parodontales.
+D À la surface de l'émail dentaire, le potentiel redox = -300 mV.
+E Dans les poches parodontales, le potentiel redox = +200 mV.
+6 La ou lesquelles de ces bactéries ont besoin de CO2 pour leur croissance ?
+A Prevotella intermedia.
+B Porphyromonas gingivalis.
+C Capnocytophaga sp.
+D Tannerella forsythia.
+E Aggregatibacter actinomycetemcomitans.
+7 La ou lesquelles de ces bactéries sont anaérobies strictes ?
+A Streptococcus mutans.
+B Porphyromonas gingivalis.
+C Fusobacterium sp.
+D Capnocytophaga sp.
+E Prevotella intermedia.
+8 Parmi les bactéries suivantes, lesquelles peuvent causer l'halitose ?
+A Peptostreptococcus.
+B Escherichia coli.
+C Prevotella.
+D Porphyromonas.
+E Streptococcus salivarius.
+9 Parodontite vs parodonte sain :
+A Le parodonte sain ne contient pas de bactéries anaérobies.
+B Il n'y a pas de bactéries pathogènes dans le parodonte sain.
+C Il y a des bactéries pathogènes dans le parodonte sain.
+D Les 2 contiennent des bactéries pathogènes mais à des % différents.
+E Le % des bactéries anaérobies est plus grand dans le cas de parodontite.
+10 L'halitose peut avoir d'autres causes que des parodontopathies, qui sont :
+A Des rétentions interdentaires.
+B Une infection digestive.
+C Une infection pulmonaire.
+D Une surcharge linguale.
+E L'utilisation du fil dentaire.
+11 Le brossage :
+A Peut être remplacé par un rinçage avec un bain de bouche.
+B Augmente la migration des leucocytes dans la gouttière gingivale.
+C Fait partie du système immunitaire.
+D Fait partie de l'hygiène bucco-dentaire.
+E Se nettoyer les dents avec les doigts de la main est aussi efficace qu'une brosse à dents.
+12 La cavité buccale est l'un des sites les plus septiques de notre organisme car :
+A Le pH est acide.
+B Les nutriments sont abondants.
+C Le milieu est humide.
+D Seules les bactéries anaérobies peuvent y pousser.
+E Elle offre plusieurs types de surface pour l'adhésion des bactéries.
+13 Cochez la ou les bonne(s) réponse(s) :
+A La bouche renferme entre 30 et 50 millions de bactéries.
+B La bouche renferme entre 30 et 50 milliards de bactéries.
+C Plus de 700 espèces différentes peuvent coloniser la bouche de l'Homme.
+D Les bactéries représentent environ 20 mg dans une bouche humaine.
+E La salive renferme plus de bactéries que le biofilm dentaire.
+14 Parmi les propositions suivantes, lesquelles inhibent l'adhésion bactérienne ?
+A Les forces électrostatiques répulsives.
+B Les forces de Van der Waals.
+C Un pH acide.
+D Les agglutinines.
+E Le calcium.
+15 Parmi les éléments de la structure bactérienne suivants, lesquels interviennent dans l'adhésion ?
+A Le glycocalyx.
+B Les pili.
+C Les fimbriae.
+D La membrane plasmique.
+E La membrane nucléaire.
+16 Interactions nutritionnelles :
+A Il existe 3 types d'interactions nutritionnelles.
+B Les produits du métabolisme de certaines bactéries peuvent être utilisés par d'autres.
+C L'ammoniac est toxique mais constitue une source d'azote pour les streptocoques.
+D Les bactériocines interviennent dans les associations positives.
+E Un métabolite toxique peut servir pour la croissance d'une autre bactérie.
+17 Les interactions adhésives :
+A La configuration en épis de maïs est une interaction adhésive.
+B La configuration en épis de maïs est une interaction nutritionnelle.
+C Les interactions adhésives interviennent lors de la formation du biofilm dentaire.
+D La coagrégation nécessite beaucoup de temps.
+E Le phénomène de piggy-back peut contribuer à l'aggravation de la maladie parodontale.
+18 Le biofilm dentaire :
+A On l'appelle aussi tartre.
+B Par calcification, le tartre se transforme en biofilm dentaire.
+C L'unité de base est la microcolonie.
+D C'est un dépôt teinté mou glyco-lipido-protidique.
+E On l'appelle aussi plaque dentaire.
+19 Le biofilm dentaire :
+A La PAE fait partie du biofilm dentaire.
+B Est à la base de la carie.
+C Est à la base des maladies parodontales.
+D Contient des sels minéraux et des oligoéléments.
+E Est complètement étanche : il n'y a pas de circulation de liquides dedans.
+20 La cinétique de formation du biofilm dentaire :
+A Quelques minutes après un détartrage/polissage, le nombre des bactéries par mm² est de 100 à 1000.
+B Après 2 jours, leur nombre atteint 10^6 B/mm².
+C Le nombre de bactéries augmente uniquement par l'adhésion de nouvelles bactéries.
+D Le nombre de bactéries augmente uniquement grâce à la multiplication des bactéries.
+E Le nombre de bactéries augmente grâce aux propositions C + D.

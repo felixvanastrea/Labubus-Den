@@ -11,15 +11,26 @@ os.makedirs(D, exist_ok=True)
 # Abi (15 December 2026): the section is for UM6SS dental students; other schools share professors, so their
 # exams are kept as their own sets, the school named in every set's label (SCHOOL).
 SCHOOL = {'um6ss': 'UM6SS', 'fmdc': 'FMD Hassan II'}
-SETS = {   # key: (module, type, year, school, label)
- 'um6-2022-01': ('materiaux', 'Finals', '2022', 'um6ss', 'Examen janvier 2022'),
- 'um6-cc': ('materiaux', 'Midterms', '', 'um6ss', 'Contrôle continu'),
- 'mrr-2025-01': ('materiaux', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
- 'mrr-2024-06': ('materiaux', 'Second session', '2024', 'fmdc', 'Rattrapage juin 2024'),
- 'mrr-2024-01': ('materiaux', 'Finals', '2024', 'fmdc', 'Examen janvier 2024'),
- 'or-2025-01': ('odontologie-restauratrice', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
+SETS = {   # key: (épreuve as printed on the paper, type, year, school, when)
+ 'um6-2022-01': ('Matériaux de restauration et de réplique', 'Finals', '2022', 'um6ss', 'Examen janvier 2022'),
+ 'um6-cc': ('Matériaux de restauration et de réplique', 'Midterms', '', 'um6ss', 'Contrôle continu'),
+ 'eco-um6-2018': ('Écosystème oral', 'Finals', '2018', 'um6ss', 'Examen janvier 2018'),
+ 'mrr-2025-01': ('Matériaux de restauration et de réplique', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
+ 'mrr-2024-06': ('Matériaux de restauration et de réplique', 'Second session', '2024', 'fmdc', 'Rattrapage juin 2024'),
+ 'mrr-2024-01': ('Matériaux de restauration et de réplique', 'Finals', '2024', 'fmdc', 'Examen janvier 2024'),
+ 'or-2025-01': ('Odontologie restauratrice', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
+ 'eco-2024-01': ('Écosystème oral', 'Finals', '2024', 'fmdc', 'Examen janvier 2024'),
+ 'eco-2026-01': ('Écosystème oral', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
+ 'eco-2023-01': ('Écosystème oral', 'Finals', '2023', 'fmdc', 'Examen janvier 2023'),
+ 'eco-2022-01': ('Écosystème oral', 'Finals', '2022', 'fmdc', 'Examen janvier 2022'),
+ 'or-2026-01': ('Odontologie restauratrice et biomatériaux', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
+ 'pf-2026-01': ('PFURT', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
+ 'he-2025-01': ('Histologie-embryologie dentaire et parodontale', 'Finals', '2025', 'fmdc', 'Examen janvier 2025'),
+ 'ph-2026-01': ('Physiologie oro-faciale', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
+ 'oc-2026-01': ("Initiation à l'occlusodontie", 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
+ 'pt-2026-01': ('Pathologie des tissus durs de la dent', 'Finals', '2026', 'fmdc', 'Examen janvier 2026'),
+ 'rx-2021-05': ('Incidences radiologiques intra-orales', 'Finals', '2021', 'fmdc', 'Examen mai 2021'),
 }
-MODNAME = {m: n for m, n, _, _ in MODULES}
 OFFICIAL = {'um6-cc'}   # keys from the school's own platform
 SRC_NOTE = {   # where the key came from, shown as the question's note
  'corr': 'Réponse tirée d’une correction d’étudiants.',
@@ -80,18 +91,35 @@ PFX = {m: pfx for m, _, pfx, _ in MODULES}
 sources, questions, short, answers = [], [], {}, {}
 nxt = Counter()
 pending = []
-for k, (mod, typ, year, school, when, *rest) in SETS.items():
+LECMOD = {lid: m for m, _, _, lecs in MODULES for lid, *_ in lecs}
+PROFS = {lid: prof for _, _, _, lecs in MODULES for lid, _, prof, _ in lecs}
+srcs = {}
+for k, (paper, typ, year, school, when, *rest) in SETS.items():
     if not os.path.exists(os.path.join(HERE, 'raw', k + '.txt')):
         continue
-    label = f'{when} · {SCHOOL[school]} · {MODNAME[mod]}'
-    sid_src = 'fmd-' + slugify(mod + '-' + label)
-    sources.append({'id': sid_src, 'topic': mod, 'type': typ, 'year': year, 'label': label, 'school': school, 'added': rest[0] if rest else '2026-12-15'})
-    for q in read_raw(k):
+    qs = read_raw(k)
+    mods_here = []
+    for q in qs:
+        assert (k, q['n']) in PLACE, ('no lecture for', k, q['n'])
+        m = LECMOD[PLACE[(k, q['n'])]]
+        if m not in mods_here:
+            mods_here.append(m)
+    for q in qs:
+        lid = PLACE[(k, q['n'])]
+        mod = LECMOD[lid]
+        part = ''
+        if len(mods_here) > 1:   # an old paper whose parts now belong to two épreuves: name the part by its professor
+            profs = sorted({PROFS[PLACE[(k, x['n'])]] for x in qs if LECMOD[PLACE[(k, x['n'])]] == mod} - {'', 'APP'})
+            part = f" (partie {', '.join(profs)})" if profs else ''
+        label = f'{when} · {SCHOOL[school]} · {paper}{part}'
+        sid_src = 'fmd-' + slugify(k + '-' + mod)
+        if sid_src not in srcs:
+            srcs[sid_src] = {'id': sid_src, 'topic': mod, 'type': typ, 'year': year, 'label': label, 'school': school,
+                             'added': rest[0] if rest else '2026-12-15'}
+            sources.append(srcs[sid_src])
         qid = h('fmd', k, q['n'], q['s'])
         e = {'id': qid, 'n': q['n'], 'topic': mod, 'source': sid_src, 'stem': esc(q['s']),
-             'options': [esc(o) for o in q['o']], 'answer': [], 'key': 'none'}
-        assert (k, q['n']) in PLACE, ('no lecture for', k, q['n'])
-        e['c'] = [PLACE[(k, q['n'])]]
+             'options': [esc(o) for o in q['o']], 'answer': [], 'key': 'none', 'c': [lid]}
         p = PFX[mod]; nxt[p] += 1; sid = f'{p}{nxt[p]}'; short[sid] = qid
         raw = KEYS.get((k, q['n']), '?')
         if (k, q['n']) in CLAUDE:
@@ -161,8 +189,8 @@ for g in groups.values():
         else:
             seen[kk] = x
 
-mods = {m: [{'id': lid, 'name': t, 'take': [lid], 'lectures': [{'t': t + (f' ({prof})' if prof and prof != 'APP' else '')}]}
-            for lid, t, prof in lecs] for m, _, _, lecs in MODULES}
+mods = {m: [{'id': lid, 'name': t, 'p': part, 'take': [lid], 'lectures': [{'t': t + (f' ({prof})' if prof else '')}]}
+            for lid, t, prof, part in lecs] for m, _, _, lecs in MODULES}
 LEC = {'note': 'Médecine dentaire S3 (FMD Casablanca, programme de la nouvelle réforme), cours dans l’ordre du dossier dentaire de Abi. '
                'Une question va au cours de son étiquette (concepts.json : une étiquette par cours), placée à la main (place.txt).',
        'allowEmpty': True, 'modules': mods, 'q': {}, 'unasked': {}}

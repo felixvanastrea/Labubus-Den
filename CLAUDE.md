@@ -649,17 +649,28 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   (so the medicine address can't send anyone there) and the year/semester picker never shows. Its own Firestore collections
   (`COL`) and users field: **needs Abi's rules file** for `s_fmd2s3` and the `-fmd2-s3` collections. The interface is
   still in English.
-- Sources: Abi's Drive folder "dentaire" (map in the session's notes). Other schools share professors (Pr El Merini, Pr
-  Benfaida...), so Abi wants every set tagged with its school: `SETS` in `src/pipeline/fmd/import_fmd.py` has a school
-  (`um6ss` / `fmdc` = FMD Hassan II) and the label reads "Examen janvier 2022 · UM6SS · Matériaux …". UM6SS sets first.
-  Copies of the same question in two schools stay separate questions, joined as repeats.
-- Pipeline: `src/pipeline/fmd/raw/<set>.txt` (typed from the scans: `n stem`, then `A text`…), `keys.txt` (`set n KEY  #
-  note`; a `?` in the key = doubtful, flagged), `place.txt` (question ranges → lecture id), `lectures.py` (modules and
-  lectures in course order), `claude.txt` (answers Claude gives where a copy has none, `set n KEY why`). Run
-  `python3 src/pipeline/fmd/import_fmd.py`, then the build. Keys from students' corrections are `proposed`; the UM6SS online
-  quiz's platform key is `official` (`OFFICIAL`). Keys still to be checked against the lectures; doubtful ones go to Abi.
-- Sets so far: UM6SS Jan 2022 MRR (40, a student's highlighted correction), UM6SS contrôle continu MRR (10, platform key);
-  FMD Hassan II MRR Jan 2025, June 2024, Jan 2024, OR Jan 2025. A projected Word copy (mrr-compil p10–28) is a variant of Jan 2024 marked by the same student: used only to settle doubts, not a set.
+- Modules are UM6SS FMD2's S3 programme (Abi's screenshot of "EDT UM6SS – FM6MD2", 15 December 2026), each lecture tagged
+  with its matière (`p`): Embryologie et radio anatomie crânio-facial; Imagerie cranio-faciale et radioprotection; Histologie et
+  physiologie oro-faciale; Pathologies dentaires et parodontales; Biomatériaux et restaurations unitaires fixées métalliques;
+  Biomatériaux et restaurations coronaires postérieures; Art, culture et histoire de la médecine dentaire (Langues étrangères left
+  out, as in medicine). FMD Hassan II teaches the same courses under other épreuves, so their questions go to the UM6SS matière
+  that covers them: El Merini's biomaterials + Laslami + APP → restaurations postérieures; Chafii + Benfaida → restaurations
+  fixées; histo-embryo, physiologie and occlusodontie → histologie et physiologie; Karami/Dakkaki and écosystème oral (Sidqui,
+  Rochd) → pathologies; intra-oral radiology → imagerie. A first try used the Drive folder names; Abi: those aren't the modules.
+- Sources: Abi's Drive folder "dentaire" › "S3 Nouvelle réforme" › "examens" (QCM BIOMAT, QCM OCC, QCM PC, QCM PHYSIO, QCM OR,
+  QCM PATHO, QCM HADDOUT, QCM ROCHD, "examen s3 janvier 2026.pdf" with every épreuve; the first pass only opened QCM BIOMAT,
+  Abi caught it). Other schools share professors, so every set is tagged with its school: `SETS` in
+  `src/pipeline/fmd/import_fmd.py` = (épreuve as printed, type, year, school `um6ss`/`fmdc`, when); the label reads
+  "Examen janvier 2022 · UM6SS · Matériaux de restauration et de réplique". A paper whose questions fall in two modules becomes
+  one set per module, named by part ("(partie Pr El Merini)"). UM6SS sets first. Copies across schools stay separate questions,
+  joined as repeats.
+- Pipeline: `src/pipeline/fmd/raw/<set>.txt` (typed from the scans or Drive's text layer: `n stem`, then `A text`…),
+  `keys.txt` (`set n KEY  # note`, keys from students' corrections; a `?` = doubtful, flagged), `claude.txt` (Claude's answers
+  where no correction exists: `key: claude`, note "Réponse de Claude."), `place.txt` (question ranges → lecture id),
+  `lectures.py`. Run `python3 src/pipeline/fmd/import_fmd.py`, then the build. Short ids by module prefix (EA, IM, HP, PT, PF,
+  OR, AH). The UM6SS online quiz's platform key is `official` (`OFFICIAL`). Nothing checked against the lectures yet.
+- The 18 MB "examen s3 janvier 2026.pdf" is over the connector's download limit: typed from Drive's text layer; its radiology
+  part is a May 2021 paper whose Q16–20 need radiographs (left out). Search examples and hint are dental on this page.
 
 ## Weak spots: taken out (Abi, 21 November 2026)
 

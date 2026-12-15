@@ -4058,7 +4058,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '812312b65868', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'a1f619814731', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9787,7 +9787,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
           <div class="search" role="search">
             ${ICON.search}
             <label class="sr-label" for="q">Search questions by topic</label>
-            <input id="q" type="search" value="${esc(S.q || '')}" placeholder="Search a topic, e.g. acute bronchitis" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+            <input id="q" type="search" value="${esc(S.q || '')}" placeholder="Search a topic, e.g. ${SEM.group === 'dent' ? 'composite' : 'acute bronchitis'}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
             <button class="s-clear" type="button" data-act="clear-search" aria-label="Clear search"${S.q ? '' : ' hidden'}>${ICON.cross}</button>
           </div>
         </div>
@@ -10933,7 +10933,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
 
   let kwAll = false;
   let lastLists = { h: [], k: [] };
-  const EXAMPLES = ['acute bronchitis', 'BPCO', 'IDM', 'hydatid cyst', 'Graves', 'scabies', 'aortic stenosis', 'GERD'];
+  const EXAMPLES = SEM.group === 'dent' ? ['composite', 'amalgame', 'biofilm', 'plâtre', 'MTA', 'dentine', 'occlusion', 'carie']
+    : ['acute bronchitis', 'BPCO', 'IDM', 'hydatid cyst', 'Graves', 'scabies', 'aortic stenosis', 'GERD'];
   function plainQ(q) {
     const stem = stripTags(q.stem).trim();
     const c = CASE_OF(q);
@@ -10980,7 +10981,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   function setStatus(t) { const s = document.getElementById('search-status'); if (s) s.textContent = t; }
   function searchIdleHTML() {
     return `<div class="s-idle">
-      <p>Search by topic, not just by word: <i>acute bronchitis</i> finds every related question, even the ones that never say it. French terms and abbreviations work too (BPCO, IDM, RGO), and so do typos. Add <i>treatment</i> or <i>signs</i> to narrow it down.</p>
+      ${SEM.group === 'dent' ? '<p>Search a word or a topic: <i>composite</i>, <i>biofilm</i>, <i>plâtre</i>… Typos are fine.</p>' : `<p>Search by topic, not just by word: <i>acute bronchitis</i> finds every related question, even the ones that never say it. French terms and abbreviations work too (BPCO, IDM, RGO), and so do typos. Add <i>treatment</i> or <i>signs</i> to narrow it down.</p>`}
       <div class="examples">${EXAMPLES.map(x => `<button type="button" data-example="${esc(x)}">${esc(x)}</button>`).join('')}</div>
     </div>`;
   }

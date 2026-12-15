@@ -1,0 +1,121 @@
+# UM6SS · Examen final S3 2017/2018, 1re session · Écosystème oral (Pr Rochd)
+1 Cochez la ou les bonne(s) réponse(s) :
+A L'Homme est constitué de 10^13 cellules.
+B L'Homme abrite 10^14 micro-organismes.
+C Il y a 10 bactéries/mg de biofilm dentaire.
+D Il y a plus de bactéries dans la salive qu'au niveau du biofilm dentaire.
+E Il y a environ 50 milliards de bactéries dans la bouche.
+2 Le flux salivaire :
+A En moyenne 0,25 à 0,35 ml/min.
+B 1 à 2 ml/min lors de la mastication.
+C Il augmente pendant le sommeil.
+D La xérostomie est la sécheresse de la bouche.
+E La xérostomie est une forte salivation.
+3 Dans le sillon gingival :
+A La source principale de nutriments pour les bactéries sont les protéines.
+B La source principale de nutriments pour les bactéries sont les sucres.
+C Le potentiel rédox est négatif.
+D Le pH est plutôt acide.
+E On trouve surtout les bactéries anaérobies.
+4 La cavité buccale est l'un des sites les plus septiques de notre organisme car :
+A Le pH est acide.
+B Les nutriments sont abondants.
+C Le milieu est humide.
+D Seules les bactéries anaérobies peuvent y pousser.
+E Elle offre plusieurs types de surface pour l'adhésion des bactéries.
+5 Laquelle de ces bactéries colonise les muqueuses, les surfaces dentaires et le sillon gingival ?
+A Streptococcus mutans.
+B Streptococcus sanguis.
+C Streptococcus oralis.
+D Streptococcus salivarius.
+E Le genre Actinomyces.
+6 La flore buccale :
+A Les bactéries buccales peuvent causer des infections à distance.
+B Les bactéries buccales aident dans la digestion.
+C Les infections parodontales peuvent être mixtes ou monobactériennes.
+D Les bactéries buccales affaiblissent le système immunitaire.
+E Les bactéries ne deviennent pathogènes que lorsqu'elles violent la barrière commensale.
+7 La ou lesquelles de ces liaisons sont spécifiques ?
+A Van der Waals.
+B Hydrogène.
+C Ionique.
+D Ligand-récepteur.
+E Covalente.
+8 Le biofilm dentaire :
+A L'unité de base est la microcolonie.
+B C'est un dépôt teinté mou glyco-lipido-protidique.
+C On l'appelle aussi tartre.
+D Par calcification, le tartre se transforme en biofilm dentaire.
+E On l'appelle aussi plaque dentaire.
+9 Dans le biofilm dentaire, les bactéries :
+A Sont plus sensibles aux antibiotiques et aux antiseptiques que les bactéries planctoniques.
+B Résistent aux faibles variations de pH.
+C Ont un métabolisme ralenti.
+D Accélèrent leur métabolisme.
+E Les bactéries des couches profondes sont en majorité des aérobies stricts.
+10 Parmi les bactéries suivantes, laquelle est considérée comme pionnière dans la formation du biofilm ?
+A Aggregatibacter actinomycetemcomitans.
+B Prevotella.
+C Porphyromonas.
+D Streptococcus.
+E Capnocytophaga.
+11 Nombre de bactéries en fonction des sites anatomiques :
+A Par cellule épithéliale < par ml de salive < par cellule linguale < par mg de biofilm dentaire.
+B Par cellule épithéliale < par mg de biofilm dentaire < par cellule linguale < par ml de salive.
+C Par cellule épithéliale < par cellule linguale < par mg de biofilm dentaire < par ml de salive.
+D Par cellule épithéliale < par cellule linguale < par ml de salive < par mg de biofilm dentaire.
+E Par ml de salive < par cellule linguale < par cellule épithéliale < par mg de biofilm dentaire.
+12 Le potentiel redox :
+A En aérobiose, il est positif.
+B En anaérobiose, il est négatif.
+C La pression partielle en oxygène peut tomber à -1 voire -2 % dans les poches parodontales.
+D À la surface de l'émail dentaire, le potentiel redox = -300 mV.
+E Dans les poches parodontales, le potentiel redox = +200 mV.
+13 La parodontite :
+A Est une infection du parodonte.
+B Elle est multifactorielle (génétique, immunologique et bactérienne).
+C Elle précède toujours une gingivite.
+D Elle touche uniquement les personnes âgées.
+E Les bactéries impliquées sont surtout des anaérobies stricts.
+14 Le fluide gingival :
+A A un volume de 5 µl.
+B A un débit de 0,25 à 0,35 ml/min.
+C A un débit de 0,5 ml/jour à l'état sain.
+D A un débit de 2,4 ml/jour en cas d'inflammation.
+E Si le débit stimulé est < 0,7 ml/min, on parle de xérostomie.
+15 Dans le sillon gingival :
+A La source principale de nutriments pour les bactéries sont les protéines.
+B La source principale de nutriments pour les bactéries sont les sucres.
+C Le potentiel rédox est négatif.
+D Le pH est plutôt acide.
+E On trouve surtout les bactéries anaérobies.
+16 La flore buccale :
+A La flore buccale est essentiellement commensale.
+B Elle est variable d'un individu à l'autre.
+C La plupart des micro-organismes vivent dans la cavité buccale en symbiose.
+D Elle assure l'exclusion concurrentielle des germes non indigènes.
+E À l'état sain, il n'y a pas de bactéries pathogènes dans la bouche.
+17 La synergie entre deux antibiotiques A et B :
+A Quand on les mélange, l'effet devient inférieur à A + B.
+B Quand on les mélange, l'effet devient supérieur à A + B.
+C Quand on les mélange, l'effet est égal à A + B.
+D Quand on les mélange, on tue plus de bactéries.
+E Quand on les mélange, les bactéries ont moins de chance de résister.
+18 Le biofilm :
+A Dans la nature, la majorité des micro-organismes sont présents sous la forme de biofilms.
+B Dans la nature, la majorité des micro-organismes sont présents à l'état planctonique.
+C L'état planctonique est un état transitoire.
+D En biofilm, les bactéries sont plus résistantes.
+E À l'état planctonique, les bactéries sont plus résistantes.
+19 La PAE :
+A Est une bicouche lipidique.
+B Contient du glycocalyx.
+C Est riche en glycoprotéines salivaires.
+D Protège les dents de la décalcification.
+E Offre des sites d'adhésion pour les bactéries.
+20 Le tartre supra-gingival :
+A Est obtenu par calcification du biofilm dentaire.
+B C'est un dépôt teinté mou, glyco-lipido-protidique.
+C Il est généralement de couleur blanchâtre.
+D Il est généralement de couleur jaunâtre.
+E Il est souvent beaucoup plus foncé que le tartre sous-gingival.

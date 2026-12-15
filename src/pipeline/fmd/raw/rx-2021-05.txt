@@ -1,0 +1,91 @@
+# FMD Hassan II · Examen mai 2021 · Incidences radiologiques intra-orales (Pr Bouzoubaa) · Q16–20 (sur clichés) non reprises
+1 La production des rayons X dans un tube radiogène :
+A Les électrons sont extraits d'une cathode de tungstène chauffée.
+B Les électrons sont extraits d'une anode de tungstène chauffée.
+C Les électrons sont accélérés par une tension électrique dans un tube sous vide.
+D Le faisceau sert à bombarder une cible métallique appelée anode.
+E Le faisceau sert à bombarder une cible métallique appelée cathode.
+2 Les facteurs influençant la production des RX :
+A L'intensité (mA).
+B Le voltage (kV).
+C Le temps d'exposition.
+D La filtration.
+E La collimation.
+3 Lors de la production des rayons X, l'intensité du courant :
+A Influence le nombre de photons.
+B Influence l'énergie des photons.
+C Influence le passage des photons d'énergie adéquate.
+D Influence le diamètre du faisceau.
+E S'exprime en mA.
+4 Lors de la production des rayons X, le voltage :
+A Influence le nombre de photons.
+B Influence l'énergie des photons.
+C Influence le passage des photons d'énergie adéquate.
+D Influence le diamètre du faisceau.
+E S'exprime en kV.
+5 Pour acquérir une image radiologique standard, on aura besoin :
+A D'un tube radiogène.
+B D'un objet mobile.
+C D'un film analogique.
+D D'un détecteur numérique.
+E D'un tablier plombé.
+6 La formation géométrique d'une image radiologique standard :
+A Est une ombre projetée d'objets.
+B Est une représentation en deux dimensions d'une épaisseur complexe.
+C Est une perte d'information (profondeur et forme exacte des objets).
+D Obéit à des règles géométriques très simples.
+E Induit un flou cinétique.
+7 Une incidence excentrique horizontale :
+A Comprend une incidence excentrique horizontale mésiale.
+B Comprend une incidence excentrique horizontale distale.
+C Permet la séparation dans le sens mésio-distal des structures superposées dans le sens vestibulo-lingual.
+D Permet de visualiser le canal vestibulaire et lingual d'une prémolaire supérieure.
+E Permet la séparation dans le sens apico-coronaire des structures superposées dans le sens vestibulo-lingual.
+8 Une incidence standard comprend :
+A Le cliché rétro-alvéolaire.
+B Le cliché rétro-coronaire.
+C Le cliché occlusal.
+D La téléradiographie de profil.
+E La radiographie de face.
+9 Une radiographie rétro-alvéolaire :
+A Le film est placé au niveau de la face vestibulaire de la dent.
+B Peut être réalisée par RVG.
+C Peut être réalisée par capteur ERLM.
+D Peut être réalisée par un film argentique.
+E Nécessite une mobilité homothétique de la source et du capteur.
+10 Le capteur ERLM :
+A Permet une lecture directe sur l'ordinateur.
+B Nécessite un développement chimique du capteur.
+C Nécessite un lecteur type Vistascan.
+D Est réutilisable.
+E Permet de prendre une rétro-alvéolaire.
+11 Les capteurs RVG (radiovisiographie) :
+A Sont des capteurs numériques.
+B Sont rigides.
+C Sont plus rapides que le film analogique.
+D Permettent une transmission instantanée de l'image.
+E Sont réutilisables.
+12 Parmi les clichés suivants, lesquels nécessitent une protection contre la salive lors de l'acquisition ?
+A Le film argentique.
+B Le capteur ERLM.
+C Le capteur RVG.
+D Le film de radiographie panoramique.
+E Le mordu occlusal.
+13 Dans la technique du parallélisme :
+A Le rayon X doit être perpendiculaire au plan bissecteur de l'angle formé par le film et l'axe de la dent.
+B Le rayon X doit être perpendiculaire au plan du film et à l'axe de la dent.
+C Le patient tient le capteur avec son doigt.
+D On utilise un angulateur.
+E C'est une technique facilement reproductible.
+14 Les capteurs numériques :
+A Sont des procédés chimiques.
+B Sont des procédés physiques.
+C Peuvent être des capteurs à numérisation directe.
+D Peuvent être des capteurs à numérisation indirecte.
+E Permettent la transformation directe des photons en signaux électriques.
+15 L'incidence occlusale :
+A Est une projection des structures maxillo-faciales sur le film maintenu horizontal entre les arcades dentaires.
+B Utilise un film de 57 × 76 mm.
+C Peut être une incidence de Simpson modifiée au maxillaire.
+D Est indiquée pour la luxation latérale d'une dent.
+E Est indiquée pour visualiser une lithiase salivaire au niveau du plancher buccal.

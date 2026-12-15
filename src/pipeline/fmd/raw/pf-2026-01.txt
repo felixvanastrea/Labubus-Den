@@ -1,0 +1,241 @@
+# FMD Hassan II · Examen janvier 2026 · PFURT (Pr Chafii, Pr Benfaida)
+1 Quelle étape suit immédiatement la réalisation de la maquette en cire dans la chaîne de laboratoire ?
+A La fonte des alliages.
+B La finition et le polissage.
+C La mise en revêtement.
+D Le sablage.
+E L'essayage clinique.
+2 Quel est l'inconvénient majeur de la fusion à la flamme (chalumeau) ?
+A Elle est trop lente.
+B La température est faible.
+C Elle nécessite un matériel coûteux.
+D Le risque d'absorption du gaz par l'alliage.
+E Elle ne permet pas de fondre l'or.
+3 Parmi ces étapes de la mise en revêtement, laquelle est exacte ?
+A Le malaxage se fait idéalement à l'air libre.
+B La cire est éliminée avant le durcissement du revêtement.
+C Le durcissement du revêtement se fait sous pression.
+D Le cylindre ne doit pas contenir de cire.
+E La coulée se fait avant le coffrage.
+4 Quel procédé de fusion permet d'obtenir une température réglable et homogène ?
+A La fusion par fronde.
+B La fusion par arc électrique.
+C La fusion à la flamme.
+D La fusion électrique par résistance.
+E La fusion par pression-dépression.
+5 Quelle est l'utilité principale du modèle positif unitaire (MPU) ?
+A Faciliter le polissage de la couronne.
+B Faciliter la sculpture de la maquette en cire.
+C Contrôler les valeurs de réduction.
+D Faciliter la mise en revêtement.
+E Contrôler l'insertion dans le maître modèle.
+6 Quelle épaisseur minimale de dentine résiduelle doit être maintenue pour éviter la dépulpation ?
+A 0,5 mm.
+B 1 mm.
+C 1,5 mm.
+D 2 mm.
+E > 2 mm.
+7 De quoi est composé l'espace biologique ?
+A De l'émail et de la dentine.
+B Du sulcus et de la gencive libre.
+C De l'attache épithéliale et de l'attache conjonctive.
+D Du cément et de l'os alvéolaire.
+E Du ligament et de la pulpe.
+8 Quelle est la valeur idéale de la dépouille pour une préparation ?
+A 0°.
+B 3°.
+C 6°.
+D 16°.
+E 45°.
+9 Quel facteur influence positivement la rétention d'une préparation ?
+A Une dépouille plus marquée.
+B Une hauteur importante de la préparation.
+C La préservation de la géométrie occlusale.
+D Un faible diamètre de la dent.
+E Une limite cervicale large.
+10 Quelle affirmation est vraie concernant la limite intra-sulculaire ?
+A Elle doit toucher le fond du sulcus.
+B Elle est située au-dessus de la crête gingivale.
+C Elle doit être placée à 0,5 mm de la crête gingivale.
+D Elle est la plus favorable au parodonte.
+E Elle est interdite en secteur esthétique.
+11 Quel est l'un des inconvénients majeurs de la couronne coulée métallique ?
+A Sa faible résistance.
+B Son coût élevé.
+C Son aspect inesthétique.
+D La complexité de sa fabrication au laboratoire.
+E Sa mauvaise adaptation marginale.
+12 Dans quel cas la couronne coulée est-elle contre-indiquée ?
+A Dent pilier très délabrée.
+B Occlusion très serrée.
+C Exigence esthétique importante du patient.
+D Nécessité de réaliser une prothèse amovible (stellite).
+E Dent égressée.
+13 Quelle est la valeur de réduction recommandée pour la face occlusale d'une CC ?
+A 0,5 mm.
+B 0,8 mm.
+C 1 mm.
+D 1,5 mm.
+E 2 mm.
+14 Quelles sont les valeurs de réduction axiale recommandées pour les faces proximales d'une CC ?
+A 1 mm à 1,5 mm.
+B 0,8 mm à 1 mm.
+C 0,6 mm à 0,8 mm.
+D 0,2 mm uniquement.
+E Une mise de dépouille est suffisante.
+15 Parmi les avantages de la CC, on trouve :
+A Le mimétisme parfait.
+B L'absence totale de conduction thermique.
+C Le caractère peu mutilant pour les tissus dentaires.
+D L'utilisation d'alliages précieux.
+E La possibilité de la réaliser dans tous les secteurs.
+16 Quel inconvénient des couronnes coulées est lié à la présence de métaux différents en bouche ?
+A L'esthétique médiocre.
+B L'activité galvanique.
+C Une allergie au ciment de scellement.
+D Une fracture possible de la céramique cosmétique.
+E Une usure excessive des dents antagonistes.
+17 Comment définit-on un « pilier » en prothèse fixée ?
+A Une dent absente à remplacer.
+B Une dent dont la racine est utilisée comme support.
+C Le résultat de la taille d'une dent.
+D L'infrastructure métallique de la couronne.
+E La première couche métallique qui supporte la céramique.
+18 Qu'est-ce qu'un « moignon » ?
+A La racine de la dent avant la taille.
+B L'empreinte en négatif de la dent.
+C Le reliquat de la couronne clinique après préparation.
+D La chape (infrastructure) d'une couronne.
+E Le modèle positif unitaire.
+19 Quelle restauration est indiquée en cas de dent très délabrée avec un manque d'espace vertical ?
+A Inlay-core.
+B Dent de Richmond.
+C Bridge en porte-à-faux.
+D Onlay.
+E Couronne CIV.
+20 Dans la terminologie de l'assemblage, quelle est la différence entre le scellement et le collage ?
+A Le scellement utilise une résine.
+B Le scellement est provisoire, le collage est définitif.
+C Le scellement se fait avec un ciment, tandis que le collage utilise une colle.
+D Il n'existe aucune différence, les deux termes sont synonymes.
+E Le collage ne s'utilise que pour les facettes.
+21 Le plâtre dentaire :
+A Est constitué principalement de l'hémihydrate de sulfate de calcium.
+B Peut être utilisé comme matériau à empreinte pour un édenté partiel.
+C Est utilisé comme matériau pour le montage sur articulateur.
+D Est indiqué comme matériau de réplique ou de moulage.
+E Est utilisé comme liant dans les revêtements.
+22 La transformation de l'hémihydrate en dihydrate est caractérisée par :
+A Une expansion de prise.
+B Une exothermie de prise.
+C Une rétraction.
+D Une déshydratation.
+E Une réversibilité.
+23 Quelles sont les propositions justes concernant les caractéristiques du plâtre bêta (Pβ) et du plâtre alpha (Pα) ?
+A Le temps de prise du Pα est supérieur à celui du Pβ.
+B Le Pβ est utilisé avec un rapport eau/poudre diminué.
+C Le Pα est utilisé en consistance plus épaisse que le Pβ.
+D Le Pα présente de plus gros cristaux que le Pβ.
+E Le Pβ présente une élévation thermique moins élevée que celle du Pα.
+24 Pour obtenir un modèle de travail en prothèse conjointe, on peut utiliser :
+A Le plâtre type I.
+B Le plâtre type II.
+C Le plâtre type III.
+D Le plâtre type IV.
+E Le plâtre type V.
+25 Quel type de plâtre est utilisé pour le montage sur articulateur ?
+A Le plâtre type I.
+B Le plâtre type II.
+C Le plâtre type III.
+D Le plâtre type IV.
+E Le plâtre type V.
+26 La cause principale de l'expansion hygroscopique, pouvant atteindre jusqu'à cinq fois l'expansion normale, est :
+A La spatulation mécanique sous vide durant plus d'une minute.
+B L'utilisation d'eau glacée pour le gâchage.
+C L'ajout d'eau au mélange hémihydrate un certain temps après le début du malaxage.
+D Le non-respect du rapport eau/poudre élevé préconisé pour les plâtres à empreinte.
+E L'obtention de cristaux irréguliers et d'agrégats poreux (hémihydrate β).
+27 Dans le cadre des consignes de manipulation, quelle règle fondamentale doit être impérativement respectée lors de la préparation ?
+A Il faut toujours verser le plâtre dans l'eau et jamais l'inverse.
+B Le temps de spatulation doit être réduit au maximum pour augmenter le temps de prise.
+C L'utilisation d'une eau à une température supérieure à 50 °C.
+D La poudre doit être utilisée dans les cinq semaines après ouverture du récipient.
+E Les outils utilisés pour le prélèvement doivent impérativement être humides et nettoyés.
+28 Les principales utilisations actuelles des cires dentaires en prothèse conjointe sont :
+A La réalisation des empreintes unitaires en utilisant les bagues de cuivre.
+B L'enregistrement des rapports intermaxillaires.
+C La stabilisation temporaire des pièces à souder.
+D La confection de pièces prothétiques.
+E L'adaptation des porte-empreintes.
+29 Quelle cire est utilisée pour la réalisation des châssis de prothèse adjointe ?
+A La cire collante.
+B La cire à inlay.
+C La cire d'occlusion.
+D La cire à couler.
+E Le Stent's.
+30 Quelles sont les indications des cires à modeler ?
+A La réalisation de joints périphériques en prothèse adjointe.
+B Le coffrage pour modèles de travail.
+C La réalisation des maquettes de prothèse adjointe.
+D La réalisation des bourrelets d'occlusion.
+E Les empreintes unitaires de prothèse conjointe.
+31 Pour préserver les propriétés des cires et éviter la dispersion de certains constituants, quelle méthode de manipulation est formellement déconseillée ?
+A Ramollir la cire en la tenant et en l'agitant au-dessus de la flamme d'un bec.
+B Ne jamais dépasser la température de liquéfaction.
+C Ramollir la cire dans l'eau chaude.
+D Utiliser de la cire utilitaire (utility) pour empêcher le gauchissement.
+E Respecter l'intervalle de fusion compris entre 40 et 55 °C.
+32 La silice est :
+A Un des constituants des revêtements compensateurs.
+B Un substrat résistant à une température supérieure à 1500 °C.
+C Responsable de l'expansion thermique du revêtement.
+D Retrouvée dans la nature sous forme de quartz.
+E Caractérisée par des réactions d'inversion et de conversion.
+33 Quel type de revêtement compensateur est utilisé lors de la coulée des alliages précieux ?
+A Le revêtement à liant plâtre.
+B Le revêtement à liant phosphate.
+C Le revêtement contenant de l'alumine.
+D Le revêtement contenant de la magnésie.
+E Le revêtement à liant silicique.
+34 Quelle est l'application clinique majeure des revêtements à liant phosphate ?
+A La réalisation de modèles unitaires en prothèse fixée.
+B L'utilisation pour la prise d'empreinte de patient édenté.
+C La coulée d'alliages dont le point de fusion est inférieur à 1100 °C.
+D La coulée d'alliages non précieux et d'alliages pour technique céramo-métallique.
+E L'obtention de modèles ayant une expansion de prise faible, inférieure à 0,1 %.
+35 Quelles sont les propositions justes concernant les alliages précieux ?
+A Ils contiennent plus de 50 % de métaux précieux dans leur composition.
+B Ils ont une conductivité thermique inférieure à celle des alliages non précieux.
+C Ils sont classés selon leur dureté.
+D Ils ont un module d'élasticité inférieur à celui des alliages non précieux.
+E Ils présentent une excellente rigidité même sous faible épaisseur.
+36 Parmi les alliages utilisés en prothèse dentaire, lequel possède la masse volumique la plus faible ?
+A Le titane.
+B L'alliage à base de Ni-Cr.
+C L'alliage à base de Co-Cr.
+D L'alliage à base d'or-palladium.
+E L'alliage à base d'or-platine.
+37 Parmi les alliages utilisés en prothèse dentaire, lequel est le plus couramment employé pour la réalisation des châssis de prothèse adjointe partielle coulée ?
+A Le titane.
+B L'alliage à base de NiCr.
+C Le laiton.
+D L'alliage à base de CoCr.
+E L'acier inoxydable.
+38 Parmi ces propriétés mécaniques, une seule est supérieure pour les alliages précieux par rapport aux alliages non précieux. Laquelle ?
+A La dureté.
+B La ductilité.
+C Le module de Young.
+D La limite élastique.
+E La limite de rupture en traction.
+39 À quelle température se produit la transformation allotropique du titane ?
+A 582 °C.
+B 682 °C.
+C 782 °C.
+D 882 °C.
+E 982 °C.
+40 Quelles sont les caractéristiques des alliages de titane ?
+A Des températures de fusion très élevées.
+B Un coefficient de dilatation thermique bas.
+C Une masse volumique inférieure à celle des autres alliages.
+D Une excellente biocompatibilité.
+E Une faible résistance à la corrosion.

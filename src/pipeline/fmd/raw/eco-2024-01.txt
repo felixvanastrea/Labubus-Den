@@ -1,0 +1,121 @@
+# FMD Hassan II · Examen S3 janvier 2024 · Écosystème oral (Pr Rochd)
+1 Le brossage :
+A Augmente la migration des leucocytes dans la gouttière gingivale.
+B Fait partie du système immunitaire.
+C Le non-brossage de la langue peut causer l'halitose.
+D Un rinçage avec un bain de bouche est aussi efficace qu'un brossage des dents.
+E Fait partie de l'hygiène bucco-dentaire.
+2 Le brossage :
+A Mâcher un chewing-gum est aussi efficace que se brosser les dents.
+B Le brossage de la langue fait partie de l'hygiène bucco-dentaire.
+C Le brossage des dents désorganise le biofilm dentaire.
+D Le tartre se forme dans les zones inaccessibles au brossage.
+E En cas de gingivite, il ne faut pas se brosser les dents.
+3 Le potentiel redox :
+A En aérobiose, il est positif.
+B En anaérobiose, il est négatif.
+C La pression partielle en oxygène peut monter jusqu'à 21 % dans les poches parodontales.
+D À la surface de l'émail dentaire, le potentiel redox = -300 mV.
+E Dans les poches parodontales, le potentiel redox = +200 mV.
+4 La ou lesquelles de ces bactéries ont besoin de CO2 pour leur croissance ?
+A Streptococcus salivarius.
+B Porphyromonas gingivalis.
+C Capnocytophaga sp.
+D Streptococcus mutans.
+E Aggregatibacter actinomycetemcomitans.
+5 L'halitose peut avoir d'autres causes que des parodontopathies, qui sont :
+A Une infection sinusale.
+B Une infection pulmonaire et/ou digestive.
+C Une bonne hygiène bucco-dentaire.
+D Une surcharge linguale.
+E L'utilisation du fil dentaire.
+6 La parodontite :
+A Elle est toujours précédée d'une gingivite.
+B Elle est multifactorielle.
+C Elle précède toujours une gingivite.
+D Est une infection pulmonaire.
+E Les bactéries impliquées sont surtout des anaérobies stricts.
+7 Les bactéries du parodonte sain :
+A Sont en majorité des anaérobies stricts.
+B Sont en majorité des aérobies stricts.
+C La plupart sont protéolytiques.
+D Qualitativement, sont les mêmes qu'en cas de parodontite.
+E Quantitativement, sont les mêmes qu'en cas de parodontite.
+8 Parodontite et quorum sensing :
+A Les parodontopathogènes ne déclenchent une parodontite que si le quorum est atteint.
+B Les bactéries communiquent à travers des molécules « signal ».
+C Quand le quorum est atteint, les bactéries pathogènes activent les gènes de virulence.
+D Quand le quorum est atteint, les bactéries pathogènes inhibent les gènes de virulence.
+E Le quorum sensing est un constituant du fluide gingival.
+9 Quand les bactéries du biofilm atteignent le quorum sensing :
+A Leur pouvoir pathogène augmente.
+B Leur résistance aux antimicrobiens augmente.
+C Leur pouvoir pathogène diminue mais leur résistance augmente.
+D Le nombre des pathogènes diminue.
+E Elles deviennent plus sensibles aux antibiotiques.
+10 La PAE :
+A Est une bicouche lipidique.
+B A une épaisseur de 0,1 à 1 millimètre.
+C Est riche en glycoprotéines salivaires.
+D Protège les dents de la décalcification.
+E Fait partie du biofilm dentaire.
+11 La cinétique de formation du biofilm dentaire :
+A Au début, le nombre de bactéries par mm² est de 100 à 1000.
+B Après 2 jours, leur nombre atteint 10^7 B/mm².
+C Le nombre de bactéries augmente uniquement par l'adhésion de nouvelles bactéries.
+D Le nombre de bactéries augmente uniquement grâce à la multiplication des bactéries.
+E Le nombre de bactéries augmente grâce aux propositions C + D.
+12 La maturation du biofilm :
+A Après 2 jours, le biofilm dentaire n'augmente plus en épaisseur à cause des contraintes physiques.
+B La mastication et la phonation aident à l'augmentation du biofilm en épaisseur.
+C La composition bactérienne du biofilm dentaire change constamment, surtout en surface.
+D La composition du biofilm en bactéries pionnières change constamment.
+E Le biofilm mature est appelé tartre.
+13 Les bactéries pathogènes buccales :
+A Peuvent être impliquées dans des endocardites.
+B Peuvent être responsables d'accouchement prématuré.
+C Peuvent être responsables de la maladie d'Alzheimer.
+D Peuvent être responsables de candidose buccale.
+E Provoquent la covid-19.
+14 La matrice :
+A La matrice, c'est la fraction cellulaire du biofilm.
+B La matrice, c'est la fraction acellulaire du biofilm.
+C La matrice est appelée aussi PAE.
+D La matrice est appelée aussi tartre.
+E Elle constitue environ 30 % du volume total du biofilm supra-gingival.
+15 Ne font pas partie du biofilm dentaire :
+A La gencive.
+B La dent.
+C La matrice.
+D La PAE.
+E Les cellules épithéliales desquamées.
+16 La carie dentaire :
+A On peut attraper une carie sur une dent avant son éruption.
+B Elle touche les tissus mous de la cavité orale.
+C Elle touche les tissus durs de la dent.
+D Lactobacillus casei est une bactérie cariogène.
+E Les bactéries cariogènes sont acidogènes.
+17 La déminéralisation des dents :
+A Correspond à la perte de la fraction minérale de la dent.
+B Correspond à la perte de la fraction organique de la dent.
+C Correspond à la perte des ions Ca2+ et PO4 3-.
+D Quand le pH descend en dessous de 5, il y a reminéralisation de la dent.
+E On peut avoir une déminéralisation des dents à cause d'un abus de boissons acides.
+18 La carie dentaire :
+A La carie dentaire est un processus localisé.
+B Elle touche l'os alvéolaire.
+C Streptococcus salivarius est impliqué dans la carie.
+D Elle est liée à la consommation des hydrates de carbone (= sucres).
+E Le pH critique où commence la déminéralisation de l'émail se situe entre 7,3 et 7,5.
+19 Les infections de type mixte :
+A Représentent un processus essentiellement synergique.
+B Représentent un processus essentiellement antagoniste.
+C À partir de 2 bactéries, on parle déjà d'une infection mixte.
+D La carie est une infection de type mixte.
+E La carie est une infection monobactérienne.
+20 Les interactions nutritionnelles :
+A Une association négative est une association antagoniste.
+B Les produits du métabolisme de certaines bactéries peuvent être utilisés par d'autres bactéries.
+C Les bactériocines interviennent dans les associations positives.
+D Un métabolite toxique peut servir pour la croissance d'une autre bactérie.
+E Le piggy-back est une interaction nutritionnelle.
