@@ -78,7 +78,8 @@
   const MAIN_SEM = SEM.id === 'efm3-s5';
   const COL = n => MAIN_SEM ? n : n + '-' + SEM.id;   // notes, here, duels: one board per semester
   const STORE_KEY = SEM.store;
-  try { localStorage.setItem('den-sem', SEM.id); } catch (e) {}   // the main address opens on the last semester picked
+  const DENT = SEM.group === 'dent';   // dentistry (Abi, 15 December 2026): its own world, no link to medicine or back
+  if (!DENT) { try { localStorage.setItem('den-sem', SEM.id); } catch (e) {} }   // the main address opens on the last semester picked
   const ICON = {
     bubble: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 16 13.5H9.5L6 16.5v-3H4A1.5 1.5 0 0 1 2.5 12V6A1.5 1.5 0 0 1 4 4.5z"/></svg>',
     lock: '<svg class="lk" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.6"/><path d="M7 9V6.6a3 3 0 0 1 6 0V9"/></svg>',
@@ -6705,7 +6706,7 @@
     return `<section class="intro wrap" aria-label="About this bank">
         <p class="i-label mono rise-in" style="--d:4">✦ About this bank</p>
         <div class="i-body rise-in" style="--d:4">
-          <p class="lede">Every question here comes straight from past ${esc(SEM.year)} exams (midterms, mocks, finals and second sessions) and from the professors' question sets. ${BANK.questions.every(q => (q.answer || []).length || q.key !== 'none') && BANK.questions.some(q => q.key !== 'claude' && q.key !== 'none') ? 'The answers were checked against several sources, and each question shows where its answer comes from.' : BANK.questions.every(q => (q.answer || []).length && q.key === 'claude') ? ''   /* no line about who answered (Abi, 28 November 2026) */ : BANK.questions.some(q => (q.answer || []).length) ? 'Answers are being added lecture by lecture, each one from the lecture slides.' : 'No answers yet: they are added lecture by lecture, each one checked against the lecture.'}</p>
+          <p class="lede">${DENT ? 'Every question here comes from past dental school exams: UM6SS first, and FMD Hassan II, whose professors often teach the same courses. Each exam set names its school. Most answers come from students\u2019 corrections and are being checked against the lectures.' : `Every question here comes straight from past ${esc(SEM.year)} exams (midterms, mocks, finals and second sessions) and from the professors' question sets. ${BANK.questions.every(q => (q.answer || []).length || q.key !== 'none') && BANK.questions.some(q => q.key !== 'claude' && q.key !== 'none') ? 'The answers were checked against several sources, and each question shows where its answer comes from.' : BANK.questions.every(q => (q.answer || []).length && q.key === 'claude') ? ''   /* no line about who answered (Abi, 28 November 2026) */ : BANK.questions.some(q => (q.answer || []).length) ? 'Answers are being added lecture by lecture, each one from the lecture slides.' : 'No answers yet: they are added lecture by lecture, each one checked against the lecture.'}`}</p>
           <p>Answers can still contain mistakes: report anything that looks wrong. This is a study tool, not medical advice. <button class="foot-btn" type="button" data-act="privacy">Privacy</button></p>
           <p class="credit">Made by <b>the Labubu</b></p>
           ${FB ? `<p class="ask">Want the Den to do something new? ${askHTML('btn ask-btn', 'Ask the Labubu')}</p>` : ''}
@@ -9443,7 +9444,7 @@
     // Automated browsers only get it with window.__introPick or a URL ending in #pick#intro (the intro tests)
     let forcePick = false;
     const picked = () => { try { return !!localStorage.getItem('den-picked'); } catch (e) { return true; } };
-    const PICKER = () => !!window.__introPick || /#pick#intro$/.test(location.href) || forcePick || (!navigator.webdriver && !picked());
+    const PICKER = () => !DENT && (!!window.__introPick || /#pick#intro$/.test(location.href) || forcePick || (!navigator.webdriver && !picked()));
     // the classic intro: the star leaves its corner of the sky and falls to the page
     function fall() {
       picking = false; fireAt = performance.now();

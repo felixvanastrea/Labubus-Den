@@ -1,0 +1,3960 @@
+{
+ "types": [
+  "Midterms",
+  "Finals",
+  "Second session",
+  "Mock",
+  "Collected"
+ ],
+ "topics": [
+  {
+   "id": "materiaux",
+   "name": "Matériaux de restauration et de réplique"
+  },
+  {
+   "id": "odontologie-restauratrice",
+   "name": "Odontologie restauratrice"
+  },
+  {
+   "id": "prothese-conjointe",
+   "name": "Prothèse conjointe"
+  },
+  {
+   "id": "pathologie-tissus-durs",
+   "name": "Pathologie des tissus durs de la dent"
+  },
+  {
+   "id": "appareil-manducateur",
+   "name": "Appareil manducateur"
+  },
+  {
+   "id": "occlusodontie",
+   "name": "Initiation à l'occlusodontie"
+  }
+ ],
+ "sources": [
+  {
+   "id": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "topic": "materiaux",
+   "type": "Finals",
+   "year": "2022",
+   "label": "Examen janvier 2022 · UM6SS · Matériaux de restauration et de réplique",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "topic": "materiaux",
+   "type": "Midterms",
+   "year": "",
+   "label": "Contrôle continu · UM6SS · Matériaux de restauration et de réplique",
+   "school": "um6ss",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "topic": "materiaux",
+   "type": "Finals",
+   "year": "2025",
+   "label": "Examen janvier 2025 · FMD Hassan II · Matériaux de restauration et de réplique",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "topic": "materiaux",
+   "type": "Second session",
+   "year": "2024",
+   "label": "Rattrapage juin 2024 · FMD Hassan II · Matériaux de restauration et de réplique",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "topic": "materiaux",
+   "type": "Finals",
+   "year": "2024",
+   "label": "Examen janvier 2024 · FMD Hassan II · Matériaux de restauration et de réplique",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "topic": "odontologie-restauratrice",
+   "type": "Finals",
+   "year": "2025",
+   "label": "Examen janvier 2025 · FMD Hassan II · Odontologie restauratrice",
+   "school": "fmdc",
+   "added": "2026-12-15"
+  }
+ ],
+ "cases": [],
+ "questions": [
+  {
+   "id": "2df7009474",
+   "n": 1,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Un matériau composite est un matériau composé :",
+   "options": [
+    "D'un alliage d'argent, étain et cuivre.",
+    "De silicates de calcium et de nitrates d'argent.",
+    "D'une matrice résineuse, charges minérales et un silane.",
+    "D'une poudre d'oxyde de zinc et d'eugénol.",
+    "D'une matrice de Bis-GMA, de charges inorganiques et d'un agent de couplage."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "c0ccfc10c1",
+   "n": 2,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La matrice résineuse dans un matériau composite :",
+   "options": [
+    "Est le composant chimique le plus stable.",
+    "Est le composant chimique le plus réactif.",
+    "La prise se fait par une réaction appelée chélation.",
+    "La réaction de prise est une réaction de polymérisation.",
+    "Est le maillon fort du matériau."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "a342d617f9",
+   "n": 3,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La résine matricielle dans un matériau composite est :",
+   "options": [
+    "Le maillon faible du matériau.",
+    "Le composant qui a le coefficient thermique le plus élevé.",
+    "Un élément qui a des propriétés mécaniques réduites.",
+    "A une stabilité de volume après la réaction de polymérisation.",
+    "Toutes les réponses sont justes."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "195cab4a58",
+   "n": 4,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les charges minérales dans un matériau composite :",
+   "options": [
+    "C'est cette phase inorganique dispersée dans la phase organique.",
+    "C'est cette phase organique dispersée dans la phase inorganique.",
+    "Présentent une grande diversité de particules variant par la taille, la composition et le pourcentage.",
+    "Peuvent être des particules de silice.",
+    "Peuvent être des particules de céramique pour les macro-charges."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "96f2dff215",
+   "n": 5,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La toxicité directe des matériaux composites :",
+   "options": [
+    "Est liée au manque d'herméticité entre la dent et la restauration.",
+    "L'élément résineux est responsable de cette toxicité.",
+    "Peut être causée par une polymérisation insuffisante du matériau.",
+    "Les composites pauvres en charges minérales sont les moins dangereux.",
+    "Aucune réponse n'est juste."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "bb2bcd819d",
+   "n": 6,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La toxicité des amalgames dentaires :",
+   "options": [
+    "Est liée à leur teneur importante en plomb.",
+    "Est causée par le mercure contenu dans le matériau.",
+    "Est importante après la prise du matériau.",
+    "Est importante lors des étapes de condensation, de polissage ou lors de la dépose des amalgames.",
+    "Peut être causée par une polymérisation insuffisante du matériau."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "a0d04dc5d0",
+   "n": 7,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le mercure des amalgames dentaires pénètre dans l'organisme :",
+   "options": [
+    "Par ingestion.",
+    "Et ne cause aucune altération des fonctions cellulaires.",
+    "À travers la peau, par contact direct.",
+    "Par inhalation ou absorption pulmonaire, et c'est la voie d'absorption la moins importante.",
+    "Par inhalation ou absorption pulmonaire, et peut se fixer au niveau de l'ADN des cellules."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "1226991db1",
+   "n": 8,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Choisissez la ou les situations cliniques dans lesquelles vous pouvez déposer un amalgame dentaire :",
+   "options": [
+    "Patiente enceinte.",
+    "Une molaire supérieure qui présente un amalgame site 1 étanche.",
+    "Patiente allaitante.",
+    "Une molaire supérieure qui présente un amalgame site 1 stade 3 avec défaut d'étanchéité et une cuspide mésio-vestibulaire délabrée par une carie secondaire.",
+    "Une prémolaire inférieure sur laquelle on voit un amalgame chez une patiente de 24 ans, quand elle sourit."
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "205b818cca",
+   "n": 9,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés des amalgames dentaires, on retrouve :",
+   "options": [
+    "La rétraction de prise.",
+    "Le fluage.",
+    "La corrosion.",
+    "L'expansion thermique.",
+    "De faibles propriétés mécaniques."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "197e0be743",
+   "n": 10,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les déchets des amalgames dentaires :",
+   "options": [
+    "Doivent être récupérés par le praticien, collectés dans des récipients étanches et donnés à des sociétés de gestion de déchets.",
+    "Doivent être jetés dans une décharge publique.",
+    "Doivent être jetés dans les égouts.",
+    "Sont récupérés et donnés au patient à sa sortie du cabinet.",
+    "Doivent subir un traitement de déchets spécifique."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "89fd947b1e",
+   "n": 11,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium est utilisé :",
+   "options": [
+    "Sur une dent pulpée mature pour un traitement d'apexogenèse.",
+    "Sur une dent pulpée immature pour un traitement d'apexogenèse.",
+    "Sur une dent nécrosée immature pour un traitement d'apexogenèse.",
+    "Sur une dent nécrosée immature pour un traitement d'apexification.",
+    "À l'état pur au contact d'une pulpe vivante."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "2a0fa00f17",
+   "n": 12,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium (HCa) placé sur une plaie pulpaire :",
+   "options": [
+    "Induit sous la zone de nécrose l'apparition de fibro-dentine compacte.",
+    "Induit sous la zone de nécrose l'apparition de tissu osseux compact.",
+    "Les fibroblastes, sous la zone de nécrose, se différencient en nouveaux odontoblastes.",
+    "Les fibroblastes édifient une dentine tubulaire ou orthodentine.",
+    "Les odontoblastes édifient une dentine tubulaire ou orthodentine."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "8f837372d3",
+   "n": 13,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés de l'hydroxyde de calcium :",
+   "options": [
+    "A un pic de pH après une semaine de sa mise en place.",
+    "A une action hémostatique.",
+    "A une action sur la vasodilatation observée dans la réaction inflammatoire.",
+    "Il induit la libération des ions fluorures dans la salive et vers la dent.",
+    "A une action anti-inflammatoire."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "1e6649ae7c",
+   "n": 14,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le ZOE :",
+   "options": [
+    "Présente une perte de poids dans l'eau distillée pendant 7 jours, comprise entre 0,02 et 0,1 %.",
+    "A un pH moyen de 13.",
+    "Est un bon conducteur thermique.",
+    "Peut être utilisé en fond de cavité sous les amalgames.",
+    "Peut être utilisé en fond de cavité sous les composites."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "af31a3f5bb",
+   "n": 15,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le ciment oxyde de zinc eugénol :",
+   "options": [
+    "Est un matériau d'obturation définitive.",
+    "Peut être utilisé comme obturation provisoire.",
+    "L'IRM est un ZOE auquel on a rajouté des accélérateurs de prise.",
+    "Peut être utilisé comme ciment d'obturation canalaire.",
+    "Peut être utilisé comme pansement chirurgical."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "e34f549a70",
+   "n": 16,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Dans la famille des silicates de calcium, on retrouve :",
+   "options": [
+    "Le ciment de Portland.",
+    "Le ZOE.",
+    "L'hydroxyde de calcium.",
+    "Les ciments verres ionomères.",
+    "Le Biodentine."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "671a529f65",
+   "n": 17,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le MTA est composé de :",
+   "options": [
+    "Verres de silicates d'alumine.",
+    "Oxyde de calcium.",
+    "Sel tricalcique de silice.",
+    "Oxyde de bismuth.",
+    "Chaux hydratée ou chaux délitée."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "2ace521d97",
+   "n": 18,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La réaction de prise du MTA :",
+   "options": [
+    "A un temps de prise de 170 minutes.",
+    "A un temps de prise moyen de 48 h.",
+    "Est une réaction d'hydratation qui se produit entre le silicate tricalcique et le silicate dicalcique pour former un gel d'hydroxyde de calcium et de silicate de calcium hydraté.",
+    "Est une réaction d'hydratation qui va produire du carbonate de calcium.",
+    "L'alcalinité du milieu environnant augmente en raison de la libération d'ions d'hydroxyde de calcium."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "b5d69c3825",
+   "n": 19,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le Biodentine :",
+   "options": [
+    "Est un mélange acide-base.",
+    "Est un matériau toxique et mutagène.",
+    "A d'excellentes propriétés biologiques.",
+    "Peut être utilisé directement sur le tissu pulpaire dans le cas de coiffage direct.",
+    "Stimule l'activité des cémentoblastes et inhibe l'activité des ostéoclastes."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "af5ba07405",
+   "n": 20,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le Biodentine est un matériau qui peut stimuler :",
+   "options": [
+    "La dentinogenèse quand il est posé directement sur la pulpe.",
+    "L'ostéogenèse quand il est posé directement sur la pulpe.",
+    "La dentinogenèse quand il est posé directement sur une pulpe nécrosée.",
+    "La réparation apicale quand il est placé au niveau de l'apex d'une dent dépulpée immature.",
+    "Aucune réponse n'est juste."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "7ff8518ec8",
+   "n": 21,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le plâtre type IV est utilisé pour :",
+   "options": [
+    "La réalisation de modèles préliminaires.",
+    "La prise d'empreinte chez l'édenté complet.",
+    "Le montage sur articulateur.",
+    "La mise en moufle.",
+    "La réalisation de modèles de travail de prothèse fixe."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "364f556d60",
+   "n": 22,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La réaction de prise du plâtre est :",
+   "options": [
+    "Irréversible.",
+    "Réversible.",
+    "Exothermique.",
+    "Une réhydratation du plâtre en gypse.",
+    "Accompagnée d'une rétraction de prise."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "f50a772a9f",
+   "n": 23,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les plâtres de forme β sont caractérisés par :",
+   "options": [
+    "Une expansion de prise supérieure à celle des plâtres de forme α.",
+    "Une exothermie de prise supérieure à celle des plâtres de forme α.",
+    "Un temps de prise supérieur à celui des plâtres de forme α.",
+    "Des propriétés mécaniques supérieures à celles des plâtres de forme α.",
+    "Un rapport eau-poudre supérieur à celui des plâtres de forme α."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "5082d60afd",
+   "n": 24,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "L'expansion hygroscopique du plâtre est :",
+   "options": [
+    "Une expansion supplémentaire qui peut atteindre 20 fois l'expansion de prise.",
+    "Due à l'ajout de poudre au mélange eau-plâtre un certain temps après le début du malaxage.",
+    "Due à l'ajout d'eau au mélange eau-hémihydrate un certain temps après le début du malaxage.",
+    "Un phénomène chimique.",
+    "Supérieure à l'expansion lors de la prise à l'air libre."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "e7ee0ffe15",
+   "n": 25,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les cires dentaires sont :",
+   "options": [
+    "Des matériaux minéraux.",
+    "Des mélanges de cires naturelles et synthétiques.",
+    "Utilisées exclusivement au laboratoire de prothèse.",
+    "Solides à température ambiante.",
+    "Inertes chimiquement."
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "6d38f8e145",
+   "n": 26,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les cires à inlay sont :",
+   "options": [
+    "Utilisées pour la confection des chapes des couronnes métalliques.",
+    "Utilisées dans la technique de la cire perdue.",
+    "Destinées à la confection des maquettes de châssis métalliques de prothèses adjointes.",
+    "Destinées à l'enregistrement des rapports occlusaux.",
+    "Commercialisées sous forme de bâtonnets."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "52e8b3c1d4",
+   "n": 27,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés biologiques des cires :",
+   "options": [
+    "Le caractère insipide.",
+    "La provocation de lésions du parenchyme pulpaire en cas de non-respect de la température.",
+    "Une expansion lors du refroidissement.",
+    "Un module de Young élevé.",
+    "L'absence de risque biologique."
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "b87d4ec42f",
+   "n": 28,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les cires utilisées pour la réalisation des bourrelets d'occlusion sont :",
+   "options": [
+    "Les cires collantes.",
+    "Les cires de fonderie.",
+    "Les cires d'occlusion.",
+    "Les mélanges à empreinte thermoplastiques réversibles anciens.",
+    "Les mélanges à empreinte thermoplastiques réversibles modernes."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "792f65dbde",
+   "n": 29,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "La silice est :",
+   "options": [
+    "Un des constituants des plâtres.",
+    "Un substrat peu résistant à haute température.",
+    "Responsable de l'expansion thermique des revêtements.",
+    "Retrouvée sous 3 formes cristallines.",
+    "Évitée lors de la coulée du titane."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "642e3bec70",
+   "n": 30,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les revêtements à liant plâtre sont :",
+   "options": [
+    "Utilisés pour la coulée des alliages NiCr.",
+    "Utilisés pour la coulée des alliages dont la température de fusion est supérieure à 1100 °C.",
+    "Ont une réaction de prise différente de celle du plâtre.",
+    "Sont composés de deux liquides à mélanger.",
+    "Caractérisés par une expansion de prise supérieure à celle des plâtres."
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "6ff865e45b",
+   "n": 31,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Lors de la mise en œuvre des revêtements, il est recommandé :",
+   "options": [
+    "De vibrer le mélange énergiquement.",
+    "D'utiliser un malaxeur sous vide.",
+    "D'utiliser de l'eau de robinet.",
+    "D'utiliser de l'eau glacée.",
+    "De recouvrir la maquette de 1 cm environ."
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "c6d1f6dd39",
+   "n": 32,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les revêtements à liant phosphate sont :",
+   "options": [
+    "Caractérisés par une réaction de prise très exothermique.",
+    "Utilisés pour les alliages non précieux.",
+    "Caractérisés par un temps de prise de 5 minutes.",
+    "Plus résistants à la compression que les revêtements à liant plâtre.",
+    "Constitués de 2 pâtes à mélanger."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "eb480d21bb",
+   "n": 33,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les constituants principaux des alliages précieux, lesquels augmentent la résistance à la corrosion ?",
+   "options": [
+    "L'or.",
+    "Le palladium.",
+    "Le platine.",
+    "L'argent.",
+    "Le cuivre."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "0f4fef9b2a",
+   "n": 34,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le transus β :",
+   "options": [
+    "Est une forme allotropique de plâtre.",
+    "Est une température de transformation allotropique.",
+    "Concerne les alliages précieux.",
+    "Concerne les alliages non précieux.",
+    "Concerne le titane."
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "555ed37068",
+   "n": 35,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi ces alliages, lequel a la masse volumique la plus élevée ?",
+   "options": [
+    "Le titane.",
+    "Le NiCr.",
+    "Le CoCr.",
+    "L'alliage à base d'or.",
+    "Le NiCrFe."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "4f7e4ceb46",
+   "n": 36,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels alliages peuvent être utilisés pour la confection de châssis de prothèses adjointes ?",
+   "options": [
+    "Le titane.",
+    "Le NiCr.",
+    "Le CoCr.",
+    "L'alliage à base d'or.",
+    "Le NiCrFe."
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "1bfe7414ae",
+   "n": 37,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les résines dentaires sont :",
+   "options": [
+    "Des polymères organiques.",
+    "Des matériaux de restauration provisoire en prothèse conjointe.",
+    "Caractérisées par une réaction de prise exothermique.",
+    "Caractérisées par une expansion de prise.",
+    "Solubles dans les fluides buccaux."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "ad2f51244a",
+   "n": 38,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les critères de classification des résines dentaires sont :",
+   "options": [
+    "Le mode de polymérisation.",
+    "Le coefficient de dilatation thermique.",
+    "La composition chimique.",
+    "L'état physique.",
+    "La masse volumique."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "92c647ec43",
+   "n": 39,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les résines sont :",
+   "options": [
+    "Des matériaux de réplique.",
+    "Des matériaux de restauration.",
+    "Des matériaux d'empreinte.",
+    "Des matériaux de collage.",
+    "Des matériaux d'enregistrement de l'occlusion."
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "3634e1fb31",
+   "n": 40,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2022-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les avantages des résines méthylméthacrylates sont :",
+   "options": [
+    "La facilité d'utilisation.",
+    "La possibilité de les modifier par rebasage.",
+    "La faible exothermie de prise.",
+    "La faible rétraction de prise.",
+    "La stabilité de la couleur dans le temps."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "f142cd92ce",
+   "n": 1,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les plâtres sont :",
+   "options": [
+    "Des matériaux minéraux.",
+    "Des matériaux de restauration.",
+    "Des matériaux organiques.",
+    "Des matériaux de réplique.",
+    "Sous forme de poudre."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "c204493e6b",
+   "n": 2,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les plâtres de forme alpha sont caractérisés par :",
+   "options": [
+    "Un rapport eau-poudre supérieur à celui des plâtres de forme bêta.",
+    "Une exothermie de prise supérieure à celle des plâtres de forme bêta.",
+    "Une expansion de prise supérieure à celle des plâtres de forme bêta.",
+    "Des propriétés mécaniques supérieures à celles des plâtres de forme bêta.",
+    "Un temps de prise supérieur à celui des plâtres de forme bêta."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "3e4f157a6a",
+   "n": 3,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les cires d'occlusion sont :",
+   "options": [
+    "Destinées à l'enregistrement des rapports occlusaux.",
+    "Utilisées pour la confection des maquettes d'occlusion de prothèses adjointes.",
+    "Utilisées dans la technique de la cire perdue.",
+    "Commercialisées sous forme de bâtonnets.",
+    "Utilisées pour la confection des maquettes de châssis métalliques de prothèses."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "official",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "c3aa00f438",
+   "n": 4,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Les cires dentaires sont :",
+   "options": [
+    "Des matériaux minéraux.",
+    "Liquides à température ambiante.",
+    "Insipides.",
+    "Biocompatibles.",
+    "Constituées d'un mélange de cires naturelles et synthétiques."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "155330a19e",
+   "n": 5,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Un matériau composite est un matériau composé :",
+   "options": [
+    "D'une matrice de Bis-GMA, de charges inorganiques et d'un agent de couplage.",
+    "Aucune réponse n'est juste.",
+    "D'une matrice résineuse, charges minérales et un silane.",
+    "De silicates de verres.",
+    "De silicates de calcium et de nitrates d'argent."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "official",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "cc2b4912e2",
+   "n": 6,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "L'adhérence à l'émail se fait :",
+   "options": [
+    "Par une adhérence mécanique.",
+    "En absence d'attaque acide.",
+    "Par l'intermédiaire d'un système adhésif.",
+    "Par une adhérence physico-chimique.",
+    "Grâce à la création d'un micro-relief à la surface de l'émail par attaque des cœurs des prismes."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "1b0cd41709",
+   "n": 7,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Pour manipuler et obturer avec un amalgame dentaire :",
+   "options": [
+    "Il faut porter des gants.",
+    "Le port de gants et de masque n'est pas obligatoire.",
+    "La mise en place de la digue n'est pas obligatoire.",
+    "Il faut porter un masque.",
+    "La mise en place de la digue est systématique."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "dca7dde6db",
+   "n": 8,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Pour obturer avec un matériau composite, la procédure opératoire est :",
+   "options": [
+    "L'incrément doit avoir une épaisseur de 2 mm.",
+    "On insère le matériau en petits incréments et on polymérise chaque incrément.",
+    "L'incrément doit avoir une épaisseur de 10 mm.",
+    "On malaxe la poudre et le liquide.",
+    "Un mordançage, rinçage suivi par l'application de l'adhésif, puis on obture au composite."
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "9ed3a99d4d",
+   "n": 9,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium :",
+   "options": [
+    "Est indiqué dans le traitement de diverses pathologies dentaires.",
+    "Est indiqué dans le cas d'un coiffage pulpaire direct.",
+    "Est indiqué pour l'obturation dentaire définitive.",
+    "Il induit la formation de tissus calcifiés.",
+    "A une action antibactérienne."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "official",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "8b3ada482e",
+   "n": 10,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-controle-continu-um6ss-materiaux-de-restauration-et-de-replique",
+   "stem": "Le ZOE :",
+   "options": [
+    "Est un mélange d'une poudre d'oxyde de zinc et d'un liquide : l'eugénol.",
+    "Aucune réponse n'est juste.",
+    "La réaction de prise est une réaction de chélation.",
+    "Est un mélange acide-base.",
+    "La réaction de prise est une réaction de polymérisation."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "official",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "99a0adb144",
+   "n": 1,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Un matériau composite est un matériau :",
+   "options": [
+    "De restauration dentaire définitive",
+    "Composé d'oxyde de zinc eugénol et d'acide polyalkénoïque",
+    "Composé de charges minérales et d'une matrice organique",
+    "Qui ne peut être placé que chez un patient avec une hygiène correcte",
+    "Composé d'un silane, de charges inorganiques et d'une matrice Bis-GMA"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "3f6d65ae0e",
+   "n": 2,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les composants du matériau composite on retrouve :",
+   "options": [
+    "Des initiateurs photosensibles",
+    "Des silicates de verres",
+    "Des inhibiteurs de prise",
+    "Des charges de quartz, de céramique ou de verre",
+    "Des diluants ou contrôleurs de viscosité"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "b27764d969",
+   "n": 3,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Un matériau composite macro-chargé :",
+   "options": [
+    "Se caractérise par une excellente aptitude au polissage",
+    "Présente les propriétés mécaniques les plus performantes par rapport aux composites hybrides",
+    "Les macro-charges sont des charges de silice",
+    "Les micro-charges sont présentes",
+    "Est un composite où l'on peut retrouver des charges de quartz"
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "8028b5bbd5",
+   "n": 4,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Dans les cavités proximales sous-gingivales, et pour une bonne tolérance parodontale des matériaux composites, il faudrait :",
+   "options": [
+    "Utiliser le composite directement dans les cavités sous-gingivales",
+    "Quand la limite cervicale est sous-gingivale, utiliser les ciments verres ionomères et par-dessus le composite ; c'est la technique du sandwich ouvert",
+    "En situation sous-gingivale l'adhésion du composite est excellente",
+    "En situation sous-gingivale le matériau composite est facile à polir",
+    "Aucune réponse n'est juste"
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "17d657f2a8",
+   "n": 5,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Pour éviter la toxicité directe des matériaux composites, il faut :",
+   "options": [
+    "Polymériser suffisamment son matériau composite",
+    "Mettre en place une protection dentino-pulpaire quand la cavité est profonde",
+    "Polir le matériau composite",
+    "Utiliser un composite micro-chargé",
+    "Toutes les réponses sont justes"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "1513b08c95",
+   "n": 6,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "La libération du mercure des amalgames dentaires :",
+   "options": [
+    "Est importante après la prise du matériau",
+    "Est liée à la teneur importante du matériau en plomb",
+    "Est importante lors des étapes de condensation, de polissage ou lors de la dépose des amalgames",
+    "Est plus importante avec les amalgames non gamma 2",
+    "Se fait de façon importante chez les bruxomanes et les personnes qui mâchent du chewing-gum"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "eb5f47d02e",
+   "n": 7,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles solutions proposez-vous pour gérer les déchets des amalgames dentaires ?",
+   "options": [
+    "Vous récupérez les déchets d'amalgames et vous les donnez au patient à sa sortie du cabinet",
+    "Vous réservez des récipients étanches et vous les donnez une fois remplis de déchets d'amalgames à des sociétés de gestion de déchets",
+    "Vous utilisez la digue systématiquement, elle permet de récupérer des excès du matériau qui sera mis directement dans un récipient de collecte de déchets",
+    "Vous les jetez dans une décharge publique",
+    "Lors de votre installation, vous exigez que votre fauteuil soit doté d'un filtre à amalgames"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "66c02e715a",
+   "n": 8,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les amalgames dentaires sont des matériaux d'obturation définitive, dont les propriétés sont les suivantes :",
+   "options": [
+    "Relarguent du fluor après la prise",
+    "Présentent un retrait de polymérisation lors de la réaction de prise",
+    "Présentent une faible conductibilité thermique",
+    "Ils se corrodent dans le milieu buccal (corrosion)",
+    "Leur coefficient de dilatation thermique est double par rapport aux tissus dentaires"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "ebae7ebc1c",
+   "n": 9,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium :",
+   "options": [
+    "C'est la chaux vive",
+    "Peut être appelé chaux hydratée, chaux éteinte ou chaux délitée",
+    "Se présente sous forme d'une poudre grise",
+    "Se présente sous forme d'une poudre blanche pour la forme magistrale",
+    "La poudre d'hydroxyde de calcium peut être mélangée à de l'anesthésique sans vasoconstricteur"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "41830a124a",
+   "n": 10,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium est un matériau qui trouve son indication :",
+   "options": [
+    "Lésion iatrogène comme par exemple une perforation du plancher pulpaire",
+    "Après extraction dentaire",
+    "Dans le traitement des résorptions dentaires",
+    "Dans le traitement des dents dépulpées immatures, pour un traitement d'apexogenèse",
+    "Dans le traitement des dents dépulpées immatures, pour un traitement d'apexification"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "a2ca251584",
+   "n": 11,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium est un matériau qui agit sur la plaie pulpaire par le mécanisme d'action suivant :",
+   "options": [
+    "Par la fonction eugénol, stimule la différenciation des fibroblastes en odontoblastes",
+    "Par son pH élevé, il provoque une altération de la surface pulpaire avec laquelle il est en contact",
+    "La couche altérée est une zone de nécrose de coagulation superficielle",
+    "Provoque une cicatrisation des odontoblastes",
+    "Les fibroblastes sous la couche de nécrose vont induire une matrice fibro-cicatricielle"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "45d9b79bcb",
+   "n": 12,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Dans laquelle des situations cliniques suivantes l'oxyde de zinc eugénol peut-il être utilisé ?",
+   "options": [
+    "Ciment d'obturation canalaire définitive, il est utilisé avec les cônes de gutta-percha",
+    "Matériau d'obturation coronaire définitive",
+    "Base intermédiaire sous les amalgames dentaires",
+    "Matériau de restauration provisoire",
+    "Matériau d'empreinte, exemple : Impression Paste"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "2990ed3622",
+   "n": 13,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés de l'oxyde de zinc eugénol, on pourrait dire que le ZOE :",
+   "options": [
+    "Est sédatif pulpaire par l'eugénol qu'il contient",
+    "Est germicide par la fonction phénol de l'eugénol libre",
+    "Est agressif sur la gencive",
+    "A un pH moyen entre 7 et 8",
+    "Assure une mauvaise isolation thermique"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "e2523cbca6",
+   "n": 14,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les composants de la Biodentine que vous connaissez ?",
+   "options": [
+    "Les verres de silicates de calcium",
+    "Le silicate tricalcique",
+    "Le chlorure de calcium",
+    "L'eau",
+    "L'argent, le cuivre et l'étain"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "85d465eddf",
+   "n": 15,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés de la Biodentine on pourrait citer :",
+   "options": [
+    "Une faible résistance à la flexion",
+    "Une bonne résistance à la compression après la prise",
+    "Une forte toxicité",
+    "Une étanchéité satisfaisante",
+    "Des propriétés antibactériennes comparables à celles du MTA"
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "d3ed621beb",
+   "n": 16,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Pour une obturation avec la Biodentine, il faut :",
+   "options": [
+    "Mélanger l'alliage des métaux au mercure",
+    "Mélanger la poudre avec un liquide stérile",
+    "Ouvrir la capsule de poudre et y verser 5 gouttes de liquide",
+    "Placer la capsule poudre/liquide sur un vibreur et faire vibrer pendant 25 secondes",
+    "Appliquer le mélange en exerçant une pression"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "7e1e642e84",
+   "n": 17,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les silicates de calcium sont des matériaux :",
+   "options": [
+    "Biocompatibles",
+    "Initialement utilisés dans le domaine des travaux publics",
+    "Introduits en dentisterie depuis les années 1950",
+    "Une famille de matériaux dont le MTA fait partie",
+    "Les amalgames dentaires et composites font partie de cette famille de matériaux"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "f00404a60b",
+   "n": 18,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'apexogenèse est une thérapeutique qui vise à coiffer une pulpe vivante exposée d'une dent immature. Quels sont les matériaux que vous pouvez utiliser directement sur la pulpe exposée ?",
+   "options": [
+    "L'amalgame dentaire",
+    "L'hydroxyde de calcium pur",
+    "L'hydroxyde de calcium durcissant",
+    "Le MTA",
+    "La Biodentine"
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "9aee7f72e3",
+   "n": 19,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le MTA :",
+   "options": [
+    "Est composé principalement de calcium, phosphate, silice et oxygène",
+    "A un temps de prise moyen de 12 minutes",
+    "A un temps de prise moyen de 170 minutes",
+    "Peut se présenter sous forme de poudre grise ou blanche",
+    "Sa mise en place doit être suivie d'une étape de polissage"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "6bf466f55d",
+   "n": 20,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les ciments verres ionomères sont des matériaux utilisés en dentisterie et dont les propriétés sont les suivantes :",
+   "options": [
+    "Une forte cytotoxicité",
+    "Peuvent libérer du fluor après la prise",
+    "Adhérence spontanée à l'émail et la dentine",
+    "Une résistance à la compression supérieure à celle des composites dentaires",
+    "Un rendu esthétique moindre comparé aux matériaux composites"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-05"
+   ]
+  },
+  {
+   "id": "439136f45e",
+   "n": 21,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les constituants du plâtre ?",
+   "options": [
+    "Le dihydrate de sulfate de calcium",
+    "L'hémihydrate de sulfate de calcium",
+    "Des borates",
+    "La silice",
+    "Le phosphate d'ammonium primaire"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "fa3e96f128",
+   "n": 22,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel type de plâtre est utilisé pour le montage sur articulateur ?",
+   "options": [
+    "Plâtre type I",
+    "Plâtre type II",
+    "Plâtre type III",
+    "Plâtre type IV",
+    "Plâtre type V"
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "15b1388367",
+   "n": 23,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les facteurs de variation de l'expansion hygroscopique du plâtre ?",
+   "options": [
+    "Le moment d'addition de l'eau",
+    "La quantité d'eau ajoutée",
+    "La quantité de poudre ajoutée",
+    "La température de l'eau",
+    "Le temps de spatulation"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "f5b66961ab",
+   "n": 24,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les caractéristiques du plâtre à empreinte ?",
+   "options": [
+    "Il présente un temps de prise long",
+    "Il présente un goût agréable",
+    "Il est utilisé en consistance fluide",
+    "Il présente de gros cristaux",
+    "Il présente une élévation thermique peu élevée"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "7e8f55bbee",
+   "n": 25,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi ces biomatériaux, lesquels sont des matériaux organiques ?",
+   "options": [
+    "Les alliages",
+    "Les plâtres",
+    "Les cires",
+    "Les revêtements",
+    "Les résines"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-07"
+   ]
+  },
+  {
+   "id": "bb53213f62",
+   "n": 26,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelle cire est utilisée pour la réalisation des chapes de couronnes ?",
+   "options": [
+    "La cire collante",
+    "La cire à inlay",
+    "La cire d'occlusion",
+    "La pâte de Kerr",
+    "Le Stent's"
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "657ca493be",
+   "n": 27,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les indications des cires à modeler ?",
+   "options": [
+    "La réalisation de joints périphériques en prothèse adjointe",
+    "Le coffrage pour modèles de travail",
+    "Les maquettes de prothèse adjointe",
+    "L'enregistrement de la relation centrée",
+    "Les empreintes unitaires de prothèse conjointe"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "535a5667ca",
+   "n": 28,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel type de revêtement compensateur est utilisé actuellement lors de la coulée des alliages CoCr ?",
+   "options": [
+    "Le revêtement à liant plâtre",
+    "Le revêtement à liant phosphate",
+    "Le revêtement contenant de l'alumine",
+    "Le revêtement contenant de la magnésie",
+    "Le revêtement à liant silicique"
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "943c5958f5",
+   "n": 29,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "La silice est :",
+   "options": [
+    "Un des constituants des revêtements compensateurs",
+    "Un substrat résistant à une température supérieure à 1500 °C",
+    "Responsable de l'expansion thermique du revêtement",
+    "Retrouvée dans la nature sous forme de quartz",
+    "Caractérisée par des réactions d'inversion et de conversion"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "d1f3246846",
+   "n": 30,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les caractéristiques des revêtements à liant plâtre ?",
+   "options": [
+    "Utilisation pour la coulée des alliages précieux",
+    "Utilisation pour la coulée des alliages dont la température de fusion est supérieure à 1100 °C",
+    "Réaction de prise exothermique",
+    "Expansion de prise",
+    "Expansion thermique"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "cb846ae03a",
+   "n": 31,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles étapes sont à respecter lors de la mise en œuvre des revêtements compensateurs ?",
+   "options": [
+    "Un mélange sur vibreur",
+    "Un mélange manuel suivi d'un mélange sous vide",
+    "Un repos du mélange quelques secondes sous pression atmosphérique",
+    "Un mélange supplémentaire sur vibreur",
+    "Un remplissage du coffrage à 1 cm au-dessus des maquettes"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "12bec378dc",
+   "n": 32,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel alliage est le plus utilisé pour la confection des châssis de prothèse adjointe partielle coulée ?",
+   "options": [
+    "Le titane",
+    "Le NiCr",
+    "Le CoCr",
+    "Le laiton",
+    "L'acier inoxydable"
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "ae267167e5",
+   "n": 33,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les caractéristiques des alliages de titane ?",
+   "options": [
+    "Des températures de fusion très élevées",
+    "Un coefficient de dilatation thermique bas",
+    "Une masse volumique inférieure à celle des autres alliages",
+    "Leur biocompatibilité",
+    "Une faible résistance à la corrosion"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "813cf46cd6",
+   "n": 34,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel alliage est caractérisé par une transformation allotropique à 882 °C ?",
+   "options": [
+    "L'alliage de titane",
+    "Le NiCr",
+    "Le CoCr",
+    "Le laiton",
+    "L'acier inoxydable"
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "8b4196c879",
+   "n": 35,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi ces propriétés mécaniques, une seule est supérieure pour les alliages précieux par rapport aux alliages non précieux. Laquelle ?",
+   "options": [
+    "La dureté",
+    "La ductilité",
+    "Le module de Young",
+    "La limite élastique",
+    "La limite de rupture en traction"
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "c20986a433",
+   "n": 36,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Lesquels de ces matériaux sont des matériaux de restauration ?",
+   "options": [
+    "Les plâtres",
+    "Les cires",
+    "Les revêtements",
+    "Les résines",
+    "Les alliages"
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-07"
+   ]
+  },
+  {
+   "id": "74f958b643",
+   "n": 37,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les usages des résines dentaires en prothèse conjointe ?",
+   "options": [
+    "Réalisation de provisoires",
+    "Réalisation d'onlays",
+    "Collage de prothèses",
+    "Réalisation de modèles de travail",
+    "Enregistrement de l'occlusion"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "d6005ce0e5",
+   "n": 38,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelle résine pour provisoires fixes est conditionnée sous forme de moules prêts à l'emploi ?",
+   "options": [
+    "La résine acrylique",
+    "La résine polyester",
+    "La résine époxy",
+    "La résine polycarbonate",
+    "La résine épimine"
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "e96cd81c8b",
+   "n": 39,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi ces résines, une seule est utilisée pour la réalisation de modèles de travail. Laquelle ?",
+   "options": [
+    "La résine diacrylate",
+    "La résine méthacrylate de méthyle",
+    "La résine polycarbonate",
+    "La résine épimine",
+    "La résine polyuréthane"
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "7bdab3f2d3",
+   "n": 40,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2025-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les inconvénients des résines méthacrylates ?",
+   "options": [
+    "L'absence de phase plastique",
+    "La rétraction de prise",
+    "L'exothermie de prise",
+    "Le retrait thermique",
+    "La complexité du rebasage"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "57de339b62",
+   "n": 1,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels métaux rentrent dans la composition des amalgames dentaires ?",
+   "options": [
+    "Le mercure (Hg), métal liquide à température ambiante",
+    "Le zinc (Zn)",
+    "Le molybdène (Mo)",
+    "L'argent (Ag)",
+    "L'indium (In)"
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "bf1d50e6be",
+   "n": 2,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les amalgames dentaires présentent un inconvénient majeur qui est la libération du mercure. Cette libération se fait dans laquelle des situations suivantes ?",
+   "options": [
+    "Lors de la dépose des amalgames",
+    "Chez les bruxomanes et les personnes qui mâchent du chewing-gum",
+    "La libération de mercure est importante après la prise du matériau",
+    "Lors des étapes de condensation et de polissage",
+    "Est plus importante avec les amalgames non gamma 2"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "0d71600411",
+   "n": 3,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Une patiente consulte pour un amalgame défectueux (qui doit être remplacé). Avant la dépose (l'enlever), vous vous assurez que :",
+   "options": [
+    "La patiente n'est pas enceinte",
+    "La digue est placée et est bien étanche",
+    "Votre assistante porte un masque, des lunettes et des gants",
+    "La patiente allaite",
+    "Toutes les réponses sont correctes"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "3917807bc5",
+   "n": 4,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les dernières années ont connu une polémique autour de l'utilisation des amalgames dentaires, ce qui a conduit à une réduction des obturations aux amalgames. Quelles raisons ont poussé à utiliser de moins en moins les amalgames ?",
+   "options": [
+    "Ils contiennent de l'argent (Ag)",
+    "Ils contiennent du plomb (Pb)",
+    "Ces matériaux sont toxiques car contiennent du mercure (Hg)",
+    "Le mercure avant la prise des amalgames peut être libéré et ingéré par le patient",
+    "Le mercure est aussi toxique pour le praticien que pour le patient"
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "a24bbefdd7",
+   "n": 5,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelle solution proposez-vous pour gérer les déchets des amalgames dentaires ?",
+   "options": [
+    "Réserver des récipients étanches et les donner une fois remplis de déchets d'amalgames à des sociétés de gestion de déchets",
+    "Utiliser la digue systématiquement, elle permet de récupérer des excès du matériau qui sera mis directement dans un récipient de collecte de déchets",
+    "Doivent être jetés dans une décharge publique",
+    "Doivent être jetés dans les égouts",
+    "Sont récupérés et donnés au patient à sa sortie du cabinet"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "f8ef970f48",
+   "n": 6,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Comment pouvez-vous définir les matériaux composites ?",
+   "options": [
+    "Ce sont des matériaux qui peuvent être utilisés pour l'obturation coronaire définitive",
+    "Ce sont des matériaux destinés à la prise d'empreintes",
+    "Ce sont des matériaux d'obturation coronaire provisoire",
+    "Ce sont des matériaux composés de silicates d'alumines et de nitrates d'argent",
+    "Ce sont des matériaux composés d'une matrice résineuse, de charges minérales et d'un silane"
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "2086d2e2b1",
+   "n": 7,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Comment pouvez-vous définir la matrice résineuse des matériaux composites ?",
+   "options": [
+    "C'est le composant chimiquement stable",
+    "C'est un élément dont la réaction de prise est une réaction de polymérisation",
+    "Le Bis-GMA est la molécule la plus répandue",
+    "L'élément responsable de la toxicité du matériau",
+    "Le maillon fort du matériau"
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "9b7d4ce504",
+   "n": 8,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles propriétés caractérisent la matrice résineuse des matériaux composites ?",
+   "options": [
+    "La matrice résineuse est le composant qui présente les propriétés mécaniques les plus importantes",
+    "La matrice résineuse est une masse plastique avant la polymérisation",
+    "La matrice résineuse a une stabilité de volume après la réaction de polymérisation",
+    "La matrice résineuse est responsable de l'absorption hydrique du matériau",
+    "Est le composant du matériau qui présente une dureté élevée"
+   ],
+   "answer": [
+    1
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "194fc83bca",
+   "n": 9,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés physiques des matériaux composites, que pouvez-vous citer ?",
+   "options": [
+    "Une expansion thermique 2 à 6 fois supérieure à celle de l'émail dentaire",
+    "La translucidité et l'opacité similaires aux tissus dentaires",
+    "Une bonne aptitude au polissage",
+    "Une porosité plus importante des composites hybrides photopolymérisants",
+    "L'absorption hydrique plus importante des composites micro-chargés"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "3b807d9167",
+   "n": 10,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'aptitude au polissage des matériaux composites est une propriété intéressante qui :",
+   "options": [
+    "Permet d'obtenir un aspect lisse de la surface du composite",
+    "Permet de réduire l'accumulation de plaque",
+    "Est une propriété intéressante qu'on retrouve surtout dans la famille des micro-chargés et hybrides récents",
+    "Améliore les propriétés optiques du matériau",
+    "Reste facile à réaliser quand le composite est placé en sous-gingival"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "5f35b79b89",
+   "n": 11,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés de l'hydroxyde de calcium que vous connaissez, que pouvez-vous citer ?",
+   "options": [
+    "C'est un matériau qui présente une solubilité augmentée par la présence d'alcool et de sucre (saccharose)",
+    "Il est très peu soluble dans l'eau",
+    "Est dentinogénétique car libère des ions fluorures au contact des tissus dentaires",
+    "A une action sur la vasodilatation observée dans la réaction inflammatoire",
+    "A une action hémostatique"
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "5b8e79f123",
+   "n": 12,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les présentations commerciales de l'hydroxyde de calcium que vous connaissez ?",
+   "options": [
+    "En poudre, c'est la forme magistrale",
+    "En seringue, hydroxyde de calcium pur",
+    "Sous forme de 2 tubes (base et catalyseur)",
+    "En carpule",
+    "Toutes les réponses sont correctes"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "42a31c7cb5",
+   "n": 13,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium :",
+   "options": [
+    "Provient de la réaction du composite",
+    "Provient de la réaction de combustion du carbonate de calcium",
+    "Est appelé chaux vive",
+    "Sa formule chimique est Ca(OH)2",
+    "Quand il est pur, c'est une fine poudre blanche"
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "f36945be60",
+   "n": 14,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Dans la famille des silicates de calcium, que retrouve-t-on comme matériaux ?",
+   "options": [
+    "La Biodentine",
+    "Le ciment de Portland",
+    "Le ZOE",
+    "L'hydroxyde de calcium",
+    "Les ciments verres ionomères"
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "aaa19809ed",
+   "n": 15,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le MTA est un matériau que l'on peut utiliser dans différentes situations cliniques. Quelles sont les indications de ce matériau ?",
+   "options": [
+    "Obturation d'une cavité site 1 stade 2",
+    "Résorption radiculaire",
+    "Traitement d'apexogenèse",
+    "Apexification",
+    "Coiffage pulpaire direct"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "ff6902037f",
+   "n": 16,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le MTA utilisé en dentisterie. Quelles sont les propriétés de ce matériau ?",
+   "options": [
+    "Radio-opacité inférieure à celle de l'émail dentaire",
+    "Peut libérer des ions fluorures",
+    "Antibactérien",
+    "Peut faire sa prise en milieu humide",
+    "Peut faire sa prise en présence de sang"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "c7886016c6",
+   "n": 17,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "La Biodentine est un matériau que l'on peut utiliser dans différentes situations cliniques. Quels sont les composants de ce matériau ?",
+   "options": [
+    "Silicate tricalcique",
+    "Charges de verres",
+    "Carbonate de calcium",
+    "Oxyde de zinc",
+    "Chlorure de calcium"
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "f160d45dc4",
+   "n": 18,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les propriétés de la Biodentine ?",
+   "options": [
+    "Induit la formation des tissus dentaires",
+    "A une faible résistance à la flexion",
+    "Présente une activité mutagène",
+    "Toxicité vis-à-vis de la pulpe dentaire",
+    "Antibactérien"
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "c55acbc602",
+   "n": 19,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le ZOE :",
+   "options": [
+    "Présente une perte de poids dans l'eau distillée pendant 7 jours comprise entre 0,02 et 0,1 %",
+    "A un pH moyen de 7",
+    "Est un bon conducteur thermique",
+    "Peut être utilisé en fond de cavité sous les composites",
+    "Peut être utilisé en fond de cavité sous les amalgames"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "85890c5503",
+   "n": 20,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le ciment oxyde de zinc eugénol :",
+   "options": [
+    "Est un matériau d'obturation définitive",
+    "Peut être utilisé comme obturation provisoire",
+    "L'IRM est un ZOE auquel on a rajouté des accélérateurs de prise",
+    "Peut être utilisé comme ciment d'obturation canalaire",
+    "Peut être utilisé comme pansement chirurgical"
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "997f13af9a",
+   "n": 21,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel est le constituant principal du plâtre ?",
+   "options": [
+    "L'hémihydrate de sulfate de potassium",
+    "L'hémihydrate de sulfate de sodium",
+    "L'hémihydrate de sulfate de magnésium",
+    "L'hémihydrate de sulfate d'aluminium",
+    "L'hémihydrate de sulfate de calcium"
+   ],
+   "answer": [
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "2c2cbe391e",
+   "n": 22,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel type de plâtre est utilisé pour la prise d'empreinte chez l'édenté complet ?",
+   "options": [
+    "Plâtre type I",
+    "Plâtre type II",
+    "Plâtre type III",
+    "Plâtre type IV",
+    "Plâtre type V"
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "289fe3afb7",
+   "n": 23,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les facteurs physiques qui influencent le temps de prise du plâtre ?",
+   "options": [
+    "La température de l'eau",
+    "La quantité de poudre",
+    "La taille des particules",
+    "Le temps de malaxage",
+    "Le rajout de retardateurs et d'accélérateurs"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "a2075be786",
+   "n": 24,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les principes à respecter lors de la mise en œuvre des plâtres ?",
+   "options": [
+    "Commencer par mettre la poudre dans le bol puis verser dessus de l'eau",
+    "Commencer par mettre l'eau dans le bol puis saupoudrer dessus la poudre",
+    "Utiliser des instruments propres",
+    "Utiliser de l'eau à température ambiante",
+    "Hydrater le plâtre par saturation progressive sans spatulation"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "ec65c698fb",
+   "n": 25,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les propriétés des cires ?",
+   "options": [
+    "Le caractère insipide",
+    "La thermoplasticité",
+    "Une expansion lors du refroidissement",
+    "L'absence de toxicité",
+    "L'inertie chimique"
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "3f4c8e6395",
+   "n": 26,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles cires sont utilisées pour la réalisation des bourrelets d'occlusion ?",
+   "options": [
+    "Les cires collantes",
+    "Les cires de fonderie",
+    "Les cires d'occlusion",
+    "Les mélanges à empreinte thermoplastiques réversibles anciens",
+    "Les mélanges à empreinte thermoplastiques réversibles modernes"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-09"
+   ]
+  },
+  {
+   "id": "5e0a9eeeae",
+   "n": 27,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel type de revêtement compensateur est utilisé lors de la coulée des alliages NiCr ?",
+   "options": [
+    "À liant plâtre",
+    "À liant silicique",
+    "À liant phosphate",
+    "Magnésie",
+    "Alumine"
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "9656022330",
+   "n": 28,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les constituants des revêtements compensateurs, lequel est responsable de leur expansion thermique ?",
+   "options": [
+    "Le plâtre",
+    "Le phosphate",
+    "Le borate",
+    "La silice",
+    "Le chlorure de sodium"
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "c475da22fb",
+   "n": 29,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les caractéristiques des revêtements compensateurs ?",
+   "options": [
+    "Exothermie de prise",
+    "Expansion thermique",
+    "Résistance à haute température",
+    "Rétraction de prise",
+    "Expansion de prise"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "245971281c",
+   "n": 30,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les usages des revêtements compensateurs ?",
+   "options": [
+    "Coulée des empreintes",
+    "Moules pour la technique de cire perdue",
+    "Duplicatas de modèle en PAPC",
+    "Prise d'empreinte chez l'édenté complet",
+    "Montage sur articulateur"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "MR-10"
+   ]
+  },
+  {
+   "id": "2c80bc74bc",
+   "n": 31,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les critères de choix des alliages ?",
+   "options": [
+    "Des critères fonctionnels",
+    "Des critères esthétiques",
+    "Des critères économiques",
+    "Les sollicitations mécaniques",
+    "Les critères techniques"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "6d542c824a",
+   "n": 32,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel alliage est utilisé pour la réalisation des châssis de prothèse adjointe partielle coulée ?",
+   "options": [
+    "Le fer",
+    "Le NiCr",
+    "Le CoCr",
+    "Le laiton",
+    "L'acier inoxydable"
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "d3258ba575",
+   "n": 33,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les caractéristiques des alliages de titane ?",
+   "options": [
+    "Des températures de fusion élevées",
+    "La présence de 2 formes allotropiques",
+    "Une masse volumique inférieure à celle des autres alliages",
+    "Leur biocompatibilité",
+    "Une grande résistance à la corrosion"
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "5111d1e107",
+   "n": 34,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quel alliage est caractérisé par une transformation allotropique à 882 °C ?",
+   "options": [
+    "L'alliage de titane",
+    "Le NiCr",
+    "Le CoCr",
+    "Le laiton",
+    "L'acier inoxydable"
+   ],
+   "answer": [
+    0
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "78bc33ad78",
+   "n": 35,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les constituants principaux des alliages précieux ?",
+   "options": [
+    "L'or",
+    "Le platine",
+    "Le palladium",
+    "Le zinc",
+    "L'étain"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-11"
+   ]
+  },
+  {
+   "id": "a2e121f1a1",
+   "n": 36,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi ces matériaux, lesquels sont des matériaux de réplique ?",
+   "options": [
+    "Les plâtres",
+    "Les composites",
+    "Les revêtements",
+    "Les amalgames",
+    "Les alliages"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-07"
+   ]
+  },
+  {
+   "id": "70fe2a9e18",
+   "n": 37,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les résines dentaires sont :",
+   "options": [
+    "Des polymères organiques",
+    "Des matériaux de restauration provisoire en prothèse conjointe",
+    "Caractérisées par une réaction de prise exothermique",
+    "Conditionnées en poudre et liquide ou en pâtes dans des cartouches",
+    "Parfois responsables d'allergies"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "3aac57597a",
+   "n": 38,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les critères de classification des résines dentaires ?",
+   "options": [
+    "Le mode de réticulation",
+    "Le coefficient de dilatation thermique",
+    "La composition chimique",
+    "La biocompatibilité",
+    "Le module de Young"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "61e9a88124",
+   "n": 39,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quelles sont les résines utilisées pour la réalisation de prothèses provisoires fixes ?",
+   "options": [
+    "Les résines époxy",
+    "Les résines méthacrylates de méthyle",
+    "Les résines polycarbonates",
+    "Les résines épimines",
+    "Les résines polyuréthanes"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "754f68e07e",
+   "n": 40,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-rattrapage-juin-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Quels sont les inconvénients des résines méthacrylates ?",
+   "options": [
+    "L'absence de phase plastique",
+    "Le coût faible",
+    "L'exothermie de prise",
+    "La rétraction de prise",
+    "La stabilité de la couleur dans le temps"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-12"
+   ]
+  },
+  {
+   "id": "8086b1eff4",
+   "n": 1,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les composites dentaires peuvent se présenter sous forme de :",
+   "options": [
+    "Compule que l'on peut monter sur un pistolet.",
+    "Sachets.",
+    "Flacon de poudre et flacon de liquide.",
+    "Seringue.",
+    "Toutes les réponses sont correctes."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "6dcb62e4fc",
+   "n": 2,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "La matrice résineuse dans un matériau composite :",
+   "options": [
+    "A les propriétés mécaniques les plus importantes.",
+    "Présente un coefficient de dilatation thermique faible par rapport aux tissus dentaires.",
+    "Est le composant poreux du matériau (porosité).",
+    "Est considérée comme le maillon faible du matériau composite.",
+    "Présente une rétraction de prise lors de la réaction de polymérisation."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "bc44af5b4f",
+   "n": 3,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les familles des composites, on retrouve :",
+   "options": [
+    "Les composites microchargés.",
+    "Les composites hybrides.",
+    "Les composites macrochargés.",
+    "Les silicates de calcium.",
+    "Les ciments verres ionomères conventionnels."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "689d9d568b",
+   "n": 4,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les composants des matériaux composites, nous pouvons citer :",
+   "options": [
+    "Les charges inorganiques ou minérales.",
+    "Le sel tricalcique de silice.",
+    "La matrice résineuse.",
+    "L'agent de couplage ou silane.",
+    "Les abaisseurs de viscosité et les agents de polymérisation."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "441c30ea64",
+   "n": 5,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés des matériaux composites :",
+   "options": [
+    "La toxicité directe pourrait être causée par un manque de polymérisation.",
+    "La toxicité directe pourrait être causée par un manque d'étanchéité.",
+    "C'est l'élément résineux qui peut causer la toxicité directe.",
+    "Il n'existe pas de composites qui reproduisent les effets optiques des tissus dentaires (à savoir émail et dentine).",
+    "La résistance mécanique des matériaux composites dépasse celle des amalgames."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-01"
+   ]
+  },
+  {
+   "id": "9301b8d469",
+   "n": 6,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "La manipulation de l'amalgame dentaire impose :",
+   "options": [
+    "La mise en place de la digue.",
+    "Le port de gants, de masque et de lunettes de protection.",
+    "Se débarrasser des déchets d'amalgame dans la poubelle.",
+    "L'aération de la salle de soins après la fin de l'acte.",
+    "Équiper le fauteuil d'un séparateur à amalgames."
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "c80e2a71b9",
+   "n": 7,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les situations cliniques suivantes, lesquelles contre-indiquent de déposer (enlever) un amalgame dentaire ?",
+   "options": [
+    "Amalgame sur la deuxième prémolaire inférieure, visible lorsque la patiente sourit.",
+    "Une molaire supérieure qui présente un amalgame qui a perdu son aspect brillant, sans défaut d'étanchéité.",
+    "Une molaire supérieure qui présente un amalgame site 1 fracturé.",
+    "Une molaire supérieure qui présente un amalgame site 1 stade 3 avec défaut d'étanchéité et une cuspide mésio-vestibulaire délabrée par une carie secondaire.",
+    "Une patiente qui allaite."
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "72ae8695ac",
+   "n": 8,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Dans un amalgame dentaire, la phase gamma 2 :",
+   "options": [
+    "Est une phase argent-mercure Ag-Hg.",
+    "Est une phase susceptible à la corrosion.",
+    "Est une phase étain-mercure Sn-Hg.",
+    "Augmente la résistance mécanique du matériau.",
+    "Libère le mercure lors du polissage (échauffement d'environ 77 °C)."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-02"
+   ]
+  },
+  {
+   "id": "5aadc0f92b",
+   "n": 9,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'hydroxyde de calcium :",
+   "options": [
+    "Provient de l'oxyde de zinc eugénol.",
+    "Sa formule chimique est Ca(OH)2.",
+    "A une forme commerciale qui est durcissante.",
+    "A une solubilité augmentée par la présence d'alcool et de sucre (saccharose).",
+    "La forme magistrale peut être conditionnée sous forme de seringue."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "aa7ab155f7",
+   "n": 10,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'action hémostatique de l'hydroxyde de calcium :",
+   "options": [
+    "Permet de contrôler l'hémorragie au cours d'un traitement endodontique.",
+    "Se fait grâce aux ions OH-.",
+    "Se fait grâce aux ions Ca++, le calcium étant un des facteurs de coagulation.",
+    "Les ions calcium réduisent la perméabilité des capillaires.",
+    "Toutes les réponses sont justes."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "157ea56728",
+   "n": 11,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le mécanisme d'action de l'hydroxyde de calcium :",
+   "options": [
+    "Par le pH élevé du matériau, l'hydroxyde de calcium crée une altération de surface du tissu conjonctif.",
+    "Passe par une réaction de chélation.",
+    "L'hydroxyde de calcium crée une zone de nécrose de coagulation superficielle.",
+    "Sous la zone de nécrose, les fibroblastes édifient une couche fibro-cicatricielle.",
+    "Au contact du desmodonte il se produit la formation d'un pont dentinaire."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-03"
+   ]
+  },
+  {
+   "id": "dd6e1c241b",
+   "n": 12,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'oxyde de zinc eugénol :",
+   "options": [
+    "Peut être utilisé sous un matériau composite.",
+    "Sa réaction de prise est une réaction de polymérisation.",
+    "Présente une dureté inférieure à celle de l'hydroxyde de calcium.",
+    "A une action cicatrisante.",
+    "Est un bon isolant thermique."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "e23678057b",
+   "n": 13,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'oxyde de zinc eugénol :",
+   "options": [
+    "Est un matériau germicide.",
+    "A un pH de 12 à 13.",
+    "Présente une résistance mécanique supérieure à celle des amalgames.",
+    "A une action sédative.",
+    "Est compatible avec les amalgames dentaires."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-04"
+   ]
+  },
+  {
+   "id": "e083e476de",
+   "n": 14,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les silicates de calcium sont des matériaux :",
+   "options": [
+    "Utilisés dans le domaine des travaux publics.",
+    "Caractérisés par une faible étanchéité.",
+    "Les ciments verres ionomères font partie de ces matériaux.",
+    "Le Biodentine fait partie des silicates de calcium.",
+    "Toutes les réponses sont correctes."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "d3beae6df4",
+   "n": 15,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le MTA :",
+   "options": [
+    "A une radio-opacité inférieure à celle de l'émail.",
+    "A une réaction de prise dont le temps de prise moyen est de 12 h.",
+    "A un temps de prise moyen de 170 minutes.",
+    "La réaction de prise est une réaction d'hydratation qui se produit entre le silicate tricalcique et le silicate dicalcique pour former un gel d'hydroxyde de calcium et de silicate de calcium hydraté.",
+    "L'alcalinité du milieu environnant augmente en raison de la libération d'ions d'hydroxyde de calcium."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "9e94dbee4c",
+   "n": 16,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le Biodentine est un matériau qui peut stimuler :",
+   "options": [
+    "La réparation apicale quand il est placé au niveau de l'apex d'une dent dépulpée immature.",
+    "L'ostéogenèse quand il est posé directement sur la pulpe.",
+    "La sécrétion de l'émail dentaire.",
+    "La dentinogenèse quand il est posé directement sur la pulpe dans un coiffage direct.",
+    "La dentinogenèse quand il est posé directement sur une pulpe nécrosée."
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "1bf01f111a",
+   "n": 17,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le ZOE peut être utilisé :",
+   "options": [
+    "Dans les pansements parodontaux après chirurgie.",
+    "Pour désinfecter du matériel dentaire.",
+    "Comme obturation provisoire à l'intérieur du canal endodontique après la désinfection canalaire.",
+    "Comme matériau de scellement canalaire définitif avec la gutta-percha.",
+    "Pour sceller provisoirement une couronne prothétique."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "46d3b734ff",
+   "n": 18,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les propriétés du Biodentine :",
+   "options": [
+    "C'est un matériau radio-opaque.",
+    "Une activité mutagène.",
+    "A un mode d'action similaire à celui de l'hydroxyde de calcium.",
+    "Une faible résistance à la flexion.",
+    "C'est un matériau toxique pour la pulpe."
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-06"
+   ]
+  },
+  {
+   "id": "4572e8f1ab",
+   "n": 19,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Pour la manipulation des ciments verres ionomères :",
+   "options": [
+    "On mélange la poudre et le liquide.",
+    "Le malaxage doit être trop énergique, le but c'est d'écraser la poudre.",
+    "Le temps de spatulation est de 30 secondes maximum.",
+    "Si le CVI est conditionné en capsules, la capsule doit être activée avant de la mettre dans un vibreur.",
+    "On pourrait avoir un mélange de poudre de verres ionomères avec de l'eau."
+   ],
+   "answer": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-05"
+   ]
+  },
+  {
+   "id": "7114d5f28f",
+   "n": 20,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Les ciments verres ionomères :",
+   "options": [
+    "Proviennent d'une réaction de clinkérisation de carbonate d'argile.",
+    "Se présentent sous forme d'une poudre et d'un liquide.",
+    "Peuvent être conditionnés en capsules.",
+    "Contiennent des verres basiques et un polymère acide.",
+    "Sont incompatibles avec les composites dentaires."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-05"
+   ]
+  },
+  {
+   "id": "aa0cf639ec",
+   "n": 21,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Parmi les constituants du plâtre :",
+   "options": [
+    "L'hémihydrate de sulfate de potassium.",
+    "L'hémihydrate de sulfate de sodium.",
+    "L'hémihydrate de sulfate de calcium.",
+    "Des colorants.",
+    "Le borate."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "7e0c57ce96",
+   "n": 22,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "Le plâtre type α est utilisé pour :",
+   "options": [
+    "La prise d'empreinte chez l'édenté complet.",
+    "Le montage sur articulateur.",
+    "La mise en moufle.",
+    "La réalisation de modèles de travail.",
+    "La confection des moules utilisés en fonderie de précision."
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "6b5b417097",
+   "n": 23,
+   "topic": "materiaux",
+   "source": "fmd-materiaux-examen-janvier-2024-fmd-hassan-ii-materiaux-de-restauration-et-de-replique",
+   "stem": "L'expansion hygroscopique du plâtre est :",
+   "options": [
+    "Une expansion supplémentaire qui peut atteindre 10 fois l'expansion de prise.",
+    "Obtenue si on augmente la quantité d'eau dans le mélange eau-hémihydrate.",
+    "Obtenue si l'on ajoute de l'eau au mélange eau-hémihydrate un certain temps après le début du malaxage.",
+    "Obtenue si l'on ajoute de la poudre au mélange eau-hémihydrate un certain temps après le début du malaxage."
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "MR-08"
+   ]
+  },
+  {
+   "id": "5e030f5d77",
+   "n": 1,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les inconvénients du modèle chirurgical curatif ?",
+   "options": [
+    "Il est basé sur le principe d'économie tissulaire",
+    "Il emprisonne la dent dans un cycle de mort programmée",
+    "Il préconise l'extension des préparations pour prévenir la récidive carieuse",
+    "Il privilégie la résistance de la dent et le choix d'un matériau adapté",
+    "Il est basé sur une approche préventive de traitement de la maladie carieuse"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "a4101da539",
+   "n": 2,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les exemples qui reflètent l'évolution des concepts en dentisterie restauratrice ?",
+   "options": [
+    "L'accès large à la lésion carieuse a évolué vers un accès ponctuel",
+    "Le traitement chirurgical extensif a été remplacé par un traitement lésionnel biologique",
+    "Les préparations cavitaires ont évolué vers des cavités stéréotypées",
+    "L'extension des préparations a évolué vers une préservation des structures dentaires résiduelles",
+    "Il est nécessaire d'éliminer tous les tissus pathologiques y compris la couche de dentine affectée"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "a0cc5298ac",
+   "n": 3,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les principes de prise en charge actuelle de la maladie carieuse ?",
+   "options": [
+    "Une stratégie thérapeutique individuelle adaptée au risque carieux du patient",
+    "Une restauration directe de toutes les lésions carieuses du patient dès la première séance",
+    "Une phase de prophylaxie est instaurée après la phase de restauration",
+    "Un diagnostic approfondi du risque carieux est nécessaire",
+    "La phase restauratrice n'est envisagée qu'après la réussite de la phase prophylactique"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "04d55d4d10",
+   "n": 4,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les éléments qui permettent un diagnostic du risque carieux ?",
+   "options": [
+    "Un nombre important de restaurations en bouche est en faveur d'un risque carieux élevé",
+    "Une exposition accrue aux agents protecteurs rend le risque carieux élevé",
+    "Une alimentation non équilibrée est un facteur de risque carieux",
+    "Un nombre important de dents absentes en bouche est en faveur d'un risque carieux bas",
+    "Une apparition de nombreuses lésions carieuses récentes est un signe de risque carieux élevé"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "f1cc7aa041",
+   "n": 5,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les principes de la phase prophylactique ?",
+   "options": [
+    "Elle a pour objectif de prévenir et intercepter pour abaisser le risque carieux",
+    "La prévention se fait par le nettoyage prophylactique et les conseils diététiques",
+    "L'interception se fait par le curetage des lésions carieuses inactives sans cavitation",
+    "La reminéralisation des lésions carieuses réversibles se fait par l'application de gel fluoré",
+    "Le contrôle chimique de la plaque permet de reminéraliser les lésions cavitaires actives"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-01"
+   ]
+  },
+  {
+   "id": "fce8696e42",
+   "n": 6,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Selon la classification de Mount et Hume :",
+   "options": [
+    "Il existe 3 sites et 5 stades d'évolution carieuse",
+    "Une lésion des puits et sillons de la face occlusale des dents postérieures est classée en site 2",
+    "Une lésion des surfaces lisses et puits cingulaires des dents antérieures est classée en site 1",
+    "Une lésion au niveau de l'aire de contact des dents antérieures et postérieures est classée en site 2",
+    "Une lésion au niveau du tiers cervical de la couronne est considérée comme un site 1"
+   ],
+   "answer": [
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-08"
+   ]
+  },
+  {
+   "id": "4ff00418d6",
+   "n": 7,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Selon la classification de Lasfargue et al. :",
+   "options": [
+    "Un stade 0 concerne une lésion active avec cavitation",
+    "Un stade 4 concerne une lésion parapulpaire avec perte de substance importante",
+    "Un stade 2 est une lésion progressant dans le 1/3 interne de la dentine",
+    "Un stade 1 concerne une lésion dépassant la jonction amélo-dentinaire",
+    "Un stade 3 est une lésion progressant dans le 1/3 externe de la dentine"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-08"
+   ]
+  },
+  {
+   "id": "3252aa8695",
+   "n": 8,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les principes du curetage carieux au niveau de la dentine ?",
+   "options": [
+    "L'excavation se fait par un instrument manuel tel l'excavateur",
+    "L'élimination de la dentine affectée est obligatoire car elle ne peut pas être reminéralisée",
+    "La limite de l'excavation s'arrête à la dentine infectée ramollie",
+    "La conservation de la dentine affectée permet la préservation de la vitalité pulpaire",
+    "La teinte et la consistance permettent d'évaluer le tissu dentinaire au fond de la cavité"
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "03d65d3911",
+   "n": 9,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quelle est votre thérapeutique face à une lésion carieuse atteignant le tiers externe de la dentine ?",
+   "options": [
+    "Un traitement non invasif de reminéralisation",
+    "Une cavité étendue avec une restauration en technique sandwich",
+    "Une cavité arrondie avec une obturation adhésive pour un site 1",
+    "Une cavité ultraconservatrice avec préservation de la crête marginale pour un site 2",
+    "Une restauration indirecte de recouvrement"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "d09cf46f89",
+   "n": 10,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quelle thérapeutique est préconisée face à une lésion carieuse site 2 stade 1 ?",
+   "options": [
+    "La crête marginale ne peut pas être conservée",
+    "Une cavité goutte est indiquée",
+    "Une cavité à accès direct est préconisée lorsque la dent adjacente est extraite",
+    "Une cavité slot à accès vestibulaire ou lingual peut être indiquée",
+    "Une cavité tunnel est indiquée avec accès de la fossette vers la face proximale"
+   ],
+   "answer": [
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-02"
+   ]
+  },
+  {
+   "id": "ec8c32b799",
+   "n": 11,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les facteurs d'agression de l'organe pulpaire ?",
+   "options": [
+    "Un traumatisme dentaire",
+    "Les bactéries de la lésion carieuse",
+    "Une lésion iatrogène",
+    "La toxicité du matériau d'obturation",
+    "La conductibilité thermique sous une obturation au composite"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "d9fd18cabc",
+   "n": 12,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les paramètres qui déterminent le choix d'une protection dentino-pulpaire ?",
+   "options": [
+    "La profondeur de la cavité",
+    "Le type de matériau de restauration",
+    "La largeur de la cavité",
+    "La nature de la dentine préservée au fond de la cavité",
+    "L'épaisseur de dentine résiduelle et la proximité pulpaire"
+   ],
+   "answer": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "d713e593ef",
+   "n": 13,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quelles sont les caractéristiques de la dentine réactionnelle ?",
+   "options": [
+    "Elle est sécrétée suite à une agression intense et rapide",
+    "Elle constitue une barrière structurée et efficace",
+    "Elle est sécrétée par les odontoblastes de première génération",
+    "Elle est sécrétée par les odontoblastes-like",
+    "Elle constitue une réponse de défense de l'organe pulpaire"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "936443fdd1",
+   "n": 14,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Comment se fait la technique de curetage sélectif en deux temps ?",
+   "options": [
+    "Les parois cavitaires doivent être totalement indemnes de carie",
+    "Le curetage carieux se fait jusqu'à l'effraction pulpaire",
+    "La dentine infectée peut être conservée si l'effraction pulpaire est inéluctable",
+    "La restauration définitive se fait dans la même séance",
+    "La réintervention se fait après une semaine"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "5eabc994d6",
+   "n": 15,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quelle est la protection pulpaire à indiquer pour chaque situation clinique ?",
+   "options": [
+    "Une hybridation pour une carie extrêmement profonde",
+    "Un matériau dentinogénétique pour une carie profonde avec implication pulpaire",
+    "Une hybridation pour un fond de dentine affectée",
+    "Un matériau dentinogénétique pour un fond de dentine saine",
+    "Une hybridation pour une carie peu profonde"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "9decb8b6cd",
+   "n": 16,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quelles sont les propriétés de l'hydroxyde de calcium ?",
+   "options": [
+    "Action antihémorragique grâce au fluor relargué",
+    "Action antibactérienne grâce à un pH neutre",
+    "Stimulation de la formation de tissus calcifiés",
+    "Très bonne adhésion à la dentine",
+    "Faible résistance mécanique"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "98dac06e11",
+   "n": 17,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quelles sont les propriétés de la Biodentine ?",
+   "options": [
+    "Faible biocompatibilité",
+    "Action antibactérienne",
+    "Propriétés physico-mécaniques proches de la dentine",
+    "Stimulation de la libération des facteurs de croissance",
+    "Stimulation de la dentinogenèse"
+   ],
+   "answer": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "9952543979",
+   "n": 18,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quel est le mode d'action du matériau MTA ?",
+   "options": [
+    "Il crée une zone superficielle de nécrose",
+    "Il stimule la libération des facteurs de croissance",
+    "Il est cytotoxique au contact des cellules vivantes",
+    "Il stimule la différenciation des odontoblastes-like",
+    "Il stimule la sécrétion d'un pont dentinaire"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-03"
+   ]
+  },
+  {
+   "id": "e201ef280e",
+   "n": 19,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Comment se fait la formation de la couche hybride ?",
+   "options": [
+    "Le mordançage au niveau de la dentine permet d'ouvrir les tubulis en entonnoir",
+    "Le primer permet de faire le lien entre la dentine hydrophobe et la résine hydrophile",
+    "La conservation de la boue dentinaire participe à la formation d'une bonne couche hybride",
+    "Un séchage excessif permet de déployer les fibres de collagène et favorise la couche hybride",
+    "L'exposition des fibres de collagène permet l'interpénétration de la résine"
+   ],
+   "answer": [],
+   "key": "none",
+   "c": [
+    "OR-04"
+   ]
+  },
+  {
+   "id": "d5def6cf31",
+   "n": 20,
+   "topic": "odontologie-restauratrice",
+   "source": "fmd-odontologie-restauratrice-examen-janvier-2025-fmd-hassan-ii-odontologie-restauratrice",
+   "stem": "Quels sont les principes de l'obturation postérieure au composite ?",
+   "options": [
+    "Le mordançage acide au niveau de l'émail se fait en 15 secondes",
+    "Le montage oblique du composite permet de minimiser les contraintes de polymérisation",
+    "Le montage du composite se fait en couches horizontales facilitant la photopolymérisation",
+    "Le montage du composite se fait par petits incréments ne dépassant pas 2 mm",
+    "Le champ opératoire n'est pas obligatoire"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "key": "proposed",
+   "c": [
+    "OR-04"
+   ]
+  }
+ ]
+}

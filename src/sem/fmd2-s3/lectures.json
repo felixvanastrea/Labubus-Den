@@ -1,0 +1,632 @@
+{
+ "note": "Médecine dentaire S3 (FMD Casablanca, programme de la nouvelle réforme), cours dans l’ordre du dossier dentaire de Abi. Une question va au cours de son étiquette (concepts.json : une étiquette par cours), placée à la main (place.txt).",
+ "allowEmpty": true,
+ "modules": {
+  "materiaux": [
+   {
+    "id": "MR-01",
+    "name": "Les composites",
+    "take": [
+     "MR-01"
+    ],
+    "lectures": [
+     {
+      "t": "Les composites (Pr El Merini)"
+     }
+    ]
+   },
+   {
+    "id": "MR-02",
+    "name": "Les amalgames dentaires",
+    "take": [
+     "MR-02"
+    ],
+    "lectures": [
+     {
+      "t": "Les amalgames dentaires (Pr El Merini)"
+     }
+    ]
+   },
+   {
+    "id": "MR-03",
+    "name": "L'hydroxyde de calcium",
+    "take": [
+     "MR-03"
+    ],
+    "lectures": [
+     {
+      "t": "L'hydroxyde de calcium (Pr El Merini)"
+     }
+    ]
+   },
+   {
+    "id": "MR-04",
+    "name": "L'oxyde de zinc eugénol",
+    "take": [
+     "MR-04"
+    ],
+    "lectures": [
+     {
+      "t": "L'oxyde de zinc eugénol (Pr El Merini)"
+     }
+    ]
+   },
+   {
+    "id": "MR-05",
+    "name": "Les ciments verres ionomères",
+    "take": [
+     "MR-05"
+    ],
+    "lectures": [
+     {
+      "t": "Les ciments verres ionomères (Pr El Merini)"
+     }
+    ]
+   },
+   {
+    "id": "MR-06",
+    "name": "Les silicates de calcium",
+    "take": [
+     "MR-06"
+    ],
+    "lectures": [
+     {
+      "t": "Les silicates de calcium (Pr El Merini)"
+     }
+    ]
+   },
+   {
+    "id": "MR-07",
+    "name": "Introduction aux biomatériaux",
+    "take": [
+     "MR-07"
+    ],
+    "lectures": [
+     {
+      "t": "Introduction aux biomatériaux (Pr Benfaida)"
+     }
+    ]
+   },
+   {
+    "id": "MR-08",
+    "name": "Les plâtres dentaires",
+    "take": [
+     "MR-08"
+    ],
+    "lectures": [
+     {
+      "t": "Les plâtres dentaires (Pr Benfaida)"
+     }
+    ]
+   },
+   {
+    "id": "MR-09",
+    "name": "Les cires",
+    "take": [
+     "MR-09"
+    ],
+    "lectures": [
+     {
+      "t": "Les cires (Pr Benfaida)"
+     }
+    ]
+   },
+   {
+    "id": "MR-10",
+    "name": "Les revêtements",
+    "take": [
+     "MR-10"
+    ],
+    "lectures": [
+     {
+      "t": "Les revêtements (Pr Benfaida)"
+     }
+    ]
+   },
+   {
+    "id": "MR-11",
+    "name": "Les alliages en prothèse",
+    "take": [
+     "MR-11"
+    ],
+    "lectures": [
+     {
+      "t": "Les alliages en prothèse (Pr Benfaida)"
+     }
+    ]
+   },
+   {
+    "id": "MR-12",
+    "name": "Les résines",
+    "take": [
+     "MR-12"
+    ],
+    "lectures": [
+     {
+      "t": "Les résines"
+     }
+    ]
+   }
+  ],
+  "odontologie-restauratrice": [
+   {
+    "id": "OR-01",
+    "name": "Évolution des concepts et préparation cavitaire pour amalgame",
+    "take": [
+     "OR-01"
+    ],
+    "lectures": [
+     {
+      "t": "Évolution des concepts et préparation cavitaire pour amalgame (Pr Laslami)"
+     }
+    ]
+   },
+   {
+    "id": "OR-02",
+    "name": "Principes de préparation cavitaire pour composite",
+    "take": [
+     "OR-02"
+    ],
+    "lectures": [
+     {
+      "t": "Principes de préparation cavitaire pour composite (Pr Laslami)"
+     }
+    ]
+   },
+   {
+    "id": "OR-03",
+    "name": "Les protections dentino-pulpaires",
+    "take": [
+     "OR-03"
+    ],
+    "lectures": [
+     {
+      "t": "Les protections dentino-pulpaires (Pr Laslami)"
+     }
+    ]
+   },
+   {
+    "id": "OR-04",
+    "name": "Obturation directe postérieure aux composites",
+    "take": [
+     "OR-04"
+    ],
+    "lectures": [
+     {
+      "t": "Obturation directe postérieure aux composites (Pr Laslami)"
+     }
+    ]
+   },
+   {
+    "id": "OR-05",
+    "name": "Instrumentation",
+    "take": [
+     "OR-05"
+    ],
+    "lectures": [
+     {
+      "t": "Instrumentation"
+     }
+    ]
+   },
+   {
+    "id": "OR-06",
+    "name": "Découverte de la dent",
+    "take": [
+     "OR-06"
+    ],
+    "lectures": [
+     {
+      "t": "Découverte de la dent"
+     }
+    ]
+   },
+   {
+    "id": "OR-07",
+    "name": "Processus carieux",
+    "take": [
+     "OR-07"
+    ],
+    "lectures": [
+     {
+      "t": "Processus carieux"
+     }
+    ]
+   },
+   {
+    "id": "OR-08",
+    "name": "Classification des lésions carieuses",
+    "take": [
+     "OR-08"
+    ],
+    "lectures": [
+     {
+      "t": "Classification des lésions carieuses"
+     }
+    ]
+   },
+   {
+    "id": "OR-09",
+    "name": "Les lésions carieuses occlusales",
+    "take": [
+     "OR-09"
+    ],
+    "lectures": [
+     {
+      "t": "Les lésions carieuses occlusales"
+     }
+    ]
+   },
+   {
+    "id": "OR-10",
+    "name": "Le champ opératoire et le matriçage",
+    "take": [
+     "OR-10"
+    ],
+    "lectures": [
+     {
+      "t": "Le champ opératoire et le matriçage"
+     }
+    ]
+   }
+  ],
+  "prothese-conjointe": [
+   {
+    "id": "PC-01",
+    "name": "Introduction à la prothèse conjointe",
+    "take": [
+     "PC-01"
+    ],
+    "lectures": [
+     {
+      "t": "Introduction à la prothèse conjointe (Pr Chafii)"
+     }
+    ]
+   },
+   {
+    "id": "PC-02",
+    "name": "Principes de préparation en prothèse fixe unitaire",
+    "take": [
+     "PC-02"
+    ],
+    "lectures": [
+     {
+      "t": "Principes de préparation en prothèse fixe unitaire (Pr Chafii)"
+     }
+    ]
+   },
+   {
+    "id": "PC-03",
+    "name": "La chaîne de fonderie",
+    "take": [
+     "PC-03"
+    ],
+    "lectures": [
+     {
+      "t": "La chaîne de fonderie (Pr Chafii)"
+     }
+    ]
+   },
+   {
+    "id": "PC-04",
+    "name": "La couronne coulée",
+    "take": [
+     "PC-04"
+    ],
+    "lectures": [
+     {
+      "t": "La couronne coulée (Pr Chafii)"
+     }
+    ]
+   }
+  ],
+  "pathologie-tissus-durs": [
+   {
+    "id": "PT-01",
+    "name": "Les lésions non carieuses",
+    "take": [
+     "PT-01"
+    ],
+    "lectures": [
+     {
+      "t": "Les lésions non carieuses (Pr Karami)"
+     }
+    ]
+   },
+   {
+    "id": "PT-02",
+    "name": "Éléments de diagnostic",
+    "take": [
+     "PT-02"
+    ],
+    "lectures": [
+     {
+      "t": "Éléments de diagnostic (Pr Karami)"
+     }
+    ]
+   },
+   {
+    "id": "PT-03",
+    "name": "La perméabilité amélo-dentinaire",
+    "take": [
+     "PT-03"
+    ],
+    "lectures": [
+     {
+      "t": "La perméabilité amélo-dentinaire (Pr Karami)"
+     }
+    ]
+   },
+   {
+    "id": "PT-04",
+    "name": "Les caries corono-radiculaires",
+    "take": [
+     "PT-04"
+    ],
+    "lectures": [
+     {
+      "t": "Les caries corono-radiculaires (Pr Karami)"
+     }
+    ]
+   },
+   {
+    "id": "PT-05",
+    "name": "La carie dentaire",
+    "take": [
+     "PT-05"
+    ],
+    "lectures": [
+     {
+      "t": "La carie dentaire (Pr Dakkaki)"
+     }
+    ]
+   },
+   {
+    "id": "PT-06",
+    "name": "Les incidences radiologiques intra-orales",
+    "take": [
+     "PT-06"
+    ],
+    "lectures": [
+     {
+      "t": "Les incidences radiologiques intra-orales"
+     }
+    ]
+   },
+   {
+    "id": "PT-07",
+    "name": "L'écosystème oral : salive et fluide gingival",
+    "take": [
+     "PT-07"
+    ],
+    "lectures": [
+     {
+      "t": "L'écosystème oral : salive et fluide gingival (Pr Sidqui, Pr Rochd)"
+     }
+    ]
+   }
+  ],
+  "appareil-manducateur": [
+   {
+    "id": "AM-01",
+    "name": "La cinématique mandibulaire",
+    "take": [
+     "AM-01"
+    ],
+    "lectures": [
+     {
+      "t": "La cinématique mandibulaire"
+     }
+    ]
+   },
+   {
+    "id": "AM-02",
+    "name": "La mastication",
+    "take": [
+     "AM-02"
+    ],
+    "lectures": [
+     {
+      "t": "La mastication"
+     }
+    ]
+   },
+   {
+    "id": "AM-03",
+    "name": "La gustation",
+    "take": [
+     "AM-03"
+    ],
+    "lectures": [
+     {
+      "t": "La gustation"
+     }
+    ]
+   },
+   {
+    "id": "AM-04",
+    "name": "La salivation",
+    "take": [
+     "AM-04"
+    ],
+    "lectures": [
+     {
+      "t": "La salivation"
+     }
+    ]
+   },
+   {
+    "id": "AM-05",
+    "name": "La déglutition",
+    "take": [
+     "AM-05"
+    ],
+    "lectures": [
+     {
+      "t": "La déglutition"
+     }
+    ]
+   },
+   {
+    "id": "AM-06",
+    "name": "Introduction et aspects morphologiques de l’odontogenèse",
+    "take": [
+     "AM-06"
+    ],
+    "lectures": [
+     {
+      "t": "Introduction et aspects morphologiques de l’odontogenèse (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-07",
+    "name": "La dentinogenèse",
+    "take": [
+     "AM-07"
+    ],
+    "lectures": [
+     {
+      "t": "La dentinogenèse (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-08",
+    "name": "L'amélogenèse",
+    "take": [
+     "AM-08"
+    ],
+    "lectures": [
+     {
+      "t": "L'amélogenèse (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-09",
+    "name": "La formation de la racine",
+    "take": [
+     "AM-09"
+    ],
+    "lectures": [
+     {
+      "t": "La formation de la racine (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-10",
+    "name": "L'émail",
+    "take": [
+     "AM-10"
+    ],
+    "lectures": [
+     {
+      "t": "L'émail (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-11",
+    "name": "La dentine",
+    "take": [
+     "AM-11"
+    ],
+    "lectures": [
+     {
+      "t": "La dentine (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-12",
+    "name": "La pulpe",
+    "take": [
+     "AM-12"
+    ],
+    "lectures": [
+     {
+      "t": "La pulpe (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-13",
+    "name": "La gencive",
+    "take": [
+     "AM-13"
+    ],
+    "lectures": [
+     {
+      "t": "La gencive (Pr Haddout)"
+     }
+    ]
+   },
+   {
+    "id": "AM-14",
+    "name": "Le parodonte : os alvéolaire, cément, desmodonte",
+    "take": [
+     "AM-14"
+    ],
+    "lectures": [
+     {
+      "t": "Le parodonte : os alvéolaire, cément, desmodonte (Pr Sidqui)"
+     }
+    ]
+   }
+  ],
+  "occlusodontie": [
+   {
+    "id": "OC-01",
+    "name": "Introduction à l'occlusodontie",
+    "take": [
+     "OC-01"
+    ],
+    "lectures": [
+     {
+      "t": "Introduction à l'occlusodontie (Pr Jouhadi, Pr Benazouz)"
+     }
+    ]
+   },
+   {
+    "id": "OC-02",
+    "name": "L'appareil manducateur",
+    "take": [
+     "OC-02"
+    ],
+    "lectures": [
+     {
+      "t": "L'appareil manducateur (Pr Jouhadi, Pr Benazouz)"
+     }
+    ]
+   },
+   {
+    "id": "OC-03",
+    "name": "Agencement intra-arcade",
+    "take": [
+     "OC-03"
+    ],
+    "lectures": [
+     {
+      "t": "Agencement intra-arcade (Pr Moussaoui)"
+     }
+    ]
+   },
+   {
+    "id": "OC-04",
+    "name": "OIM et agencement inter-arcades",
+    "take": [
+     "OC-04"
+    ],
+    "lectures": [
+     {
+      "t": "OIM et agencement inter-arcades (Pr Moussaoui)"
+     }
+    ]
+   }
+  ]
+ },
+ "q": {},
+ "unasked": {}
+}

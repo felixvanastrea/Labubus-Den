@@ -640,6 +640,27 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   "Carbohydrate metabolism": Pr Dinh-Xuan's lecture 2 is that deck; P65 and P67, cellular respiration, moved there), lipid
   metabolism (PH-12); 18 questions, all answered and explained.
 
+## Médecine dentaire S3 (Abi, 15 December 2026)
+
+- For UM6SS dental students (FMD 2, semester 3), in French, programme of the "nouvelle réforme". A semester like the others
+  (`fmd2-s3` in `semesters.json`, page `dentaire-s3/`, data `src/sem/fmd2-s3/`, store `den-fmd2-s3-v1`, sync `s_fmd2s3`, no sky)
+  but in its own group (`"group": "dent"`): `build.py` only lists semesters of the same group in `SEM.all`, so the medicine
+  pages never show it and it never shows them. In the page `DENT` (= `SEM.group === 'dent'`): it never writes `den-sem`
+  (so the medicine address can't send anyone there) and the year/semester picker never shows. Its own Firestore collections
+  (`COL`) and users field: **needs Abi's rules file** for `s_fmd2s3` and the `-fmd2-s3` collections. The interface is
+  still in English.
+- Sources: Abi's Drive folder "dentaire" (map in the session's notes). Other schools share professors (Pr El Merini, Pr
+  Benfaida...), so Abi wants every set tagged with its school: `SETS` in `src/pipeline/fmd/import_fmd.py` has a school
+  (`um6ss` / `fmdc` = FMD Hassan II) and the label reads "Examen janvier 2022 · UM6SS · Matériaux …". UM6SS sets first.
+  Copies of the same question in two schools stay separate questions, joined as repeats.
+- Pipeline: `src/pipeline/fmd/raw/<set>.txt` (typed from the scans: `n stem`, then `A text`…), `keys.txt` (`set n KEY  #
+  note`; a `?` in the key = doubtful, flagged), `place.txt` (question ranges → lecture id), `lectures.py` (modules and
+  lectures in course order), `claude.txt` (answers Claude gives where a copy has none, `set n KEY why`). Run
+  `python3 src/pipeline/fmd/import_fmd.py`, then the build. Keys from students' corrections are `proposed`; the UM6SS online
+  quiz's platform key is `official` (`OFFICIAL`). Keys still to be checked against the lectures; doubtful ones go to Abi.
+- Sets so far: UM6SS Jan 2022 MRR (40, a student's highlighted correction), UM6SS contrôle continu MRR (10, platform key);
+  FMD Hassan II MRR Jan 2025, June 2024, Jan 2024 (Q1–22 so far), OR Jan 2025.
+
 ## Weak spots: taken out (Abi, 21 November 2026)
 
 - "Nobody uses it and it's taking performance": the weak spots page, each lecture's diagnostic, its homepage card, the

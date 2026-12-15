@@ -420,8 +420,9 @@ assert page.count('/*__PRIV__*/{}') == 1
 page = page.replace('/*__PRIV__*/{}', json.dumps(priv))
 up = '../' * SEM['path'].count('/')
 sem_js = {k: SEM[k] for k in ('id', 'year', 'sem', 'name', 'label', 'store', 'sync', 'sky')}
+sem_js['group'] = SEM.get('group', 'med')   # dentistry (Abi, 15 December 2026) is its own world: no link to medicine or back
 sem_js['all'] = [{'id': s['id'], 'name': s['name'], 'year': s['year'], 'sem': s['sem'], 'store': s['store'], 'sync': s['sync'],
-                  'href': up + s['path'] or './', 'live': live(s)} for s in SEMS]
+                  'href': up + s['path'] or './', 'live': live(s)} for s in SEMS if s.get('group', 'med') == sem_js['group']]
 assert page.count('/*__SEM__*/{}') == 1
 page = page.replace('/*__SEM__*/{}', json.dumps(sem_js, ensure_ascii=False))
 if up:   # a semester in a folder: the shared figures and sounds are one level up

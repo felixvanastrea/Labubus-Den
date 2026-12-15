@@ -1,0 +1,533 @@
+[
+ {
+  "id": "MR-01",
+  "m": "materiaux",
+  "n": "Les composites",
+  "s": [
+   "les composites"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-02",
+  "m": "materiaux",
+  "n": "Les amalgames dentaires",
+  "s": [
+   "les amalgames dentaires"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-03",
+  "m": "materiaux",
+  "n": "L'hydroxyde de calcium",
+  "s": [
+   "l'hydroxyde de calcium",
+   "hydroxyde de calcium"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-04",
+  "m": "materiaux",
+  "n": "L'oxyde de zinc eugénol",
+  "s": [
+   "l'oxyde de zinc eugénol",
+   "oxyde de zinc eugénol"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-05",
+  "m": "materiaux",
+  "n": "Les ciments verres ionomères",
+  "s": [
+   "les ciments verres ionomères"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-06",
+  "m": "materiaux",
+  "n": "Les silicates de calcium",
+  "s": [
+   "les silicates de calcium"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-07",
+  "m": "materiaux",
+  "n": "Introduction aux biomatériaux",
+  "s": [
+   "introduction aux biomatériaux"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-08",
+  "m": "materiaux",
+  "n": "Les plâtres dentaires",
+  "s": [
+   "les plâtres dentaires"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-09",
+  "m": "materiaux",
+  "n": "Les cires",
+  "s": [
+   "les cires"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-10",
+  "m": "materiaux",
+  "n": "Les revêtements",
+  "s": [
+   "les revêtements"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-11",
+  "m": "materiaux",
+  "n": "Les alliages en prothèse",
+  "s": [
+   "les alliages en prothèse"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "MR-12",
+  "m": "materiaux",
+  "n": "Les résines",
+  "s": [
+   "les résines"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-01",
+  "m": "odontologie-restauratrice",
+  "n": "Évolution des concepts et préparation cavitaire pour amalgame",
+  "s": [
+   "évolution des concepts et préparation cavitaire pour amalgame",
+   "évolution des concepts",
+   "préparation cavitaire pour amalgame"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-02",
+  "m": "odontologie-restauratrice",
+  "n": "Principes de préparation cavitaire pour composite",
+  "s": [
+   "principes de préparation cavitaire pour composite"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-03",
+  "m": "odontologie-restauratrice",
+  "n": "Les protections dentino-pulpaires",
+  "s": [
+   "les protections dentino-pulpaires"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-04",
+  "m": "odontologie-restauratrice",
+  "n": "Obturation directe postérieure aux composites",
+  "s": [
+   "obturation directe postérieure aux composites"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-05",
+  "m": "odontologie-restauratrice",
+  "n": "Instrumentation",
+  "s": [
+   "instrumentation"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-06",
+  "m": "odontologie-restauratrice",
+  "n": "Découverte de la dent",
+  "s": [
+   "découverte de la dent"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-07",
+  "m": "odontologie-restauratrice",
+  "n": "Processus carieux",
+  "s": [
+   "processus carieux"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-08",
+  "m": "odontologie-restauratrice",
+  "n": "Classification des lésions carieuses",
+  "s": [
+   "classification des lésions carieuses"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-09",
+  "m": "odontologie-restauratrice",
+  "n": "Les lésions carieuses occlusales",
+  "s": [
+   "les lésions carieuses occlusales"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OR-10",
+  "m": "odontologie-restauratrice",
+  "n": "Le champ opératoire et le matriçage",
+  "s": [
+   "le champ opératoire et le matriçage",
+   "le champ opératoire",
+   "le matriçage"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PC-01",
+  "m": "prothese-conjointe",
+  "n": "Introduction à la prothèse conjointe",
+  "s": [
+   "introduction à la prothèse conjointe"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PC-02",
+  "m": "prothese-conjointe",
+  "n": "Principes de préparation en prothèse fixe unitaire",
+  "s": [
+   "principes de préparation en prothèse fixe unitaire"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PC-03",
+  "m": "prothese-conjointe",
+  "n": "La chaîne de fonderie",
+  "s": [
+   "la chaîne de fonderie"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PC-04",
+  "m": "prothese-conjointe",
+  "n": "La couronne coulée",
+  "s": [
+   "la couronne coulée"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-01",
+  "m": "pathologie-tissus-durs",
+  "n": "Les lésions non carieuses",
+  "s": [
+   "les lésions non carieuses"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-02",
+  "m": "pathologie-tissus-durs",
+  "n": "Éléments de diagnostic",
+  "s": [
+   "éléments de diagnostic"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-03",
+  "m": "pathologie-tissus-durs",
+  "n": "La perméabilité amélo-dentinaire",
+  "s": [
+   "la perméabilité amélo-dentinaire"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-04",
+  "m": "pathologie-tissus-durs",
+  "n": "Les caries corono-radiculaires",
+  "s": [
+   "les caries corono-radiculaires"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-05",
+  "m": "pathologie-tissus-durs",
+  "n": "La carie dentaire",
+  "s": [
+   "la carie dentaire"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-06",
+  "m": "pathologie-tissus-durs",
+  "n": "Les incidences radiologiques intra-orales",
+  "s": [
+   "les incidences radiologiques intra-orales"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "PT-07",
+  "m": "pathologie-tissus-durs",
+  "n": "L'écosystème oral : salive et fluide gingival",
+  "s": [
+   "l'écosystème oral : salive et fluide gingival",
+   "écosystème oral",
+   "salive",
+   "fluide gingival"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-01",
+  "m": "appareil-manducateur",
+  "n": "La cinématique mandibulaire",
+  "s": [
+   "la cinématique mandibulaire"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-02",
+  "m": "appareil-manducateur",
+  "n": "La mastication",
+  "s": [
+   "la mastication"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-03",
+  "m": "appareil-manducateur",
+  "n": "La gustation",
+  "s": [
+   "la gustation"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-04",
+  "m": "appareil-manducateur",
+  "n": "La salivation",
+  "s": [
+   "la salivation"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-05",
+  "m": "appareil-manducateur",
+  "n": "La déglutition",
+  "s": [
+   "la déglutition"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-06",
+  "m": "appareil-manducateur",
+  "n": "Introduction et aspects morphologiques de l’odontogenèse",
+  "s": [
+   "introduction et aspects morphologiques de l’odontogenèse",
+   "aspects morphologiques de l",
+   "odontogenèse"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-07",
+  "m": "appareil-manducateur",
+  "n": "La dentinogenèse",
+  "s": [
+   "la dentinogenèse"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-08",
+  "m": "appareil-manducateur",
+  "n": "L'amélogenèse",
+  "s": [
+   "l'amélogenèse",
+   "amélogenèse"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-09",
+  "m": "appareil-manducateur",
+  "n": "La formation de la racine",
+  "s": [
+   "la formation de la racine"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-10",
+  "m": "appareil-manducateur",
+  "n": "L'émail",
+  "s": [
+   "l'émail",
+   "émail"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-11",
+  "m": "appareil-manducateur",
+  "n": "La dentine",
+  "s": [
+   "la dentine"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-12",
+  "m": "appareil-manducateur",
+  "n": "La pulpe",
+  "s": [
+   "la pulpe"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-13",
+  "m": "appareil-manducateur",
+  "n": "La gencive",
+  "s": [
+   "la gencive"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "AM-14",
+  "m": "appareil-manducateur",
+  "n": "Le parodonte : os alvéolaire, cément, desmodonte",
+  "s": [
+   "le parodonte : os alvéolaire, cément, desmodonte",
+   "le parodonte",
+   "os alvéolaire",
+   "cément",
+   "desmodonte"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OC-01",
+  "m": "occlusodontie",
+  "n": "Introduction à l'occlusodontie",
+  "s": [
+   "introduction à l'occlusodontie",
+   "introduction à l",
+   "occlusodontie"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OC-02",
+  "m": "occlusodontie",
+  "n": "L'appareil manducateur",
+  "s": [
+   "l'appareil manducateur",
+   "appareil manducateur"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OC-03",
+  "m": "occlusodontie",
+  "n": "Agencement intra-arcade",
+  "s": [
+   "agencement intra-arcade"
+  ],
+  "ab": [],
+  "rx": ""
+ },
+ {
+  "id": "OC-04",
+  "m": "occlusodontie",
+  "n": "OIM et agencement inter-arcades",
+  "s": [
+   "oim et agencement inter-arcades",
+   "agencement inter-arcades"
+  ],
+  "ab": [],
+  "rx": ""
+ }
+]

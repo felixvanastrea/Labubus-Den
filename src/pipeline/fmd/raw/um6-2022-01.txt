@@ -1,0 +1,241 @@
+# UM6SS · FMD 2 · Examen final S3 · janvier 2022 · Matériaux de restauration et de réplique (Pr El Merini, Pr Moussaoui)
+1 Un matériau composite est un matériau composé :
+A D'un alliage d'argent, étain et cuivre.
+B De silicates de calcium et de nitrates d'argent.
+C D'une matrice résineuse, charges minérales et un silane.
+D D'une poudre d'oxyde de zinc et d'eugénol.
+E D'une matrice de Bis-GMA, de charges inorganiques et d'un agent de couplage.
+2 La matrice résineuse dans un matériau composite :
+A Est le composant chimique le plus stable.
+B Est le composant chimique le plus réactif.
+C La prise se fait par une réaction appelée chélation.
+D La réaction de prise est une réaction de polymérisation.
+E Est le maillon fort du matériau.
+3 La résine matricielle dans un matériau composite est :
+A Le maillon faible du matériau.
+B Le composant qui a le coefficient thermique le plus élevé.
+C Un élément qui a des propriétés mécaniques réduites.
+D A une stabilité de volume après la réaction de polymérisation.
+E Toutes les réponses sont justes.
+4 Les charges minérales dans un matériau composite :
+A C'est cette phase inorganique dispersée dans la phase organique.
+B C'est cette phase organique dispersée dans la phase inorganique.
+C Présentent une grande diversité de particules variant par la taille, la composition et le pourcentage.
+D Peuvent être des particules de silice.
+E Peuvent être des particules de céramique pour les macro-charges.
+5 La toxicité directe des matériaux composites :
+A Est liée au manque d'herméticité entre la dent et la restauration.
+B L'élément résineux est responsable de cette toxicité.
+C Peut être causée par une polymérisation insuffisante du matériau.
+D Les composites pauvres en charges minérales sont les moins dangereux.
+E Aucune réponse n'est juste.
+6 La toxicité des amalgames dentaires :
+A Est liée à leur teneur importante en plomb.
+B Est causée par le mercure contenu dans le matériau.
+C Est importante après la prise du matériau.
+D Est importante lors des étapes de condensation, de polissage ou lors de la dépose des amalgames.
+E Peut être causée par une polymérisation insuffisante du matériau.
+7 Le mercure des amalgames dentaires pénètre dans l'organisme :
+A Par ingestion.
+B Et ne cause aucune altération des fonctions cellulaires.
+C À travers la peau, par contact direct.
+D Par inhalation ou absorption pulmonaire, et c'est la voie d'absorption la moins importante.
+E Par inhalation ou absorption pulmonaire, et peut se fixer au niveau de l'ADN des cellules.
+8 Choisissez la ou les situations cliniques dans lesquelles vous pouvez déposer un amalgame dentaire :
+A Patiente enceinte.
+B Une molaire supérieure qui présente un amalgame site 1 étanche.
+C Patiente allaitante.
+D Une molaire supérieure qui présente un amalgame site 1 stade 3 avec défaut d'étanchéité et une cuspide mésio-vestibulaire délabrée par une carie secondaire.
+E Une prémolaire inférieure sur laquelle on voit un amalgame chez une patiente de 24 ans, quand elle sourit.
+9 Parmi les propriétés des amalgames dentaires, on retrouve :
+A La rétraction de prise.
+B Le fluage.
+C La corrosion.
+D L'expansion thermique.
+E De faibles propriétés mécaniques.
+10 Les déchets des amalgames dentaires :
+A Doivent être récupérés par le praticien, collectés dans des récipients étanches et donnés à des sociétés de gestion de déchets.
+B Doivent être jetés dans une décharge publique.
+C Doivent être jetés dans les égouts.
+D Sont récupérés et donnés au patient à sa sortie du cabinet.
+E Doivent subir un traitement de déchets spécifique.
+11 L'hydroxyde de calcium est utilisé :
+A Sur une dent pulpée mature pour un traitement d'apexogenèse.
+B Sur une dent pulpée immature pour un traitement d'apexogenèse.
+C Sur une dent nécrosée immature pour un traitement d'apexogenèse.
+D Sur une dent nécrosée immature pour un traitement d'apexification.
+E À l'état pur au contact d'une pulpe vivante.
+12 L'hydroxyde de calcium (HCa) placé sur une plaie pulpaire :
+A Induit sous la zone de nécrose l'apparition de fibro-dentine compacte.
+B Induit sous la zone de nécrose l'apparition de tissu osseux compact.
+C Les fibroblastes, sous la zone de nécrose, se différencient en nouveaux odontoblastes.
+D Les fibroblastes édifient une dentine tubulaire ou orthodentine.
+E Les odontoblastes édifient une dentine tubulaire ou orthodentine.
+13 Parmi les propriétés de l'hydroxyde de calcium :
+A A un pic de pH après une semaine de sa mise en place.
+B A une action hémostatique.
+C A une action sur la vasodilatation observée dans la réaction inflammatoire.
+D Il induit la libération des ions fluorures dans la salive et vers la dent.
+E A une action anti-inflammatoire.
+14 Le ZOE :
+A Présente une perte de poids dans l'eau distillée pendant 7 jours, comprise entre 0,02 et 0,1 %.
+B A un pH moyen de 13.
+C Est un bon conducteur thermique.
+D Peut être utilisé en fond de cavité sous les amalgames.
+E Peut être utilisé en fond de cavité sous les composites.
+15 Le ciment oxyde de zinc eugénol :
+A Est un matériau d'obturation définitive.
+B Peut être utilisé comme obturation provisoire.
+C L'IRM est un ZOE auquel on a rajouté des accélérateurs de prise.
+D Peut être utilisé comme ciment d'obturation canalaire.
+E Peut être utilisé comme pansement chirurgical.
+16 Dans la famille des silicates de calcium, on retrouve :
+A Le ciment de Portland.
+B Le ZOE.
+C L'hydroxyde de calcium.
+D Les ciments verres ionomères.
+E Le Biodentine.
+17 Le MTA est composé de :
+A Verres de silicates d'alumine.
+B Oxyde de calcium.
+C Sel tricalcique de silice.
+D Oxyde de bismuth.
+E Chaux hydratée ou chaux délitée.
+18 La réaction de prise du MTA :
+A A un temps de prise de 170 minutes.
+B A un temps de prise moyen de 48 h.
+C Est une réaction d'hydratation qui se produit entre le silicate tricalcique et le silicate dicalcique pour former un gel d'hydroxyde de calcium et de silicate de calcium hydraté.
+D Est une réaction d'hydratation qui va produire du carbonate de calcium.
+E L'alcalinité du milieu environnant augmente en raison de la libération d'ions d'hydroxyde de calcium.
+19 Le Biodentine :
+A Est un mélange acide-base.
+B Est un matériau toxique et mutagène.
+C A d'excellentes propriétés biologiques.
+D Peut être utilisé directement sur le tissu pulpaire dans le cas de coiffage direct.
+E Stimule l'activité des cémentoblastes et inhibe l'activité des ostéoclastes.
+20 Le Biodentine est un matériau qui peut stimuler :
+A La dentinogenèse quand il est posé directement sur la pulpe.
+B L'ostéogenèse quand il est posé directement sur la pulpe.
+C La dentinogenèse quand il est posé directement sur une pulpe nécrosée.
+D La réparation apicale quand il est placé au niveau de l'apex d'une dent dépulpée immature.
+E Aucune réponse n'est juste.
+21 Le plâtre type IV est utilisé pour :
+A La réalisation de modèles préliminaires.
+B La prise d'empreinte chez l'édenté complet.
+C Le montage sur articulateur.
+D La mise en moufle.
+E La réalisation de modèles de travail de prothèse fixe.
+22 La réaction de prise du plâtre est :
+A Irréversible.
+B Réversible.
+C Exothermique.
+D Une réhydratation du plâtre en gypse.
+E Accompagnée d'une rétraction de prise.
+23 Les plâtres de forme β sont caractérisés par :
+A Une expansion de prise supérieure à celle des plâtres de forme α.
+B Une exothermie de prise supérieure à celle des plâtres de forme α.
+C Un temps de prise supérieur à celui des plâtres de forme α.
+D Des propriétés mécaniques supérieures à celles des plâtres de forme α.
+E Un rapport eau-poudre supérieur à celui des plâtres de forme α.
+24 L'expansion hygroscopique du plâtre est :
+A Une expansion supplémentaire qui peut atteindre 20 fois l'expansion de prise.
+B Due à l'ajout de poudre au mélange eau-plâtre un certain temps après le début du malaxage.
+C Due à l'ajout d'eau au mélange eau-hémihydrate un certain temps après le début du malaxage.
+D Un phénomène chimique.
+E Supérieure à l'expansion lors de la prise à l'air libre.
+25 Les cires dentaires sont :
+A Des matériaux minéraux.
+B Des mélanges de cires naturelles et synthétiques.
+C Utilisées exclusivement au laboratoire de prothèse.
+D Solides à température ambiante.
+E Inertes chimiquement.
+26 Les cires à inlay sont :
+A Utilisées pour la confection des chapes des couronnes métalliques.
+B Utilisées dans la technique de la cire perdue.
+C Destinées à la confection des maquettes de châssis métalliques de prothèses adjointes.
+D Destinées à l'enregistrement des rapports occlusaux.
+E Commercialisées sous forme de bâtonnets.
+27 Parmi les propriétés biologiques des cires :
+A Le caractère insipide.
+B La provocation de lésions du parenchyme pulpaire en cas de non-respect de la température.
+C Une expansion lors du refroidissement.
+D Un module de Young élevé.
+E L'absence de risque biologique.
+28 Les cires utilisées pour la réalisation des bourrelets d'occlusion sont :
+A Les cires collantes.
+B Les cires de fonderie.
+C Les cires d'occlusion.
+D Les mélanges à empreinte thermoplastiques réversibles anciens.
+E Les mélanges à empreinte thermoplastiques réversibles modernes.
+29 La silice est :
+A Un des constituants des plâtres.
+B Un substrat peu résistant à haute température.
+C Responsable de l'expansion thermique des revêtements.
+D Retrouvée sous 3 formes cristallines.
+E Évitée lors de la coulée du titane.
+30 Les revêtements à liant plâtre sont :
+A Utilisés pour la coulée des alliages NiCr.
+B Utilisés pour la coulée des alliages dont la température de fusion est supérieure à 1100 °C.
+C Ont une réaction de prise différente de celle du plâtre.
+D Sont composés de deux liquides à mélanger.
+E Caractérisés par une expansion de prise supérieure à celle des plâtres.
+31 Lors de la mise en œuvre des revêtements, il est recommandé :
+A De vibrer le mélange énergiquement.
+B D'utiliser un malaxeur sous vide.
+C D'utiliser de l'eau de robinet.
+D D'utiliser de l'eau glacée.
+E De recouvrir la maquette de 1 cm environ.
+32 Les revêtements à liant phosphate sont :
+A Caractérisés par une réaction de prise très exothermique.
+B Utilisés pour les alliages non précieux.
+C Caractérisés par un temps de prise de 5 minutes.
+D Plus résistants à la compression que les revêtements à liant plâtre.
+E Constitués de 2 pâtes à mélanger.
+33 Parmi les constituants principaux des alliages précieux, lesquels augmentent la résistance à la corrosion ?
+A L'or.
+B Le palladium.
+C Le platine.
+D L'argent.
+E Le cuivre.
+34 Le transus β :
+A Est une forme allotropique de plâtre.
+B Est une température de transformation allotropique.
+C Concerne les alliages précieux.
+D Concerne les alliages non précieux.
+E Concerne le titane.
+35 Parmi ces alliages, lequel a la masse volumique la plus élevée ?
+A Le titane.
+B Le NiCr.
+C Le CoCr.
+D L'alliage à base d'or.
+E Le NiCrFe.
+36 Quels alliages peuvent être utilisés pour la confection de châssis de prothèses adjointes ?
+A Le titane.
+B Le NiCr.
+C Le CoCr.
+D L'alliage à base d'or.
+E Le NiCrFe.
+37 Les résines dentaires sont :
+A Des polymères organiques.
+B Des matériaux de restauration provisoire en prothèse conjointe.
+C Caractérisées par une réaction de prise exothermique.
+D Caractérisées par une expansion de prise.
+E Solubles dans les fluides buccaux.
+38 Les critères de classification des résines dentaires sont :
+A Le mode de polymérisation.
+B Le coefficient de dilatation thermique.
+C La composition chimique.
+D L'état physique.
+E La masse volumique.
+39 Les résines sont :
+A Des matériaux de réplique.
+B Des matériaux de restauration.
+C Des matériaux d'empreinte.
+D Des matériaux de collage.
+E Des matériaux d'enregistrement de l'occlusion.
+40 Les avantages des résines méthylméthacrylates sont :
+A La facilité d'utilisation.
+B La possibilité de les modifier par rebasage.
+C La faible exothermie de prise.
+D La faible rétraction de prise.
+E La stabilité de la couleur dans le temps.

@@ -3072,11 +3072,12 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // its own questions, its progress is saved under its own key and synced to its own field of the account, its social
   // parts use their own Firestore docs (COL), and only EFM3 S5 has the class sky. SEM comes from semesters.json.
   const SEM = Object.assign({ id: 'efm3-s5', year: 'EFM3', sem: 'S5', name: 'EFM3 · Semester 5', label: 'Semester 5 · 2025–2026',
-    store: 'efm3-mcq-bank-v1', sync: 's', sky: true, all: [] }, {"id": "efm2-s3", "year": "EFM2", "sem": "S3", "name": "EFM2 · Semester 3", "label": "Semester 3", "store": "den-efm2-s3-v1", "sync": "s_efm2s3", "sky": false, "all": [{"id": "efm3-s5", "name": "EFM3 · Semester 5", "year": "EFM3", "sem": "S5", "store": "efm3-mcq-bank-v1", "sync": "s", "href": "../", "live": true}, {"id": "efm1-s1", "name": "EFM1 · Semester 1", "year": "EFM1", "sem": "S1", "store": "den-efm1-s1-v1", "sync": "s_efm1s1", "href": "../efm1-s1/", "live": true}, {"id": "efm2-s3", "name": "EFM2 · Semester 3", "year": "EFM2", "sem": "S3", "store": "den-efm2-s3-v1", "sync": "s_efm2s3", "href": "../efm2-s3/", "live": true}]});
+    store: 'efm3-mcq-bank-v1', sync: 's', sky: true, all: [] }, {"id": "efm2-s3", "year": "EFM2", "sem": "S3", "name": "EFM2 · Semester 3", "label": "Semester 3", "store": "den-efm2-s3-v1", "sync": "s_efm2s3", "sky": false, "group": "med", "all": [{"id": "efm3-s5", "name": "EFM3 · Semester 5", "year": "EFM3", "sem": "S5", "store": "efm3-mcq-bank-v1", "sync": "s", "href": "../", "live": true}, {"id": "efm1-s1", "name": "EFM1 · Semester 1", "year": "EFM1", "sem": "S1", "store": "den-efm1-s1-v1", "sync": "s_efm1s1", "href": "../efm1-s1/", "live": true}, {"id": "efm2-s3", "name": "EFM2 · Semester 3", "year": "EFM2", "sem": "S3", "store": "den-efm2-s3-v1", "sync": "s_efm2s3", "href": "../efm2-s3/", "live": true}]});
   const MAIN_SEM = SEM.id === 'efm3-s5';
   const COL = n => MAIN_SEM ? n : n + '-' + SEM.id;   // notes, here, duels: one board per semester
   const STORE_KEY = SEM.store;
-  try { localStorage.setItem('den-sem', SEM.id); } catch (e) {}   // the main address opens on the last semester picked
+  const DENT = SEM.group === 'dent';   // dentistry (Abi, 15 December 2026): its own world, no link to medicine or back
+  if (!DENT) { try { localStorage.setItem('den-sem', SEM.id); } catch (e) {} }   // the main address opens on the last semester picked
   const ICON = {
     bubble: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 16 13.5H9.5L6 16.5v-3H4A1.5 1.5 0 0 1 2.5 12V6A1.5 1.5 0 0 1 4 4.5z"/></svg>',
     lock: '<svg class="lk" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.6"/><path d="M7 9V6.6a3 3 0 0 1 6 0V9"/></svg>',
@@ -4057,7 +4058,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '97c7a5ea33dc', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'ecbb82074fcb', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9703,7 +9704,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     return `<section class="intro wrap" aria-label="About this bank">
         <p class="i-label mono rise-in" style="--d:4">✦ About this bank</p>
         <div class="i-body rise-in" style="--d:4">
-          <p class="lede">Every question here comes straight from past ${esc(SEM.year)} exams (midterms, mocks, finals and second sessions) and from the professors' question sets. ${BANK.questions.every(q => (q.answer || []).length || q.key !== 'none') && BANK.questions.some(q => q.key !== 'claude' && q.key !== 'none') ? 'The answers were checked against several sources, and each question shows where its answer comes from.' : BANK.questions.every(q => (q.answer || []).length && q.key === 'claude') ? ''   /* no line about who answered (Abi, 28 November 2026) */ : BANK.questions.some(q => (q.answer || []).length) ? 'Answers are being added lecture by lecture, each one from the lecture slides.' : 'No answers yet: they are added lecture by lecture, each one checked against the lecture.'}</p>
+          <p class="lede">${DENT ? 'Every question here comes from past dental school exams: UM6SS first, and FMD Hassan II, whose professors often teach the same courses. Each exam set names its school. Most answers come from students\u2019 corrections and are being checked against the lectures.' : `Every question here comes straight from past ${esc(SEM.year)} exams (midterms, mocks, finals and second sessions) and from the professors' question sets. ${BANK.questions.every(q => (q.answer || []).length || q.key !== 'none') && BANK.questions.some(q => q.key !== 'claude' && q.key !== 'none') ? 'The answers were checked against several sources, and each question shows where its answer comes from.' : BANK.questions.every(q => (q.answer || []).length && q.key === 'claude') ? ''   /* no line about who answered (Abi, 28 November 2026) */ : BANK.questions.some(q => (q.answer || []).length) ? 'Answers are being added lecture by lecture, each one from the lecture slides.' : 'No answers yet: they are added lecture by lecture, each one checked against the lecture.'}`}</p>
           <p>Answers can still contain mistakes: report anything that looks wrong. This is a study tool, not medical advice. <button class="foot-btn" type="button" data-act="privacy">Privacy</button></p>
           <p class="credit">Made by <b>the Labubu</b></p>
           ${FB ? `<p class="ask">Want the Den to do something new? ${askHTML('btn ask-btn', 'Ask the Labubu')}</p>` : ''}
@@ -12441,7 +12442,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     // Automated browsers only get it with window.__introPick or a URL ending in #pick#intro (the intro tests)
     let forcePick = false;
     const picked = () => { try { return !!localStorage.getItem('den-picked'); } catch (e) { return true; } };
-    const PICKER = () => !!window.__introPick || /#pick#intro$/.test(location.href) || forcePick || (!navigator.webdriver && !picked());
+    const PICKER = () => !DENT && (!!window.__introPick || /#pick#intro$/.test(location.href) || forcePick || (!navigator.webdriver && !picked()));
     // the classic intro: the star leaves its corner of the sky and falls to the page
     function fall() {
       picking = false; fireAt = performance.now();

@@ -34,5 +34,18 @@
   "store": "den-efm2-s3-v1",
   "sync": "s_efm2s3",
   "sky": false
+ },
+ {
+  "id": "fmd2-s3",
+  "year": "Médecine dentaire",
+  "sem": "S3",
+  "name": "Médecine dentaire · S3",
+  "label": "Semestre 3",
+  "dir": "sem/fmd2-s3",
+  "path": "dentaire-s3/",
+  "store": "den-fmd2-s3-v1",
+  "sync": "s_fmd2s3",
+  "sky": false,
+  "group": "dent"
  }
 ]

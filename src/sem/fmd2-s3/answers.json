@@ -1,0 +1,1068 @@
+{
+ "MR1": {
+  "key": "CE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 1
+ },
+ "MR2": {
+  "key": "BD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 2
+ },
+ "MR3": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 3
+ },
+ "MR4": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 4
+ },
+ "MR5": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 5
+ },
+ "MR6": {
+  "key": "BD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 6
+ },
+ "MR7": {
+  "key": "ACE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 7
+ },
+ "MR8": {
+  "key": "B",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 8,
+  "flag": "\"can remove\": only the sealed amalgam B highlighted; D (leaking, secondary caries) looks like the indication"
+ },
+ "MR9": {
+  "key": "BCD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 9
+ },
+ "MR10": {
+  "key": "AE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 10
+ },
+ "MR11": {
+  "key": "BD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 11
+ },
+ "MR12": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 12
+ },
+ "MR13": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 13
+ },
+ "MR14": {
+  "key": "AD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 14
+ },
+ "MR15": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 15
+ },
+ "MR16": {
+  "key": "AE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 16
+ },
+ "MR17": {
+  "key": "BCD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 17
+ },
+ "MR18": {
+  "key": "AC",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 18
+ },
+ "MR19": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 19
+ },
+ "MR20": {
+  "key": "E",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 20,
+  "flag": "corrector wrote \"?\"; the 2024 Hassan II copy keys D"
+ },
+ "MR21": {
+  "key": "E",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 21
+ },
+ "MR22": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 22
+ },
+ "MR23": {
+  "key": "E",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 23
+ },
+ "MR24": {
+  "key": "C",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 24
+ },
+ "MR25": {
+  "key": "BDE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 25
+ },
+ "MR26": {
+  "key": "E",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 26
+ },
+ "MR27": {
+  "key": "ABE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 27
+ },
+ "MR28": {
+  "key": "D",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 28
+ },
+ "MR29": {
+  "key": "CD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 29
+ },
+ "MR30": {
+  "key": "E",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 30
+ },
+ "MR31": {
+  "key": "BE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 31
+ },
+ "MR32": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 32
+ },
+ "MR33": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 33
+ },
+ "MR34": {
+  "key": "A",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 34,
+  "flag": "A highlighted (a form of plaster): the transus β is titanium's allotropic temperature, B E"
+ },
+ "MR35": {
+  "key": "D",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 35
+ },
+ "MR36": {
+  "key": "C",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 36
+ },
+ "MR37": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 37
+ },
+ "MR38": {
+  "key": "CD",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 38
+ },
+ "MR39": {
+  "key": "ABCE",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 39
+ },
+ "MR40": {
+  "key": "AB",
+  "by": "corr",
+  "set": "um6-2022-01",
+  "n": 40
+ },
+ "MR41": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 1
+ },
+ "MR42": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 2
+ },
+ "MR43": {
+  "key": "AB",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 3
+ },
+ "MR44": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 4
+ },
+ "MR45": {
+  "key": "AC",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 5
+ },
+ "MR46": {
+  "key": "ACE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 6
+ },
+ "MR47": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 7
+ },
+ "MR48": {
+  "key": "ABE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 8
+ },
+ "MR49": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 9
+ },
+ "MR50": {
+  "key": "AC",
+  "by": "corr",
+  "set": "um6-cc",
+  "n": 10
+ },
+ "MR51": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 1
+ },
+ "MR52": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 2
+ },
+ "MR53": {
+  "key": "E",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 3
+ },
+ "MR54": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 4
+ },
+ "MR55": {
+  "key": "AB",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 5
+ },
+ "MR56": {
+  "key": "CE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 6
+ },
+ "MR57": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 7
+ },
+ "MR58": {
+  "key": "DE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 8
+ },
+ "MR59": {
+  "key": "BD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 9
+ },
+ "MR60": {
+  "key": "ACE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 10
+ },
+ "MR61": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 11
+ },
+ "MR62": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 12
+ },
+ "MR63": {
+  "key": "ABCD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 13
+ },
+ "MR64": {
+  "key": "BCD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 14
+ },
+ "MR65": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 15
+ },
+ "MR66": {
+  "key": "CD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 16
+ },
+ "MR67": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 17
+ },
+ "MR68": {
+  "key": "BDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 18
+ },
+ "MR69": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 19
+ },
+ "MR70": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 20
+ },
+ "MR71": {
+  "key": "",
+  "by": "none",
+  "set": "mrr-2025-01",
+  "n": 21,
+  "flag": "B ticked, C circled: unclear, check plâtres deck"
+ },
+ "MR72": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 22
+ },
+ "MR73": {
+  "key": "AB",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 23
+ },
+ "MR74": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 24
+ },
+ "MR75": {
+  "key": "CE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 25
+ },
+ "MR76": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 26
+ },
+ "MR77": {
+  "key": "BCD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 27
+ },
+ "MR78": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 28
+ },
+ "MR79": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 29,
+  "flag": "E faint"
+ },
+ "MR80": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 30,
+  "flag": ""
+ },
+ "MR81": {
+  "key": "CE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 31
+ },
+ "MR82": {
+  "key": "C",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 32
+ },
+ "MR83": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 33
+ },
+ "MR84": {
+  "key": "A",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 34
+ },
+ "MR85": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 35
+ },
+ "MR86": {
+  "key": "DE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 36
+ },
+ "MR87": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 37
+ },
+ "MR88": {
+  "key": "C",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 38
+ },
+ "MR89": {
+  "key": "D",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 39
+ },
+ "MR90": {
+  "key": "ACE",
+  "by": "corr",
+  "set": "mrr-2025-01",
+  "n": 40
+ },
+ "MR91": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 1
+ },
+ "MR92": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 2
+ },
+ "MR93": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 3,
+  "flag": "blue reads ABD, red X on A B C; D \"la patiente allaite\" reads odd: verify"
+ },
+ "MR94": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 4
+ },
+ "MR95": {
+  "key": "AB",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 5
+ },
+ "MR96": {
+  "key": "AE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 6
+ },
+ "MR97": {
+  "key": "C",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 7
+ },
+ "MR98": {
+  "key": "B",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 8
+ },
+ "MR99": {
+  "key": "ABCE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 9
+ },
+ "MR100": {
+  "key": "ABCD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 10
+ },
+ "MR101": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 11
+ },
+ "MR102": {
+  "key": "BC",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 12
+ },
+ "MR103": {
+  "key": "BDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 13
+ },
+ "MR104": {
+  "key": "A",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 14,
+  "flag": "blue A only; Portland cement is a calcium silicate too: verify"
+ },
+ "MR105": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 15
+ },
+ "MR106": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 16
+ },
+ "MR107": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 17,
+  "flag": "blue CDE leaves out tricalcium silicate (A) and keeps zinc oxide (D): looks wrong, verify on deck"
+ },
+ "MR108": {
+  "key": "ABE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 18
+ },
+ "MR109": {
+  "key": "BD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 19,
+  "flag": "D (under composites) looks wrong (eugenol inhibits resin setting), E (under amalgams) right: verify"
+ },
+ "MR110": {
+  "key": "BDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 20
+ },
+ "MR111": {
+  "key": "E",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 21
+ },
+ "MR112": {
+  "key": "A",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 22
+ },
+ "MR113": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 23
+ },
+ "MR114": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 24
+ },
+ "MR115": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 25
+ },
+ "MR116": {
+  "key": "CE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 26
+ },
+ "MR117": {
+  "key": "C",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 27
+ },
+ "MR118": {
+  "key": "A",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 28,
+  "flag": "blue A (plâtre), but silica (D) gives the thermal expansion (Jan 2025 Q29 keys C): likely D, verify on revêtements deck"
+ },
+ "MR119": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 29
+ },
+ "MR120": {
+  "key": "",
+  "by": "none",
+  "set": "mrr-2024-06",
+  "n": 30,
+  "flag": "blue \"?\"; red X on A, B, C"
+ },
+ "MR121": {
+  "key": "ABCDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 31
+ },
+ "MR122": {
+  "key": "C",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 32
+ },
+ "MR123": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 33,
+  "flag": "B (2 allotropic forms) looks true for titanium: verify"
+ },
+ "MR124": {
+  "key": "A",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 34
+ },
+ "MR125": {
+  "key": "ABCD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 35,
+  "flag": "zinc as a main constituent of precious alloys looks wrong: verify"
+ },
+ "MR126": {
+  "key": "AC",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 36
+ },
+ "MR127": {
+  "key": "ABCD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 37,
+  "flag": "E (allergies) left out though red X has it: verify"
+ },
+ "MR128": {
+  "key": "AC",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 38
+ },
+ "MR129": {
+  "key": "CD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 39,
+  "flag": "blue \"? CD\"; methyl methacrylate (B) is the classic one: verify"
+ },
+ "MR130": {
+  "key": "CD",
+  "by": "corr",
+  "set": "mrr-2024-06",
+  "n": 40
+ },
+ "MR131": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 1
+ },
+ "MR132": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 2
+ },
+ "MR133": {
+  "key": "ABC",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 3
+ },
+ "MR134": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 4
+ },
+ "MR135": {
+  "key": "AC",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 5
+ },
+ "MR136": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 6
+ },
+ "MR137": {
+  "key": "BDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 7,
+  "flag": "X on D (an indication to redo, not a contra-indication); circles B E"
+ },
+ "MR138": {
+  "key": "BCE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 8
+ },
+ "MR139": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 9
+ },
+ "MR140": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 10
+ },
+ "MR141": {
+  "key": "ACD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 11
+ },
+ "MR142": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 12,
+  "flag": "C: ZOE softer than Ca(OH)2? circles D E"
+ },
+ "MR143": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 13
+ },
+ "MR144": {
+  "key": "AD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 14
+ },
+ "MR145": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 15,
+  "flag": "circles only, no X; A doubtful (MTA radio-opacity)"
+ },
+ "MR146": {
+  "key": "D",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 16
+ },
+ "MR147": {
+  "key": "ACE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 17
+ },
+ "MR148": {
+  "key": "AD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 18
+ },
+ "MR149": {
+  "key": "ACDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 19,
+  "flag": "X on D E only; ticks on A C"
+ },
+ "MR150": {
+  "key": "BCD",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 20
+ },
+ "MR151": {
+  "key": "CDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 21
+ },
+ "MR152": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "mrr-2024-01",
+  "n": 22
+ },
+ "MR153": {
+  "key": "",
+  "by": "none",
+  "set": "mrr-2024-01",
+  "n": 23
+ },
+ "OR1": {
+  "key": "BC",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 1
+ },
+ "OR2": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 2
+ },
+ "OR3": {
+  "key": "AD",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 3
+ },
+ "OR4": {
+  "key": "ACE",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 4
+ },
+ "OR5": {
+  "key": "ABD",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 5
+ },
+ "OR6": {
+  "key": "D",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 6,
+  "flag": "only D marked; A (3 sites, 5 stades) looks true too: check SiSta lecture"
+ },
+ "OR7": {
+  "key": "",
+  "by": "none",
+  "set": "or-2025-01",
+  "n": 7,
+  "flag": "nothing marked, only underlines"
+ },
+ "OR8": {
+  "key": "ADE",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 8
+ },
+ "OR9": {
+  "key": "",
+  "by": "none",
+  "set": "or-2025-01",
+  "n": 9,
+  "flag": "\"1\" and \"?\" scribbles, unclear"
+ },
+ "OR10": {
+  "key": "C",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 10,
+  "flag": "only C marked; D/E underlined"
+ },
+ "OR11": {
+  "key": "ABCD",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 11
+ },
+ "OR12": {
+  "key": "ABDE",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 12
+ },
+ "OR13": {
+  "key": "",
+  "by": "none",
+  "set": "or-2025-01",
+  "n": 13,
+  "flag": "only underlines"
+ },
+ "OR14": {
+  "key": "AC",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 14
+ },
+ "OR15": {
+  "key": "",
+  "by": "none",
+  "set": "or-2025-01",
+  "n": 15,
+  "flag": "only underlines"
+ },
+ "OR16": {
+  "key": "CE",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 16
+ },
+ "OR17": {
+  "key": "BCDE",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 17
+ },
+ "OR18": {
+  "key": "",
+  "by": "none",
+  "set": "or-2025-01",
+  "n": 18,
+  "flag": "bracket over B..D roughly"
+ },
+ "OR19": {
+  "key": "",
+  "by": "none",
+  "set": "or-2025-01",
+  "n": 19,
+  "flag": ""
+ },
+ "OR20": {
+  "key": "BD",
+  "by": "corr",
+  "set": "or-2025-01",
+  "n": 20
+ }
+}

@@ -1,0 +1,181 @@
+# set qnum KEY  (from the circled corrections)
+mrr-2025-01 1 ACDE
+mrr-2025-01 2 ACDE
+mrr-2025-01 3 E
+mrr-2025-01 4 B
+mrr-2025-01 5 AB
+mrr-2025-01 6 CE
+mrr-2025-01 7 BCE
+mrr-2025-01 8 DE
+mrr-2025-01 9 BD   # E circled then crossed out
+mrr-2025-01 10 ACE
+mrr-2025-01 11 BCE
+mrr-2025-01 12 ACDE
+mrr-2025-01 13 ABCD
+mrr-2025-01 14 BCD
+mrr-2025-01 15 ABDE
+mrr-2025-01 16 CD
+mrr-2025-01 17 ABD
+mrr-2025-01 18 BDE
+mrr-2025-01 19 ACD
+mrr-2025-01 20 BCE
+# Q21-40 (Pr Benfaida's part): no correction dashes, only a student's circles -> answer from the lectures
+# below: circles only (no dashes); treat as the copy's answers, verify against Pr Benfaida's decks
+mrr-2025-01 21 ?    # B ticked, C circled: unclear, check plâtres deck
+mrr-2025-01 22 B
+mrr-2025-01 23 AB
+mrr-2025-01 24 BCE
+mrr-2025-01 25 CE
+mrr-2025-01 26 B
+mrr-2025-01 27 BCD
+mrr-2025-01 28 B
+mrr-2025-01 29 ACD?E  # E faint
+mrr-2025-01 30 ACD?E
+mrr-2025-01 31 CE
+mrr-2025-01 32 C
+mrr-2025-01 33 ACD   # B starred
+mrr-2025-01 34 A
+mrr-2025-01 35 B
+mrr-2025-01 36 DE
+mrr-2025-01 37 ACD
+mrr-2025-01 38 C
+mrr-2025-01 39 D
+mrr-2025-01 40 ACE
+# OR Jan 2025: red X marks on a copy in the MRR compilation (pdf/mrr-compil.pdf p58-61)
+or-2025-01 1 BC
+or-2025-01 2 ABD
+or-2025-01 3 AD
+or-2025-01 4 ACE
+or-2025-01 5 ABD
+or-2025-01 6 D?    # only D marked; A (3 sites, 5 stades) looks true too: check SiSta lecture
+or-2025-01 7 ?     # nothing marked, only underlines
+or-2025-01 8 ADE
+or-2025-01 9 ?     # "1" and "?" scribbles, unclear
+or-2025-01 10 C?   # only C marked; D/E underlined
+or-2025-01 11 ABCD
+or-2025-01 12 ABDE  # C has "?"
+or-2025-01 13 ?     # only underlines
+or-2025-01 14 AC
+or-2025-01 15 ?     # only underlines
+or-2025-01 16 CE    # X on C, bracket C..E
+or-2025-01 17 BCDE  # X on B, bracket C..E
+or-2025-01 18 ?     # bracket over B..D roughly
+or-2025-01 19 ?
+or-2025-01 20 BD
+# MRR June 2024: blue handwritten keys on a copy (mrr-compil p34-39); red X = a student's picks
+mrr-2024-06 1 ADE
+mrr-2024-06 2 ABD
+mrr-2024-06 3 ABD?  # blue reads ABD, red X on A B C; D "la patiente allaite" reads odd: verify
+mrr-2024-06 4 CDE
+mrr-2024-06 5 AB
+mrr-2024-06 6 AE
+mrr-2024-06 7 C
+mrr-2024-06 8 B
+mrr-2024-06 9 ABCE  # first letter half hidden by the circle
+mrr-2024-06 10 ABCD
+mrr-2024-06 11 ADE
+mrr-2024-06 12 BC
+mrr-2024-06 13 BDE
+mrr-2024-06 14 A?     # blue A only; Portland cement is a calcium silicate too: verify
+mrr-2024-06 15 BCDE
+mrr-2024-06 16 ACD
+mrr-2024-06 17 CDE?   # blue CDE leaves out tricalcium silicate (A) and keeps zinc oxide (D): looks wrong, verify on deck
+mrr-2024-06 18 ABE
+mrr-2024-06 19 BD?    # D (under composites) looks wrong (eugenol inhibits resin setting), E (under amalgams) right: verify
+mrr-2024-06 20 BDE
+mrr-2024-06 21 E
+mrr-2024-06 22 A
+mrr-2024-06 23 ABC
+mrr-2024-06 24 BCDE
+mrr-2024-06 25 ABDE
+mrr-2024-06 26 CE
+mrr-2024-06 27 C
+mrr-2024-06 28 A?   # blue A (plâtre), but silica (D) gives the thermal expansion (Jan 2025 Q29 keys C): likely D, verify on revêtements deck
+mrr-2024-06 29 BCE
+mrr-2024-06 30 ?     # blue "?"; red X on A, B, C
+mrr-2024-06 31 ABCDE
+mrr-2024-06 32 C
+mrr-2024-06 33 ACDE?  # B (2 allotropic forms) looks true for titanium: verify
+mrr-2024-06 34 A
+mrr-2024-06 35 ABCD?  # zinc as a main constituent of precious alloys looks wrong: verify
+mrr-2024-06 36 AC
+# note: "chat gbt" is written on this copy (p35) and on the Jan 2024 copy: some of these keys may come from ChatGPT
+mrr-2024-06 37 ABCD?  # E (allergies) left out though red X has it: verify
+mrr-2024-06 38 AC
+mrr-2024-06 39 CD?    # blue "? CD"; methyl methacrylate (B) is the classic one: verify
+mrr-2024-06 40 CD
+# mrr-2024-01 (pink copy, red X; "chat Gpt" written on p4: check every key against the lectures)
+mrr-2024-01 1 ACD
+mrr-2024-01 2 CDE
+mrr-2024-01 3 ABC
+mrr-2024-01 4 ACDE
+mrr-2024-01 5 AC
+mrr-2024-01 6 ABDE
+mrr-2024-01 7 BDE?  # X on D (an indication to redo, not a contra-indication); circles B E
+mrr-2024-01 8 BCE
+mrr-2024-01 9 BCDE
+mrr-2024-01 10 ACD
+mrr-2024-01 11 ACD
+mrr-2024-01 12 CDE?  # C: ZOE softer than Ca(OH)2? circles D E
+mrr-2024-01 13 ADE
+mrr-2024-01 14 AD
+mrr-2024-01 15 ACDE?  # circles only, no X; A doubtful (MTA radio-opacity)
+mrr-2024-01 16 D
+mrr-2024-01 17 ACE
+mrr-2024-01 18 AD
+mrr-2024-01 19 ACDE?  # X on D E only; ticks on A C
+mrr-2024-01 20 BCD
+mrr-2024-01 21 CDE
+mrr-2024-01 22 BCDE
+# um6-2022-01: UM6SS correction (green highlights, a student's notes); "?" marks are the corrector's own doubts
+um6-2022-01 1 CE
+um6-2022-01 2 BD
+um6-2022-01 3 ABC
+um6-2022-01 4 ACDE
+um6-2022-01 5 ABC
+um6-2022-01 6 BD
+um6-2022-01 7 ACE
+um6-2022-01 8 B?  # "can remove": only the sealed amalgam B highlighted; D (leaking, secondary caries) looks like the indication
+um6-2022-01 9 BCD
+um6-2022-01 10 AE
+um6-2022-01 11 BD
+um6-2022-01 12 ACD
+um6-2022-01 13 BCE
+um6-2022-01 14 AD
+um6-2022-01 15 BCDE
+um6-2022-01 16 AE
+um6-2022-01 17 BCD
+um6-2022-01 18 AC
+um6-2022-01 19 CDE
+um6-2022-01 20 E?  # corrector wrote "?"; the 2024 Hassan II copy keys D
+um6-2022-01 21 E
+um6-2022-01 22 ACD
+um6-2022-01 23 E
+um6-2022-01 24 C
+um6-2022-01 25 BDE
+um6-2022-01 26 E
+um6-2022-01 27 ABE
+um6-2022-01 28 D
+um6-2022-01 29 CD
+um6-2022-01 30 E
+um6-2022-01 31 BE
+um6-2022-01 32 ABD
+um6-2022-01 33 ABC
+um6-2022-01 34 A?  # A highlighted (a form of plaster): the transus β is titanium's allotropic temperature, B E
+um6-2022-01 35 D
+um6-2022-01 36 C
+um6-2022-01 37 ABC
+um6-2022-01 38 CD
+um6-2022-01 39 ABCE
+um6-2022-01 40 AB
+# um6-cc: UM6SS online quiz review, the platform's own key (green = right picks, grey = right answers missed)
+um6-cc 1 ADE
+um6-cc 2 BCDE
+um6-cc 3 AB
+um6-cc 4 CDE
+um6-cc 5 AC
+um6-cc 6 ACE
+um6-cc 7 ADE
+um6-cc 8 ABE
+um6-cc 9 ABDE
+um6-cc 10 AC
