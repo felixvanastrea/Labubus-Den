@@ -44,9 +44,11 @@ const view = p => p.evaluate(() => document.body.dataset.view);
   const copd = lecs.find(d => d.n === 'COPD and cor pulmonale');
   check(!!copd && JSON.stringify(copd.l) === '["COPD","Cor pulmonale"]', 'a lecture with few questions joins the closest one: ' + (copd && copd.l));
 
-  // the module page: by exam set first
+  // the module page: by lecture first (Abi, 16 December 2026), by exam set a tap away
   await p.click(`[data-topic="${MOD}"]`); await p.waitForTimeout(250);
-  check(await p.getAttribute('[data-by="set"]', 'aria-selected') === 'true' && !!(await p.$('[data-set]')) && !(await p.$('[data-lec]')), 'module page: by exam set by default');
+  check(await p.getAttribute('[data-by="lecture"]', 'aria-selected') === 'true' && !!(await p.$('[data-lec]')) && !(await p.$('[data-set]')), 'module page: by lecture by default');
+  await p.click('[data-by="set"]'); await p.waitForTimeout(250);
+  check(!!(await p.$('[data-set]')) && !(await p.$('[data-lec]')), 'module page: by exam set on a tap');
   await p.click('[data-by="lecture"]'); await p.waitForTimeout(250);
   const rows = await p.$$eval('[data-lec]', bs => bs.map(x => x.dataset.lec));
   check(rows.join() === lecs.map(d => d.id).join() && !(await p.$('[data-set]')), `by lecture: ${rows.length} lectures in course order`);

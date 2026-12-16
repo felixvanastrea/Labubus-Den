@@ -14,6 +14,7 @@ let fails = 0; const check = (ok, m) => { console.log((ok ? 'ok   ' : 'FAIL ') +
   check(!/#/.test(p.url()), 'the address is tidied');
   await p.click('.bar [data-act="back"]'); await p.waitForTimeout(300);
   check(await p.evaluate(() => document.body.dataset.view) === 'topic', 'Back: the dermatology page');
+  await p.click('[data-by="set"]'); await p.waitForTimeout(250);
   await p.click('[data-share^="set:s5-2627-dermatology"]'); await p.waitForTimeout(300);
   const clip = await p.evaluate(() => navigator.clipboard.readText());
   check(/index\.html#set-dermatology-midterm-2026-2027$/.test(clip) && /Link copied/.test(await p.textContent('#toast')), 'share copies it: ' + clip);

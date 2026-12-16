@@ -277,7 +277,7 @@
   // ---------- state ----------
   let S = { type: 'all', view: 'home', topicId: null, session: null, answers: {}, first: {}, seals: {}, seenUpdate: null, q: '', aspect: null, repMod: 'all', scrollBack: 0,
     exam: null, examLog: [], examScreen: 'intro', examScope: null, examN: 20, examBack: { view: 'home' },
-    clean: {}, topicBy: 'set', stamps: {},
+    clean: {}, topicBy: 'lecture', stamps: {},
     sure: {}, comets: {}, cometsInit: 0, moon: null, days: {}, statSent: {}, gifts: {}, marks: {}, cross: {}, firstSel: {},
     duels: {}, rivals: {}, duelSet: {}, duelSend: {}, duelId: null, unlocks: {}, musts: {} };
   let storageOK = false;
@@ -422,7 +422,7 @@
     if (S.aspect !== 'all' && !(S.aspect in ASPECT)) S.aspect = null;
     if (S.repMod !== 'all' && !TOPIC.has(S.repMod)) S.repMod = 'all';
     if (typeof S.scrollBack !== 'number') S.scrollBack = 0;
-    if (S.topicBy !== 'lecture') S.topicBy = 'set';
+    S.topicBy = 'lecture';   // Abi, 16 December 2026: module pages always open by lecture, for everyone (By exam is a tap away)
   }
 
   // ---------- helpers ----------
@@ -5189,7 +5189,7 @@
     usage.track('practice_started', { from: 'lecture', module: d.m, title, questions: qids.length });
     save(); render(true, null, 'nav');
   }
-  function openTopic(topicId) { S.topicId = topicId; S.view = 'topic'; confirmReset = false; usage.track('module_opened', { module: topicId }); save(); render(true, null, 'nav'); }
+  function openTopic(topicId) { S.topicId = topicId; S.view = 'topic'; S.topicBy = 'lecture'; confirmReset = false; usage.track('module_opened', { module: topicId }); save(); render(true, null, 'nav'); }
   function retryMistakes() {
     const sess = S.session; if (!sess) return;
     const wrong = sess.order.filter(id => result(Q.get(id)) === 'wrong');

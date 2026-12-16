@@ -99,6 +99,7 @@ const idOf = s => `JSON.parse(document.getElementById('bank').textContent).quest
   const p2 = await ctx2.newPage(); watch(p2, 'set');
   await fresh(p2);
   await p2.click('.arch[data-topic="respiratory-system-diseases"]'); await p2.waitForTimeout(250);
+  await p2.click('[data-by="set"]'); await p2.waitForTimeout(250);
   const setId = await p2.evaluate(`JSON.parse(document.getElementById('bank').textContent).questions.find(q => q.sid === 'R244').source`);
   await p2.click(`[data-set="${setId}"]`); await p2.waitForTimeout(250);
   const setIds = await p2.evaluate(`JSON.parse(localStorage.getItem('${KEY}')).session.qids.map(id => JSON.parse(document.getElementById('bank').textContent).questions.find(q => q.id === id).sid)`);

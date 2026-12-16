@@ -3275,7 +3275,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // ---------- state ----------
   let S = { type: 'all', view: 'home', topicId: null, session: null, answers: {}, first: {}, seals: {}, seenUpdate: null, q: '', aspect: null, repMod: 'all', scrollBack: 0,
     exam: null, examLog: [], examScreen: 'intro', examScope: null, examN: 20, examBack: { view: 'home' },
-    clean: {}, topicBy: 'set', stamps: {},
+    clean: {}, topicBy: 'lecture', stamps: {},
     sure: {}, comets: {}, cometsInit: 0, moon: null, days: {}, statSent: {}, gifts: {}, marks: {}, cross: {}, firstSel: {},
     duels: {}, rivals: {}, duelSet: {}, duelSend: {}, duelId: null, unlocks: {}, musts: {} };
   let storageOK = false;
@@ -3420,7 +3420,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (S.aspect !== 'all' && !(S.aspect in ASPECT)) S.aspect = null;
     if (S.repMod !== 'all' && !TOPIC.has(S.repMod)) S.repMod = 'all';
     if (typeof S.scrollBack !== 'number') S.scrollBack = 0;
-    if (S.topicBy !== 'lecture') S.topicBy = 'set';
+    S.topicBy = 'lecture';   // Abi, 16 December 2026: module pages always open by lecture, for everyone (By exam is a tap away)
   }
 
   // ---------- helpers ----------
@@ -4115,7 +4115,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '2e2e98b448e7', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '421d79c24b15', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -8187,7 +8187,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     usage.track('practice_started', { from: 'lecture', module: d.m, title, questions: qids.length });
     save(); render(true, null, 'nav');
   }
-  function openTopic(topicId) { S.topicId = topicId; S.view = 'topic'; confirmReset = false; usage.track('module_opened', { module: topicId }); save(); render(true, null, 'nav'); }
+  function openTopic(topicId) { S.topicId = topicId; S.view = 'topic'; S.topicBy = 'lecture'; confirmReset = false; usage.track('module_opened', { module: topicId }); save(); render(true, null, 'nav'); }
   function retryMistakes() {
     const sess = S.session; if (!sess) return;
     const wrong = sess.order.filter(id => result(Q.get(id)) === 'wrong');

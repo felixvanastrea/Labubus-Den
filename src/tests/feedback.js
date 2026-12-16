@@ -36,6 +36,7 @@ const sid = s => `JSON.parse(document.getElementById('bank').textContent).questi
     const go = sel => p[tap ? 'tap' : 'click'](sel);
     await p.evaluate(t => document.querySelector(`.arch[data-topic="${t}"]`).scrollIntoView({ block: 'center' }), topic);
     await go(`.arch[data-topic="${topic}"]`); await p.waitForTimeout(250);
+    if (await p.$('[data-by="set"]')) { await go('[data-by="set"]'); await p.waitForTimeout(250); }
     await go(`[data-set="${source}"]`); await p.waitForTimeout(250);
     const i = await p.evaluate(`JSON.parse(localStorage.getItem('${KEY}')).session.qids.indexOf(${sid(s)})`);
     check(i >= 0, s + ' is in its exam set');
