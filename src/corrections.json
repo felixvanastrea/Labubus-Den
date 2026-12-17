@@ -1,721 +1,729 @@
 {
-  "about": "Mistakes in the exam docs that Abi confirmed should be fixed on the site. Nothing goes in here before she confirms it. Each fix names the question (short id), the field ('stem', 'option A' to 'option E', or 'answer' as letters like 'BC'), the doc's text ('from', checked at build time so a changed bank fails loudly) and the fix ('to'). 'also' sets other fields of the question. 'why' is for us only: Abi doesn't want the fixes shown on the questions, the update log just says some questions were corrected.",
-  "fixes": [
-    {
-      "q": "R244",
-      "confirmed": "2026-10-02",
-      "field": "stem",
-      "from": "During Acute Bronchiectasis:",
-      "to": "During acute bronchitis:",
-      "why": "Typo: the doc says “During Acute Bronchiectasis”, but this is the acute bronchitis question (same options and answer as Q10 of the 2025–2026 midterm)."
-    },
-    {
-      "q": "R82",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "B",
-      "to": "BCD",
-      "why": "Lobar pneumonia management: Abi's CAP lecture lists chest physiotherapy (symptomatic treatment) and smoking cessation (prevention) alongside empirical antibiotics, as Collected Q57 marks. The doc marks antibiotics only."
-    },
-    {
-      "q": "R242",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "B",
-      "to": "BCD",
-      "why": "Lobar pneumonia management: Abi's CAP lecture lists chest physiotherapy (symptomatic treatment) and smoking cessation (prevention) alongside empirical antibiotics, as Collected Q57 marks. The doc marks antibiotics only."
-    },
-    {
-      "q": "R267",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "AB",
-      "to": "AC",
-      "why": "Hypersensitivity pneumonitis: the doc marks “BAL shows neutrophilia” instead of “organic antigens” (highlight one line off). BAL shows lymphocytosis; Mock 2025–2026 Q10 marks crackles and organic antigens."
-    },
-    {
-      "q": "R262",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "C",
-      "to": "D",
-      "why": "Chronic ILD: the doc marks “DLCO remains normal in advanced forms” instead of “dry crackles” (highlight one line off). The three other copies mark crackles."
-    },
-    {
-      "q": "R39",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "B",
-      "to": "A",
-      "why": "Still unstable after a chest tube that drained minimal air and no blood: tension pneumothorax and hemothorax are ruled out, so cardiac tamponade, not pulmonary contusion."
-    },
-    {
-      "q": "C198",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "D",
-      "to": "AC",
-      "why": "“All of the above” counts migratory polyarthralgia as a major Jones criterion; the official keys of C91, C113, C201 and C249 say it isn't."
-    },
-    {
-      "q": "C274",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "D",
-      "to": "AD",
-      "why": "Mitral regurgitation: the official keys of the same question (Mock 2025–2026 Q3, In-class Q39) also mark chordae rupture after MI."
-    },
-    {
-      "q": "C271",
-      "confirmed": "2026-10-02",
-      "field": "option C",
-      "from": "high blood pressure of more than 118 mmHg without Target organ damage",
-      "to": "high blood pressure of more than 180 mmHg without Target organ damage",
-      "why": "Typo: 118 mmHg for 180 mmHg (option B and the other copies say 180)."
-    },
-    {
-      "q": "C246",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "AB",
-      "to": "ABC",
-      "why": "Patent ductus arteriosus is a left-to-right shunt too."
-    },
-    {
-      "q": "C280",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "BCD",
-      "to": "BD",
-      "also": {
-        "key": "proposed",
-        "twinOf": "Professor's questions · Cardio-vascular (Q19 and Q34)",
-        "qNotes": []
-      },
-      "why": "Nothing was highlighted, so Claude had suggested B, C, D. The two highlighted copies leave out the post-prandial pain option."
-    },
-    {
-      "q": "D153",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "B",
-      "to": "ABC",
-      "why": "Hernia risk factors: Finals 2025–2026 Q31 also marks dysuria and asthma; all three raise abdominal pressure."
-    },
-    {
-      "q": "D146",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "C",
-      "to": "AC",
-      "why": "Appendicitis pathophysiology: Finals 2025–2026 Q38 marks the protective peristalsis of the muscular layer as true."
-    },
-    {
-      "q": "D202",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "AD",
-      "to": "D",
-      "also": {
-        "key": "proposed",
-        "twinOf": "Professor's questions · Digestive Surgical (Q8)",
-        "qNotes": []
-      },
-      "why": "Nothing was highlighted, so Claude had added right hypochondrium pain in sub-hepatic appendicitis. The highlighted copies (Digestive Surgical Q8, Digestive Surgical Pathology Q59) mark only right iliac fossa pain with fever."
-    },
-    {
-      "q": "S56",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "AC",
-      "to": "ABCD",
-      "why": "Acute urticaria: “not always mild” and “angioedema can threaten life” are true; the professor's copy (Q36) marks them."
-    },
-    {
-      "q": "R174",
-      "confirmed": "2026-10-02",
-      "field": "answer",
-      "from": "ABCD",
-      "to": "ABC",
-      "why": "Abi's bronchiectasis lecture: digital clubbing is uncommon overall and very common only in the diffuse form, so \"a usual sign\" is false."
-    },
-    {
-      "q": "D113",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ACD",
-      "to": "AC",
-      "why": "Lecture check: removes D (In case of typical symptoms to confirm GERD): 'Upper GI endoscopy: No direct diagnosis'; GERD diagnosis is clinical. [lecture]"
-    },
-    {
-      "q": "D231",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "CD",
-      "to": "C",
-      "why": "Lecture check: removes D (HP infection is not an etiology for the acute gastritis only): Etiologies slide: 'A- Acute H. pylori gastritis'. [lecture]"
-    },
-    {
-      "q": "D20",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "AB",
-      "why": "Lecture check: adds A (TB PCR in ascites fluid.): TB slide 19 table (checked image): 'PCR in ascitic fluid 93'. [lecture]; adds B (Deamidated Adenosin (ADA) >30 UI/l in ascites fluid.): TB slide 19 table: 'ADA Up to 100'. [lecture]; removes C (Tuberculosis skin test.): Slide 19: 'Positive PPD skin test 38'. [lecture]"
-    },
-    {
-      "q": "D163",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "B",
-      "to": "D",
-      "why": "Lecture check: adds D (The evolution is characterized by a 4 stages evolution): Acute hepatitis slides: 'Four Phases: Incubation, Prodromal, Icteric, Convalescence'. [lecture]; removes B (The diagnosis is made by the research of HVA antibodies igG): 'IgM anti-HAV → acute infection. IgG anti-HAV → past infection or vaccination'. [lecture]"
-    },
-    {
-      "q": "D176",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "BC",
-      "why": "Lecture check: adds B (Pancreatic cancer): CP lecture 'Differential diagnosis: Pancreatic cancer'; smoking/alcohol/CP are PDAC risk factors. [lecture]"
-    },
-    {
-      "q": "D26",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "CD",
-      "to": "BCD",
-      "why": "Lecture check: adds B (Progressive dysphagia.): 'Difficulty swallowing => Dysphagia: progressive +++'. [lecture]"
-    },
-    {
-      "q": "D49",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABC",
-      "to": "BCD",
-      "why": "Lecture check: adds D (Diet rich in nitrites and nitrates.): Lecture 'nitrosamines'; nitrate/nitrite-rich diet is the classic precursor-based SCC dietary risk. [solid medicine]; removes A (Gastroesophageal reflux.): GERD listed under 'Adenocarcinoma: Unmanaged acid reflux, GERD'. [lecture]"
-    },
-    {
-      "q": "D37",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AD",
-      "why": "Lecture check: adds D (Clinical examination may reveal a positive McBurney's sign.): 'Abdominal Guarding located at the Mac Burney point +++'. [lecture]"
-    },
-    {
-      "q": "D41",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ACD",
-      "to": "ABCD",
-      "why": "Lecture check: adds B (Anxiety.): 'Patient is anxious'. [lecture]"
-    },
-    {
-      "q": "D143",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AC",
-      "why": "Lecture check: adds C (Late complications may occur such as postoperative incisiona): Incisional hernia after laparotomy; appendicitis slide: 'Late complications: ...post operative incisional hernias'. [solid medicine]"
-    },
-    {
-      "q": "D210",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AB",
-      "why": "Lecture check: adds B (It is a closed sac in males): 'Closed sac in males, open at the ends of fallopian tubes in females'. [lecture]"
-    },
-    {
-      "q": "D142",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "AC",
-      "why": "Lecture check: adds A (Hydatid serology.): 'Hydatid Serology: ++++ ... These two tests constitute the diagnosis'. [lecture]"
-    },
-    {
-      "q": "D185",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "D",
-      "to": "BCD",
-      "why": "Lecture check: adds B (The pleura): 'Rupture into the thorax: Pleural effusion + lower thoracic pain'. [lecture]; adds C (The bronchi): 'Hydatid vomit: Specific sign of a ruptured hydatid cyst into the bronchi'. [lecture]"
-    },
-    {
-      "q": "D196",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AD",
-      "why": "Lecture check: adds D (The adult form lives as saprophyte in the small intestine of): 'living as a saprophyte, attached between the villi of the small intestine of the dog'. [lecture]"
-    },
-    {
-      "q": "S46",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "B",
-      "to": "BD",
-      "why": "Lecture check: adds D (Tinea Capitis): Slide 46: mandatory for 'nail and scalp involvement'. [lecture]"
-    },
-    {
-      "q": "S118",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "B",
-      "to": "C",
-      "why": "Lecture check: adds C (Trichophytic ringworm): Slide 24: 'Small alopecic patches: 0.5-2 cm, short broken hair' - trichophytic. [lecture]; removes B (Scalp psoriasis): Slides 29-30: psoriasis only a differential; does not break hairs. [lecture]"
-    },
-    {
-      "q": "S49",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AC",
-      "why": "Lecture check: adds C (Phtirius inguinalis): Slide 26, under PEDICULOSIS: 'Phtirius inguinalis at the pubis'. [lecture]"
-    },
-    {
-      "q": "S102",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "B",
-      "to": "BD",
-      "why": "Lecture check: adds D (Dyspnea): 'Cough, difficulty breathing' with risk of asphyxia/anaphylaxis. [lecture]"
-    },
-    {
-      "q": "S105",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "D",
-      "to": "BD",
-      "why": "Lecture check: adds B (Is characterized by vesiculobullous lesions with melicoid cr): 'pustules, blisters... forms a classic honey-colored crust' (melicerous crusts). [lecture]"
-    },
-    {
-      "q": "S176",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "CD",
-      "why": "Lecture check: adds D (Can lead to acute post-streptococcal glomerulonephritis): Post-streptococcal glomerulonephritis is a classic complication of streptococcal impetigo. [solid medicine]"
-    },
-    {
-      "q": "S161",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BCDE",
-      "to": "ABCDE",
-      "why": "Lecture check: adds A (Use of cosmetics): Aggravating factors: 'Skin care products such as cosmetics... can clog hair follicles'. [lecture]"
-    },
-    {
-      "q": "S163",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "CD",
-      "to": "BCD",
-      "why": "Lecture check: adds B (Oral retinoids): Oral isotretinoin is the standard treatment of severe acne (lecture: severe acne 'Refer to dermatologist'). [solid medicine]"
-    },
-    {
-      "q": "S165",
-      "confirmed": "2026-10-21",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BC",
-      "to": "ABCDE",
-      "why": "Lecture check: adds D (Nodular acne or acne conglobata): Slide 22, severe forms: '1.Nodular acne'. [lecture]; adds E (Fulminant acne): Slide 24: '3-Acne fulminans or acne maligna'. [lecture] Then A too (Abi, 21 October 2026, not sure): 'childhood acne' is probably the slides' 'Juvenile acne', the first clinical form, mistranslated; she isn't sure, so it stays a proposed answer without the lecture label."
-    },
-    {
-      "q": "S19",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABC",
-      "to": "ABCD",
-      "why": "Lecture check: adds D (Is due to reactivation of a latent herpes virus): 'Reactivation of a latent VZV'; VZV listed among the human herpesviruses. [lecture]"
-    },
-    {
-      "q": "S197",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "D",
-      "why": "Lecture check: adds D (Palmoplantar blisters): Palmoplantar bullae (syphilitic pemphigus) are the hallmark of early congenital syphilis. [solid medicine]; removes C (Deafness): Eighth-nerve deafness is a late congenital sign (Hutchinson triad). [solid medicine]"
-    },
-    {
-      "q": "R71",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AB",
-      "why": "Lecture check: adds B (It helps predict postoperative risk): Pre-op slide: 'Predicted Post Op Pulmonary Function FEV1, FVC, DLCO'; ppo-DLCO in risk algorithm. [lecture]"
-    },
-    {
-      "q": "R75",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AB",
-      "why": "Lecture check: adds B (Oncologic outcomes are comparable overall): p36: 'Oncological result identical to open surgery'. [lecture]"
-    },
-    {
-      "q": "R73",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AB",
-      "why": "Lecture check: adds B (Spillage causing secondary seeding): Slide 15: 'Cyst rupture with dissemination'; slide 69 'Dissemination: Secondary cysts'. [lecture]"
-    },
-    {
-      "q": "R17",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "AC",
-      "why": "Lecture check: adds A (A fever at 39-40°C.): TB infection lecture, typhoid-like form of Landouzy: 'Fever at 39-40°C'. [lecture]"
-    },
-    {
-      "q": "R205",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABD",
-      "to": "AB",
-      "why": "Lecture check: removes D (Long-term oral corticosteroid treatment is indicated for fre): Long-term oral corticosteroids are not indicated in stable COPD; lecture uses them only in exacerbations. [solid medicine]"
-    },
-    {
-      "q": "C27",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BC",
-      "to": "AC",
-      "why": "Lecture check: adds A (ST segment depression.): ACS slide 66 NSTEMI patterns: 'ST depression'. [lecture]; removes B (Pathological Q waves at presentation.): Slide 6: Q-wave MI is the former name of STEMI. [lecture]"
-    },
-    {
-      "q": "C226",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "CD",
-      "to": "BCD",
-      "why": "Lecture check: adds B (anticoagulation should be given to everybody): ESC: parenteral anticoagulation for all ACS at diagnosis; slide 96 'Treatment includes ... anticoagulants'. [solid medicine]"
-    },
-    {
-      "q": "C238",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BC",
-      "to": "BCD",
-      "why": "Lecture check: adds D (Anticoagulation): Slide 96: 'Treatment includes antiplatelet drugs, anticoagulants, nitrates...'. [lecture]"
-    },
-    {
-      "q": "C288",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AD",
-      "why": "Lecture check: adds D (prolonged epigastric pain can be a feature of STE ACS): Prolonged epigastric pain is a classic (inferior) STEMI presentation; slide 18 atypical pain. [solid medicine]"
-    },
-    {
-      "q": "C361",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "C",
-      "to": "AC",
-      "why": "Lecture check: adds A (an electrocardiogram (ECG)): Slide 21: 'ECG: key diagnosis ... In only 10 min from the first medical contact!' [lecture]"
-    },
-    {
-      "q": "C378",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "D",
-      "to": "AD",
-      "why": "Lecture check: adds A (an electrocardiogram (ECG)): Slide 21: ECG within 10 min of first medical contact. [lecture]"
-    },
-    {
-      "q": "C286",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BD",
-      "to": "ABD",
-      "why": "Lecture check: adds A (May be related to heart valve disease such as mitral valve s): Acute Limb Ischemia p9 cardiac emboli: 'Valve diseases'; p31 'Mostly mitral valve diseases'. [lecture]"
-    },
-    {
-      "q": "C341",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BD",
-      "to": "ABD",
-      "why": "Lecture check: adds A (May be related to heart valve disease such as mitral valve s): Acute Limb Ischemia p9 cardiac emboli: 'Valve diseases'; p31 'Mostly mitral valve diseases'. [lecture]"
-    },
-    {
-      "q": "C359",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BD",
-      "to": "ABD",
-      "why": "Lecture check: adds A (May be related to heart valve disease such as mitral valve s): Acute Limb Ischemia p9 cardiac emboli: 'Valve diseases'; p31 'Mostly mitral valve diseases'. [lecture]"
-    },
-    {
-      "q": "C36",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BC",
-      "to": "B",
-      "why": "Lecture check: removes C (There is a desire for pregnancy.): p34: 'Desire for pregnancy' listed under BIOLOGICAL VALVE. [lecture]"
-    },
-    {
-      "q": "C41",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "D",
-      "to": "BD",
-      "why": "Lecture check: adds B (A thromboembolic event.): Valve Surgery p32: 'Thromboembolic events: 1.3 % patient-years'. [lecture]"
-    },
-    {
-      "q": "C190",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BD",
-      "to": "D",
-      "why": "Lecture check: removes B (Orthopnea): MS slide 10: 'Pulmonary Congestiv/oedema: Orthopnea'. [lecture]"
-    },
-    {
-      "q": "C314",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABC",
-      "to": "ABCD",
-      "why": "Lecture check: adds D (Mucocutaneous purpura): Slide 21 'Petechial rash', subconjunctival haemorrhage; mucocutaneous purpura is classic IE. [solid medicine]"
-    },
-    {
-      "q": "C318",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABD",
-      "to": "ABCD",
-      "why": "Lecture check: adds C (Heart failure): Slide 39: 'HEART FAILURE: Main and Serious complication'. [lecture]"
-    },
-    {
-      "q": "E46",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "B",
-      "to": "BD",
-      "why": "Lecture check: adds D (HbA1c around 8%.): p.3: 'HbA1c < 8% in patients with severe hypoglycemia... long-standing diabetes' [lecture]"
-    },
-    {
-      "q": "E164",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "AC",
-      "to": "ABC",
-      "why": "Lecture check: adds B (Frequent severe hyperglycemia at diagnosis): T1D features: 'Marked hyperglycemia with positive ketones'; abrupt onset [lecture]"
-    },
-    {
-      "q": "E156",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABC",
-      "to": "ABD",
-      "why": "Lecture check: adds D (Chronic fatigue): p.9-10: 'Fatigue, depression…' [lecture]; removes C (Muscle mass gain): p.9: 'Loss muscle mass and strength' [lecture]"
-    },
-    {
-      "q": "E36",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "AD",
-      "to": "D",
-      "why": "Lecture check: removes A (Radiotherapy.): p.52: 'First-line medical treatment+++: Cabergoline' [lecture]"
-    },
-    {
-      "q": "E145",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "CD",
-      "to": "C",
-      "why": "Lecture check: removes D (Acrofacial dysmorphism): Dysmorphism belongs to 'Somatotropic hypersecretion syndrome', not tumor syndrome [lecture]"
-    },
-    {
-      "q": "E170",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BC",
-      "to": "ABC",
-      "why": "Lecture check: adds A (Pegvisomant): Pegvisomant is a GH-receptor antagonist used in acromegaly (not in lecture) [solid medicine]"
-    },
-    {
-      "q": "E66",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "ABC",
-      "to": "BC",
-      "why": "Lecture check: removes A (Hypercalcemia): p.8 'Important: Serum calcium is normal' in DI [lecture]"
-    },
-    {
-      "q": "D169",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AB",
-      "why": "Optional, revisits the 2026-10-02 fix of D202 and its copies: adds B (right hypochondrium pain in sub-hepatic appendicitis). The highlighted copies mark only right iliac fossa pain with fever, but the appendicitis lecture shows the supramesocolic (sub-hepatic) position among the 'Variations de position' and asks to 'Consider systematically the ectopic forms of acute appendicitis'; the pain follows the appendix, so a sub-hepatic appendix hurts in the right hypochondrium (textbook medicine). [lecture, solid medicine]"
-    },
-    {
-      "q": "D197",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "A",
-      "to": "AC",
-      "why": "Optional, same as D169 (copy of D202): adds C (right hypochondrium pain in sub-hepatic appendicitis). The lecture shows the sub-hepatic position and asks to 'Consider systematically the ectopic forms'; a sub-hepatic appendix gives right hypochondrium pain. [lecture, solid medicine]"
-    },
-    {
-      "q": "C338",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "AD",
-      "to": "ACD",
-      "why": "Optional, revisits the 2026-10-02 fix of C280 and its copies: adds C (postprandial pain radiating into the back 15 to 30 minutes after meals). The entero-mesenteric ischemia lecture, chronic form, lists it word for word as one of the 'Two important functional signs': 'Postprandial pain: \"Abdominal angina\" Periumbilical or epigastric cramp radiating into the back Early postprandial pain (15 to 30 minutes) after meals'. [lecture]"
-    },
-    {
-      "q": "C353",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BD",
-      "to": "BCD",
-      "why": "Optional, same as C338 (copy of C280): adds C (postprandial pain radiating into the back 15 to 30 minutes after meals), word for word on the chronic-form slide: 'Periumbilical or epigastric cramp radiating into the back Early postprandial pain (15 to 30 minutes) after meals'. [lecture]"
-    },
-    {
-      "q": "D202",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "D",
-      "to": "AD",
-      "why": "Optional, revisits the 2026-10-02 fix (D, from the highlighted copies): adds A (right hypochondrium pain in sub-hepatic appendicitis), so the three copies (D169, D197, D202) keep one key. Typical right iliac fossa pain with fever, plus right hypochondrium pain in the sub-hepatic ectopic form the lecture asks to consider. [lecture, solid medicine]"
-    },
-    {
-      "q": "C280",
-      "confirmed": "2026-10-07",
-      "proposed": "2026-10-07, lecture check",
-      "field": "answer",
-      "from": "BD",
-      "to": "BCD",
-      "why": "Optional, revisits the 2026-10-02 fix (BD, from the highlighted copies): adds C (postprandial pain radiating into the back 15 to 30 minutes after meals), so the three copies (C280, C338, C353) keep one key. All three chronic features (atheromatous elderly subject, postprandial 'abdominal angina', weight loss from fear of eating) are on the chronic-form slide; acute pain with shock in ICU is the acute form. [lecture]"
-    },
-    {
-      "q": "R225",
-      "confirmed": "2026-10-07",
-      "field": "answer",
-      "from": "C",
-      "to": "BC",
-      "why": "Same question and options as R17 (tuberculosis infection), whose key the 2026-10-07 lecture check changed to fever + erythema nodosum: the Landouzy typhoid-like form has fever at 39-40°C. R225 follows so both copies agree."
-    },
-    {
-      "q": "D150",
-      "confirmed": "2026-10-13",
-      "field": "answer",
-      "from": "C",
-      "to": "AC",
-      "why": "Abi: A is right too. Pr Bouziane's peritonitis slides list \"Avoidance of continuity restoration / Digestive stomas\" among the principles of surgery, which is the treatment of choice."
-    },
-    {
-      "q": "S66",
-      "confirmed": "2026-10-25",
-      "field": "answer",
-      "from": "D",
-      "to": "CD",
-      "why": "Pr Kelati's common bacterial infections lecture lists carbuncles with folliculitis and boils under II. Superficial bacterial infections (follicular); cellulitis is under III. Deep infections. Abi: correct it."
-    },
-    {
-      "q": "S136",
-      "confirmed": "2026-10-25",
-      "field": "answer",
-      "from": "BD",
-      "to": "ABD",
-      "why": "Same lecture: carbuncle is a superficial (follicular) bacterial infection, like folliculitis; impetigo is superficial non-follicular. Aligned with S66."
-    },
-    {
-      "q": "S116",
-      "confirmed": "2026-10-27",
-      "field": "answer",
-      "from": "ACD",
-      "to": "ABCD",
-      "why": "Pr Kelati's cutaneous tuberculosis slides: \"Anogenital chancre: sexual (epididymitis, salpingitis)\", so sexual inoculation is one of the routes. Abi: yes."
-    },
-    {
-      "q": "S242",
-      "confirmed": "2026-10-27",
-      "field": "answer",
-      "from": "BD",
-      "to": "BDE",
-      "also": {
-        "qNotes": [
-          {
-            "by": "claude",
-            "anchor": null,
-            "html": "<p>Isotretinoin is used orally and topically, and oral isotretinoin is teratogenic. Acitretin is oral only and adapalene is a topical gel. E is the classic contraindication: oral isotretinoin with a tetracycline (risk of intracranial hypertension).</p>"
-          }
-        ]
-      },
-      "why": "E is the classic contraindication (oral isotretinoin + tetracyclines, intracranial hypertension), surely meant as true in the professor's question. Claude had left it out; Abi: yes."
-    },
-    {
-      "q": "C207",
-      "confirmed": "2026-11-11",
-      "field": "answer",
-      "from": "BD",
-      "to": "ABD",
-      "why": "Severe aortic stenosis complications: the doc's key left out right ventricular dysfunction, which C261 (the same question) keys. Abi, after the cardiology midterm: right ventricle is correct."
-    }
-  ]
+ "about": "Mistakes in the exam docs that Abi confirmed should be fixed on the site. Nothing goes in here before she confirms it. Each fix names the question (short id), the field ('stem', 'option A' to 'option E', or 'answer' as letters like 'BC'), the doc's text ('from', checked at build time so a changed bank fails loudly) and the fix ('to'). 'also' sets other fields of the question. 'why' is for us only: Abi doesn't want the fixes shown on the questions, the update log just says some questions were corrected.",
+ "fixes": [
+  {
+   "q": "R244",
+   "confirmed": "2026-10-02",
+   "field": "stem",
+   "from": "During Acute Bronchiectasis:",
+   "to": "During acute bronchitis:",
+   "why": "Typo: the doc says “During Acute Bronchiectasis”, but this is the acute bronchitis question (same options and answer as Q10 of the 2025–2026 midterm)."
+  },
+  {
+   "q": "R82",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "B",
+   "to": "BCD",
+   "why": "Lobar pneumonia management: Abi's CAP lecture lists chest physiotherapy (symptomatic treatment) and smoking cessation (prevention) alongside empirical antibiotics, as Collected Q57 marks. The doc marks antibiotics only."
+  },
+  {
+   "q": "R242",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "B",
+   "to": "BCD",
+   "why": "Lobar pneumonia management: Abi's CAP lecture lists chest physiotherapy (symptomatic treatment) and smoking cessation (prevention) alongside empirical antibiotics, as Collected Q57 marks. The doc marks antibiotics only."
+  },
+  {
+   "q": "R267",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "AB",
+   "to": "AC",
+   "why": "Hypersensitivity pneumonitis: the doc marks “BAL shows neutrophilia” instead of “organic antigens” (highlight one line off). BAL shows lymphocytosis; Mock 2025–2026 Q10 marks crackles and organic antigens."
+  },
+  {
+   "q": "R262",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "C",
+   "to": "D",
+   "why": "Chronic ILD: the doc marks “DLCO remains normal in advanced forms” instead of “dry crackles” (highlight one line off). The three other copies mark crackles."
+  },
+  {
+   "q": "R39",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "B",
+   "to": "A",
+   "why": "Still unstable after a chest tube that drained minimal air and no blood: tension pneumothorax and hemothorax are ruled out, so cardiac tamponade, not pulmonary contusion."
+  },
+  {
+   "q": "C198",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "D",
+   "to": "AC",
+   "why": "“All of the above” counts migratory polyarthralgia as a major Jones criterion; the official keys of C91, C113, C201 and C249 say it isn't."
+  },
+  {
+   "q": "C274",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "D",
+   "to": "AD",
+   "why": "Mitral regurgitation: the official keys of the same question (Mock 2025–2026 Q3, In-class Q39) also mark chordae rupture after MI."
+  },
+  {
+   "q": "C271",
+   "confirmed": "2026-10-02",
+   "field": "option C",
+   "from": "high blood pressure of more than 118 mmHg without Target organ damage",
+   "to": "high blood pressure of more than 180 mmHg without Target organ damage",
+   "why": "Typo: 118 mmHg for 180 mmHg (option B and the other copies say 180)."
+  },
+  {
+   "q": "C246",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "AB",
+   "to": "ABC",
+   "why": "Patent ductus arteriosus is a left-to-right shunt too."
+  },
+  {
+   "q": "C280",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "BCD",
+   "to": "BD",
+   "also": {
+    "key": "proposed",
+    "twinOf": "Professor's questions · Cardio-vascular (Q19 and Q34)",
+    "qNotes": []
+   },
+   "why": "Nothing was highlighted, so Claude had suggested B, C, D. The two highlighted copies leave out the post-prandial pain option."
+  },
+  {
+   "q": "D153",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "B",
+   "to": "ABC",
+   "why": "Hernia risk factors: Finals 2025–2026 Q31 also marks dysuria and asthma; all three raise abdominal pressure."
+  },
+  {
+   "q": "D146",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "C",
+   "to": "AC",
+   "why": "Appendicitis pathophysiology: Finals 2025–2026 Q38 marks the protective peristalsis of the muscular layer as true."
+  },
+  {
+   "q": "D202",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "AD",
+   "to": "D",
+   "also": {
+    "key": "proposed",
+    "twinOf": "Professor's questions · Digestive Surgical (Q8)",
+    "qNotes": []
+   },
+   "why": "Nothing was highlighted, so Claude had added right hypochondrium pain in sub-hepatic appendicitis. The highlighted copies (Digestive Surgical Q8, Digestive Surgical Pathology Q59) mark only right iliac fossa pain with fever."
+  },
+  {
+   "q": "S56",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "AC",
+   "to": "ABCD",
+   "why": "Acute urticaria: “not always mild” and “angioedema can threaten life” are true; the professor's copy (Q36) marks them."
+  },
+  {
+   "q": "R174",
+   "confirmed": "2026-10-02",
+   "field": "answer",
+   "from": "ABCD",
+   "to": "ABC",
+   "why": "Abi's bronchiectasis lecture: digital clubbing is uncommon overall and very common only in the diffuse form, so \"a usual sign\" is false."
+  },
+  {
+   "q": "D113",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ACD",
+   "to": "AC",
+   "why": "Lecture check: removes D (In case of typical symptoms to confirm GERD): 'Upper GI endoscopy: No direct diagnosis'; GERD diagnosis is clinical. [lecture]"
+  },
+  {
+   "q": "D231",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "CD",
+   "to": "C",
+   "why": "Lecture check: removes D (HP infection is not an etiology for the acute gastritis only): Etiologies slide: 'A- Acute H. pylori gastritis'. [lecture]"
+  },
+  {
+   "q": "D20",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "AB",
+   "why": "Lecture check: adds A (TB PCR in ascites fluid.): TB slide 19 table (checked image): 'PCR in ascitic fluid 93'. [lecture]; adds B (Deamidated Adenosin (ADA) >30 UI/l in ascites fluid.): TB slide 19 table: 'ADA Up to 100'. [lecture]; removes C (Tuberculosis skin test.): Slide 19: 'Positive PPD skin test 38'. [lecture]"
+  },
+  {
+   "q": "D163",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "B",
+   "to": "D",
+   "why": "Lecture check: adds D (The evolution is characterized by a 4 stages evolution): Acute hepatitis slides: 'Four Phases: Incubation, Prodromal, Icteric, Convalescence'. [lecture]; removes B (The diagnosis is made by the research of HVA antibodies igG): 'IgM anti-HAV → acute infection. IgG anti-HAV → past infection or vaccination'. [lecture]"
+  },
+  {
+   "q": "D176",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "BC",
+   "why": "Lecture check: adds B (Pancreatic cancer): CP lecture 'Differential diagnosis: Pancreatic cancer'; smoking/alcohol/CP are PDAC risk factors. [lecture]"
+  },
+  {
+   "q": "D26",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "CD",
+   "to": "BCD",
+   "why": "Lecture check: adds B (Progressive dysphagia.): 'Difficulty swallowing => Dysphagia: progressive +++'. [lecture]"
+  },
+  {
+   "q": "D49",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABC",
+   "to": "BCD",
+   "why": "Lecture check: adds D (Diet rich in nitrites and nitrates.): Lecture 'nitrosamines'; nitrate/nitrite-rich diet is the classic precursor-based SCC dietary risk. [solid medicine]; removes A (Gastroesophageal reflux.): GERD listed under 'Adenocarcinoma: Unmanaged acid reflux, GERD'. [lecture]"
+  },
+  {
+   "q": "D37",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AD",
+   "why": "Lecture check: adds D (Clinical examination may reveal a positive McBurney's sign.): 'Abdominal Guarding located at the Mac Burney point +++'. [lecture]"
+  },
+  {
+   "q": "D41",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ACD",
+   "to": "ABCD",
+   "why": "Lecture check: adds B (Anxiety.): 'Patient is anxious'. [lecture]"
+  },
+  {
+   "q": "D143",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AC",
+   "why": "Lecture check: adds C (Late complications may occur such as postoperative incisiona): Incisional hernia after laparotomy; appendicitis slide: 'Late complications: ...post operative incisional hernias'. [solid medicine]"
+  },
+  {
+   "q": "D210",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AB",
+   "why": "Lecture check: adds B (It is a closed sac in males): 'Closed sac in males, open at the ends of fallopian tubes in females'. [lecture]"
+  },
+  {
+   "q": "D142",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "AC",
+   "why": "Lecture check: adds A (Hydatid serology.): 'Hydatid Serology: ++++ ... These two tests constitute the diagnosis'. [lecture]"
+  },
+  {
+   "q": "D185",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "D",
+   "to": "BCD",
+   "why": "Lecture check: adds B (The pleura): 'Rupture into the thorax: Pleural effusion + lower thoracic pain'. [lecture]; adds C (The bronchi): 'Hydatid vomit: Specific sign of a ruptured hydatid cyst into the bronchi'. [lecture]"
+  },
+  {
+   "q": "D196",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AD",
+   "why": "Lecture check: adds D (The adult form lives as saprophyte in the small intestine of): 'living as a saprophyte, attached between the villi of the small intestine of the dog'. [lecture]"
+  },
+  {
+   "q": "S46",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "B",
+   "to": "BD",
+   "why": "Lecture check: adds D (Tinea Capitis): Slide 46: mandatory for 'nail and scalp involvement'. [lecture]"
+  },
+  {
+   "q": "S118",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "B",
+   "to": "C",
+   "why": "Lecture check: adds C (Trichophytic ringworm): Slide 24: 'Small alopecic patches: 0.5-2 cm, short broken hair' - trichophytic. [lecture]; removes B (Scalp psoriasis): Slides 29-30: psoriasis only a differential; does not break hairs. [lecture]"
+  },
+  {
+   "q": "S49",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AC",
+   "why": "Lecture check: adds C (Phtirius inguinalis): Slide 26, under PEDICULOSIS: 'Phtirius inguinalis at the pubis'. [lecture]"
+  },
+  {
+   "q": "S102",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "B",
+   "to": "BD",
+   "why": "Lecture check: adds D (Dyspnea): 'Cough, difficulty breathing' with risk of asphyxia/anaphylaxis. [lecture]"
+  },
+  {
+   "q": "S105",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "D",
+   "to": "BD",
+   "why": "Lecture check: adds B (Is characterized by vesiculobullous lesions with melicoid cr): 'pustules, blisters... forms a classic honey-colored crust' (melicerous crusts). [lecture]"
+  },
+  {
+   "q": "S176",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "CD",
+   "why": "Lecture check: adds D (Can lead to acute post-streptococcal glomerulonephritis): Post-streptococcal glomerulonephritis is a classic complication of streptococcal impetigo. [solid medicine]"
+  },
+  {
+   "q": "S161",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BCDE",
+   "to": "ABCDE",
+   "why": "Lecture check: adds A (Use of cosmetics): Aggravating factors: 'Skin care products such as cosmetics... can clog hair follicles'. [lecture]"
+  },
+  {
+   "q": "S163",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "CD",
+   "to": "BCD",
+   "why": "Lecture check: adds B (Oral retinoids): Oral isotretinoin is the standard treatment of severe acne (lecture: severe acne 'Refer to dermatologist'). [solid medicine]"
+  },
+  {
+   "q": "S165",
+   "confirmed": "2026-10-21",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BC",
+   "to": "ABCDE",
+   "why": "Lecture check: adds D (Nodular acne or acne conglobata): Slide 22, severe forms: '1.Nodular acne'. [lecture]; adds E (Fulminant acne): Slide 24: '3-Acne fulminans or acne maligna'. [lecture] Then A too (Abi, 21 October 2026, not sure): 'childhood acne' is probably the slides' 'Juvenile acne', the first clinical form, mistranslated; she isn't sure, so it stays a proposed answer without the lecture label."
+  },
+  {
+   "q": "S19",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABC",
+   "to": "ABCD",
+   "why": "Lecture check: adds D (Is due to reactivation of a latent herpes virus): 'Reactivation of a latent VZV'; VZV listed among the human herpesviruses. [lecture]"
+  },
+  {
+   "q": "S197",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "D",
+   "why": "Lecture check: adds D (Palmoplantar blisters): Palmoplantar bullae (syphilitic pemphigus) are the hallmark of early congenital syphilis. [solid medicine]; removes C (Deafness): Eighth-nerve deafness is a late congenital sign (Hutchinson triad). [solid medicine]"
+  },
+  {
+   "q": "R71",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AB",
+   "why": "Lecture check: adds B (It helps predict postoperative risk): Pre-op slide: 'Predicted Post Op Pulmonary Function FEV1, FVC, DLCO'; ppo-DLCO in risk algorithm. [lecture]"
+  },
+  {
+   "q": "R75",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AB",
+   "why": "Lecture check: adds B (Oncologic outcomes are comparable overall): p36: 'Oncological result identical to open surgery'. [lecture]"
+  },
+  {
+   "q": "R73",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AB",
+   "why": "Lecture check: adds B (Spillage causing secondary seeding): Slide 15: 'Cyst rupture with dissemination'; slide 69 'Dissemination: Secondary cysts'. [lecture]"
+  },
+  {
+   "q": "R17",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "AC",
+   "why": "Lecture check: adds A (A fever at 39-40°C.): TB infection lecture, typhoid-like form of Landouzy: 'Fever at 39-40°C'. [lecture]"
+  },
+  {
+   "q": "R205",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABD",
+   "to": "AB",
+   "why": "Lecture check: removes D (Long-term oral corticosteroid treatment is indicated for fre): Long-term oral corticosteroids are not indicated in stable COPD; lecture uses them only in exacerbations. [solid medicine]"
+  },
+  {
+   "q": "C27",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BC",
+   "to": "AC",
+   "why": "Lecture check: adds A (ST segment depression.): ACS slide 66 NSTEMI patterns: 'ST depression'. [lecture]; removes B (Pathological Q waves at presentation.): Slide 6: Q-wave MI is the former name of STEMI. [lecture]"
+  },
+  {
+   "q": "C226",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "CD",
+   "to": "BCD",
+   "why": "Lecture check: adds B (anticoagulation should be given to everybody): ESC: parenteral anticoagulation for all ACS at diagnosis; slide 96 'Treatment includes ... anticoagulants'. [solid medicine]"
+  },
+  {
+   "q": "C238",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BC",
+   "to": "BCD",
+   "why": "Lecture check: adds D (Anticoagulation): Slide 96: 'Treatment includes antiplatelet drugs, anticoagulants, nitrates...'. [lecture]"
+  },
+  {
+   "q": "C288",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AD",
+   "why": "Lecture check: adds D (prolonged epigastric pain can be a feature of STE ACS): Prolonged epigastric pain is a classic (inferior) STEMI presentation; slide 18 atypical pain. [solid medicine]"
+  },
+  {
+   "q": "C361",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "C",
+   "to": "AC",
+   "why": "Lecture check: adds A (an electrocardiogram (ECG)): Slide 21: 'ECG: key diagnosis ... In only 10 min from the first medical contact!' [lecture]"
+  },
+  {
+   "q": "C378",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "D",
+   "to": "AD",
+   "why": "Lecture check: adds A (an electrocardiogram (ECG)): Slide 21: ECG within 10 min of first medical contact. [lecture]"
+  },
+  {
+   "q": "C286",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BD",
+   "to": "ABD",
+   "why": "Lecture check: adds A (May be related to heart valve disease such as mitral valve s): Acute Limb Ischemia p9 cardiac emboli: 'Valve diseases'; p31 'Mostly mitral valve diseases'. [lecture]"
+  },
+  {
+   "q": "C341",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BD",
+   "to": "ABD",
+   "why": "Lecture check: adds A (May be related to heart valve disease such as mitral valve s): Acute Limb Ischemia p9 cardiac emboli: 'Valve diseases'; p31 'Mostly mitral valve diseases'. [lecture]"
+  },
+  {
+   "q": "C359",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BD",
+   "to": "ABD",
+   "why": "Lecture check: adds A (May be related to heart valve disease such as mitral valve s): Acute Limb Ischemia p9 cardiac emboli: 'Valve diseases'; p31 'Mostly mitral valve diseases'. [lecture]"
+  },
+  {
+   "q": "C36",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BC",
+   "to": "B",
+   "why": "Lecture check: removes C (There is a desire for pregnancy.): p34: 'Desire for pregnancy' listed under BIOLOGICAL VALVE. [lecture]"
+  },
+  {
+   "q": "C41",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "D",
+   "to": "BD",
+   "why": "Lecture check: adds B (A thromboembolic event.): Valve Surgery p32: 'Thromboembolic events: 1.3 % patient-years'. [lecture]"
+  },
+  {
+   "q": "C190",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BD",
+   "to": "D",
+   "why": "Lecture check: removes B (Orthopnea): MS slide 10: 'Pulmonary Congestiv/oedema: Orthopnea'. [lecture]"
+  },
+  {
+   "q": "C314",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABC",
+   "to": "ABCD",
+   "why": "Lecture check: adds D (Mucocutaneous purpura): Slide 21 'Petechial rash', subconjunctival haemorrhage; mucocutaneous purpura is classic IE. [solid medicine]"
+  },
+  {
+   "q": "C318",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABD",
+   "to": "ABCD",
+   "why": "Lecture check: adds C (Heart failure): Slide 39: 'HEART FAILURE: Main and Serious complication'. [lecture]"
+  },
+  {
+   "q": "E46",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "B",
+   "to": "BD",
+   "why": "Lecture check: adds D (HbA1c around 8%.): p.3: 'HbA1c < 8% in patients with severe hypoglycemia... long-standing diabetes' [lecture]"
+  },
+  {
+   "q": "E164",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "AC",
+   "to": "ABC",
+   "why": "Lecture check: adds B (Frequent severe hyperglycemia at diagnosis): T1D features: 'Marked hyperglycemia with positive ketones'; abrupt onset [lecture]"
+  },
+  {
+   "q": "E156",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABC",
+   "to": "ABD",
+   "why": "Lecture check: adds D (Chronic fatigue): p.9-10: 'Fatigue, depression…' [lecture]; removes C (Muscle mass gain): p.9: 'Loss muscle mass and strength' [lecture]"
+  },
+  {
+   "q": "E36",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "AD",
+   "to": "D",
+   "why": "Lecture check: removes A (Radiotherapy.): p.52: 'First-line medical treatment+++: Cabergoline' [lecture]"
+  },
+  {
+   "q": "E145",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "CD",
+   "to": "C",
+   "why": "Lecture check: removes D (Acrofacial dysmorphism): Dysmorphism belongs to 'Somatotropic hypersecretion syndrome', not tumor syndrome [lecture]"
+  },
+  {
+   "q": "E170",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BC",
+   "to": "ABC",
+   "why": "Lecture check: adds A (Pegvisomant): Pegvisomant is a GH-receptor antagonist used in acromegaly (not in lecture) [solid medicine]"
+  },
+  {
+   "q": "E66",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "ABC",
+   "to": "BC",
+   "why": "Lecture check: removes A (Hypercalcemia): p.8 'Important: Serum calcium is normal' in DI [lecture]"
+  },
+  {
+   "q": "D169",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AB",
+   "why": "Optional, revisits the 2026-10-02 fix of D202 and its copies: adds B (right hypochondrium pain in sub-hepatic appendicitis). The highlighted copies mark only right iliac fossa pain with fever, but the appendicitis lecture shows the supramesocolic (sub-hepatic) position among the 'Variations de position' and asks to 'Consider systematically the ectopic forms of acute appendicitis'; the pain follows the appendix, so a sub-hepatic appendix hurts in the right hypochondrium (textbook medicine). [lecture, solid medicine]"
+  },
+  {
+   "q": "D197",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "A",
+   "to": "AC",
+   "why": "Optional, same as D169 (copy of D202): adds C (right hypochondrium pain in sub-hepatic appendicitis). The lecture shows the sub-hepatic position and asks to 'Consider systematically the ectopic forms'; a sub-hepatic appendix gives right hypochondrium pain. [lecture, solid medicine]"
+  },
+  {
+   "q": "C338",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "AD",
+   "to": "ACD",
+   "why": "Optional, revisits the 2026-10-02 fix of C280 and its copies: adds C (postprandial pain radiating into the back 15 to 30 minutes after meals). The entero-mesenteric ischemia lecture, chronic form, lists it word for word as one of the 'Two important functional signs': 'Postprandial pain: \"Abdominal angina\" Periumbilical or epigastric cramp radiating into the back Early postprandial pain (15 to 30 minutes) after meals'. [lecture]"
+  },
+  {
+   "q": "C353",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BD",
+   "to": "BCD",
+   "why": "Optional, same as C338 (copy of C280): adds C (postprandial pain radiating into the back 15 to 30 minutes after meals), word for word on the chronic-form slide: 'Periumbilical or epigastric cramp radiating into the back Early postprandial pain (15 to 30 minutes) after meals'. [lecture]"
+  },
+  {
+   "q": "D202",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "D",
+   "to": "AD",
+   "why": "Optional, revisits the 2026-10-02 fix (D, from the highlighted copies): adds A (right hypochondrium pain in sub-hepatic appendicitis), so the three copies (D169, D197, D202) keep one key. Typical right iliac fossa pain with fever, plus right hypochondrium pain in the sub-hepatic ectopic form the lecture asks to consider. [lecture, solid medicine]"
+  },
+  {
+   "q": "C280",
+   "confirmed": "2026-10-07",
+   "proposed": "2026-10-07, lecture check",
+   "field": "answer",
+   "from": "BD",
+   "to": "BCD",
+   "why": "Optional, revisits the 2026-10-02 fix (BD, from the highlighted copies): adds C (postprandial pain radiating into the back 15 to 30 minutes after meals), so the three copies (C280, C338, C353) keep one key. All three chronic features (atheromatous elderly subject, postprandial 'abdominal angina', weight loss from fear of eating) are on the chronic-form slide; acute pain with shock in ICU is the acute form. [lecture]"
+  },
+  {
+   "q": "R225",
+   "confirmed": "2026-10-07",
+   "field": "answer",
+   "from": "C",
+   "to": "BC",
+   "why": "Same question and options as R17 (tuberculosis infection), whose key the 2026-10-07 lecture check changed to fever + erythema nodosum: the Landouzy typhoid-like form has fever at 39-40°C. R225 follows so both copies agree."
+  },
+  {
+   "q": "D150",
+   "confirmed": "2026-10-13",
+   "field": "answer",
+   "from": "C",
+   "to": "AC",
+   "why": "Abi: A is right too. Pr Bouziane's peritonitis slides list \"Avoidance of continuity restoration / Digestive stomas\" among the principles of surgery, which is the treatment of choice."
+  },
+  {
+   "q": "S66",
+   "confirmed": "2026-10-25",
+   "field": "answer",
+   "from": "D",
+   "to": "CD",
+   "why": "Pr Kelati's common bacterial infections lecture lists carbuncles with folliculitis and boils under II. Superficial bacterial infections (follicular); cellulitis is under III. Deep infections. Abi: correct it."
+  },
+  {
+   "q": "S136",
+   "confirmed": "2026-10-25",
+   "field": "answer",
+   "from": "BD",
+   "to": "ABD",
+   "why": "Same lecture: carbuncle is a superficial (follicular) bacterial infection, like folliculitis; impetigo is superficial non-follicular. Aligned with S66."
+  },
+  {
+   "q": "S116",
+   "confirmed": "2026-10-27",
+   "field": "answer",
+   "from": "ACD",
+   "to": "ABCD",
+   "why": "Pr Kelati's cutaneous tuberculosis slides: \"Anogenital chancre: sexual (epididymitis, salpingitis)\", so sexual inoculation is one of the routes. Abi: yes."
+  },
+  {
+   "q": "S242",
+   "confirmed": "2026-10-27",
+   "field": "answer",
+   "from": "BD",
+   "to": "BDE",
+   "also": {
+    "qNotes": [
+     {
+      "by": "claude",
+      "anchor": null,
+      "html": "<p>Isotretinoin is used orally and topically, and oral isotretinoin is teratogenic. Acitretin is oral only and adapalene is a topical gel. E is the classic contraindication: oral isotretinoin with a tetracycline (risk of intracranial hypertension).</p>"
+     }
+    ]
+   },
+   "why": "E is the classic contraindication (oral isotretinoin + tetracyclines, intracranial hypertension), surely meant as true in the professor's question. Claude had left it out; Abi: yes."
+  },
+  {
+   "q": "C207",
+   "confirmed": "2026-11-11",
+   "field": "answer",
+   "from": "BD",
+   "to": "ABD",
+   "why": "Severe aortic stenosis complications: the doc's key left out right ventricular dysfunction, which C261 (the same question) keys. Abi, after the cardiology midterm: right ventricle is correct."
+  },
+  {
+   "q": "R224",
+   "confirmed": "2026-12-17",
+   "field": "answer",
+   "from": "D",
+   "to": "CD",
+   "why": "Late complications of primary TB infection: the TB infection slides (Ranke complex, slide 36) make lymph node calcification a late complication. R115 keys it as late too, and R263 keys miliary TB and the ganglio-bronchial fistula as early. A classmate's report, sent by Abi."
+  }
+ ]
 }

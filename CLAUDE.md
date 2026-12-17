@@ -504,7 +504,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   (asthma, COPD, OSAS, AIDS, TB infection and acute forms read; the rest and lung cancer, pneumothorax, mediastinum from
   standard teaching). Flagged, unexplained: R204 (keys as-needed salbutamol alone at step 1; the GINA 2026 slides give ICS
   with every reliever and no SABA alone), R213 (the acute TB slides say the lymphatic route explains some cold miliaries;
-  A not keyed), R224 (node calcification is a late complication on the TB infection slides; C not keyed), R159 (still).
+  A not keyed), R224 (node calcification is a late complication on the TB infection slides; C not keyed; corrected to CD
+  on 17 December 2026 from a classmate's report, Abi confirmed: Ranke complex, slide 36), R159 (still).
   Dermatology the same night: 129 questions (lectures `derm-*`), from Pr Chiheb's skin cancers and leishmaniasis decks and
   standard teaching for the rest. Left out: S32 (the S32/S250 key conflict) and S234, flagged (the leishmaniasis slides give
   L. major rapid spontaneous healing in 3 to 5 months; E not keyed).
