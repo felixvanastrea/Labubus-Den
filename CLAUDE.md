@@ -506,6 +506,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   with every reliever and no SABA alone), R213 (the acute TB slides say the lymphatic route explains some cold miliaries;
   A not keyed), R224 (node calcification is a late complication on the TB infection slides; C not keyed; corrected to CD
   on 17 December 2026 from a classmate's report, Abi confirmed: Ranke complex, slide 36), R159 (still).
+  17 December 2026, a report on D180 (ascites, no portal hypertension, "first line work-up": ultrasound, B): kept D, fluid analysis
+  (Abi: one answer only, "debate with yourself and decide"); explained from Pr Taiymi's peritoneal TB deck (lecture `gi-ptb`).
   Dermatology the same night: 129 questions (lectures `derm-*`), from Pr Chiheb's skin cancers and leishmaniasis decks and
   standard teaching for the rest. Left out: S32 (the S32/S250 key conflict) and S234, flagged (the leishmaniasis slides give
   L. major rapid spontaneous healing in 3 to 5 months; E not keyed).
