@@ -2045,7 +2045,7 @@
   "D106": {
    "lecture": "stomach-cancer",
    "A": "Fruit and vegetables protect. The risk is a diet low in fresh vegetables.",
-   "B": "Occupational exposure isn't on the list of modifiable risk factors: H. pylori, smoking, alcohol, obesity, salt, radiation.",
+   "B": "No: the deck's modifiable risk factors are H. pylori and EBV, smoking, alcohol, obesity, salt and radiation exposure. Radiation counts, a job in general doesn't: when both are offered, only radiation is right.",
    "C": "A past cholecystectomy isn't a risk factor for gastric cancer.",
    "D": "H. pylori infection is the leading modifiable risk factor."
   },
@@ -4872,7 +4872,7 @@
   "C64": {
    "lecture": "card-htn",
    "A": "No: with organ damage it's an emergency.",
-   "B": "No: encephalopathy means organ damage, an emergency.",
+   "B": "No: the slides put hypertensive encephalopathy under hypertensive emergency (severe BP with organ damage). Urgency is severe BP with no organ damage, so encephalopathy doesn't mark it.",
    "C": "Yes: severe BP (above 180) without target organ damage.",
    "D": "No: it's often asymptomatic; anxiety is the main cause."
   },

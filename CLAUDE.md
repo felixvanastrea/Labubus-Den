@@ -510,6 +510,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   on 17 December 2026 from a classmate's report, Abi confirmed: Ranke complex, slide 36), R159 (still).
   17 December 2026, a report on D180 (ascites, no portal hypertension, "first line work-up": ultrasound, B): kept D, fluid analysis
   (Abi: one answer only, "debate with yourself and decide"); explained from Pr Taiymi's peritoneal TB deck (lecture `gi-ptb`).
+  18 December 2026 reports: D25 to BC (gastritis deck 2026-2027 slide 21, a flowchart image: eradication confirmed by breath test
+  or stool antigen). Kept: D106 D (occupational exposure isn't on the stomach cancer deck's modifiable list, radiation is; D166
+  offers both), C64 C (the HTN deck puts encephalopathy under emergency only); their B lines now say why.
   Dermatology the same night: 129 questions (lectures `derm-*`), from Pr Chiheb's skin cancers and leishmaniasis decks and
   standard teaching for the rest. Left out: S32 (the S32/S250 key conflict) and S234, flagged (the leishmaniasis slides give
   L. major rapid spontaneous healing in 3 to 5 months; E not keyed).
