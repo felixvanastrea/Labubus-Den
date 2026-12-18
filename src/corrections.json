@@ -724,6 +724,14 @@
    "from": "D",
    "to": "CD",
    "why": "Late complications of primary TB infection: the TB infection slides (Ranke complex, slide 36) make lymph node calcification a late complication. R115 keys it as late too, and R263 keys miliary TB and the ganglio-bronchial fistula as early. A classmate's report, sent by Abi."
+  },
+  {
+   "q": "D25",
+   "confirmed": "2026-12-18",
+   "field": "answer",
+   "from": "C",
+   "to": "BC",
+   "why": "Eradication control: Pr Taiymi's 2026-2027 gastritis deck, slide 21 (diagnosis flowchart, lower right, 'Confirmation of eradication'): urea breath test or stool antigen test, at least 4 weeks after treatment, PPIs stopped 2 weeks. A classmate's report."
   }
  ]
 }

@@ -3872,9 +3872,9 @@
   },
   "D25": {
    "lecture": "gi-gastritis",
-   "A": "No: PCR isn't the test used to check eradication.",
-   "B": "No: the lecture checks eradication with the urea breath test.",
-   "C": "Yes: urea breath test, 4 weeks after the antibiotics (PPIs stopped 2 weeks before).",
+   "A": "No: PCR finds H. pylori DNA and resistance; it isn't the test used to confirm eradication.",
+   "B": "Yes: the stool antigen test confirms eradication, at least 4 weeks after treatment, PPIs stopped 2 weeks before.",
+   "C": "Yes: the urea breath test confirms eradication, at least 4 weeks after treatment, PPIs stopped 2 weeks before.",
    "D": "No: serology stays positive after cure, so it can't check eradication."
   },
   "D125": {

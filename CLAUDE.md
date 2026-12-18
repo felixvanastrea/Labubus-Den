@@ -90,8 +90,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Nothing about a fix is shown on the question: Abi doesn't want classmates to see notes. Instead the update
   log gets a short "Corrected questions" entry (`kind: "Corrections"`). Saved answers are regraded against
   the current key when the page loads, so old results follow a corrected key.
-- Reports from classmates arrive through the feedback form (below). Treat them the same way: check the
-  question, show Abi what you found, and wait for her answer.
+- Reports from classmates arrive through the feedback form (below). Since 18 December 2026 (Abi: "push always when you
+  think that's the correct answer and when those questions are usually more answer than one"): check the question against
+  the slides and copies; if the report is right, fix it (corrections.json, explanation, update log) and push without
+  asking; if not, keep the key and say why. Doc mistakes found by Claude still wait for Abi.
 
 ## Answers checked against the lectures
 

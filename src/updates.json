@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-18-corrections",
+    "date": "2026-12-18",
+    "title": "Corrected questions",
+    "kind": "Corrections",
+    "questions": [
+      "D25"
+    ],
+    "items": [
+      "Digestive: the stool antigen test also confirms H. pylori eradication, with the urea breath test."
+    ]
+  },
+  {
     "id": "2026-12-17-corrections",
     "date": "2026-12-17",
     "title": "Corrected questions",
