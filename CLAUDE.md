@@ -497,6 +497,12 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   cancers is a readable PDF now. Unasked: tricuspid regurgitation and stenosis (Pr Nazzi), lecture 6 short stature, MEN,
   autoimmune polyendocrinopathies (Pr Hristov). The two CV surgery class recordings (14 and 21 November) are in the folder.
   Explanations still come from last year's decks unless a quest's note says otherwise.
+  18 December 2026 (Abi: the old lecture list is the standard, the updated folder misses lectures; a new deck only replaces
+  its old one, and old lectures with no new deck stay): no topic was lost on 13 December, but endocrinology's lecture names had
+  been swapped for Pr Hristov's three merged decks. Now each old lecture keeps its own name (Diabetes mellitus, Type 1 and Type 2
+  treatment, Diabetic ketoacidosis, Hypoglycemia, macroangiopathy, retinopathy, nephropathy, neuropathy, Diabetes and pregnancy,
+  Gout, and Dyslipidemias back in `unasked`), pointing at the Hristov deck that covers it (`in` = that deck, `was` = the old
+  file). Never drop an old lecture when new decks come in.
   13 December 2026 (the finals content job): explanations for all of endocrinology but two (lectures `endo-*`): diabetes
   1 to 3, obesity and metabolism from Pr Hristov's 2026-2027 decks; adrenals from Pr El Aziz's 2026 canvas; parathyroids and
   pituitary from her 2025 decks; hypopituitarism and diabetes insipidus, gonads, goiter and nodules from standard teaching (decks
