@@ -2183,5 +2183,58 @@
     "y": "2026-2027"
    }
   ]
+ },
+ "newProf": {
+  "about": "Lectures a new professor teaches in 2026-2027. Past-year questions on them are tagged on the card and left out of Most asked, unless this year's exams asked them again. 'c' = only questions routed by these concepts.",
+  "topics": {
+   "E-dm": {
+    "by": "Pr Hristov"
+   },
+   "E-t1": {
+    "by": "Pr Hristov"
+   },
+   "E-t2": {
+    "by": "Pr Hristov"
+   },
+   "E-acute": {
+    "by": "Pr Hristov"
+   },
+   "E-macro": {
+    "by": "Pr Hristov"
+   },
+   "E-micro": {
+    "by": "Pr Hristov"
+   },
+   "E-neuropathy": {
+    "by": "Pr Hristov"
+   },
+   "E-gdm": {
+    "by": "Pr Hristov"
+   },
+   "E-obesity": {
+    "by": "Pr Hristov"
+   },
+   "E-gout": {
+    "by": "Pr Hristov"
+   },
+   "D-achalasia": {
+    "by": "Pr Taiymi"
+   },
+   "D-gastritis": {
+    "by": "Pr Taiymi"
+   },
+   "D-gibleed": {
+    "by": "Pr Taiymi"
+   },
+   "D-tb": {
+    "by": "Pr Taiymi"
+   },
+   "D-malabsorption": {
+    "by": "Pr Taiymi",
+    "c": [
+     "D.malabsorption"
+    ]
+   }
+  }
  }
 }

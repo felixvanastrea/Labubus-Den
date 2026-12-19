@@ -4115,7 +4115,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '4f8bbc5b087d', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '4ed6b752bf62', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9597,7 +9597,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   }
   // Most asked: every question that came up in two or more exam sets, one version each, the most asked first
   function mostAsked(m) {
-    return REPS.filter(r => r.s >= 2 && Q.get(r.q[0]).topic === m).sort((a, b) => b.s - a.s).map(r => repQ(r).id);
+    // past-year questions on a lecture a new professor teaches stay out (Abi, 19 December 2026)
+    return REPS.filter(r => r.s >= 2 && Q.get(r.q[0]).topic === m && !r.q.some(id => Q.get(id).np)).sort((a, b) => b.s - a.s).map(r => repQ(r).id);
   }
   function practiseMostAsked(m, from) {
     const ids = mostAsked(m), t = TOPIC.get(m); if (!ids.length || !t) return;
@@ -10581,6 +10582,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     // one line on phones (Abi, 13 December 2026): "Also in N exams", tap to see which
     const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
       : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
+    const npNote = q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
     const right = `${streakHTML()}<span class="bar-count num">${fmtN(sess.idx + 1)}/${fmtN(sess.qids.length)}</span>
       ${soundBtn()}
       ${sess.qids.length > 2 ? `<button class="btn quiet toggle" type="button" data-act="shuffle" aria-pressed="${!!sess.shuffle}" title="Shuffle question order">${ICON.shuffle}<span class="sr-label">Shuffle</span></button>` : ''}`;
@@ -10596,7 +10598,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
             ${q.flag ? `<span class="key flag" title="This question was marked red, with no explanation">Marked red</span>` : ''}
           </div>
           ${stars ? cstCard(q, stars) : ''}
-          ${alsoIn}
+          ${alsoIn}${npNote}
           ${caseHTML(q)}
           <h2 class="stem" id="stem">${q.stem}</h2>
           ${figs ? `<div class="stemfigs">${figs}</div>` : ''}

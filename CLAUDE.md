@@ -291,6 +291,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `repeats.json` clusters now (23 joined an old cluster, 17 new clusters, 9 were already in), so Most asked, constellations
   and the finals progress count them; the lecture counts dropped by the merged copies. S32/S250 is the known key conflict.
 
+- New professors this year (Abi, 19 December 2026: past questions shouldn't count as likely repeats when the teacher
+  changed): `newProf` in `lectures.json` lists the lectures a new professor teaches in 2026-2027 (Pr Hristov: every diabetes
+  topic, obesity, gout; Pr Taiymi: achalasia, gastritis, GI bleeding, digestive TB, and malabsorption only, `c`). The build
+  gives their past-year questions `np` (the professor; 98) unless this year's exams (`added` sets) asked the same cluster
+  again; the card shows "New professor this year (…): less likely to come back." (`npNote`, under "Also in", everyone) and
+  `mostAsked` leaves those clusters out (endo 30 to 21, digestive 51 to 45). Abi didn't know of other changes: add a topic
+  there if one comes up.
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.

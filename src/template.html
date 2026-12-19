@@ -6599,7 +6599,8 @@
   }
   // Most asked: every question that came up in two or more exam sets, one version each, the most asked first
   function mostAsked(m) {
-    return REPS.filter(r => r.s >= 2 && Q.get(r.q[0]).topic === m).sort((a, b) => b.s - a.s).map(r => repQ(r).id);
+    // past-year questions on a lecture a new professor teaches stay out (Abi, 19 December 2026)
+    return REPS.filter(r => r.s >= 2 && Q.get(r.q[0]).topic === m && !r.q.some(id => Q.get(id).np)).sort((a, b) => b.s - a.s).map(r => repQ(r).id);
   }
   function practiseMostAsked(m, from) {
     const ids = mostAsked(m), t = TOPIC.get(m); if (!ids.length || !t) return;
@@ -7583,6 +7584,7 @@
     // one line on phones (Abi, 13 December 2026): "Also in N exams", tap to see which
     const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
       : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
+    const npNote = q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
     const right = `${streakHTML()}<span class="bar-count num">${fmtN(sess.idx + 1)}/${fmtN(sess.qids.length)}</span>
       ${soundBtn()}
       ${sess.qids.length > 2 ? `<button class="btn quiet toggle" type="button" data-act="shuffle" aria-pressed="${!!sess.shuffle}" title="Shuffle question order">${ICON.shuffle}<span class="sr-label">Shuffle</span></button>` : ''}`;
@@ -7598,7 +7600,7 @@
             ${q.flag ? `<span class="key flag" title="This question was marked red, with no explanation">Marked red</span>` : ''}
           </div>
           ${stars ? cstCard(q, stars) : ''}
-          ${alsoIn}
+          ${alsoIn}${npNote}
           ${caseHTML(q)}
           <h2 class="stem" id="stem">${q.stem}</h2>
           ${figs ? `<div class="stemfigs">${figs}</div>` : ''}

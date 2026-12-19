@@ -1,545 +1,555 @@
 [
-  {
-    "id": "2026-12-18-corrections",
-    "date": "2026-12-18",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "questions": [
-      "D25"
-    ],
-    "items": [
-      "Digestive: the stool antigen test also confirms H. pylori eradication, with the urea breath test."
-    ]
-  },
-  {
-    "id": "2026-12-17-corrections",
-    "date": "2026-12-17",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "questions": [
-      "R224"
-    ],
-    "items": [
-      "Respiratory: late complications of primary TB infection now include lymph node calcification."
-    ]
-  },
-  {
-    "id": "2026-12-13-derm-explanations",
-    "date": "2026-12-13",
-    "title": "Explanations for dermatology",
-    "items": [
-      "Every dermatology question but two now says why each proposition is right or wrong once checked: syphilis and STIs, herpes, HPV, fungal infections, leishmaniasis, scabies and lice, psoriasis and skin cancers."
-    ]
-  },
-  {
-    "id": "2026-12-13-resp-explanations",
-    "date": "2026-12-13",
-    "title": "Explanations for respiratory diseases",
-    "items": [
-      "Almost every respiratory question now says why each proposition is right or wrong once checked: asthma, COPD, sleep apnea, AIDS, tuberculosis, sarcoidosis and the other interstitial diseases from Pr Zaghba's lectures, plus lung cancer, pleura, pneumothorax and the mediastinum."
-    ]
-  },
-  {
-    "id": "2026-12-13-endo-explanations",
-    "date": "2026-12-13",
-    "title": "Explanations for endocrinology",
-    "items": [
-      "Almost every endocrinology question now says why each proposition is right or wrong once checked: diabetes, its complications, obesity and gout from Pr Hristov's lectures this year, and the parathyroids, adrenals, pituitary, gonads, goiter and nodules for Pr El Aziz's lectures."
-    ]
-  },
-  {
-    "id": "2026-12-13-finals-tools",
-    "date": "2026-12-13",
-    "title": "Finals tools",
-    "items": [
-      "Mistakes on every module: redo the questions you got wrong, any time.",
-      "Your weakest lectures, on your last module and on every module page.",
-      "On an exam's day, the homepage leads with that module.",
-      "Most asked now counts this year's midterms too."
-    ]
-  },
-  {
-    "id": "2026-12-12-finals",
-    "date": "2026-12-12",
-    "title": "The finals",
-    "kind": "New on the site",
-    "items": [
-      "A finals card on the homepage: every module in exam order, its exam day and how far you are.",
-      "The module you worked on last, with Continue where you stopped, Most asked and a mock final.",
-      "The map: every lecture of every module, not started, started or done. Tap one to practise it.",
-      "Most asked on every module: the questions that came up in two or more exams, the most asked first."
-    ]
-  },
-  {
-    "id": "2026-12-10-thoracic-midterm",
-    "date": "2026-12-10",
-    "title": "Thoracic surgery midterm 2026–2027",
-    "sets": [
-      "s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027"
-    ],
-    "items": [
-      "Today’s thoracic surgery midterm, all 20 questions as they were given, each option explained."
-    ]
-  },
-  {
-    "id": "2026-12-09-corrections",
-    "date": "2026-12-09",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "items": [
-      "Respiratory: the bronchiectasis management question from the 2025–2026 mock (Q15) now has one answer, airway clearance, as in the professor's lecture."
-    ]
-  },
-  {
-    "id": "2026-12-02-cvsurg-midterm",
-    "date": "2026-12-02",
-    "title": "Cardiovascular surgery midterm 2026–2027",
-    "sets": [
-      "s5-2627-cardio-vascular-system-disease-midterm-cardiovascular-surgery-2026-2027"
-    ],
-    "items": [
-      "Today’s cardiovascular surgery midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr Benyoussef’s lectures, each option explained."
-    ]
-  },
-  {
-    "id": "2026-11-26-endo-midterm",
-    "date": "2026-11-26",
-    "title": "Endocrinology midterm 2026–2027",
-    "sets": [
-      "s5-2627-endocrinology-midterm-endocrinology-2026-2027"
-    ],
-    "items": [
-      "Today’s endocrinology midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr El Aziz’s thyroid lectures, each option explained."
-    ]
-  },
-  {
-    "id": "2026-11-19-ai-midterm",
-    "date": "2026-11-19",
-    "title": "AI in medicine midterm 2026–2027",
-    "sets": [
-      "s5-2627-technical-communication-midterm-ai-in-medicine-2026-2027"
-    ],
-    "items": [
-      "Today’s AI in medicine midterm, all 20 questions as they were given. No answers were marked, so they’re answered from Pr Bencheqroun’s slides and his reading guide, each option explained."
-    ]
-  },
-  {
-    "id": "2026-11-12-ai-module",
-    "date": "2026-11-12",
-    "title": "AI in medicine: midterm review questions and a quest",
-    "sets": [
-      "s5-2627-technical-communication-collected-ai-midterm-review-game-pr-bencheqroun"
-    ],
-    "items": [
-      "Pr Bencheqroun’s part of the communication module: the 14 questions of his midterm review game with his answers, each option explained from his reading guide.",
-      "A quest for the AI midterm on Thursday 19 November. He says these aren’t the exam’s questions: the same ideas in new situations."
-    ]
-  },
-  {
-    "id": "2026-11-11-cardio-midterm",
-    "date": "2026-11-11",
-    "title": "Cardiology midterm 2026–2027",
-    "sets": [
-      "s5-2627-cardio-vascular-system-disease-midterm-cardiology-2026-2027"
-    ],
-    "items": [
-      "Today’s cardiology midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr Nazzi’s lectures and the official keys of the same questions in past exams, with why each option is right or wrong."
-    ]
-  },
-  {
-    "id": "2026-11-11-corrections",
-    "date": "2026-11-11",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "items": [
-      "Cardiology: the aortic stenosis complications question from the professor's collected questions now counts right ventricular dysfunction as a complication, like its other copy."
-    ]
-  },
-  {
-    "id": "2026-11-10-must-know",
-    "date": "2026-11-10",
-    "title": "Must-know cardiology",
-    "kind": "New on the site",
-    "items": [
-      "Above the quest on the homepage: the 27 questions the past cardiology exams keep asking, one for each idea that came up twice or more, most asked first. Together they cover 87 of the quest’s 147. “Practise all 27” runs them in one go.",
-      "A cardiology cheat sheet comes with it: what those questions test, lecture by lecture, with a table of the four valve diseases side by side."
-    ]
-  },
-  {
-    "id": "2026-11-05-gi-midterm",
-    "date": "2026-11-05",
-    "title": "Gastroenterology midterm 2026–2027",
-    "sets": [
-      "s5-2627-digestive-system-disease-midterm-digestive-pathology-2026-2027"
-    ],
-    "items": [
-      "Today’s digestive pathology midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr Khannoussi’s and Pr Bahlaoui’s lectures, with why each option is right or wrong."
-    ]
-  },
-  {
-    "id": "2026-11-02-derm-retake",
-    "date": "2026-11-02",
-    "title": "Dermatology retake midterm 2026–2027",
-    "sets": [
-      "s5-2627-dermatology-retake-midterm-dermatology-2026-2027"
-    ],
-    "items": [
-      "Today’s dermatology retake midterm, all 20 questions as they were given (a few came with missing options). No answers were marked, so they’re answered from Pr Kelati’s lectures, with why each option is right or wrong."
-    ]
-  },
-  {
-    "id": "2026-10-28-derm-midterm",
-    "date": "2026-10-28",
-    "title": "Dermatology midterm 2026–2027",
-    "sets": [
-      "s5-2627-dermatology-midterm-dermatology-2026-2027"
-    ],
-    "items": [
-      "Today’s dermatology midterm, all 20 questions as they were given. No answers were marked, so they’re answered from Pr Kelati’s lectures, with why each option is right or wrong."
-    ]
-  },
-  {
-    "id": "2026-10-28-one-tick",
-    "date": "2026-10-28",
-    "title": "One tick too many",
-    "kind": "New on the site",
-    "items": [
-      "If you often tick the right answers plus one wrong one, the Labubu tells you: on the exam that extra tick turns the whole question into 0.",
-      "It shows how many of your last questions went that way, what your mark would be without them, and lets you redo exactly those."
-    ]
-  },
-  {
-    "id": "2026-10-27-corrected",
-    "date": "2026-10-27",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "items": [
-      "Two dermatology answers were corrected: tuberculous chancre (sexual inoculation) and retinoids with tetracyclines."
-    ]
-  },
-  {
-    "id": "2026-10-25-corrected",
-    "date": "2026-10-25",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "items": [
-      "Two dermatology answers on superficial bacterial infections were corrected: carbuncle counts as superficial."
-    ]
-  },
-  {
-    "id": "2026-10-21-comm-midterm",
-    "date": "2026-10-21",
-    "title": "Communication midterm 2026–2027",
-    "sets": [
-      "s5-2627-technical-communication-midterm-technical-communication-2026-2027"
-    ],
-    "items": [
-      "Today’s communication midterm, all 20 questions as they were given, one answer each. No answers were marked, so they’re answered from Pr Fourtassi’s two lectures, with why each option is right or wrong."
-    ]
-  },
-  {
-    "id": "2026-10-21-corrected",
-    "date": "2026-10-21",
-    "title": "Corrected question",
-    "kind": "Corrections",
-    "items": [
-      "One dermatology answer on the clinical forms of acne was corrected."
-    ]
-  },
-  {
-    "id": "2026-10-17-comm-final",
-    "date": "2026-10-17",
-    "title": "Communication finals 2025–2026",
-    "sets": [
-      "all-s5-2526-technical-communication-finals-technical-communication-2025-2026"
-    ],
-    "items": [
-      "Last January’s communication final, all 50 questions as they were given, answered from Pr Fourtassi’s two lectures, with why each option is right or wrong. They’re in the communication quest too."
-    ]
-  },
-  {
-    "id": "2026-10-15-comm-quest",
-    "date": "2026-10-15",
-    "title": "Communication midterm quest",
-    "items": [
-      "The 25 past questions on both communication lectures (Pr Fourtassi: the foundations, and clinical communication) in one place, for the midterm on Wednesday 21 October. With a countdown, progress by lecture and seals to earn."
-    ]
-  },
-  {
-    "id": "2026-10-14-dig-surg-midterm",
-    "date": "2026-10-14",
-    "title": "Digestive surgery midterm 2026–2027",
-    "sets": [
-      "s5-2627-digestive-system-disease-midterm-digestive-surgical-pathology-2026-2027"
-    ],
-    "items": [
-      "Today’s digestive surgery midterm, all 18 questions as they were given, with the official answers and why each proposition is right or wrong. Practise it, or take it as a timed exam."
-    ]
-  },
-  {
-    "id": "2026-10-13-corrected",
-    "date": "2026-10-13",
-    "title": "Corrected question",
-    "kind": "Corrections",
-    "items": [
-      "One digestive surgery answer was corrected against the peritonitis lecture, and every question of the quest now explains its propositions."
-    ]
-  },
-  {
-    "id": "2026-10-12-duels",
-    "date": "2026-10-12",
-    "title": "Duels, parties, and a living class sky",
-    "items": [
-      "Challenge classmates to the same exam: the quest, a past exam, a module or a lecture. A duel is one on one; a party is up to 8, for a ranking.",
-      "Win a duel and your star in the class sky takes a colour, the loser’s or one from the sky. Win again to keep it, or it fades back after a week.",
-      "Play within 24 hours, or live, all starting together. Whoever you pick gets the invitation on the Den, and the link works too.",
-      "The class sky moves now: classmates rise into it as they reach 10 questions, you can drag it around, and a tap on a star sends that classmate a spark."
-    ]
-  },
-  {
-    "id": "2026-10-12-appendicitis-professor",
-    "date": "2026-10-12",
-    "title": "Digestive surgery: one more professor’s question",
-    "questions": [
-      "D240"
-    ],
-    "items": [
-      "A question the professor gave in class on acute appendicitis, about secondary peritonitis. It’s in the quest too."
-    ]
-  },
-  {
-    "id": "2026-10-11-explanations",
-    "date": "2026-10-11",
-    "title": "Explanations for the digestive surgery quest",
-    "items": [
-      "98 of the quest's 100 questions now say why each proposition is right or wrong once checked, from Pr Bouziane's and Pr Benammi's lectures: appendicitis, peritonitis, hernias, hydatid cyst, caustic ingestion, stomach and esophageal cancer."
-    ]
-  },
-  {
-    "id": "2026-10-09-tools",
-    "date": "2026-10-09",
-    "title": "Cross out, mark, and what the class ticked",
-    "items": [
-      "Cross out an option you’ve ruled out: right-click it, long-press it on a phone, or Shift + its letter. It isn’t graded.",
-      "Mark a question to see it again (the Mark button, or M). Your marked questions wait on the Tonight card and on each module page.",
-      "After checking a question: how many in the class ticked each option on their first try."
-    ]
-  },
-  {
-    "id": "2026-10-09-quest-exam",
-    "date": "2026-10-09",
-    "title": "Quest exams, short or long",
-    "items": [
-      "Exam mode on the quest now asks how long: 20 questions like the midterm, 50, or all of them. A short one takes questions from every lecture of the quest, in proportion."
-    ]
-  },
-  {
-    "id": "2026-10-09-quest",
-    "date": "2026-10-09",
-    "title": "Digestive surgery midterm quest",
-    "items": [
-      "The 100 past questions on the seven lectures of the digestive surgery midterm (Wednesday 14 October) in one place: appendicitis, peritonitis, groin hernias, hydatid cyst of the liver, caustic ingestion, stomach and esophageal cancer. With a countdown, progress by lecture and seals to earn."
-    ]
-  },
-  {
-    "id": "2026-10-07-derm-professor",
-    "date": "2026-10-07",
-    "title": "Dermatology: 7 more professor’s questions",
-    "questions": [
-      "S239",
-      "S240",
-      "S241",
-      "S242",
-      "S243",
-      "S244",
-      "S245"
-    ],
-    "items": [
-      "Seven questions from the professor’s dermatology list that weren’t on the site yet: varicella, shingles, retinoids, acne, syphilis and Kaposi. Nobody had marked answers for them, so they were answered from the S5 lectures."
-    ]
-  },
-  {
-    "id": "2026-10-07-checked",
-    "date": "2026-10-07",
-    "title": "Answers checked against the lectures",
-    "kind": "Corrections",
-    "items": [
-      "The answers that looked doubtful were checked against the S5 lectures, and the ones that didn’t match were corrected. Checked answers now say “Checked against lecture”."
-    ]
-  },
-  {
-    "id": "2026-10-07-resp-midterm",
-    "date": "2026-10-07",
-    "title": "Respiratory midterm 2026–2027",
-    "sets": [
-      "s5-2627-respiratory-system-diseases-midterm-respiratory-disease-2026-2027"
-    ],
-    "items": [
-      "Today’s respiratory midterm, all 15 questions as they were given, with the official answers. Practise it, or take it as a timed exam."
-    ]
-  },
-  {
-    "id": "2026-10-06-class",
-    "date": "2026-10-06",
-    "title": "Studying together",
-    "items": [
-      "After you check a question, see how the class did on its first try, once enough of you have answered it. A question most people miss is worth a second look.",
-      "The class sky on the homepage: do 10 questions in a day and your star rises into that day’s sky. The more of you there are, the more constellations you form together, starting with the Little Bear around the Labubu’s North Star. Hover a star to see who it is, or hide yours anytime."
-    ]
-  },
-  {
-    "id": "2026-10-06-themes",
-    "date": "2026-10-06",
-    "title": "Themes to earn",
-    "items": [
-      "Two new looks for the Den, earned by studying: Codex, an illuminated manuscript in parchment, gold leaf and vermilion, when one lecture reaches Solid on its diagnostic; and Blood moon, blackletter and crimson with castles and bats, with your first full moon. Each comes with its own lettering and sounds.",
-      "See them under Themes on the homepage, with what each asks and how close you are. Tap a locked one for a short preview."
-    ]
-  },
-  {
-    "id": "2026-10-06-tonight",
-    "date": "2026-10-06",
-    "title": "The moon",
-    "items": [
-      "The moon: do 5 questions in a day and that night counts; 14 nights make a full moon, and a night off only pauses it.",
-      "Before checking a question you can say whether you’re sure. The weak spots page then tells you how good your instinct is."
-    ]
-  },
-  {
-    "id": "2026-10-06-accounts",
-    "date": "2026-10-06",
-    "title": "Accounts",
-    "items": [
-      "Sign in at the top of the homepage, with Google or an email and a password. Exam mode, weak spots and quests now need an account; practising questions stays open to everyone.",
-      "Signed in, your answers, weak spots and exam marks follow you between your phone and your laptop as you go."
-    ]
-  },
-  {
-    "id": "2026-10-06-lectures",
-    "date": "2026-10-06",
-    "title": "Practise by lecture",
-    "items": [
-      "Every past question is now filed under the lecture it comes from, from this year’s slides. On a module page, switch to By lecture to practise one lecture at a time, in course order.",
-      "Weak spots now diagnose each lecture (tuberculosis as its four lectures, for example), and exams group your results by lecture."
-    ]
-  },
-  {
-    "id": "2026-10-05-weak-spots",
-    "date": "2026-10-05",
-    "title": "Weak spots, and exam mode everywhere",
-    "items": [
-      "Any past exam set can be taken in exam mode as it was given, and any module as a mock exam the size of a midterm, a mock or the finals.",
-      "Weak spots: try 8 questions of a topic and it gets diagnosed, with your mark on it, what your wrong ticks cost, and every fact to fix with the lecture’s why."
-    ]
-  },
-  {
-    "id": "2026-10-04-exam",
-    "date": "2026-10-04",
-    "title": "Exam mode",
-    "items": [
-      "Take the quest as a timed exam: its 48 questions in a random order, one minute each, marked out of 20.",
-      "All the right answers ticked give the point, at least half of them half a point, and any wrong tick nothing for that question. After handing in, go through every question with its answer and explanation."
-    ]
-  },
-  {
-    "id": "2026-10-04-sounds",
-    "date": "2026-10-04",
-    "title": "Sounds",
-    "items": [
-      "Picking, checking and moving between questions now click and chime (right answers climb with your streak), with a vibration on phones. The speaker in the quiz bar turns the sound off."
-    ]
-  },
-  {
-    "id": "2026-10-02-constellations",
-    "date": "2026-10-02",
-    "title": "Constellations",
-    "items": [
-      "In the quest, a question asked again with the same propositions counts once, as a constellation. Hover over it to see where it came up, or do all its stars one by one."
-    ]
-  },
-  {
-    "id": "2026-10-02-explanations",
-    "date": "2026-10-02",
-    "title": "Explanations",
-    "items": [
-      "Every question on the respiratory midterm's six topics now explains why each proposition is right or wrong, from the lectures."
-    ]
-  },
-  {
-    "id": "2026-10-02-corrections",
-    "date": "2026-10-02",
-    "title": "Corrected questions",
-    "kind": "Corrections",
-    "items": [
-      "Some questions were corrected: a few answers and typos."
-    ]
-  },
-  {
-    "id": "2026-10-02-feedback",
-    "date": "2026-10-02",
-    "title": "Flagging and feedback",
-    "items": [
-      "Every question has a Report a mistake link that flags it to the Labubu, and Ask the Labubu on the homepage takes your ideas for the site."
-    ]
-  },
-  {
-    "id": "2026-10-01-log",
-    "date": "2026-10-01",
-    "title": "Update log",
-    "items": [
-      "New questions are listed here when they’re added, and the homepage shows how many are new."
-    ]
-  },
-  {
-    "id": "2026-10-01-quest",
-    "date": "2026-10-01",
-    "title": "Respiratory midterm quest",
-    "items": [
-      "The 60 past questions on the six midterm topics in one place, with a countdown, progress by topic and seals to earn."
-    ]
-  },
-  {
-    "id": "2026-09-30-repeats",
-    "date": "2026-09-30",
-    "title": "Most repeated questions",
-    "items": [
-      "The 224 questions asked in two or more exam sets, ranked, plus a Repeated only option in each module."
-    ]
-  },
-  {
-    "id": "2026-09-30-search",
-    "date": "2026-09-30",
-    "title": "Topic search",
-    "items": [
-      "Search by topic in English or French, with abbreviations and typos, and narrow it down to signs, diagnosis or treatment."
-    ]
-  },
-  {
-    "id": "2026-09-29-rest",
-    "date": "2026-09-29",
-    "title": "Mocks, finals and professors’ sets",
-    "types": [
-      "Mock",
-      "Finals",
-      "Second session",
-      "Collected"
-    ]
-  },
-  {
-    "id": "2026-09-29-open",
-    "date": "2026-09-29",
-    "title": "Midterms 2025–2026",
-    "items": [
-      "Practice by module or by exam, check your answers, and see where each answer comes from, with notes and explanations."
-    ],
-    "sets": [
-      "all-s5-2526-digestive-system-disease-midterm-digestive-pathology-2025-2026",
-      "all-s5-2526-digestive-system-disease-midterm-digestive-surgical-pathology-2025-2026",
-      "all-s5-2526-dermatology-midterm-dermatology-2025-2026",
-      "all-s5-2526-respiratory-system-diseases-midterm-respiratory-disease-2025-2026",
-      "all-s5-2526-cardio-vascular-system-disease-midterm-cardiac-diseases-2025-2026",
-      "all-s5-2526-cardio-vascular-system-disease-midterm-cardiac-venous-surgery-2025-2026",
-      "all-s5-2526-endocrinology-midterm-endocrinology-2025-2026"
-    ]
-  }
+ {
+  "id": "new-prof-2026-12",
+  "date": "2026-12-19",
+  "title": "New professors this year",
+  "kind": "New on the site",
+  "items": [
+   "Diabetes, obesity and gout (Pr Hristov) and achalasia, gastritis, GI bleeding, malabsorption and digestive TB (Pr Taiymi) have a new professor this year.",
+   "Last years' questions on those lectures now say so on their card, and Most asked leaves them out. This year's midterm questions aren't affected."
+  ]
+ },
+ {
+  "id": "2026-12-18-corrections",
+  "date": "2026-12-18",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "D25"
+  ],
+  "items": [
+   "Digestive: the stool antigen test also confirms H. pylori eradication, with the urea breath test."
+  ]
+ },
+ {
+  "id": "2026-12-17-corrections",
+  "date": "2026-12-17",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "R224"
+  ],
+  "items": [
+   "Respiratory: late complications of primary TB infection now include lymph node calcification."
+  ]
+ },
+ {
+  "id": "2026-12-13-derm-explanations",
+  "date": "2026-12-13",
+  "title": "Explanations for dermatology",
+  "items": [
+   "Every dermatology question but two now says why each proposition is right or wrong once checked: syphilis and STIs, herpes, HPV, fungal infections, leishmaniasis, scabies and lice, psoriasis and skin cancers."
+  ]
+ },
+ {
+  "id": "2026-12-13-resp-explanations",
+  "date": "2026-12-13",
+  "title": "Explanations for respiratory diseases",
+  "items": [
+   "Almost every respiratory question now says why each proposition is right or wrong once checked: asthma, COPD, sleep apnea, AIDS, tuberculosis, sarcoidosis and the other interstitial diseases from Pr Zaghba's lectures, plus lung cancer, pleura, pneumothorax and the mediastinum."
+  ]
+ },
+ {
+  "id": "2026-12-13-endo-explanations",
+  "date": "2026-12-13",
+  "title": "Explanations for endocrinology",
+  "items": [
+   "Almost every endocrinology question now says why each proposition is right or wrong once checked: diabetes, its complications, obesity and gout from Pr Hristov's lectures this year, and the parathyroids, adrenals, pituitary, gonads, goiter and nodules for Pr El Aziz's lectures."
+  ]
+ },
+ {
+  "id": "2026-12-13-finals-tools",
+  "date": "2026-12-13",
+  "title": "Finals tools",
+  "items": [
+   "Mistakes on every module: redo the questions you got wrong, any time.",
+   "Your weakest lectures, on your last module and on every module page.",
+   "On an exam's day, the homepage leads with that module.",
+   "Most asked now counts this year's midterms too."
+  ]
+ },
+ {
+  "id": "2026-12-12-finals",
+  "date": "2026-12-12",
+  "title": "The finals",
+  "kind": "New on the site",
+  "items": [
+   "A finals card on the homepage: every module in exam order, its exam day and how far you are.",
+   "The module you worked on last, with Continue where you stopped, Most asked and a mock final.",
+   "The map: every lecture of every module, not started, started or done. Tap one to practise it.",
+   "Most asked on every module: the questions that came up in two or more exams, the most asked first."
+  ]
+ },
+ {
+  "id": "2026-12-10-thoracic-midterm",
+  "date": "2026-12-10",
+  "title": "Thoracic surgery midterm 2026–2027",
+  "sets": [
+   "s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027"
+  ],
+  "items": [
+   "Today’s thoracic surgery midterm, all 20 questions as they were given, each option explained."
+  ]
+ },
+ {
+  "id": "2026-12-09-corrections",
+  "date": "2026-12-09",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "items": [
+   "Respiratory: the bronchiectasis management question from the 2025–2026 mock (Q15) now has one answer, airway clearance, as in the professor's lecture."
+  ]
+ },
+ {
+  "id": "2026-12-02-cvsurg-midterm",
+  "date": "2026-12-02",
+  "title": "Cardiovascular surgery midterm 2026–2027",
+  "sets": [
+   "s5-2627-cardio-vascular-system-disease-midterm-cardiovascular-surgery-2026-2027"
+  ],
+  "items": [
+   "Today’s cardiovascular surgery midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr Benyoussef’s lectures, each option explained."
+  ]
+ },
+ {
+  "id": "2026-11-26-endo-midterm",
+  "date": "2026-11-26",
+  "title": "Endocrinology midterm 2026–2027",
+  "sets": [
+   "s5-2627-endocrinology-midterm-endocrinology-2026-2027"
+  ],
+  "items": [
+   "Today’s endocrinology midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr El Aziz’s thyroid lectures, each option explained."
+  ]
+ },
+ {
+  "id": "2026-11-19-ai-midterm",
+  "date": "2026-11-19",
+  "title": "AI in medicine midterm 2026–2027",
+  "sets": [
+   "s5-2627-technical-communication-midterm-ai-in-medicine-2026-2027"
+  ],
+  "items": [
+   "Today’s AI in medicine midterm, all 20 questions as they were given. No answers were marked, so they’re answered from Pr Bencheqroun’s slides and his reading guide, each option explained."
+  ]
+ },
+ {
+  "id": "2026-11-12-ai-module",
+  "date": "2026-11-12",
+  "title": "AI in medicine: midterm review questions and a quest",
+  "sets": [
+   "s5-2627-technical-communication-collected-ai-midterm-review-game-pr-bencheqroun"
+  ],
+  "items": [
+   "Pr Bencheqroun’s part of the communication module: the 14 questions of his midterm review game with his answers, each option explained from his reading guide.",
+   "A quest for the AI midterm on Thursday 19 November. He says these aren’t the exam’s questions: the same ideas in new situations."
+  ]
+ },
+ {
+  "id": "2026-11-11-cardio-midterm",
+  "date": "2026-11-11",
+  "title": "Cardiology midterm 2026–2027",
+  "sets": [
+   "s5-2627-cardio-vascular-system-disease-midterm-cardiology-2026-2027"
+  ],
+  "items": [
+   "Today’s cardiology midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr Nazzi’s lectures and the official keys of the same questions in past exams, with why each option is right or wrong."
+  ]
+ },
+ {
+  "id": "2026-11-11-corrections",
+  "date": "2026-11-11",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "items": [
+   "Cardiology: the aortic stenosis complications question from the professor's collected questions now counts right ventricular dysfunction as a complication, like its other copy."
+  ]
+ },
+ {
+  "id": "2026-11-10-must-know",
+  "date": "2026-11-10",
+  "title": "Must-know cardiology",
+  "kind": "New on the site",
+  "items": [
+   "Above the quest on the homepage: the 27 questions the past cardiology exams keep asking, one for each idea that came up twice or more, most asked first. Together they cover 87 of the quest’s 147. “Practise all 27” runs them in one go.",
+   "A cardiology cheat sheet comes with it: what those questions test, lecture by lecture, with a table of the four valve diseases side by side."
+  ]
+ },
+ {
+  "id": "2026-11-05-gi-midterm",
+  "date": "2026-11-05",
+  "title": "Gastroenterology midterm 2026–2027",
+  "sets": [
+   "s5-2627-digestive-system-disease-midterm-digestive-pathology-2026-2027"
+  ],
+  "items": [
+   "Today’s digestive pathology midterm, all 15 questions as they were given. No answers were marked, so they’re answered from Pr Khannoussi’s and Pr Bahlaoui’s lectures, with why each option is right or wrong."
+  ]
+ },
+ {
+  "id": "2026-11-02-derm-retake",
+  "date": "2026-11-02",
+  "title": "Dermatology retake midterm 2026–2027",
+  "sets": [
+   "s5-2627-dermatology-retake-midterm-dermatology-2026-2027"
+  ],
+  "items": [
+   "Today’s dermatology retake midterm, all 20 questions as they were given (a few came with missing options). No answers were marked, so they’re answered from Pr Kelati’s lectures, with why each option is right or wrong."
+  ]
+ },
+ {
+  "id": "2026-10-28-derm-midterm",
+  "date": "2026-10-28",
+  "title": "Dermatology midterm 2026–2027",
+  "sets": [
+   "s5-2627-dermatology-midterm-dermatology-2026-2027"
+  ],
+  "items": [
+   "Today’s dermatology midterm, all 20 questions as they were given. No answers were marked, so they’re answered from Pr Kelati’s lectures, with why each option is right or wrong."
+  ]
+ },
+ {
+  "id": "2026-10-28-one-tick",
+  "date": "2026-10-28",
+  "title": "One tick too many",
+  "kind": "New on the site",
+  "items": [
+   "If you often tick the right answers plus one wrong one, the Labubu tells you: on the exam that extra tick turns the whole question into 0.",
+   "It shows how many of your last questions went that way, what your mark would be without them, and lets you redo exactly those."
+  ]
+ },
+ {
+  "id": "2026-10-27-corrected",
+  "date": "2026-10-27",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "items": [
+   "Two dermatology answers were corrected: tuberculous chancre (sexual inoculation) and retinoids with tetracyclines."
+  ]
+ },
+ {
+  "id": "2026-10-25-corrected",
+  "date": "2026-10-25",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "items": [
+   "Two dermatology answers on superficial bacterial infections were corrected: carbuncle counts as superficial."
+  ]
+ },
+ {
+  "id": "2026-10-21-comm-midterm",
+  "date": "2026-10-21",
+  "title": "Communication midterm 2026–2027",
+  "sets": [
+   "s5-2627-technical-communication-midterm-technical-communication-2026-2027"
+  ],
+  "items": [
+   "Today’s communication midterm, all 20 questions as they were given, one answer each. No answers were marked, so they’re answered from Pr Fourtassi’s two lectures, with why each option is right or wrong."
+  ]
+ },
+ {
+  "id": "2026-10-21-corrected",
+  "date": "2026-10-21",
+  "title": "Corrected question",
+  "kind": "Corrections",
+  "items": [
+   "One dermatology answer on the clinical forms of acne was corrected."
+  ]
+ },
+ {
+  "id": "2026-10-17-comm-final",
+  "date": "2026-10-17",
+  "title": "Communication finals 2025–2026",
+  "sets": [
+   "all-s5-2526-technical-communication-finals-technical-communication-2025-2026"
+  ],
+  "items": [
+   "Last January’s communication final, all 50 questions as they were given, answered from Pr Fourtassi’s two lectures, with why each option is right or wrong. They’re in the communication quest too."
+  ]
+ },
+ {
+  "id": "2026-10-15-comm-quest",
+  "date": "2026-10-15",
+  "title": "Communication midterm quest",
+  "items": [
+   "The 25 past questions on both communication lectures (Pr Fourtassi: the foundations, and clinical communication) in one place, for the midterm on Wednesday 21 October. With a countdown, progress by lecture and seals to earn."
+  ]
+ },
+ {
+  "id": "2026-10-14-dig-surg-midterm",
+  "date": "2026-10-14",
+  "title": "Digestive surgery midterm 2026–2027",
+  "sets": [
+   "s5-2627-digestive-system-disease-midterm-digestive-surgical-pathology-2026-2027"
+  ],
+  "items": [
+   "Today’s digestive surgery midterm, all 18 questions as they were given, with the official answers and why each proposition is right or wrong. Practise it, or take it as a timed exam."
+  ]
+ },
+ {
+  "id": "2026-10-13-corrected",
+  "date": "2026-10-13",
+  "title": "Corrected question",
+  "kind": "Corrections",
+  "items": [
+   "One digestive surgery answer was corrected against the peritonitis lecture, and every question of the quest now explains its propositions."
+  ]
+ },
+ {
+  "id": "2026-10-12-duels",
+  "date": "2026-10-12",
+  "title": "Duels, parties, and a living class sky",
+  "items": [
+   "Challenge classmates to the same exam: the quest, a past exam, a module or a lecture. A duel is one on one; a party is up to 8, for a ranking.",
+   "Win a duel and your star in the class sky takes a colour, the loser’s or one from the sky. Win again to keep it, or it fades back after a week.",
+   "Play within 24 hours, or live, all starting together. Whoever you pick gets the invitation on the Den, and the link works too.",
+   "The class sky moves now: classmates rise into it as they reach 10 questions, you can drag it around, and a tap on a star sends that classmate a spark."
+  ]
+ },
+ {
+  "id": "2026-10-12-appendicitis-professor",
+  "date": "2026-10-12",
+  "title": "Digestive surgery: one more professor’s question",
+  "questions": [
+   "D240"
+  ],
+  "items": [
+   "A question the professor gave in class on acute appendicitis, about secondary peritonitis. It’s in the quest too."
+  ]
+ },
+ {
+  "id": "2026-10-11-explanations",
+  "date": "2026-10-11",
+  "title": "Explanations for the digestive surgery quest",
+  "items": [
+   "98 of the quest's 100 questions now say why each proposition is right or wrong once checked, from Pr Bouziane's and Pr Benammi's lectures: appendicitis, peritonitis, hernias, hydatid cyst, caustic ingestion, stomach and esophageal cancer."
+  ]
+ },
+ {
+  "id": "2026-10-09-tools",
+  "date": "2026-10-09",
+  "title": "Cross out, mark, and what the class ticked",
+  "items": [
+   "Cross out an option you’ve ruled out: right-click it, long-press it on a phone, or Shift + its letter. It isn’t graded.",
+   "Mark a question to see it again (the Mark button, or M). Your marked questions wait on the Tonight card and on each module page.",
+   "After checking a question: how many in the class ticked each option on their first try."
+  ]
+ },
+ {
+  "id": "2026-10-09-quest-exam",
+  "date": "2026-10-09",
+  "title": "Quest exams, short or long",
+  "items": [
+   "Exam mode on the quest now asks how long: 20 questions like the midterm, 50, or all of them. A short one takes questions from every lecture of the quest, in proportion."
+  ]
+ },
+ {
+  "id": "2026-10-09-quest",
+  "date": "2026-10-09",
+  "title": "Digestive surgery midterm quest",
+  "items": [
+   "The 100 past questions on the seven lectures of the digestive surgery midterm (Wednesday 14 October) in one place: appendicitis, peritonitis, groin hernias, hydatid cyst of the liver, caustic ingestion, stomach and esophageal cancer. With a countdown, progress by lecture and seals to earn."
+  ]
+ },
+ {
+  "id": "2026-10-07-derm-professor",
+  "date": "2026-10-07",
+  "title": "Dermatology: 7 more professor’s questions",
+  "questions": [
+   "S239",
+   "S240",
+   "S241",
+   "S242",
+   "S243",
+   "S244",
+   "S245"
+  ],
+  "items": [
+   "Seven questions from the professor’s dermatology list that weren’t on the site yet: varicella, shingles, retinoids, acne, syphilis and Kaposi. Nobody had marked answers for them, so they were answered from the S5 lectures."
+  ]
+ },
+ {
+  "id": "2026-10-07-checked",
+  "date": "2026-10-07",
+  "title": "Answers checked against the lectures",
+  "kind": "Corrections",
+  "items": [
+   "The answers that looked doubtful were checked against the S5 lectures, and the ones that didn’t match were corrected. Checked answers now say “Checked against lecture”."
+  ]
+ },
+ {
+  "id": "2026-10-07-resp-midterm",
+  "date": "2026-10-07",
+  "title": "Respiratory midterm 2026–2027",
+  "sets": [
+   "s5-2627-respiratory-system-diseases-midterm-respiratory-disease-2026-2027"
+  ],
+  "items": [
+   "Today’s respiratory midterm, all 15 questions as they were given, with the official answers. Practise it, or take it as a timed exam."
+  ]
+ },
+ {
+  "id": "2026-10-06-class",
+  "date": "2026-10-06",
+  "title": "Studying together",
+  "items": [
+   "After you check a question, see how the class did on its first try, once enough of you have answered it. A question most people miss is worth a second look.",
+   "The class sky on the homepage: do 10 questions in a day and your star rises into that day’s sky. The more of you there are, the more constellations you form together, starting with the Little Bear around the Labubu’s North Star. Hover a star to see who it is, or hide yours anytime."
+  ]
+ },
+ {
+  "id": "2026-10-06-themes",
+  "date": "2026-10-06",
+  "title": "Themes to earn",
+  "items": [
+   "Two new looks for the Den, earned by studying: Codex, an illuminated manuscript in parchment, gold leaf and vermilion, when one lecture reaches Solid on its diagnostic; and Blood moon, blackletter and crimson with castles and bats, with your first full moon. Each comes with its own lettering and sounds.",
+   "See them under Themes on the homepage, with what each asks and how close you are. Tap a locked one for a short preview."
+  ]
+ },
+ {
+  "id": "2026-10-06-tonight",
+  "date": "2026-10-06",
+  "title": "The moon",
+  "items": [
+   "The moon: do 5 questions in a day and that night counts; 14 nights make a full moon, and a night off only pauses it.",
+   "Before checking a question you can say whether you’re sure. The weak spots page then tells you how good your instinct is."
+  ]
+ },
+ {
+  "id": "2026-10-06-accounts",
+  "date": "2026-10-06",
+  "title": "Accounts",
+  "items": [
+   "Sign in at the top of the homepage, with Google or an email and a password. Exam mode, weak spots and quests now need an account; practising questions stays open to everyone.",
+   "Signed in, your answers, weak spots and exam marks follow you between your phone and your laptop as you go."
+  ]
+ },
+ {
+  "id": "2026-10-06-lectures",
+  "date": "2026-10-06",
+  "title": "Practise by lecture",
+  "items": [
+   "Every past question is now filed under the lecture it comes from, from this year’s slides. On a module page, switch to By lecture to practise one lecture at a time, in course order.",
+   "Weak spots now diagnose each lecture (tuberculosis as its four lectures, for example), and exams group your results by lecture."
+  ]
+ },
+ {
+  "id": "2026-10-05-weak-spots",
+  "date": "2026-10-05",
+  "title": "Weak spots, and exam mode everywhere",
+  "items": [
+   "Any past exam set can be taken in exam mode as it was given, and any module as a mock exam the size of a midterm, a mock or the finals.",
+   "Weak spots: try 8 questions of a topic and it gets diagnosed, with your mark on it, what your wrong ticks cost, and every fact to fix with the lecture’s why."
+  ]
+ },
+ {
+  "id": "2026-10-04-exam",
+  "date": "2026-10-04",
+  "title": "Exam mode",
+  "items": [
+   "Take the quest as a timed exam: its 48 questions in a random order, one minute each, marked out of 20.",
+   "All the right answers ticked give the point, at least half of them half a point, and any wrong tick nothing for that question. After handing in, go through every question with its answer and explanation."
+  ]
+ },
+ {
+  "id": "2026-10-04-sounds",
+  "date": "2026-10-04",
+  "title": "Sounds",
+  "items": [
+   "Picking, checking and moving between questions now click and chime (right answers climb with your streak), with a vibration on phones. The speaker in the quiz bar turns the sound off."
+  ]
+ },
+ {
+  "id": "2026-10-02-constellations",
+  "date": "2026-10-02",
+  "title": "Constellations",
+  "items": [
+   "In the quest, a question asked again with the same propositions counts once, as a constellation. Hover over it to see where it came up, or do all its stars one by one."
+  ]
+ },
+ {
+  "id": "2026-10-02-explanations",
+  "date": "2026-10-02",
+  "title": "Explanations",
+  "items": [
+   "Every question on the respiratory midterm's six topics now explains why each proposition is right or wrong, from the lectures."
+  ]
+ },
+ {
+  "id": "2026-10-02-corrections",
+  "date": "2026-10-02",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "items": [
+   "Some questions were corrected: a few answers and typos."
+  ]
+ },
+ {
+  "id": "2026-10-02-feedback",
+  "date": "2026-10-02",
+  "title": "Flagging and feedback",
+  "items": [
+   "Every question has a Report a mistake link that flags it to the Labubu, and Ask the Labubu on the homepage takes your ideas for the site."
+  ]
+ },
+ {
+  "id": "2026-10-01-log",
+  "date": "2026-10-01",
+  "title": "Update log",
+  "items": [
+   "New questions are listed here when they’re added, and the homepage shows how many are new."
+  ]
+ },
+ {
+  "id": "2026-10-01-quest",
+  "date": "2026-10-01",
+  "title": "Respiratory midterm quest",
+  "items": [
+   "The 60 past questions on the six midterm topics in one place, with a countdown, progress by topic and seals to earn."
+  ]
+ },
+ {
+  "id": "2026-09-30-repeats",
+  "date": "2026-09-30",
+  "title": "Most repeated questions",
+  "items": [
+   "The 224 questions asked in two or more exam sets, ranked, plus a Repeated only option in each module."
+  ]
+ },
+ {
+  "id": "2026-09-30-search",
+  "date": "2026-09-30",
+  "title": "Topic search",
+  "items": [
+   "Search by topic in English or French, with abbreviations and typos, and narrow it down to signs, diagnosis or treatment."
+  ]
+ },
+ {
+  "id": "2026-09-29-rest",
+  "date": "2026-09-29",
+  "title": "Mocks, finals and professors’ sets",
+  "types": [
+   "Mock",
+   "Finals",
+   "Second session",
+   "Collected"
+  ]
+ },
+ {
+  "id": "2026-09-29-open",
+  "date": "2026-09-29",
+  "title": "Midterms 2025–2026",
+  "items": [
+   "Practice by module or by exam, check your answers, and see where each answer comes from, with notes and explanations."
+  ],
+  "sets": [
+   "all-s5-2526-digestive-system-disease-midterm-digestive-pathology-2025-2026",
+   "all-s5-2526-digestive-system-disease-midterm-digestive-surgical-pathology-2025-2026",
+   "all-s5-2526-dermatology-midterm-dermatology-2025-2026",
+   "all-s5-2526-respiratory-system-diseases-midterm-respiratory-disease-2025-2026",
+   "all-s5-2526-cardio-vascular-system-disease-midterm-cardiac-diseases-2025-2026",
+   "all-s5-2526-cardio-vascular-system-disease-midterm-cardiac-venous-surgery-2025-2026",
+   "all-s5-2526-endocrinology-midterm-endocrinology-2025-2026"
+  ]
+ }
 ]

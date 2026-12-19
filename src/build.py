@@ -261,6 +261,29 @@ for t in bank['topics']:
     print(f"lectures {t['id'][:22]}: {len(spec)} topics |", ', '.join(sizes))
 bank['diag'] = diag
 
+# new professors this year (Abi, 19 December 2026): past-year questions on a lecture someone else now teaches are less
+# likely to come back, so they get 'np' (the professor), a line on their card, and stay out of Most asked. Not when this
+# year's exams (sets with 'added') asked the same question again, and never on this year's own questions.
+NP = (LEC.get('newProf') or {}).get('topics', {})
+if NP:
+    this_year = {s['id'] for s in bank['sources'] if s.get('added')}
+    in_topic = {i: d['id'] for d in diag for i in d['q']}
+    spec_of = {d['id']: d for ds in LEC['modules'].values() for d in ds}
+    cl_of = {i: n for n, r in enumerate(repeats) for i in r['q']}
+    asked_again = {cl_of[q['id']] for q in bank['questions'] if q['source'] in this_year and q['id'] in cl_of}
+    n_np = 0
+    for q in bank['questions']:
+        tid = in_topic.get(q['id']); rule = NP.get(tid)
+        if not rule or q['source'] in this_year or cl_of.get(q['id'], -1) in asked_again:
+            continue
+        if rule.get('c'):
+            take = spec_of[tid]['take']
+            first = next((c for c in Q[canon(q)]['c'] if c in take), None)
+            if first not in rule['c']:
+                continue
+        q['np'] = rule['by']; n_np += 1
+    print('new professor this year: past questions tagged', n_np)
+
 # the current quest (quests.json): every question in its module tagged with one of each topic's concepts,
 # plus hand-picked extras ("add") minus exclusions ("drop"), by short id. A topic can instead name a lecture
 # ("lecture": a lectures.json topic id) and take exactly that lecture's questions. Word-for-word copies are left
