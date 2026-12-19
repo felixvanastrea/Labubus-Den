@@ -1670,7 +1670,12 @@
      {
       "t": "Thyroid nodule",
       "by": "Pr El Aziz",
-      "file": "1TvDi8kjAhFvX_G0tp44uHzGNJA1G2ukB"
+      "file": "1UKTOhIOLyIRQd1XjUSUoKxffCZBJlw71",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1TvDi8kjAhFvX_G0tp44uHzGNJA1G2ukB"
+      },
+      "y": "2026-2027"
      },
      {
       "t": "Thyroid cancer",
@@ -1737,7 +1742,12 @@
      {
       "t": "Pituitary adenoma",
       "by": "Pr El Aziz",
-      "file": "1-GTxtRt4gwKSp4_6m7KRL974xe-hBQRZ"
+      "file": "1dsHbk53uYtpcyFwS6O_hFC0YUBzcQIEV",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1-GTxtRt4gwKSp4_6m7KRL974xe-hBQRZ"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -1752,12 +1762,22 @@
      {
       "t": "Pituitary insufficiency",
       "by": "Pr El Aziz",
-      "file": "1X62aofGW8TwP2LsRIC3xtdrD3IX5oX8e"
+      "file": "1bVOXHNA9mRIwWkyFSkJJGqoK8my5JfAR",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1X62aofGW8TwP2LsRIC3xtdrD3IX5oX8e"
+      },
+      "y": "2026-2027"
      },
      {
       "t": "Diabetes insipidus",
       "by": "Pr El Aziz",
-      "file": "1hSKDcjMhkrV2-EH415hFmOht_NUqsN6r"
+      "file": "1wBq709ECmwBnc4gmEBpM1DoovwENO0YN",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1hSKDcjMhkrV2-EH415hFmOht_NUqsN6r"
+      },
+      "y": "2026-2027"
      }
     ]
    },
