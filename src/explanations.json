@@ -222,24 +222,28 @@
    "added": "2026-12-13"
   },
   "endo-hyperpara": {
-   "title": "Hyperparathyroidism (Pr El Aziz)",
-   "added": "2026-12-13"
+   "title": "Hyperparathyroidism (Pr El Aziz, 2026)",
+   "added": "2026-12-13",
+   "updated": "2026-12-19"
   },
   "endo-hypopara": {
-   "title": "Hypoparathyroidism (Pr El Aziz)",
-   "added": "2026-12-13"
+   "title": "Hypoparathyroidism (Pr El Aziz, 2026)",
+   "added": "2026-12-13",
+   "updated": "2026-12-19"
   },
   "endo-adrenal": {
    "title": "Adrenal diseases (Pr El Aziz)",
    "added": "2026-12-13"
   },
   "endo-pituitary": {
-   "title": "Pituitary adenomas (Pr El Aziz)",
-   "added": "2026-12-13"
+   "title": "Pituitary adenomas (Pr El Aziz, 2026)",
+   "added": "2026-12-13",
+   "updated": "2026-12-19"
   },
   "endo-hypopit": {
-   "title": "Pituitary insufficiency and diabetes insipidus (Pr El Aziz)",
-   "added": "2026-12-13"
+   "title": "Pituitary insufficiency and diabetes insipidus (Pr El Aziz, 2026)",
+   "added": "2026-12-13",
+   "updated": "2026-12-19"
   },
   "endo-gonads": {
    "title": "Hypogonadism and hirsutism (Pr El Aziz)",
@@ -250,8 +254,9 @@
    "added": "2026-12-13"
   },
   "endo-nodule": {
-   "title": "Thyroid nodule and cancer (Pr El Aziz)",
-   "added": "2026-12-13"
+   "title": "Thyroid nodule (Pr El Aziz, 2026)",
+   "added": "2026-12-13",
+   "updated": "2026-12-19"
   },
   "resp-aids": {
    "title": "Respiratory infections in AIDS (Pr Zaghba)",
@@ -6556,9 +6561,9 @@
   "E60": {
    "lecture": "endo-nodule",
    "A": "No: thyroglobulin isn't used to assess a nodule.",
-   "B": "Yes: neck ultrasound is the key imaging test.",
+   "B": "Yes: TSH and neck ultrasound are the first assessment of any nodule.",
    "C": "No: CT isn't routine.",
-   "D": "Yes: TSH is the first test, to look for a toxic nodule."
+   "D": "Yes: TSH first; if it's low, a scintigraphy looks for a toxic nodule."
   },
   "E87": {
    "lecture": "endo-nodule",
@@ -6569,9 +6574,9 @@
   },
   "E93": {
    "lecture": "endo-nodule",
-   "A": "No: a nodule in a man is more suspicious than in a woman.",
+   "A": "No: female sex makes nodules more common, but the suspicious profile is a man over 60 or a child.",
    "B": "Yes: dysphonia suggests recurrent nerve invasion.",
-   "C": "Yes: neck irradiation is a strong risk factor.",
+   "C": "Yes: childhood neck irradiation is a risk factor for cancer.",
    "D": "Yes: rapid growth is suspicious.",
    "E": "No: hyperthyroidism points to a toxic, usually benign nodule."
   },
@@ -6586,7 +6591,7 @@
   "E95": {
    "lecture": "endo-nodule",
    "A": "No: anti-TPO comes later, if TSH is high.",
-   "B": "Yes: TSH first: a low TSH points to a toxic nodule.",
+   "B": "Yes: TSH first. Low TSH: scintigraphy for a toxic nodule; normal or high: no scintigraphy.",
    "C": "No: thyroglobulin is a follow-up marker after cancer treatment.",
    "D": "No: calcitonin is for suspected medullary cancer, not first.",
    "E": "No: free T4 is asked only if TSH is abnormal."
@@ -6594,10 +6599,10 @@
   "E96": {
    "lecture": "endo-nodule",
    "A": "No: a purely cystic nodule is reassuring.",
-   "B": "Yes: a hypoechoic solid nodule is suspicious.",
+   "B": "Yes: a hypoechoic solid nodule raises the EU-TIRADS score.",
    "C": "No: smooth regular margins are reassuring.",
-   "D": "Yes: microcalcifications are suspicious.",
-   "E": "Yes: taller than wide is suspicious."
+   "D": "Yes: microcalcifications are a high-risk (EU-TIRADS 5) feature.",
+   "E": "Yes: taller than wide is a high-risk (EU-TIRADS 5) feature."
   },
   "E139": {
    "lecture": "endo-nodule",
@@ -6655,7 +6660,7 @@
    "B": "No: tetany is hypocalcemia.",
    "C": "Yes: global dehydration, up to shock and acute renal failure.",
    "D": "Yes: agitation, confusion, seizures, even coma.",
-   "E": "Yes: myocardial hyperexcitability with a risk of sudden death."
+   "E": "Yes: myocardial hyperexcitability with a risk of sudden death: a therapeutic emergency."
   },
   "E115": {
    "lecture": "endo-hyperpara",
@@ -6850,9 +6855,9 @@
   "E36": {
    "lecture": "endo-pituitary",
    "A": "No: radiotherapy isn't first-line.",
-   "B": "No: surgery is for failure or major visual risk.",
+   "B": "No: surgery is for failure of medical treatment or a major visual risk.",
    "C": "No: radioactive iodine treats the thyroid.",
-   "D": "Yes: dopamine agonists (cabergoline) come first."
+   "D": "Yes: dopamine agonists (cabergoline first); surgery only if they fail or vision is threatened."
   },
   "E40": {
    "lecture": "endo-pituitary",
@@ -6934,8 +6939,8 @@
   "E13": {
    "lecture": "endo-hypopit",
    "A": "Yes: sarcoidosis can infiltrate the hypothalamus and stalk.",
-   "B": "No: lithium causes nephrogenic diabetes insipidus.",
-   "C": "Yes: hypophysitis can damage the posterior pituitary.",
+   "B": "No: lithium is the most common cause of the nephrogenic form.",
+   "C": "Yes: autoimmune hypophysitis is a central cause.",
    "D": "No: hypercalcemia causes the nephrogenic form."
   },
   "E25": {
