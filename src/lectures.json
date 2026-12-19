@@ -1694,7 +1694,12 @@
      {
       "t": "Hyperparathyroidism",
       "by": "Pr El Aziz",
-      "file": "1oMCRx-W4fijz5Fa5gQyI7c7hKD5c8qf4"
+      "file": "1DAqmqfHqFG_FwrYUM-h6dm76JVIlbg7V",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1oMCRx-W4fijz5Fa5gQyI7c7hKD5c8qf4"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -1708,7 +1713,12 @@
      {
       "t": "Hypoparathyroidism",
       "by": "Pr El Aziz",
-      "file": "1WczEKmctjH7t8W-6PQz6PC3w9hxlbziU"
+      "file": "1_UzdErbzBkiqBnPmbGB20K90ywIlIGMC",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1WczEKmctjH7t8W-6PQz6PC3w9hxlbziU"
+      },
+      "y": "2026-2027"
      }
     ]
    },

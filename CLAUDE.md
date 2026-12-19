@@ -503,9 +503,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   treatment, Diabetic ketoacidosis, Hypoglycemia, macroangiopathy, retinopathy, nephropathy, neuropathy, Diabetes and pregnancy,
   Gout, and Dyslipidemias back in `unasked`), pointing at the Hristov deck that covers it (`in` = that deck, `was` = the old
   file). Never drop an old lecture when new decks come in.
-  19 December 2026: Pr El Aziz's 2026 canvases for thyroid nodule, pituitary adenoma, pituitary insufficiency and diabetes
-  insipidus came in (same content, trimmed; the nodule deck adds the EU-TIRADS FNA thresholds). Still last year's: goiter,
-  thyroid cancer, hyper- and hypoparathyroidism, female and male hypogonadism, gynecomastia.
+  19 December 2026: Pr El Aziz's 2026 canvases for thyroid nodule, pituitary adenoma, pituitary insufficiency, diabetes
+  insipidus, hyper- and hypoparathyroidism came in (same content, trimmed; the nodule deck adds the EU-TIRADS FNA thresholds). Still last year's: goiter,
+  thyroid cancer, female and male hypogonadism, gynecomastia.
   13 December 2026 (the finals content job): explanations for all of endocrinology but two (lectures `endo-*`): diabetes
   1 to 3, obesity and metabolism from Pr Hristov's 2026-2027 decks; adrenals from Pr El Aziz's 2026 canvas; parathyroids and
   pituitary from her 2025 decks; hypopituitarism and diabetes insipidus, gonads, goiter and nodules from standard teaching (decks
