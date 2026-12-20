@@ -298,6 +298,16 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   again; the card shows "New professor this year (…): less likely to come back." (`npNote`, under "Also in", everyone) and
   `mostAsked` leaves those clusters out (endo 30 to 21, digestive 51 to 45). Abi didn't know of other changes: add a topic
   there if one comes up.
+  20 December 2026, from the professors' lecture list Abi sent ("To do list", every 2026-2027 lecture by professor): Pr Hristov
+  also teaches hirsutism, hypogonadism and gynecomastia (`E-gonads`), Pr Taiymi hepatitis E (`D-hepatitis`, `c` D.hev) and
+  proctology (`D-procto`, `c` D.anal); `any: true` flags a question carrying any of the listed concepts (113 tagged). New
+  lecture rows with no deck yet: Viral hepatitis B (Pr Khannoussi), Viral hepatitis E (Pr Taiymi), Treatment of heart failure
+  (Pr Nazzi), Chronic coronary syndrome (Pr Benouna, `C-ccs`). Dr Marchegiani on the site is the list's "Giovani". Not in the
+  2026-2027 folder (old deck kept where there is one): lung cancer; Bouziane's peritonitis, hernias, hydatid cyst, stomach and
+  esophageal cancer; pancreatic cancer and PDAC; hepatitis B (only a Lancet review), hepatitis E, proctology; pulmonary
+  embolism, restrictive and hypertrophic cardiomyopathy, heart failure and its treatment, cardiac tamponade (Pr Nazzi);
+  chronic coronary syndrome; leprosy; hypogonadism and gynecomastia as their own deck. The list's four "X" under Pr Benyoussef
+  and "Primary lesions X" have no name; the site keeps his surgery lectures and Elementary lesions (old extras stay).
 
 ## Must-know lists (Abi, 10 November 2026)
 

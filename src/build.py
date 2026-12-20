@@ -278,8 +278,11 @@ if NP:
             continue
         if rule.get('c'):
             take = spec_of[tid]['take']
-            first = next((c for c in Q[canon(q)]['c'] if c in take), None)
-            if first not in rule['c']:
+            qc = Q[canon(q)]['c']
+            if rule.get('any'):
+                if not any(c in rule['c'] for c in qc):
+                    continue
+            elif next((c for c in qc if c in take), None) not in rule['c']:
                 continue
         q['np'] = rule['by']; n_np += 1
     print('new professor this year: past questions tagged', n_np)

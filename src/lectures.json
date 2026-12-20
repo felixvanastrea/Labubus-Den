@@ -580,6 +580,11 @@
       "t": "Chronic heart failure",
       "by": "Pr Nazzi",
       "file": "1Le9dWUonU3TMyBiXFU5x495d0_TOta6I"
+     },
+     {
+      "t": "Treatment of heart failure",
+      "by": "Pr Nazzi",
+      "note": "no deck in the 2026-2027 folder"
      }
     ]
    },
@@ -628,7 +633,8 @@
      },
      {
       "t": "Cardiac tamponade",
-      "file": "1MP4tQ-ateML6jKfZdn6Yy2hbXqir6JPE"
+      "file": "1MP4tQ-ateML6jKfZdn6Yy2hbXqir6JPE",
+      "by": "Pr Nazzi"
      }
     ]
    },
@@ -688,7 +694,13 @@
     "take": [
      "C.ccs"
     ],
-    "lectures": [],
+    "lectures": [
+     {
+      "t": "Chronic coronary syndrome",
+      "by": "Pr Benouna",
+      "note": "no deck in the 2026-2027 folder"
+     }
+    ],
     "note": "no lecture in the folder"
    },
    {
@@ -1039,8 +1051,13 @@
     "lectures": [
      {
       "t": "Proctological pathology",
-      "by": "Pr Bahlaoui",
-      "file": "1_56gJ7WvQOhVNmbIWH9v62SDjUDUtk6a"
+      "by": "Pr Taiymi",
+      "file": "1_56gJ7WvQOhVNmbIWH9v62SDjUDUtk6a",
+      "was": {
+       "by": "Pr Bahlaoui",
+       "file": "1_56gJ7WvQOhVNmbIWH9v62SDjUDUtk6a"
+      },
+      "note": "no deck in the 2026-2027 folder"
      }
     ]
    },
@@ -1066,6 +1083,16 @@
       "by": "Pr Bahlaoui",
       "file": "1UvOMI7zAosS0JclcqmkouB_NGgJzL74g",
       "y": "2026-2027"
+     },
+     {
+      "t": "Viral hepatitis B",
+      "by": "Pr Khannoussi",
+      "note": "no deck in the 2026-2027 folder (only a Lancet review)"
+     },
+     {
+      "t": "Viral hepatitis E",
+      "by": "Pr Taiymi",
+      "note": "no deck in the 2026-2027 folder"
      }
     ]
    },
@@ -1079,7 +1106,8 @@
      {
       "t": "Cirrhosis and portal hypertension",
       "file": "1mnnvQ0xYKD4_ozVcqWSnLs66TCKI6Hmb",
-      "y": "2026-2027"
+      "y": "2026-2027",
+      "by": "Pr Bahlaoui"
      }
     ]
    },
@@ -1093,7 +1121,8 @@
      {
       "t": "Cirrhosis and portal hypertension",
       "file": "1mnnvQ0xYKD4_ozVcqWSnLs66TCKI6Hmb",
-      "y": "2026-2027"
+      "y": "2026-2027",
+      "by": "Pr Bahlaoui"
      }
     ]
    },
@@ -1800,13 +1829,23 @@
     "lectures": [
      {
       "t": "Female hypogonadism",
-      "by": "Pr El Aziz",
-      "file": "1iOLFkbO0TJTsH6aypAHp9SqJcdPJFsd0"
+      "by": "Pr Hristov",
+      "file": "1iOLFkbO0TJTsH6aypAHp9SqJcdPJFsd0",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1iOLFkbO0TJTsH6aypAHp9SqJcdPJFsd0"
+      },
+      "in": "hirsutism.pptx (Hypogonadism, hirsutism, short stature)"
      },
      {
       "t": "Male hypogonadism",
-      "by": "Pr El Aziz",
-      "file": "136TInJbdmMO25goln3HuG3ngVElDXT6u"
+      "by": "Pr Hristov",
+      "file": "136TInJbdmMO25goln3HuG3ngVElDXT6u",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "136TInJbdmMO25goln3HuG3ngVElDXT6u"
+      },
+      "in": "hirsutism.pptx (Hypogonadism, hirsutism, short stature)"
      },
      {
       "t": "Hirsutism",
@@ -1816,8 +1855,12 @@
      },
      {
       "t": "Gynecomastia",
-      "by": "Pr El Aziz",
-      "file": "1ylstTkryM_06kYX-AFIiEA7r4pn27Ud6"
+      "by": "Pr Hristov",
+      "file": "1ylstTkryM_06kYX-AFIiEA7r4pn27Ud6",
+      "was": {
+       "by": "Pr El Aziz",
+       "file": "1ylstTkryM_06kYX-AFIiEA7r4pn27Ud6"
+      }
      }
     ]
    },
@@ -2185,7 +2228,7 @@
   ]
  },
  "newProf": {
-  "about": "Lectures a new professor teaches in 2026-2027. Past-year questions on them are tagged on the card and left out of Most asked, unless this year's exams asked them again. 'c' = only questions routed by these concepts.",
+  "about": "Lectures a new professor teaches in 2026-2027. Past-year questions on them are tagged on the card and left out of Most asked, unless this year's exams asked them again. 'c' = only questions routed by these concepts. 'any' = flag a question carrying any of those concepts, not only the first.",
   "topics": {
    "E-dm": {
     "by": "Pr Hristov"
@@ -2234,6 +2277,23 @@
     "c": [
      "D.malabsorption"
     ]
+   },
+   "E-gonads": {
+    "by": "Pr Hristov"
+   },
+   "D-procto": {
+    "by": "Pr Taiymi",
+    "c": [
+     "D.anal"
+    ],
+    "any": true
+   },
+   "D-hepatitis": {
+    "by": "Pr Taiymi",
+    "c": [
+     "D.hev"
+    ],
+    "any": true
    }
   }
  }
