@@ -308,6 +308,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   embolism, restrictive and hypertrophic cardiomyopathy, heart failure and its treatment, cardiac tamponade (Pr Nazzi);
   chronic coronary syndrome; leprosy; hypogonadism and gynecomastia as their own deck. The list's four "X" under Pr Benyoussef
   and "Primary lesions X" have no name; the site keeps his surgery lectures and Elementary lesions (old extras stay).
+  Same evening Abi uploaded: leprosy 2026, hypogonadism and gynecomastia 2026 (Pr Hristov, `E-gonads`), cor pulmonale 2026,
+  cardiac tamponade (a short summary, no year), chronic coronary syndrome (Pr Benouna, but 2025-2026), Dr Marchegiani's PDAC
+  (October 2026) and cystic tumours, lung cancer (a 72 MB .pptx, unreadable here). Still missing: Pr Bouziane's five, hepatitis
+  B and E, proctology, Pr Nazzi's PE, restrictive and hypertrophic cardiomyopathy, heart failure and its treatment; still 2025:
+  TB disease, acute limb ischemia, AAA, DVT, atherosclerosis, chronic coronary syndrome.
 
 ## Must-know lists (Abi, 10 November 2026)
 

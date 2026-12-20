@@ -205,7 +205,12 @@
       "t": "Cor pulmonale",
       "n": 16,
       "by": "Pr Nahid Zaghba",
-      "file": "1fZgbxst9CqKP4oBSpFrl0zLVmI3hmqUt"
+      "file": "1XGtYlu5TqatgyLXrOkuF3gnvlmUKF1ba",
+      "was": {
+       "by": "Pr Nahid Zaghba",
+       "file": "1fZgbxst9CqKP4oBSpFrl0zLVmI3hmqUt"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -367,7 +372,12 @@
      {
       "t": "Lung cancer",
       "by": "Dr Bencheqroun",
-      "file": "1t3sKo4tGfWno8-cN5y1o28A7YTg2Vtcg"
+      "file": "1QgVjxvQPTgkRIjefE0Yr3XRJ4Cq633im",
+      "was": {
+       "by": "Dr Bencheqroun",
+       "file": "1t3sKo4tGfWno8-cN5y1o28A7YTg2Vtcg"
+      },
+      "note": "72 MB .pptx, unreadable here; year not checked"
      }
     ]
    },
@@ -633,8 +643,13 @@
      },
      {
       "t": "Cardiac tamponade",
-      "file": "1MP4tQ-ateML6jKfZdn6Yy2hbXqir6JPE",
-      "by": "Pr Nazzi"
+      "file": "1wk88baLxpa7r2lRT6D7vmExuzk_4p5DO",
+      "by": "Pr Nazzi",
+      "was": {
+       "by": "Pr Nazzi",
+       "file": "1MP4tQ-ateML6jKfZdn6Yy2hbXqir6JPE"
+      },
+      "note": "short summary, no year or author on it"
      }
     ]
    },
@@ -698,7 +713,8 @@
      {
       "t": "Chronic coronary syndrome",
       "by": "Pr Benouna",
-      "note": "no deck in the 2026-2027 folder"
+      "file": "1jtRedyIj8bkKdAK641vLq9bed8_mLikl",
+      "y": "2025-2026"
      }
     ],
     "note": "no lecture in the folder"
@@ -1278,7 +1294,12 @@
      {
       "t": "Leprosy",
       "by": "Pr Kelati",
-      "file": "1-P2Luw-1zzt932PMvhHGm-3mmpe3c01S"
+      "file": "1xw4PbcgJ8vY9MVn_42QxHwhoreOg_GzP",
+      "was": {
+       "by": "Pr Kelati",
+       "file": "1-P2Luw-1zzt932PMvhHGm-3mmpe3c01S"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -1833,22 +1854,22 @@
      {
       "t": "Female hypogonadism",
       "by": "Pr Hristov",
-      "file": "1iOLFkbO0TJTsH6aypAHp9SqJcdPJFsd0",
+      "file": "1d4K12GDWpJSz_lAlNtQL_X4t_ryyN29G",
       "was": {
        "by": "Pr El Aziz",
        "file": "1iOLFkbO0TJTsH6aypAHp9SqJcdPJFsd0"
       },
-      "in": "hirsutism.pptx (Hypogonadism, hirsutism, short stature)"
+      "y": "2026-2027"
      },
      {
       "t": "Male hypogonadism",
       "by": "Pr Hristov",
-      "file": "136TInJbdmMO25goln3HuG3ngVElDXT6u",
+      "file": "1d4K12GDWpJSz_lAlNtQL_X4t_ryyN29G",
       "was": {
        "by": "Pr El Aziz",
        "file": "136TInJbdmMO25goln3HuG3ngVElDXT6u"
       },
-      "in": "hirsutism.pptx (Hypogonadism, hirsutism, short stature)"
+      "y": "2026-2027"
      },
      {
       "t": "Hirsutism",
@@ -1859,11 +1880,12 @@
      {
       "t": "Gynecomastia",
       "by": "Pr Hristov",
-      "file": "1ylstTkryM_06kYX-AFIiEA7r4pn27Ud6",
+      "file": "1d4K12GDWpJSz_lAlNtQL_X4t_ryyN29G",
       "was": {
        "by": "Pr El Aziz",
        "file": "1ylstTkryM_06kYX-AFIiEA7r4pn27Ud6"
-      }
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -2195,12 +2217,21 @@
    {
     "t": "Pancreatic ductal adenocarcinoma",
     "by": "Dr Marchegiani",
-    "file": "1FqF2RjBnxh0e7VuFzIx2McVD0Q7UUWwV"
+    "file": "1JQq4JF0rgTJMSkl-ctfJegiG82TeZF1s",
+    "was": {
+     "by": "Dr Marchegiani",
+     "file": "1FqF2RjBnxh0e7VuFzIx2McVD0Q7UUWwV"
+    },
+    "y": "2026-2027"
    },
    {
     "t": "Pancreatic cystic tumours (IPMN, SCA, MCN, NET)",
     "by": "Dr Marchegiani",
-    "file": "1FK55xpUSTmygr5Nl3tuTdkZ2mZN9dVlN"
+    "file": "1fTHBvEBF3aHjyFXSrxCqSe28ztPSinAo",
+    "was": {
+     "by": "Dr Marchegiani",
+     "file": "1FK55xpUSTmygr5Nl3tuTdkZ2mZN9dVlN"
+    }
    }
   ],
   "dermatology": [
