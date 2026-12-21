@@ -313,6 +313,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   (October 2026) and cystic tumours, lung cancer (a 72 MB .pptx, unreadable here). Still missing: Pr Bouziane's five, hepatitis
   B and E, proctology, Pr Nazzi's PE, restrictive and hypertrophic cardiomyopathy, heart failure and its treatment; still 2025:
   TB disease, acute limb ischemia, AAA, DVT, atherosclerosis, chronic coronary syndrome.
+  21 December 2026: Pr Benyoussef's 2026 cardiopulmonary bypass, CABG, heart valve surgery and thoracic aorta surgery (the
+  list's four X) and the cardiac tamponade deck AY 26-27 came in and are linked. Abi: the school put up nothing else, so the
+  rest stays on last year's decks.
 
 ## Must-know lists (Abi, 10 November 2026)
 

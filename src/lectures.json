@@ -643,13 +643,13 @@
      },
      {
       "t": "Cardiac tamponade",
-      "file": "1wk88baLxpa7r2lRT6D7vmExuzk_4p5DO",
+      "file": "1jIucM39QZiCFkBS3AwBk71TuEVwXDBsd",
       "by": "Pr Nazzi",
       "was": {
        "by": "Pr Nazzi",
        "file": "1MP4tQ-ateML6jKfZdn6Yy2hbXqir6JPE"
       },
-      "note": "short summary, no year or author on it"
+      "y": "2026-2027"
      }
     ]
    },
@@ -751,7 +751,12 @@
      {
       "t": "Cardiopulmonary bypass",
       "by": "Pr Benyoussef",
-      "file": "1y4txPtcXRMQ9cluUXyKe1BiR-lh4oaJs"
+      "file": "1fwgVBaVmGoWN9_s6zmSmcMuleGTwbO3S",
+      "was": {
+       "by": "Pr Benyoussef",
+       "file": "1y4txPtcXRMQ9cluUXyKe1BiR-lh4oaJs"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -765,7 +770,12 @@
      {
       "t": "Coronary artery bypass grafting",
       "by": "Pr Benyoussef",
-      "file": "189DmOmT0va4iqXH6sYTZIdRff2JauRz2"
+      "file": "1KCQF2DgNNyInsyNz07t1BbYrYCwgDinv",
+      "was": {
+       "by": "Pr Benyoussef",
+       "file": "189DmOmT0va4iqXH6sYTZIdRff2JauRz2"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -780,7 +790,12 @@
      {
       "t": "Heart valve surgery",
       "by": "Pr Benyoussef",
-      "file": "1NNZCZG7E7SAUYIZhTM05TG_Yon-YEyGM"
+      "file": "1eGA6D55_WGIMdE1Xj7Iz56S_ajbg7eKN",
+      "was": {
+       "by": "Pr Benyoussef",
+       "file": "1NNZCZG7E7SAUYIZhTM05TG_Yon-YEyGM"
+      },
+      "y": "2026-2027"
      }
     ]
    },
@@ -794,7 +809,12 @@
      {
       "t": "Thoracic aorta surgery",
       "by": "Pr Benyoussef",
-      "file": "17-jXFtlMN2N6ij-fxAeOCVpsvikh1Lli"
+      "file": "1SlJAF2Tr-Ut_RycGZOXRJFjgcYrmzWJl",
+      "was": {
+       "by": "Pr Benyoussef",
+       "file": "17-jXFtlMN2N6ij-fxAeOCVpsvikh1Lli"
+      },
+      "y": "2026-2027"
      }
     ]
    },
