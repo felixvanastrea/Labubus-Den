@@ -359,6 +359,21 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - First list: Cardiology (`cardio-2026-11`), 27 questions, one per idea asked twice or more in the cardiology quest's
   147 (they cover 87 of them), most asked first; cheat sheet "Cardiology midterm cheat sheet" in her claude.ai docs.
 
+## Pr Hristov's lectures, only for the Labubu (Abi, 21 December 2026)
+
+- "30 questions for each of Hristov lectures ... in a section in the website only for me the labubu account": 240 practice
+  questions, 30 per deck of his 2026-2027 endocrinology lectures (Diabetes 1, 2, 3; dyslipidemia + hyperuricemia; obesity;
+  hirsutism; hypogonadism + gynecomastia; short stature + MEN + polyendocrinopathies), written by Claude from the slides,
+  read slide by slide (the big .pptx decks through the PDF exports Abi put next to them in "EFM3 Diabetes& Endocrinology").
+  Abi: 4 propositions, one or several right, short corrections, and the right answer must not be guessable by length.
+- Built-in lists `src/private/hristov-1.txt` … `hristov-8.txt` (the `qs` format, XOR-scrambled like ai-practice) with
+  `vip: 1`: `practiceCardHTML` skips them; `vipCardHTML` ("Pr Hristov's lectures", after the finals card) shows one row per
+  lecture only to the Labubu account (`mustSeen`), and `vipPractise` continues where she left off (starts afresh once all 30
+  are checked). Short ids H1.01–H8.30. Not in any module page, search, exam or class stats (`q.priv`). Test: vip.js.
+- The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
+  `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
+  The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
+
 ## AI in medicine (Abi, 12 November 2026)
 
 - Pr Bencheqroun's two-session course (Practical AI for medical students / Digitalization of health in Morocco) is part of

@@ -2917,6 +2917,11 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 .mk-top .num { display: inline-block; min-width: 2.4em; font-family: var(--f-mono); font-size: .85em; color: var(--ink-3, var(--ink-2)); }
 .mk .row { display: flex; flex-wrap: wrap; gap: 10px; }
 @media (max-width: 560px) { .mk-wrap .mk { padding: 18px; } }
+.vp-list { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 8px; }
+.vp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 6px 14px; padding: 8px 0; border-top: 1px solid var(--hair); }
+.vp-name { min-width: 0; }
+.vp-prog { font-size: .9em; color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+@media (max-width: 560px) { .vp-row { grid-template-columns: minmax(0, 1fr) auto; } .vp-prog { grid-column: 1; grid-row: 2; } .vp-row .btn { grid-row: 1 / span 2; } }
 
 /* the cheat sheet page */
 .cheat { font-size: 1.04rem; line-height: 1.6; }
@@ -4115,7 +4120,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '4ed6b752bf62', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'c8bffed9693f', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9840,6 +9845,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       ${spotlightHTML()}
       ${recentHTML()}
       ${finalsHTML()}
+      ${vipCardHTML()}
       ${mustCardHTML()}
       ${questsLive().filter(x => !finOn() || withQuest(x, () => questDays()) >= 0).map((x, k) => x === QUEST ? questHTML(qi, k) : withQuest(x, () => questHTML(questInfo(), k))).join('')}
       ${practiceCardHTML()}
@@ -10329,6 +10335,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     // only while a quest of the same module is on (the AI one ended with its exam, 19 November 2026)
     const t = questToday();
     return Object.entries(builtins()).map(([id, m], k) => {
+      if (m.vip) return '';
       if (!QUESTS.some(x => x.module === m.mod && x.due >= t && !(x.end && t >= x.end))) return '';
       const ids = mustIds(m); if (!ids.length) return '';
       const done = ids.filter(x => S.answers[x] && S.answers[x].checked && S.answers[x].right).length;
@@ -10341,6 +10348,34 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       </div>
     </section>`;
     }).join('');
+  }
+  // Pr Hristov's lectures, 30 questions each, only for the Labubu account (Abi, 21 December 2026: "only for me the labubu
+  // account"). Built-in lists with vip set; one row per lecture, a row continues where it was left and starts afresh once done.
+  function vipCardHTML() {
+    const ls = Object.entries(builtins()).filter(([, m]) => m.vip && mustSeen(m) && mustIds(m).length);
+    if (!ls.length) return '';
+    const rows = ls.map(([id, m]) => {
+      const ids = mustIds(m), done = ids.filter(x => S.answers[x] && S.answers[x].checked).length;
+      const right = ids.filter(x => S.answers[x] && S.answers[x].checked && S.answers[x].right).length;
+      const label = !done ? 'Start' : done < ids.length ? 'Continue' : 'Again';
+      return `<li class="vp-row"><span class="vp-name">${esc(m.t)}</span>
+        <span class="vp-prog num">${done ? `${fmtN(done)} of ${fmtN(ids.length)} done, ${fmtN(right)} right` : `${fmtN(ids.length)} questions`}</span>
+        <button class="btn${done && done < ids.length ? ' primary' : ''}" type="button" data-vip="${esc(id)}">${label} ${ICON.next}</button></li>`;
+    }).join('');
+    return `<section class="section wrap mk-wrap vp-wrap" aria-labelledby="vp-h">
+      <div class="mk plate">
+        <p class="eyebrow">Only the Labubu can see this</p><h2 class="h2" id="vp-h">Pr Hristov's lectures</h2>
+        <p>30 questions per lecture, written by Claude from his 2026–2027 slides, with a line on every option once you check.</p>
+        <ul class="vp-list">${rows}</ul>
+      </div>
+    </section>`;
+  }
+  function vipPractise(id) {
+    const m = builtins()[id]; if (!m || !mustSeen(m)) return; const ids = mustIds(m); if (!ids.length) return;
+    const left = ids.findIndex(x => !(S.answers[x] && S.answers[x].checked));
+    if (left === -1) ids.forEach(x => { keepFirst(x); delete S.answers[x]; delete S.cross[x]; });
+    usage.track('must_practised', { questions: ids.length });
+    startList(ids, Math.max(0, left), { from: 'home', topic: '*', title: m.t });
   }
   // the semester switch in the top menu (Abi, 21 November 2026): only once a second semester is live (or on a
   // semester's own preview); each one is its own page, and the main address remembers the last one picked (den-sem)
@@ -12628,6 +12663,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (!t || !app.contains(t)) return;
     { const qc = t.closest('[data-quest]'); if (qc) useQuest(qc.dataset.quest); }
     if (t.dataset.must) { mustPractise(t.dataset.must); return; }
+    if (t.dataset.vip) { vipPractise(t.dataset.vip); return; }
     if (t.dataset.cheat) { openCheat(t.dataset.cheat); return; }
     if (t.dataset.mustOff) { mustOff(t.dataset.mustOff); return; }
     if (t.dataset.share) { const i = t.dataset.share.indexOf(':'); shareLink(t.dataset.share.slice(0, i), t.dataset.share.slice(i + 1)); return; }   // a quest card's buttons act on its own quest

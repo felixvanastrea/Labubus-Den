@@ -2777,6 +2777,11 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 .mk-top .num { display: inline-block; min-width: 2.4em; font-family: var(--f-mono); font-size: .85em; color: var(--ink-3, var(--ink-2)); }
 .mk .row { display: flex; flex-wrap: wrap; gap: 10px; }
 @media (max-width: 560px) { .mk-wrap .mk { padding: 18px; } }
+.vp-list { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 8px; }
+.vp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 6px 14px; padding: 8px 0; border-top: 1px solid var(--hair); }
+.vp-name { min-width: 0; }
+.vp-prog { font-size: .9em; color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+@media (max-width: 560px) { .vp-row { grid-template-columns: minmax(0, 1fr) auto; } .vp-prog { grid-column: 1; grid-row: 2; } .vp-row .btn { grid-row: 1 / span 2; } }
 
 /* the cheat sheet page */
 .cheat { font-size: 1.04rem; line-height: 1.6; }
