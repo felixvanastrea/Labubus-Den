@@ -45,7 +45,7 @@ E = {
 "Sure": "Sûr·e",
 "Not sure": "Pas sûr·e",
 "In course order, each question once, like in the quest: a question asked again with the same propositions is one constellation. The hourglass on the right takes a lecture as a timed exam.": "Dans l’ordre du cours, chaque question une seule fois : une question reposée avec les mêmes propositions ne compte qu’une fois. Le sablier à droite lance le cours en examen chronométré.",
-"Keys: A–E to pick, Shift + a letter to cross it out, M to mark, Enter to check or go on, ← → to move": "Clavier : A–E pour cocher, Maj + une lettre pour barrer, M pour marquer, Entrée pour corriger ou continuer, ← → pour naviguer",
+"Keys: A–E or ↑ ↓ and Space to pick, Shift + a letter to cross out, Backspace to clear, S / N sure or not, Enter to check or go on, R to try again, M to mark, ← → to move, Esc to go back": "Clavier : A–E ou ↑ ↓ et Espace pour cocher, Maj + une lettre pour barrer, Retour arrière pour effacer, S / N sûr ou pas, Entrée pour corriger ou continuer, R pour recommencer, M pour marquer, ← → pour naviguer, Échap pour revenir",
 "Labubu’s": "Labubu’s",
 "Labubu’s Den": "Labubu’s Den",
 "Labubu’s Den, back to top": "Labubu’s Den, retour en haut",

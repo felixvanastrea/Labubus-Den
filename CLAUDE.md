@@ -484,6 +484,18 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Tonight card and a module page ("Marked N") practise the marked ones afresh (`practiseMarked`: the first try stays,
   like retrying mistakes). In an exam the mark shows on the strip and "Hand in" counts them. Test: tools.js.
 
+## Answering with the keyboard alone (Abi, 21 December 2026, on a French AZERTY keyboard)
+
+- Practice: A–E (or 1–8) tick, Shift + the letter crosses out, ↑ ↓ move a highlight through the options and Space ticks
+  it, Backspace / Delete clears the picks, S / N sure / not sure, Enter checks (then the page glides down so the verdict
+  sits under the bar with the corrections below, `kbCheck`) and goes on, R tries again, M marks, ← → move, Esc goes back
+  (also from the end screen). The exam: the same picking keys, Backspace, M, Enter, arrows.
+- `optKey` reads the letter the key types (`e.key`), not where it sits, so Shift + A crosses out A on AZERTY (A sits on
+  KeyQ; the old `crossKey` read `e.code` and missed it). A digit picks with or without Shift (AZERTY needs Shift for
+  digits); AZERTY's unshifted number row (&, é...) picks by position; Shift + a digit on QWERTY (!, @...) crosses out.
+  Keys are ignored while a sheet is open (`sheetOpen`). The hint line under the question lists them (French on the dental
+  page: `src/i18n/exact1.py`, `exact2.py`). Test: kbd.js.
+
 ## Stars (October 2026, Abi wanted the Den more satisfying)
 
 - A right answer sends a star from each right pick to its square on the strip, which twinkles (`flyStars`; to the

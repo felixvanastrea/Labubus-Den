@@ -4120,7 +4120,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '3c876de9582e', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '1ffcca695e03', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -8258,7 +8258,13 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     const cell = app.querySelector('.strip .cell.cur');
     if (cell) cell.classList.toggle('draft', a.sel.length > 0);
   }
-  let justChecked = false;
+  let justChecked = false, kbCheck = false;
+  // Backspace / Delete: untick every option of the question (practice before checking, or the running exam)
+  function clearPicks() {
+    if (S.view === 'exam') { const q = examQ(); if (!q || !S.exam.picks[q.id] || !S.exam.picks[q.id].length) return; delete S.exam.picks[q.id]; sfx.play('untick'); save(); render(false); return; }
+    const q = curQ(), a = q && S.answers[q.id]; if (!a || a.checked || !a.sel.length) return;
+    a.sel = []; sfx.play('untick'); save(); render(false);
+  }
   function check() {
     const q = curQ(); const a = S.answers[q.id];
     if (!q.answer.length || !a || !a.sel.length || a.checked) return;
@@ -9257,7 +9263,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
           <div class="opts" role="group" aria-labelledby="stem">${opts}</div>
         </article>
         ${actions}
-        <p class="kbd-hint">${examConfirm ? 'Esc to keep going' : 'Keys: A–E to pick, Shift + a letter to cross it out, M to mark, Enter for the next question, ← → to move'}</p>
+        <p class="kbd-hint">${examConfirm ? 'Esc to keep going' : 'Keys: A–E or ↑ ↓ and Space to pick, Shift + a letter to cross out, Backspace to clear, M to mark, Enter for the next question, ← → to move'}</p>
       </main>`;
     app.querySelector('.bar').insertAdjacentHTML('beforeend', `<i class="ex-time${low ? ' low' : ''}" aria-hidden="true" style="transform:scaleX(${(left / (ex.end - ex.start)).toFixed(4)})"></i>`);
     const f = focusWhat === 'confirm' ? '[data-act="exam-keep"]' : focusWhat === 'next' ? '[data-act="exam-next"]' : null;
@@ -10651,12 +10657,18 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
           <span class="grow"></span>
           <button class="btn primary" type="button" data-act="primary" ${primaryDisabled ? 'disabled' : ''}>${primaryLabel}</button>
         </div>
-        <p class="kbd-hint">Keys: A–E to pick, Shift + a letter to cross it out, M to mark, Enter to check or go on, ← → to move</p>
+        <p class="kbd-hint">Keys: A–E or ↑ ↓ and Space to pick, Shift + a letter to cross out, Backspace to clear, S / N sure or not, Enter to check or go on, R to try again, M to mark, ← → to move, Esc to go back</p>
       </main>`;
     if (checked) acct.paintPicks(q);
     if (focusWhat === 'verdict') {
       const v = document.getElementById('verdict');
-      if (v) { v.focus({ preventScroll: true }); v.scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' }); }
+      if (v && kbCheck) {
+        // checked with Enter (Abi, 21 December 2026): glide down so the verdict sits just under the bar and the corrections
+        // fill the screen below it; never up
+        v.focus({ preventScroll: true });
+        const bar = app.querySelector('.bar'), top = v.getBoundingClientRect().top - (bar ? bar.getBoundingClientRect().height : 0) - 14;
+        if (top > 0) window.scrollBy({ top, behavior: reduceMotion() ? 'auto' : 'smooth' });
+      } else if (v) { v.focus({ preventScroll: true }); v.scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' }); }
     }
   }
   function noteHTML(c) {
@@ -12842,32 +12854,65 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     }
     if (e.key === 'Escape') { const card = document.getElementById('cst-card'); if (card && card.classList.contains('on')) { cstOpen(false, true); const c = app.querySelector('.cst-chip'); if (c) c.focus(); return; } }
     if (S.view === 'exam') { examKey(e); return; }
-    if (S.view !== 'quiz' || !S.session || e.metaKey || e.ctrlKey || e.altKey) return;
+    if ((S.view !== 'quiz' && S.view !== 'done') || !S.session || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target && e.target.closest && e.target.closest('summary')) return;
+    if (sheetOpen()) return;
     const key = e.key.toLowerCase();
+    if (S.view === 'done') { if (key === 'escape') { e.preventDefault(); goBack(); } return; }
     const q = curQ();
-    const xi = crossKey(e);
-    if (xi !== -1) { if (xi < q.options.length) { e.preventDefault(); crossToggle(xi); } return; }
+    const pk = optKey(e);
+    if (pk && pk.i < q.options.length) { e.preventDefault(); if (pk.cross) crossToggle(pk.i); else { toggle(pk.i); refocusOpt(pk.i); } return; }
+    if (pk) return;
     if (key === 'm' && !e.shiftKey) { e.preventDefault(); markToggle(); return; }
-    let idx = -1;
-    if (key.length === 1) idx = 'abcdefgh'.indexOf(key) !== -1 ? 'abcdefgh'.indexOf(key) : '12345678'.indexOf(key);
-    if (idx !== -1 && idx < q.options.length) { e.preventDefault(); toggle(idx); return; }
+    if (optArrow(e)) return;
+    const a = S.answers[q.id];
+    // the quick keys (Abi, 21 December 2026): clear, try again, sure / not sure, back
+    if ((key === 'backspace' || key === 'delete') && a && !a.checked && a.sel.length) { e.preventDefault(); clearPicks(); return; }
+    if (key === 'r' && !e.shiftKey && a && a.checked) { e.preventDefault(); tryAgain(); return; }
+    if ((key === 's' || key === 'n') && !e.shiftKey && q.answer.length && !(a && a.checked)) { e.preventDefault(); setSure(key === 's'); return; }
+    if (key === 'escape') { e.preventDefault(); goBack(); return; }
     if (key === 'enter') {
       const ae = document.activeElement;
       if (ae && ae.tagName === 'A') return;   // Enter on a link follows it
       if (ae && ae.tagName === 'BUTTON' && !ae.closest('.opts') && ae.dataset.act !== 'primary') return;
-      e.preventDefault(); primaryAction(); return;
+      e.preventDefault(); kbCheck = true; try { primaryAction(); } finally { kbCheck = false; } return;
     }
     if (key === 'arrowright') { e.preventDefault(); go(1); }
     if (key === 'arrowleft') { e.preventDefault(); go(-1); }
   });
-
-  // Shift + a letter (or a number): the option to cross out, else -1
-  function crossKey(e) {
-    if (!e.shiftKey || !e.code) return -1;
-    const m = e.code.match(/^Key([A-H])$|^Digit([1-8])$/);
-    return m ? (m[1] ? m[1].charCodeAt(0) - 65 : +m[2] - 1) : -1;
+  // a sheet, a letter or a speech bubble with its own buttons is open: its keys are its own
+  const sheetOpen = () => !!document.querySelector('[aria-modal="true"]:not([hidden])');
+  // the option a key means (Abi, 21 December 2026, on a French AZERTY keyboard): read the letter the key types, not where it
+  // sits, so Shift + A crosses out A on AZERTY too (it sits where QWERTY has Q). A digit picks, Shift or not (AZERTY needs
+  // Shift for digits); the number row without Shift on AZERTY (&, é...) picks by position; Shift + a digit on QWERTY
+  // (!, @...) crosses out. Returns {i, cross} or null.
+  function optKey(e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || !e.key || e.key.length !== 1) return null;
+    const k = e.key.toLowerCase(), L = 'abcdefgh'.indexOf(k);
+    if (L !== -1 && /[a-z]/i.test(e.key)) return { i: L, cross: e.shiftKey };
+    const D = '12345678'.indexOf(e.key);
+    if (D !== -1) return { i: D, cross: false };
+    const m = (e.code || '').match(/^Digit([1-8])$/);
+    if (m) return { i: +m[1] - 1, cross: e.shiftKey && /[!@#$%^&*]/.test(e.key) };
+    return null;
   }
+  // ↑ ↓ move between the options (Space ticks the one you're on, Enter checks)
+  function optArrow(e) {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return false;
+    const os = [...app.querySelectorAll('.opts .opt')]; if (!os.length) return false;
+    e.preventDefault();
+    const cur = os.indexOf(document.activeElement);
+    const nx = cur === -1 ? (e.key === 'ArrowDown' ? 0 : os.length - 1) : Math.max(0, Math.min(os.length - 1, cur + (e.key === 'ArrowDown' ? 1 : -1)));
+    os[nx].focus({ preventScroll: true }); os[nx].scrollIntoView({ block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth' });
+    return true;
+  }
+  // a key that picked an option keeps the highlight on it if one was there (a redraw would lose it)
+  function refocusOpt(i) {
+    const ae = document.activeElement;
+    if (!ae || !ae.closest || !ae.closest('.opts')) return;
+    const b = app.querySelector(`.opts .opt[data-opt="${i}"]`); if (b && document.activeElement !== b) b.focus({ preventScroll: true });
+  }
+
   // the exam: A–E (or 1–5) pick, Enter goes on (and offers to hand in after the last question), arrows move;
   // while "Hand in your exam?" is open, Escape closes it and the keys are left to its buttons
   function examKey(e) {
@@ -12880,12 +12925,12 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
         return;
       }
       const q = examQ();
-      const xi = crossKey(e);
-      if (xi !== -1) { if (xi < q.options.length) { e.preventDefault(); crossToggle(xi); } return; }
+      const pk = optKey(e);
+      if (pk && pk.i < q.options.length) { e.preventDefault(); if (pk.cross) crossToggle(pk.i); else { examToggle(pk.i); refocusOpt(pk.i); } return; }
+      if (pk) return;
       if (key === 'm' && !e.shiftKey) { e.preventDefault(); markToggle(); return; }
-      let idx = -1;
-      if (key.length === 1) idx = 'abcdefgh'.indexOf(key) !== -1 ? 'abcdefgh'.indexOf(key) : '12345678'.indexOf(key);
-      if (idx !== -1 && idx < q.options.length) { e.preventDefault(); examToggle(idx); return; }
+      if (optArrow(e)) return;
+      if ((key === 'backspace' || key === 'delete')) { const p = S.exam.picks[q.id]; if (p && p.length) { e.preventDefault(); clearPicks(); } return; }
       if (key === 'enter') {
         const ae = document.activeElement;
         if (ae && ae.tagName === 'A') return;

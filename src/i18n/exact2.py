@@ -37,7 +37,7 @@ E2 = {
 "Five minutes left": "Plus que cinq minutes",
 "One minute left": "Plus qu’une minute",
 "Esc to keep going": "Échap pour continuer",
-"Keys: A–E to pick, Shift + a letter to cross it out, M to mark, Enter for the next question, ← → to move": "Clavier : A–E pour cocher, Maj + une lettre pour barrer, M pour marquer, Entrée pour la question suivante, ← → pour naviguer",
+"Keys: A–E or ↑ ↓ and Space to pick, Shift + a letter to cross out, Backspace to clear, M to mark, Enter for the next question, ← → to move": "Clavier : A–E ou ↑ ↓ et Espace pour cocher, Maj + une lettre pour barrer, Retour arrière pour effacer, M pour marquer, Entrée pour la question suivante, ← → pour naviguer",
 "This past exam as it was set, in its own order, against the clock and graded out of 20.": "Cet examen tel qu’il a été donné, dans son ordre, chronométré et noté sur 20.",
 "Exam mode needs an account": "Le mode examen demande un compte",
 "Exam in progress:": "Examen en cours :",
