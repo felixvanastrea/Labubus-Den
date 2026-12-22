@@ -10,6 +10,8 @@ let bad = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if
   const rows = await p.$$('.vp-row');
   ok(rows.length >= 2, `the card lists the lectures (${rows.length})`);
   ok(/^15 questions$/.test(await p.$eval('.vp-row .vp-prog', x => x.textContent.trim())), 'Diabetes 1 is the short concept set (15)');
+  const cards = await p.$$eval('.vp-wrap', w => w.map(x => x.querySelector('h2').textContent + ':' + x.querySelectorAll('.vp-row').length));
+  ok(cards.join() === "Pr Hristov's lectures:8,Pr Zaghba's lectures:1", 'one card per professor: ' + cards.join());
   ok(!(await p.content()).includes('Whipple triad'), 'the questions are not stored as text in the page');
   ok(!(await p.$('.pr-wrap')), 'no extra practice card for them');
   // start the first lecture, answer one question, come back: the row says Continue and the next start resumes there

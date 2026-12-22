@@ -375,6 +375,13 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   now 15 questions, one right answer each, about mechanisms and short cases, no cut-offs to recall. New question ids (`V` in
   `q_d1.py`), so answers to the old 30 don't land on them. Lists 2 to 8 are still the 30s until she says. Any new practice
   questions for her: this style.
+- Pr Zaghba (Abi, 22 December 2026: "analyse how she makes her questions and generate 15", acute bronchitis): `zaghba-1`, the
+  same private lists with `by: 'Pr Zaghba'`; `vipCardHTML` makes one card per professor. Here her style wins over one answer
+  only: short stem ("Acute bronchitis:"), four short propositions, two right almost always (28 of the 31 questions of her
+  two respiratory midterms), wrong ones made by flipping a slide line, borrowing from a neighbouring disease, or an absolute
+  or a useless test; no cases, few numbers. Repeats, 2025-2026 midterm (16): 2 back in that year's finals nearly as they were
+  (R77 = R2, R81 = R28), 7 back in the 2026-2027 midterm. The mock is the better guide to the finals: 5 of its 13 different
+  medical questions came back nearly the same (R52, R53, R57, R61, R63), 4 more reworked. Acute bronchitis wasn't in those finals.
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.

@@ -4120,7 +4120,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '906675547be4', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '4606c3ef79a1', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -10297,7 +10297,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
         exp: Array.isArray(x.w) ? { lec: String(x.l || o.t || '').slice(0, 120), o: x.o.map((_, i) => String(x.w[i] || '').slice(0, 300)) } : undefined };
     }).filter(Boolean);
     if (!qs.length) return null;
-    return { t: String(o.t || 'Practice').slice(0, 60), note: String(o.note || '').slice(0, 200), mod: o.mod, vip: o.vip ? 1 : 0,
+    return { t: String(o.t || 'Practice').slice(0, 60), note: String(o.note || '').slice(0, 200), mod: o.mod, vip: o.vip ? 1 : 0, by: String(o.by || '').slice(0, 40),
       q: qs.map(x => [x.sid, 0]), qs, doc: MUST_DOC.test(o.doc || '') ? o.doc : '', at: Date.now() };
   }
   function mustTakeQs(o, quiet) {
@@ -10359,7 +10359,12 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // account"). Built-in lists with vip set; one row per lecture, a row continues where it was left and starts afresh once done.
   function vipCardHTML() {
     const ls = Object.entries(builtins()).filter(([, m]) => m.vip && mustSeen(m) && mustIds(m).length);
-    if (!ls.length) return '';
+    // one card per professor (`by` on the list; Pr Hristov when it has none)
+    const profs = new Map();
+    ls.forEach(e => { const by = e[1].by || 'Pr Hristov'; if (!profs.has(by)) profs.set(by, []); profs.get(by).push(e); });
+    return [...profs].map(([by, group], k) => vipProfHTML(by, group, k)).join('');
+  }
+  function vipProfHTML(by, ls, k) {
     const rows = ls.map(([id, m]) => {
       const ids = mustIds(m), done = ids.filter(x => S.answers[x] && S.answers[x].checked).length;
       const right = ids.filter(x => S.answers[x] && S.answers[x].checked && S.answers[x].right).length;
@@ -10368,10 +10373,10 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
         <span class="vp-prog num">${done ? `${fmtN(done)} of ${fmtN(ids.length)} done, ${fmtN(right)} right` : `${fmtN(ids.length)} questions`}</span>
         <button class="btn${done && done < ids.length ? ' primary' : ''}" type="button" data-vip="${esc(id)}">${label} ${ICON.next}</button></li>`;
     }).join('');
-    return `<section class="section wrap mk-wrap vp-wrap" aria-labelledby="vp-h">
+    return `<section class="section wrap mk-wrap vp-wrap" aria-labelledby="vp-h${k}">
       <div class="mk plate">
-        <p class="eyebrow">Only the Labubu can see this</p><h2 class="h2" id="vp-h">Pr Hristov's lectures</h2>
-        <p>Written by Claude from his 2026–2027 slides, with a line on every option once you check.</p>
+        <p class="eyebrow">Only the Labubu can see this</p><h2 class="h2" id="vp-h${k}">${esc(by)}'s lectures</h2>
+        <p>Written by Claude from the 2026–2027 slides, with a line on every option once you check.</p>
         <ul class="vp-list">${rows}</ul>
       </div>
     </section>`;
