@@ -7610,7 +7610,7 @@
    "A": "No: the test is generally positive but can be negative with poor general condition or immunodepression.",
    "B": "Yes: spread can be hematogenous, bronchogenic or lymphatic.",
    "C": "Yes: miliary is one of the three acute forms.",
-   "D": "No: the regimen is 2RHZE/7RH."
+   "D": "No: the regimen is 2RHZE/4RH."
   },
   "R20": {
    "lecture": "resp-tb-acute",
@@ -7697,11 +7697,11 @@
   },
   "R167": {
    "lecture": "resp-tb-tx",
-   "A": "Yes: miliary gets 2RHZE/7RH.",
-   "B": "Yes: multifocal tuberculosis gets 2RHZE/7RH.",
-   "C": "Yes: caseous pneumonia gets 2RHZE/7RH.",
-   "D": "Yes: bone tuberculosis gets 2RHZE/7RH.",
-   "E": "No: peripheral lymph node tuberculosis gets the standard 2RHZE/4RH."
+   "A": "No: miliary tuberculosis gets 2RHZE/4RH (6 months).",
+   "B": "No: it isn't in the 9-month group, which is only neuro-meningeal and osteoarticular tuberculosis.",
+   "C": "No: pulmonary tuberculosis gets 2RHZE/4RH regardless of severity.",
+   "D": "Yes: osteoarticular tuberculosis gets 2RHZE/7RH (9 months), like neuro-meningeal.",
+   "E": "No: extrapulmonary tuberculosis gets 2RHZE/4RH."
   },
   "R168": {
    "lecture": "resp-tb-tx",

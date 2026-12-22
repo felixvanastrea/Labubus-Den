@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-22-corrections",
+  "date": "2026-12-22",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "R167"
+  ],
+  "items": [
+   "Respiratory: among the forms listed, only bone tuberculosis is treated with 2RHZE/7RH."
+  ]
+ },
+ {
   "id": "new-prof-2026-12",
   "date": "2026-12-19",
   "title": "New professors this year",

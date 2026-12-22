@@ -732,6 +732,14 @@
    "from": "C",
    "to": "BC",
    "why": "Eradication control: Pr Taiymi's 2026-2027 gastritis deck, slide 21 (diagnosis flowchart, lower right, 'Confirmation of eradication'): urea breath test or stool antigen test, at least 4 weeks after treatment, PPIs stopped 2 weeks. A classmate's report."
+  },
+  {
+   "q": "R167",
+   "confirmed": "2026-12-22",
+   "field": "answer",
+   "from": "ABCD",
+   "to": "D",
+   "why": "2RHZE/7RH: Pr Zaghba's 2026-2027 TB treatment deck, slide 16: 7RH only for neuro-meningeal and osteoarticular TB; pulmonary TB regardless of severity, extrapulmonary and miliary TB get 2RHZE/4RH. Reported and confirmed by Abi."
   }
  ]
 }
