@@ -7352,7 +7352,7 @@
     </section>`;
     }).join('');
   }
-  // Pr Hristov's lectures, 30 questions each, only for the Labubu account (Abi, 21 December 2026: "only for me the labubu
+  // Pr Hristov's lectures, only for the Labubu account (Abi, 21 December 2026: "only for me the labubu
   // account"). Built-in lists with vip set; one row per lecture, a row continues where it was left and starts afresh once done.
   function vipCardHTML() {
     const ls = Object.entries(builtins()).filter(([, m]) => m.vip && mustSeen(m) && mustIds(m).length);
@@ -7368,7 +7368,7 @@
     return `<section class="section wrap mk-wrap vp-wrap" aria-labelledby="vp-h">
       <div class="mk plate">
         <p class="eyebrow">Only the Labubu can see this</p><h2 class="h2" id="vp-h">Pr Hristov's lectures</h2>
-        <p>30 questions per lecture, written by Claude from his 2026–2027 slides, with a line on every option once you check.</p>
+        <p>Written by Claude from his 2026–2027 slides, with a line on every option once you check.</p>
         <ul class="vp-list">${rows}</ul>
       </div>
     </section>`;

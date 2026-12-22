@@ -1,4 +1,4 @@
-// Pr Hristov's lectures (Abi, 21 December 2026): 30 questions per lecture, built into the page, shown only to the Labubu
+// Pr Hristov's lectures (Abi, 21 December 2026): built into the page, shown only to the Labubu
 // account. Off GitHub Pages nothing is locked, so the card shows; with accounts on and nobody signed in, it must not.
 const { chromium } = require('playwright');
 let bad = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) bad++; };
@@ -9,6 +9,7 @@ let bad = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if
   await p.goto('http://127.0.0.1:8765/index.html'); await p.waitForTimeout(1200);
   const rows = await p.$$('.vp-row');
   ok(rows.length >= 2, `the card lists the lectures (${rows.length})`);
+  ok(/^15 questions$/.test(await p.$eval('.vp-row .vp-prog', x => x.textContent.trim())), 'Diabetes 1 is the short concept set (15)');
   ok(!(await p.content()).includes('Whipple triad'), 'the questions are not stored as text in the page');
   ok(!(await p.$('.pr-wrap')), 'no extra practice card for them');
   // start the first lecture, answer one question, come back: the row says Continue and the next start resumes there

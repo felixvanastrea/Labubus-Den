@@ -370,6 +370,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `vip: 1`: `practiceCardHTML` skips them; `vipCardHTML` ("Pr Hristov's lectures", after the finals card) shows one row per
   lecture only to the Labubu account (`mustSeen`), and `vipPractise` continues where she left off (starts afresh once all 30
   are checked). Short ids H1.01–H8.30. Not in any module page, search, exam or class stats (`q.priv`). Test: vip.js.
+- 22 December 2026 (Abi: the 30s were "extremely difficult", "they relied on number memorization"; "test me on concepts and
+  just a bit on fact, keep it 1 answer only, 15 questions max", Diabetes 1 first, the rest if she likes it): `hristov-1` is
+  now 15 questions, one right answer each, about mechanisms and short cases, no cut-offs to recall. New question ids (`V` in
+  `q_d1.py`), so answers to the old 30 don't land on them. Lists 2 to 8 are still the 30s until she says. Any new practice
+  questions for her: this style.
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
