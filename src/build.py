@@ -287,6 +287,23 @@ if NP:
         q['np'] = rule['by']; n_np += 1
     print('new professor this year: past questions tagged', n_np)
 
+# lectures the finals leave out (Abi, 23 December 2026): 'off' on their questions, and on the lecture when it's all of it
+# ('offn' names the part when it isn't). The page reads it only until the last final.
+OFF = (LEC.get('offFinal') or {}).get('topics', {})
+assert set(OFF) <= {d['id'] for d in diag}, 'lectures.json offFinal: unknown lecture'
+for d in diag:
+    rule = OFF.get(d['id'])
+    if rule is None:
+        continue
+    off = [i for i in d['q'] if not rule.get('c') or any(c in rule['c'] for c in Q[canon(Q[i])]['c'])]
+    for i in off:
+        Q[i]['off'] = 1
+    if len(off) == len(d['q']):
+        d['off'] = 1
+    else:
+        d['offn'] = rule['n']
+    print(f"not on the final: {d['n']} {len(off)} of {len(d['q'])}")
+
 # the current quest (quests.json): every question in its module tagged with one of each topic's concepts,
 # plus hand-picked extras ("add") minus exclusions ("drop"), by short id. A topic can instead name a lecture
 # ("lecture": a lectures.json topic id) and take exactly that lecture's questions. Word-for-word copies are left

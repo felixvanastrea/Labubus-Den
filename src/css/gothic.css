@@ -2822,6 +2822,9 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 .fin-tag.done { border-color: var(--ink-2); background: var(--sel-wash, rgba(236, 227, 209, .08)); color: var(--ink-hi, var(--ink)); }
 .fin-tag.done::after { content: " ✦"; font-size: .7em; color: var(--ink-2); }
 .fin-tag.none { border-style: dotted; color: var(--ink-3); font-style: italic; }
+.fin-tag.off { border-style: dotted; color: var(--ink-3); text-decoration: line-through; }
+.set-row.is-off .e-name { color: var(--ink-3); }
+.off-tag { display: block; margin-top: 2px; font-family: var(--f-mono); font-size: .74rem; color: var(--half); }
 .fin-tag:hover { border-color: var(--ink); }
 .fin-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .fin-legend .fin-tag.done::after { content: none; }

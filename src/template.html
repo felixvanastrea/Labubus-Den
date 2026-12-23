@@ -5858,10 +5858,11 @@
     }
     if (sc.kind === 'module') {
       const t = TOPIC.get(sc.id); if (!t) return null;
-      const pool = [...new Set(questionsFor('all', t.id).map(q => canonId(q.id)))].filter(keyedId);
+      const pool = [...new Set(questionsFor('all', t.id).map(q => canonId(q.id)))].filter(id => keyedId(id) && !offQ(id));
+      const cut = questionsFor('all', t.id).some(q => offQ(q.id));
       return { kind: 'module', title: `${TOPIC_SHORT(t)} · mock exam`, what: `${t.name} · mock exam`, pool, mod: t.id,
         sizes: EXAM_SIZES.filter(([n]) => n <= pool.length),
-        lead: `A mock exam drawn at random from all ${fmtN(pool.length)} ${t.name.toLowerCase()} questions, graded out of 20.` };
+        lead: `A mock exam drawn at random from all ${fmtN(pool.length)} ${t.name.toLowerCase()} questions${cut ? ' that can be on the final' : ''}, graded out of 20.` };
     }
     if (sc.kind === 'topic') {
       const i = DIAG_INDEX.get(sc.id); if (i === undefined) return null;
@@ -6573,9 +6574,14 @@
     for (const k of ids) { const r = grpRes(k); if (r === 'nokey') continue; keyed++; if (r === 'right') right++; else if (r === 'wrong') wrong++; }
     return { total: ids.length, keyed, right, wrong, left: keyed - right - wrong, nokey: ids.length - keyed };
   }
-  const modLecs = m => DIAG.filter(d => d.m === m && d.q.length);
-  function modLeads(m) { const s = new Set(); modLecs(m).forEach(d => lecLeads(d).forEach(k => s.add(k))); return [...s]; }
-  const lecLeft = d => lecLeads(d).some(k => ['todo', 'draft'].includes(grpRes(k)));
+  // lectures the finals leave out (Abi, 23 December 2026; offFinal in lectures.json): still there to practise, but not in
+  // the finals progress, Continue, Most asked, Mistakes or the mock finals; back to normal after the last exam
+  const offQ = id => finOn() && !!(Q.get(id) || {}).off;
+  const offLec = d => finOn() && !!d.off;
+  const finLeads = d => lecLeads(d).filter(k => !offQ(k));
+  const modLecs = m => DIAG.filter(d => d.m === m && d.q.length && !offLec(d));
+  function modLeads(m) { const s = new Set(); modLecs(m).forEach(d => finLeads(d).forEach(k => s.add(k))); return [...s]; }
+  const lecLeft = d => finLeads(d).some(k => ['todo', 'draft'].includes(grpRes(k)));
   // the finals module last worked on: the latest checked answer (its time in S.stamps), else the session's module
   function finRecent() {
     const mods = new Set(finExams().map(e => e.m)), st = S.stamps || {};
@@ -6591,7 +6597,7 @@
   }
   // where to carry on in a module: the lecture of the last answer if it has questions left, else the next one that has
   function finNextLec(m, id) {
-    const ls = modLecs(m).filter(d => lecLeads(d).some(k => Q.get(k).answer.length));
+    const ls = modLecs(m).filter(d => finLeads(d).some(k => Q.get(k).answer.length));
     if (!ls.length) return null;
     const di = id ? (DIAG_OF.has(id) ? DIAG_OF.get(id) : DIAG_OF.get(canonId(id))) : undefined;
     const i = di === undefined ? -1 : ls.indexOf(DIAG[di]);
@@ -6606,7 +6612,7 @@
   // Most asked: every question that came up in two or more exam sets, one version each, the most asked first
   function mostAsked(m) {
     // past-year questions on a lecture a new professor teaches stay out (Abi, 19 December 2026)
-    return REPS.filter(r => r.s >= 2 && Q.get(r.q[0]).topic === m && !r.q.some(id => Q.get(id).np)).sort((a, b) => b.s - a.s).map(r => repQ(r).id);
+    return REPS.filter(r => r.s >= 2 && Q.get(r.q[0]).topic === m && !r.q.some(id => Q.get(id).np || offQ(id))).sort((a, b) => b.s - a.s).map(r => repQ(r).id);
   }
   function practiseMostAsked(m, from) {
     const ids = mostAsked(m), t = TOPIC.get(m); if (!ids.length || !t) return;
@@ -6623,7 +6629,7 @@
   }
   // the module's weakest lectures: % right of the answered ones, three answered or more, the lowest first
   function weakest(m, n) {
-    return modLecs(m).map(d => { const st = finStats(lecLeads(d)), a = st.right + st.wrong; return { d, a, p: a ? pct(st.right, a) : 0 }; })
+    return modLecs(m).map(d => { const st = finStats(finLeads(d)), a = st.right + st.wrong; return { d, a, p: a ? pct(st.right, a) : 0 }; })
       .filter(x => x.a >= 3 && x.p < 100).sort((x, y) => x.p - y.p || y.a - x.a).slice(0, n || 3);
   }
   function weakHTML(m, cls) {
@@ -6733,11 +6739,12 @@
       const t = TOPIC.get(e.m), ms = finStats(modLeads(e.m)), ans = ms.right + ms.wrong, sat = finSat(e);
       tot.keyed += ms.keyed; tot.right += ms.right; tot.wrong += ms.wrong;
       const tags = modLecs(e.m).map(d => {
-        const st = finStats(lecLeads(d)), a = st.right + st.wrong;
+        const st = finStats(finLeads(d)), a = st.right + st.wrong;
         const cls = !st.keyed ? 'none' : !a ? 'todo' : st.left ? 'part' : 'done';
         const tip = !st.keyed ? 'No answers yet' : `${fmtN(a)} of ${fmtN(st.keyed)} done${a ? `, ${pct(st.right, a)}% right` : ''}`;
         return `<button type="button" class="fin-tag ${cls}" data-fin-lec="${esc(d.id)}" style="--p:${st.keyed ? pct(a, st.keyed) : 0}%" title="${esc(tip)}" aria-label="${esc(d.n + ': ' + tip)}">${esc(d.n)}</button>`;
-      }).join('');
+      }).join('') + DIAG.filter(d => d.m === e.m && d.q.length && offLec(d)).map(d =>
+        `<button type="button" class="fin-tag off" data-fin-lec="${esc(d.id)}" title="Not on the final" aria-label="${esc(d.n)}: not on the final">${esc(d.n)}</button>`).join('');
       return `<section class="fin-map-mod plate${sat ? ' is-sat' : ''}" aria-labelledby="fm-${esc(e.m)}">
         <div class="fm-head"><h2 class="h3" id="fm-${esc(e.m)}"><button type="button" class="fm-name" data-fin-mod="${esc(e.m)}">${esc(t.name)}</button></h2>
           <span class="fm-meta mono">${ms.keyed ? pct(ans, ms.keyed) + '% · ' : ''}${sat ? 'sat ' : ''}${esc(finDate(e.d))}</span></div>
@@ -6753,7 +6760,7 @@
           <h1 class="h1">The map</h1>
           <p class="ph-stats">${tot.keyed ? `${fmtN(ans)} of ${fmtN(tot.keyed)} done · ${pct(ans, tot.keyed)}%${ans ? ` · ${pct(tot.right, ans)}% right` : ''}` : 'No answers yet'}</p>
         </div></header>
-        <div class="fin-legend" aria-hidden="true"><span><i class="fin-tag todo"></i>Not started</span><span><i class="fin-tag part" style="--p:50%"></i>Started</span><span><i class="fin-tag done"></i>Done</span></div>
+        <div class="fin-legend" aria-hidden="true"><span><i class="fin-tag todo"></i>Not started</span><span><i class="fin-tag part" style="--p:50%"></i>Started</span><span><i class="fin-tag done"></i>Done</span>${DIAG.some(offLec) ? '<span><i class="fin-tag off"></i>Not on the final</span>' : ''}</div>
         <p class="sec-note">Tap a lecture to practise it. Tap a module’s name to open it.</p>
         ${mods || '<p class="empty">No finals set for this semester.</p>'}
         ${footHTML()}
@@ -6994,7 +7001,7 @@
     const st = stats(qs);
     const repIds = moduleRepeated(t.id);
     const nsets = BANK.sources.filter(s => s.topic === t.id).length;
-    const lecs = DIAG.map((d, i) => i).filter(i => DIAG[i].m === t.id);
+    const lecs = DIAG.map((d, i) => i).filter(i => DIAG[i].m === t.id).sort((a, b) => offLec(DIAG[a]) - offLec(DIAG[b]) || a - b);   // the ones not on the final last
     const byLec = lecs.length > 0 && (S.topicBy === 'lecture' || !nsets);   // a module with no exam set yet: its lectures
     const groups = [];
     if (byLec) {
@@ -7009,8 +7016,8 @@
         if (!lq.length) return head;
         const ls = stats(lq), best = bestMark('topic:' + d.id), canExam = lq.some(q => q.answer.length);
         const dg = canExam ? `<button type="button" class="set-exam${best !== null ? ' has-best' : ''}" data-exam-lec="${esc(d.id)}" title="Take it as a timed exam, out of 20" aria-label="Take ${esc(d.n)} as an exam${best !== null ? `, best mark ${fmtPts(best)} out of 20` : ''}">${acct.member() ? ICON.hourglass : LOCK}<span>${best !== null ? `${fmtPts(best)}<small>/20</small>` : 'Exam'}</span></button>` : '';
-        return `<li class="set-row"><button type="button" class="entry" data-lec="${esc(d.id)}">
-          <span class="e-main"><span class="e-name">${esc(d.n)}</span>${lecsHTML(d, 'e-lecs')}${barLine(ls)}<span class="e-meta">${metaLine(ls)}</span></span>
+        return `<li class="set-row${offLec(d) ? ' is-off' : ''}"><button type="button" class="entry" data-lec="${esc(d.id)}">
+          <span class="e-main"><span class="e-name">${esc(d.n)}</span>${lecsHTML(d, 'e-lecs')}${offLec(d) ? '<span class="off-tag">Not on the final</span>' : d.offn && finOn() ? `<span class="off-tag">${esc(d.offn)} not on the final</span>` : ''}${barLine(ls)}<span class="e-meta">${metaLine(ls)}</span></span>
           <span class="e-side"><span class="e-count num">${fmtN(lq.length)} Qs</span><span class="e-go">${ICON.next}</span></span>
         </button>${dg}${shareBtn('lecture', d.id, d.n)}</li>`;
       }).join('');
@@ -7625,7 +7632,7 @@
     // one line on phones (Abi, 13 December 2026): "Also in N exams", tap to see which
     const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
       : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
-    const npNote = q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
+    const npNote = offQ(q.id) ? `<p class="alsoin np-note">Not on the final.</p>` : q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
     const right = `${streakHTML()}<span class="bar-count num">${fmtN(sess.idx + 1)}/${fmtN(sess.qids.length)}</span>
       ${soundBtn()}
       ${sess.qids.length > 2 ? `<button class="btn quiet toggle" type="button" data-act="shuffle" aria-pressed="${!!sess.shuffle}" title="Shuffle question order">${ICON.shuffle}<span class="sr-label">Shuffle</span></button>` : ''}`;

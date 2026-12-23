@@ -317,6 +317,18 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   list's four X) and the cardiac tamponade deck AY 26-27 came in and are linked. Abi: the school put up nothing else, so the
   rest stays on last year's decks.
 
+- Not on the final (Abi, 23 December 2026: "you don't remove them from the website completely, you just flag them as not in the
+  finals, and you remove them from the homepage thing"): `offFinal` in `lectures.json`, by lecture topic (`c` = only the
+  questions with those concepts, `n` = that part's name). The build puts `off` on the questions and on a lecture that is all
+  off, `offn` on one partly off. Until the last exam (`finOn`): `offQ`, `offLec`, `finLeads` keep them out of the finals
+  progress, Continue, Most asked, Mistakes, weakest and the module mock; the module page lists those lectures last with "Not on
+  the final", the map strikes them through, the card says so. Off now: GI bleeding (`D-gibleed`; a classmate said "probably",
+  waiting for confirmation; the ulcers lecture, which covers bleeding ulcers, stays on), leprosy (Pr Chiheb's email, which also drops
+  scleroderma, Raynaud, dermatomyositis, Behçet, bullous diseases and elementary lesions, none with questions of their own),
+  parathyroids and gout/hyperuricemia (a classmate's message; dyslipidemias too, no question). Pr Bouziane: nothing cut in
+  digestive surgery. Cardiology (arrhythmias, cardiomyopathies, congenital heart disease: 29 questions) waits for Abi: the
+  message has no sender or date and says "partiels". To undo one, delete its line. Test: offfinal.js.
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.

@@ -2350,5 +2350,20 @@
     "any": true
    }
   }
+ },
+ "offFinal": {
+  "about": "Lectures the January 2027 finals leave out (Abi, 23 December 2026). Their questions stay open to practise, but leave Most asked, mock finals, Continue and the finals progress until the last exam. 'c' = only the questions tagged with these concepts, 'n' = what to call that part. To undo one, delete its line.",
+  "topics": {
+   "D-gibleed": {},
+   "S-tb": {
+    "c": [
+     "S.leprosy"
+    ],
+    "n": "Leprosy"
+   },
+   "E-hyperpara": {},
+   "E-hypopara": {},
+   "E-gout": {}
+  }
  }
 }

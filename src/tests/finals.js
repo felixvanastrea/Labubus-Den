@@ -56,7 +56,7 @@ let fails = 0; const check = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m
   check(await p.evaluate(() => document.body.dataset.view) === 'home', 'Back: home');
   await p.click('#recent [data-act="fin-most"]'); await p.waitForTimeout(400);
   S = await p.evaluate(K => JSON.parse(localStorage.getItem(K)), KEY);
-  const reps = B.repeats.filter(r => r.s >= 2 && B.questions.find(q => q.id === r.q[0]).topic === 'dermatology');
+  const reps = B.repeats.filter(r => r.s >= 2 && B.questions.find(q => q.id === r.q[0]).topic === 'dermatology' && !r.q.some(id => { const q = B.questions.find(x => x.id === id); return q.off || q.np; }));   // leprosy isn't on the final
   check(/Dermatology · most asked/.test(await txt(p, '.bar-title')) && S.session.qids.length === reps.length, `Most asked: ${S.session.qids.length} questions, one per repeat`);
   const first = B.repeats.find(r => r.q.includes(S.session.qids[0])), last = B.repeats.find(r => r.q.includes(S.session.qids.at(-1)));
   check(first.s >= last.s, `the most asked first (${first.s} sets, last ${last.s})`);
