@@ -325,8 +325,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   the final", the map strikes them through, the card says so. Off now: GI bleeding (`D-gibleed`; a classmate said "probably",
   waiting for confirmation; the ulcers lecture, which covers bleeding ulcers, stays on), leprosy (Pr Chiheb's email, which also drops
   scleroderma, Raynaud, dermatomyositis, Behçet, bullous diseases and elementary lesions, none with questions of their own),
-  gout/hyperuricemia (a classmate's message; dyslipidemias too, no question). The same message dropped the parathyroids, but Abi
-  put both lectures back on 24 December (no professor named). Pr Bouziane: nothing cut in
+  nothing in endocrinology: a classmate's message dropped the parathyroids, hyperuricemia and dyslipidemias, but Abi put the
+  parathyroids and gout back on 24 December (no professor named). Pr Bouziane: nothing cut in
   digestive surgery. Cardiology (arrhythmias, cardiomyopathies, congenital heart disease: 29 questions) waits for Abi: the
   message has no sender or date and says "partiels". To undo one, delete its line. Test: offfinal.js.
 
