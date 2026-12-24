@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-24-corrections",
+  "date": "2026-12-24",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "R213"
+  ],
+  "items": [
+   "Respiratory: in miliary TB, spread by the lymphatic route can explain some cold miliaries."
+  ]
+ },
+ {
   "id": "off-final-2026-12",
   "date": "2026-12-23",
   "title": "Not on the final",

@@ -1117,6 +1117,13 @@
    "D": "Chills are a symptom of typical pneumonia, not a mortality risk factor.",
    "E": "Living in an institution (nursing home, prison) is a mortality risk factor."
   },
+  "R213": {
+   "lecture": "resp-tb-acute",
+   "A": "Yes: the lymphatic route explains some cold miliaries. The other two routes are blood (lesions spread through the body) and the bronchi (miliary only in the lungs).",
+   "B": "No: it’s an emergency, treated without waiting for confirmation of the diagnosis.",
+   "C": "Yes: with caseous pneumonia, it’s one of the acute forms.",
+   "D": "No: the general condition is altered, with high fever, anorexia and severe asthenia."
+  },
   "R212": {
    "lecture": "cap",
    "A": "Chills are a symptom of typical pneumonia, not a mortality risk factor.",
