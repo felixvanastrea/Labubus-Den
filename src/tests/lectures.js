@@ -104,6 +104,15 @@ const view = p => p.evaluate(() => document.body.dataset.view);
   S = await state(p);
   check(S.session.qids.join() === mq.join() && (await txt(p, '.bar-title')) === `${md.n} · ${type}`, `a lecture's ${type.toLowerCase()} only: ${mq.length}, "${await txt(p, '.bar-title')}"`);
   await p.click('.bar [data-act="back"]'); await p.waitForTimeout(200);
+  // a filter never sticks: a reload or opening the module again is back on All exams (Abi, 24 December 2026)
+  const tab = () => p.$eval('[data-type][aria-selected="true"]', e => e.dataset.type);
+  check(await tab() === type, 'the filter holds while on the page');
+  await p.reload({ waitUntil: 'load' }); await p.waitForTimeout(300);
+  check(await tab() === 'all' && !!(await p.$('[data-lec]')), 'after a reload: All exams, by lecture');
+  await p.click(`[data-type="${type}"]`); await p.waitForTimeout(200);
+  await p.click('.bar .back'); await p.waitForTimeout(300);
+  await p.click('.arch[data-topic="respiratory-system-diseases"]'); await p.waitForTimeout(300);
+  check(await tab() === 'all' && !!(await p.$('[data-lec]')), 'the module opened again: All exams, by lecture');
   await p.click('[data-type="all"]'); await p.waitForTimeout(200);
 
   // its exam from the list: the lecture's questions, and Back returns to the module

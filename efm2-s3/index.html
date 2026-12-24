@@ -3320,6 +3320,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       }
     } catch (e) { storageOK = false; }
     sanitize();
+    S.topicBy = 'lecture';   // Abi, 16 December 2026: module pages always open by lecture, for everyone (By exam is a tap away)
+    S.type = 'all';          // and, 24 December 2026, on All exams: a filter left on hid most of a lecture's questions
     lastFlat = flatSync(S);
   }
   function save(quiet) {   // quiet: after taking in the account's copy, nothing new to send back
@@ -3428,7 +3430,6 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (S.aspect !== 'all' && !(S.aspect in ASPECT)) S.aspect = null;
     if (S.repMod !== 'all' && !TOPIC.has(S.repMod)) S.repMod = 'all';
     if (typeof S.scrollBack !== 'number') S.scrollBack = 0;
-    S.topicBy = 'lecture';   // Abi, 16 December 2026: module pages always open by lecture, for everyone (By exam is a tap away)
   }
 
   // ---------- helpers ----------
@@ -4123,7 +4124,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '6d9a566152ed', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'add33bd39933', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -8185,6 +8186,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // practise one lecture's questions (bank.diag, in exam order), with the module page's exam-type filter
   function startLecture(id, from) {
     const i = DIAG_INDEX.get(id); if (i === undefined) return;
+    if (from) S.type = 'all';   // from the homepage or the map: every question of the lecture
     const d = DIAG[i], qs = lectureQs(d);
     if (!qs.length) return;
     const qids = qs.map(q => q.id), idx = qs.findIndex(q => ['todo', 'draft'].includes(result(q)));
@@ -8195,7 +8197,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     usage.track('practice_started', { from: 'lecture', module: d.m, title, questions: qids.length });
     save(); render(true, null, 'nav');
   }
-  function openTopic(topicId) { S.topicId = topicId; S.view = 'topic'; S.topicBy = 'lecture'; confirmReset = false; usage.track('module_opened', { module: topicId }); save(); render(true, null, 'nav'); }
+  function openTopic(topicId) { S.topicId = topicId; S.view = 'topic'; S.topicBy = 'lecture'; S.type = 'all'; confirmReset = false; usage.track('module_opened', { module: topicId }); save(); render(true, null, 'nav'); }
   function retryMistakes() {
     const sess = S.session; if (!sess) return;
     const wrong = sess.order.filter(id => result(Q.get(id)) === 'wrong');
@@ -10517,7 +10519,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (l.kind === 'must') { S.view = 'home'; render(false); return; }
     if (l.kind === 'set') { S.topicId = SRC.get(l.id).topic; S.view = 'topic'; startSession(S.topicId, l.id); }
     else if (l.kind === 'module') openTopic(l.id);
-    else if (l.kind === 'lecture') { const d = DIAG[DIAG_INDEX.get(l.id)]; S.topicId = d.m; S.topicBy = 'lecture'; S.view = 'topic'; startLecture(l.id); }
+    else if (l.kind === 'lecture') { const d = DIAG[DIAG_INDEX.get(l.id)]; S.topicId = d.m; S.topicBy = 'lecture'; S.type = 'all'; S.view = 'topic'; startLecture(l.id); }
     else { useQuest(l.id); questGo(); }
   }
   const shareBtn = (kind, id, label) => `<button type="button" class="set-share" data-share="${kind}:${esc(id)}" title="Share a link to it" aria-label="Share a link to ${esc(label)}">${LINK}</button>`;
@@ -12700,7 +12702,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (t.dataset.set) { startSession(S.topicId, t.dataset.set); return; }
     if (t.dataset.lec) { startLecture(t.dataset.lec); return; }
     if (t.dataset.finLec) { startLecture(t.dataset.finLec, 'finals'); return; }
-    if (t.dataset.weakLec) { usage.track('weakest_opened'); startLecture(t.dataset.weakLec, S.view === 'home' ? 'home' : undefined); return; }
+    if (t.dataset.weakLec) { usage.track('weakest_opened'); S.type = 'all'; startLecture(t.dataset.weakLec, S.view === 'home' ? 'home' : undefined); return; }
     if (t.dataset.finMod) { if (TOPIC.has(t.dataset.finMod)) openTopic(t.dataset.finMod); return; }
     if (t.dataset.sure !== undefined) { setSure(t.dataset.sure === '1'); return; }
     if (t.dataset.by) {

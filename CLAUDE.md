@@ -625,7 +625,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   chronic coronary syndrome, cardiac semiology (kept as topics, `note` in the file). Dr Bencheqroun's three thoracic
   surgery decks and the skin cancers .ppt couldn't be read (too big or old format); a PDF export from Abi would do.
 - On the site: a module page lists its questions by lecture (the default for everyone since 16 December 2026, Abi: every
-  load and every module opened starts there; a module with no lectures shows its sets) or by exam set (`S.topicBy`); a lecture row
+  load and every module opened starts there, and since 24 December on All exams too (`S.type`): a filter left on "Collected" had
+  her seeing 3 of 15 questions; a module with no lectures shows its sets) or by exam set (`S.topicBy`); a lecture row
   practises its questions once each, like the quest (Constellations below; with the exam-type filter; `startLecture`,
   `S.session.lec`), and the hourglass on its right takes it as a timed exam, whose Back returns to the module. The midterm's lectures and the quest's topics hold the same questions: lectures.js checks it.
 
