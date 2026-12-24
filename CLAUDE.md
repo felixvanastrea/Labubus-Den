@@ -601,6 +601,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   18 December 2026 reports: D25 to BC (gastritis deck 2026-2027 slide 21, a flowchart image: eradication confirmed by breath test
   or stool antigen). Kept: D106 D (occupational exposure isn't on the stomach cancer deck's modifiable list, radiation is; D166
   offers both), C64 C (the HTN deck puts encephalopathy under emergency only); their B lines now say why.
+  24 December 2026, a report on S19 A (zona "limited to one lymph node (metameric characteristic)"): kept ABCD, the herpes deck
+  2026-2027 has it word for word (a mistranslated "ganglion"; multi-metameric is its immunocompromised form); line A says so.
   22 December 2026: R167 (2RHZE/7RH) to D, bone only (Abi confirmed): the TB treatment deck, slide 16, keeps 7RH for
   neuro-meningeal and osteoarticular TB; miliary and pulmonary TB "regardless of severity" get 4RH (R7's line D fixed too). By
   the same slide R165 E (caseous pneumonia, 2RHZE/4RH) would be right: flagged to Abi, unchanged until she says.
