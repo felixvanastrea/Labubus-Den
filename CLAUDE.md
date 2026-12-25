@@ -403,8 +403,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Lecture snippets (Abi, 25 December 2026: "teach me snippets of the lecture while doing the mcqs", tried on acute bronchitis
   first): a private question can carry `b` = {t title, p short lines, k the line to keep}, shown as "From the lecture" under the
   corrections only once checked (`bite`, `.bite`), folded or open as last left (`den-bite`, this device). `zaghba-1` is now in the
-  lecture's order with new ids, and its 15 snippets together cover the whole deck and every past bronchitis question. The other
-  sets wait for Abi's word. Test: bite.js (`node bite.js xmas` for the Christmas look).
+  lecture's order with new ids, and its 15 snippets together cover the whole deck and every past bronchitis question. Abi
+  liked it (same evening): `zaghba-2` sleep apnea has them too (new ids; checked against her 2026 deck and R5, R52, R158, R208, R264).
+  Next, on her word: `zaghba-3`, `zaghba-4`, then pneumonia, COPD, TB infection, bronchiectasis. Test: bite.js (`node bite.js zaghba-2` for another list, `xmas` for the Christmas look).
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
