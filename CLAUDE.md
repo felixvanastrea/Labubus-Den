@@ -609,6 +609,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   2026-2027 has it word for word (a mistranslated "ganglion"; multi-metameric is its immunocompromised form); line A says so.
   Same day, a report on D163 D (hepatitis A, 4 stages; the hepatitis A deck lists 3 clinical phases): kept D, Pr Bahlaoui's Acute
   hepatitis deck 2026-2027 has "Four Phases" with incubation first, and A, B, C, E are all false; line D says so.
+  25 December 2026, a report on S66 C (carbuncle "is deep, like furuncles"): kept CD (Abi's correction of 25 October), the 2026-2027
+  bacterial infections deck has "Folliculitis, boils or carbuncles" under Superficial, follicular, and calls the furuncle a "deep
+  necrotizing folliculitis" (S45); line C says both. Same day C176 C (HCM syncope "not due to" LVOT obstruction, keyed C): the "not"
+  looks like a typo, the HCM deck gives obstruction as a cause; option text unchanged until Abi says.
   22 December 2026: R167 (2RHZE/7RH) to D, bone only (Abi confirmed): the TB treatment deck, slide 16, keeps 7RH for
   neuro-meningeal and osteoarticular TB; miliary and pulmonary TB "regardless of severity" get 4RH (R7's line D fixed too). By
   the same slide R165 E (caseous pneumonia, 2RHZE/4RH) would be right: flagged to Abi, unchanged until she says.
