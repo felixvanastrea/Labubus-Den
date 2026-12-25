@@ -7300,7 +7300,9 @@
       const answer = [...new Set(x.a.filter(i => Number.isInteger(i) && i >= 0 && i < x.o.length))].sort();
       if (!answer.length || !/^p[0-9a-f]{9}$/.test(x.id || '')) return null;
       return { id: x.id, n: k + 1, sid: txt(x.sid || ('P' + (k + 1)), 8), stem: txt(x.s, 600), options: x.o.map(t => txt(t, 300)), answer, key: 'claude', c: [], a: '',
-        exp: Array.isArray(x.w) ? { lec: String(x.l || o.t || '').slice(0, 120), o: x.o.map((_, i) => String(x.w[i] || '').slice(0, 300)) } : undefined };
+        exp: Array.isArray(x.w) ? { lec: String(x.l || o.t || '').slice(0, 120), o: x.o.map((_, i) => String(x.w[i] || '').slice(0, 300)) } : undefined,
+        // a snippet of the lecture, shown under the corrections (Abi, 25 December 2026): title, short lines, the one to keep
+        bite: x.b && Array.isArray(x.b.p) ? { t: String(x.b.t || '').slice(0, 80), p: x.b.p.slice(0, 6).map(t => String(t).slice(0, 320)), k: String(x.b.k || '').slice(0, 160) } : undefined };
     }).filter(Boolean);
     if (!qs.length) return null;
     return { t: String(o.t || 'Practice').slice(0, 60), note: String(o.note || '').slice(0, 200), mod: o.mod, vip: o.vip ? 1 : 0, by: String(o.by || '').slice(0, 40),
@@ -7387,6 +7389,13 @@
       </div>
     </section>`;
   }
+  // the lecture snippet stays folded, or open, the way it was left (this device)
+  const biteOpen = () => { try { return localStorage.getItem('den-bite') !== '0'; } catch (e) { return true; } };
+  document.addEventListener('click', e => {
+    const s = e.target.closest && e.target.closest('.bite > summary'); if (!s) return;
+    try { localStorage.setItem('den-bite', s.parentNode.open ? '0' : '1'); } catch (x) {}
+    if (e.detail) setTimeout(() => s.blur(), 0);   // folded with the mouse: Enter must still go to the next question
+  });
   function vipPractise(id) {
     const m = builtins()[id]; if (!m || !mustSeen(m)) return; const ids = mustIds(m); if (!ids.length) return;
     const left = ids.findIndex(x => !(S.answers[x] && S.answers[x].checked));
@@ -7719,6 +7728,8 @@
         : `<p>${n.html}</p>`).join('');
       blocks.push(`<div class="ex-block"><div class="ex-head plain">Notes</div><div class="docnotes">${inner}</div></div>`);
     }
+    if (q.bite) blocks.push(`<details class="ex-block bite"${biteOpen() ? ' open' : ''}><summary><span class="bite-src">From the lecture</span><span class="bite-t">${esc(q.bite.t)}</span></summary>
+      <ul>${q.bite.p.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${q.bite.k ? `<p class="bite-k">${esc(q.bite.k)}</p>` : ''}</details>`);
     if (!blocks.length) return '';
     return `<section class="ex" aria-label="Notes and explanations"><h3>Notes &amp; explanations</h3>${blocks.join('')}</section>`;
   }

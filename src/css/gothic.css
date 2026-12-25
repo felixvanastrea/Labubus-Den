@@ -519,6 +519,17 @@ a.semsw-o:hover, a.semsw-o:focus-visible { background: var(--plate-2); }
 .why-o { font-weight: 600; font-size: 1.06rem; line-height: 1.4; overflow-wrap: anywhere; }
 .why { font-size: 1.04rem; line-height: 1.5; color: var(--ink-2); max-width: 68ch; text-wrap: pretty; }
 .why-row.k .why { color: var(--ink); }
+/* a snippet of the lecture under the corrections (private lists, Abi, 25 December 2026) */
+.bite { gap: 0; padding: 14px 18px 16px; border: 1px solid var(--hair-2); border-radius: var(--r); }
+.bite > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; align-items: center; cursor: pointer; list-style: none; }
+.bite > summary::-webkit-details-marker { display: none; }
+.bite > summary::after { content: ''; grid-column: 2; grid-row: 1 / span 2; width: 9px; height: 9px; border-right: 1.5px solid var(--ink-3); border-bottom: 1.5px solid var(--ink-3); transform: rotate(45deg); transition: transform .3s var(--ease); }
+.bite[open] > summary::after { transform: rotate(225deg); }
+.bite-src { font-family: var(--f-mono); font-size: .72rem; color: var(--ink-3); }
+.bite-t { grid-column: 1; font-size: 1.25rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+.bite ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+.bite li { max-width: 62ch; font-family: "EB Garamond", Georgia, serif; font-size: 1.12rem; line-height: 1.5; color: var(--ink); }
+.bite-k { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--hair); font-weight: 600; font-size: 1.12rem; line-height: 1.45; color: var(--ink); }
 
 /* "Report a mistake": a quiet link at the foot of every question */
 .qfoot { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 18px; margin-top: -4px; }

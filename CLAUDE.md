@@ -398,6 +398,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   25 December 2026 (Abi doesn't want to start with endocrinology; Zaghba is the best professor to copy: same as last year, 28 of the
   50 questions of the 2025-2026 final, 26 of them two right out of four): `zaghba-2` sleep apnea, `zaghba-3` hypersensitivity
   pneumonitis, `zaghba-4` pneumoconiosis, 15 each. Her other lectures wait for Abi's word on these.
+  Lecture snippets (Abi, 25 December 2026: "teach me snippets of the lecture while doing the mcqs", tried on acute bronchitis
+  first): a private question can carry `b` = {t title, p short lines, k the line to keep}, shown as "From the lecture" under the
+  corrections only once checked (`bite`, `.bite`), folded or open as last left (`den-bite`, this device). `zaghba-1` is now in the
+  lecture's order with new ids, and its 15 snippets together cover the whole deck and every past bronchitis question. The other
+  sets wait for Abi's word. Test: bite.js (`node bite.js xmas` for the Christmas look).
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
@@ -1432,7 +1437,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.
