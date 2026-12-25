@@ -1363,6 +1363,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   it elsewhere, an explanation, and an update log entry with `questions`. D240 (12 October 2026): secondary peritonitis,
   given in class during acute appendicitis, so it sits in that lecture and the quest; its answer B is word for word on the
   peritonitis slides, so `checked.json` labels it.
+- Missing pictures (25 December 2026, all four pages searched): C18 (cardio finals 2025–2026 Q18, "this ECG") got the strip Abi
+  sent (`img/s5-2526-cardio-finals-q18.webp`, atrial flutter, fits its key D; whether it's the exam's own strip isn't known).
+  Still without theirs: S173 and its follow-up S174 (a child's lesion, keyed impetigo), and in S3 A147 (orbit, unanswered) and
+  A148 (optic chiasm, answerable without). S3's S43 misses its case text. A picture goes in `stemImgs` ({src, w, h}) in `bank.json`.
 - Every question card has "Copy the question" in its foot (`reportHTML`, `copyQuestion`): the same text as a mistake
   report, with the answer only once it's shown.
 - The two 2026–2027 midterms (respiratory, 7 October; digestive surgery D241–D258, 14 October, `added` that day so never
