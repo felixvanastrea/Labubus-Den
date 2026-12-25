@@ -459,6 +459,9 @@ page = (tpl.replace('/*__CSS__*/', '\n' + css).replace('<!--__LABUBU__-->', symb
 # practice question lists built into the page for everyone (src/private/*.txt: scrambled JSON, decoded in the page)
 priv = {f[:-4]: open(data(os.path.join('private', f)), encoding='utf8').read().strip()
         for f in sorted(os.listdir(data('private'))) if f.endswith('.txt')} if os.path.isdir(data('private')) else {}
+# order.json: the lists whose order on the card isn't their id's (Pr Zaghba's, in her lecture order)
+_ord = json.load(open(data(os.path.join('private', 'order.json')))) if os.path.exists(data(os.path.join('private', 'order.json'))) else []
+priv = {k: priv[k] for k in sorted(priv, key=lambda k: (k in _ord, _ord.index(k) if k in _ord else 0, k))}
 assert page.count('/*__PRIV__*/{}') == 1
 page = page.replace('/*__PRIV__*/{}', json.dumps(priv))
 up = '../' * SEM['path'].count('/')

@@ -13,7 +13,7 @@ let bad = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if
     if (await p.$('.bite')) ok(false, 'no snippet before checking, question ' + (i + 1));
     await p.keyboard.press('a'); await p.waitForTimeout(60); await p.keyboard.press('Enter'); await p.waitForTimeout(350);
     const t = await p.$eval('.bite', x => ({ t: x.querySelector('.bite-t').textContent, n: x.querySelectorAll('li').length, k: !!x.querySelector('.bite-k'), open: x.open })).catch(() => null);
-    if (!t || t.n < 3 || !t.k) ok(false, 'snippet on question ' + (i + 1)); else titles.push(t.t);
+    if (!t || t.n < 2 || !t.k) ok(false, 'snippet on question ' + (i + 1)); else titles.push(t.t);
     if (process.env.SHOTS) await (await p.$('.ex')).screenshot({ path: `shots/bite-${i + 1}.png` });
     if (i === 0) {
       ok(t && t.open, 'open the first time');

@@ -399,7 +399,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   medical questions came back nearly the same (R52, R53, R57, R61, R63), 4 more reworked. Acute bronchitis wasn't in those finals.
   25 December 2026 (Abi doesn't want to start with endocrinology; Zaghba is the best professor to copy: same as last year, 28 of the
   50 questions of the 2025-2026 final, 26 of them two right out of four): `zaghba-2` sleep apnea, `zaghba-3` hypersensitivity
-  pneumonitis, `zaghba-4` pneumoconiosis, 15 each. Her other lectures wait for Abi's word on these.
+  pneumonitis, `zaghba-4` pneumoconiosis, 15 each. 
   Lecture snippets (Abi, 25 December 2026: "teach me snippets of the lecture while doing the mcqs", tried on acute bronchitis
   first): a private question can carry `b` = {t title, p short lines, k the line to keep}, shown as "From the lecture" under the
   corrections only once checked (`bite`, `.bite`), folded or open as last left (`den-bite`, this device). `zaghba-1` is now in the
@@ -410,8 +410,12 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   infection, `zaghba-8` bronchiectasis, 15 each with snippets, checked against the past questions of the lecture (a few old COPD ones, R144, R146, R196, go past her slides; sources `q_zcap`,
   `q_zco`, `q_ztb`, `q_zbx`). Drive's text of a PDF stops at 80 slides: the COPD deck has 85, its exacerbation treatment is on 81–84
   (download the PDF and check `pdfinfo` before trusting a deck's text); its GOLD tables are pictures. Her GOLD 2026 slides put group E
-  at 1 exacerbation, an older slide in the same deck at 2 or 1 in hospital. Next, on her word: snippets for `zaghba-3` and `zaghba-4`,
-  then sarcoidosis, asthma, nosocomial, fungal, TB treatment, ILD, acute TB; then viral, abscess, AIDS, TB disease. Test: bite.js (`node bite.js zaghba-2` for another list, `xmas` for the Christmas look).
+  at 1 exacerbation, an older slide in the same deck at 2 or 1 in hospital. Same night (Abi: "do the
+  rest"): snippets on `zaghba-3` and `zaghba-4` (new ids) and 11 more sets, so all 20 of her lectures are covered: 9 sarcoidosis, 10 asthma,
+  11 nosocomial, 12 fungal, 13 TB treatment, 14 viral, 15 lung abscess, 16 AIDS, 17 ILD, 18 TB disease (her 2025 deck, no 2026 one), 19 acute
+  TB. Nothing on Dr Bencheqroun's lectures (Abi). `src/private/order.json` gives the card's order (her lecture order). Slides against keys, said in the
+  snippets: R204 (salbutamol alone at step 1), R165 (4RH for caseous pneumonia), R116 ("always a reinfection"); her Covid slide's
+  chloroquine is marked as disproved. Test: bite.js (`node bite.js zaghba-2` for another list, `xmas` for the Christmas look).
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
