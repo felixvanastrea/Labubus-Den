@@ -631,6 +631,12 @@ details.case[open] .case-b { margin-top: 6px; }
 .verdict .v-sub b { color: var(--ink); font-weight: 600; }
 .verdict .spacer { flex: 1; }
 .verdict .btn { min-height: 38px; }
+/* Try again after a miss: filled in the verdict's own colour (Abi, 25 December 2026). !important: every look restyles .btn */
+.verdict .btn.again { min-height: 46px; padding: 0 1.3rem; font-weight: 600; background: var(--wrong) !important; border-color: var(--wrong) !important; color: var(--again-ink, #1a0f0a) !important; text-shadow: none; }
+.verdict.part .btn.again { background: var(--part) !important; border-color: var(--part) !important; color: #1a0f04 !important; }
+.verdict .btn.again:hover { filter: brightness(1.1); }
+:root:is([data-look="codex"], [data-look="klimt"], [data-look="venus"], [data-look="monet"], [data-look="aero"], [data-look="evil"], [data-look="xmas"]) { --again-ink: #fff; }
+@media (max-width: 480px) { .verdict .btn.again { flex: 1 0 100%; } }
 .verdict.right { border-color: var(--right); background: var(--right-wash); }
 .verdict.right .v-main { color: var(--right); }
 .verdict.wrong { border-color: var(--wrong); background: var(--wrong-wash); }
@@ -2830,8 +2836,10 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   border: 1px solid var(--hair-2); background: transparent; touch-action: manipulation; transition: background-color .2s var(--ease), border-color .2s var(--ease); }
 .fin-tag.todo { border-style: dashed; color: var(--ink-2); }
 .fin-tag.part { border-color: var(--half); background: linear-gradient(90deg, color-mix(in srgb, var(--half) 26%, transparent) var(--p), transparent var(--p)); }
-.fin-tag.done { border-color: var(--ink-2); background: var(--sel-wash, rgba(236, 227, 209, .08)); color: var(--ink-hi, var(--ink)); }
-.fin-tag.done::after { content: " ✦"; font-size: .7em; color: var(--ink-2); }
+/* a finished lecture is green in every look (Abi, 25 December 2026); not --right, which is gold or blue in some */
+.fin-tag.done { --dg: #6fd08f; border-color: var(--dg); background: color-mix(in srgb, var(--dg) 26%, transparent); color: var(--ink-hi, var(--ink)); }
+:root:is([data-look="codex"], [data-look="klimt"], [data-look="venus"], [data-look="monet"], [data-look="aero"]) .fin-tag.done { --dg: #2f7d46; color: var(--ink); }
+.fin-tag.done::after { content: " ✦"; font-size: .7em; color: var(--dg); }
 .fin-tag.none { border-style: dotted; color: var(--ink-3); font-style: italic; }
 .fin-tag.off { border-style: dotted; color: var(--ink-3); text-decoration: line-through; }
 .set-row.is-off .e-name { color: var(--ink-3); }

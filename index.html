@@ -772,6 +772,12 @@ details.case[open] .case-b { margin-top: 6px; }
 .verdict .v-sub b { color: var(--ink); font-weight: 600; }
 .verdict .spacer { flex: 1; }
 .verdict .btn { min-height: 38px; }
+/* Try again after a miss: filled in the verdict's own colour (Abi, 25 December 2026). !important: every look restyles .btn */
+.verdict .btn.again { min-height: 46px; padding: 0 1.3rem; font-weight: 600; background: var(--wrong) !important; border-color: var(--wrong) !important; color: var(--again-ink, #1a0f0a) !important; text-shadow: none; }
+.verdict.part .btn.again { background: var(--part) !important; border-color: var(--part) !important; color: #1a0f04 !important; }
+.verdict .btn.again:hover { filter: brightness(1.1); }
+:root:is([data-look="codex"], [data-look="klimt"], [data-look="venus"], [data-look="monet"], [data-look="aero"], [data-look="evil"], [data-look="xmas"]) { --again-ink: #fff; }
+@media (max-width: 480px) { .verdict .btn.again { flex: 1 0 100%; } }
 .verdict.right { border-color: var(--right); background: var(--right-wash); }
 .verdict.right .v-main { color: var(--right); }
 .verdict.wrong { border-color: var(--wrong); background: var(--wrong-wash); }
@@ -2971,8 +2977,10 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   border: 1px solid var(--hair-2); background: transparent; touch-action: manipulation; transition: background-color .2s var(--ease), border-color .2s var(--ease); }
 .fin-tag.todo { border-style: dashed; color: var(--ink-2); }
 .fin-tag.part { border-color: var(--half); background: linear-gradient(90deg, color-mix(in srgb, var(--half) 26%, transparent) var(--p), transparent var(--p)); }
-.fin-tag.done { border-color: var(--ink-2); background: var(--sel-wash, rgba(236, 227, 209, .08)); color: var(--ink-hi, var(--ink)); }
-.fin-tag.done::after { content: " ✦"; font-size: .7em; color: var(--ink-2); }
+/* a finished lecture is green in every look (Abi, 25 December 2026); not --right, which is gold or blue in some */
+.fin-tag.done { --dg: #6fd08f; border-color: var(--dg); background: color-mix(in srgb, var(--dg) 26%, transparent); color: var(--ink-hi, var(--ink)); }
+:root:is([data-look="codex"], [data-look="klimt"], [data-look="venus"], [data-look="monet"], [data-look="aero"]) .fin-tag.done { --dg: #2f7d46; color: var(--ink); }
+.fin-tag.done::after { content: " ✦"; font-size: .7em; color: var(--dg); }
 .fin-tag.none { border-style: dotted; color: var(--ink-3); font-style: italic; }
 .fin-tag.off { border-style: dotted; color: var(--ink-3); text-decoration: line-through; }
 .set-row.is-off .e-name { color: var(--ink-3); }
@@ -3156,6 +3164,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     return { tr: t => tr(t) || t, all };
   })();
   const ICON = {
+    redo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 3.5v5h5"/></svg>',
     bubble: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h12a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 16 13.5H9.5L6 16.5v-3H4A1.5 1.5 0 0 1 2.5 12V6A1.5 1.5 0 0 1 4 4.5z"/></svg>',
     lock: '<svg class="lk" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="1.6"/><path d="M7 9V6.6a3 3 0 0 1 6 0V9"/></svg>',
     check:'<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>',
@@ -4136,7 +4145,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '1bd1772f888c', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '566dc6bc4d3f', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -10647,7 +10656,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       const main = a.correct ? `${ICON.check} Correct` : (overlap ? `${ICON.cross} Partly right` : `${ICON.cross} Wrong`);
       verdict = `<div class="verdict ${a.correct ? 'right' : overlap ? 'wrong part' : 'wrong'}" id="verdict" tabindex="-1" role="status">
         <span class="v-main">${main}</span><span class="v-sub">${KEY_LONG[k]}: <b>${letters(q.answer)}</b></span><span class="spacer"></span>
-        <button class="btn quiet" type="button" data-act="again">Try again</button>${verdictNote(q, a)}${acct.classLine(q)}</div>`;
+        <button class="btn ${a.correct ? 'quiet' : 'again'}" type="button" data-act="again">${a.correct ? '' : ICON.redo}Try again</button>${verdictNote(q, a)}${acct.classLine(q)}</div>`;
     }
     acct.warm(q.topic);
     const ex = (checked || !hasKey) ? explainHTML(q) : '';

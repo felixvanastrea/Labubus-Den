@@ -74,6 +74,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Partly right is orange, not red (Abi, 6 December 2026): a checked practice answer that isn't fully right but ticked at
   least one right option gets `.verdict.wrong.part` and its strip square `.cell.wrong.part` (`partly` in `template.html`),
   coloured `--part` (orange; a darker orange on the light looks and parchment). It still counts as wrong everywhere else.
+- Try again after a wrong or partly right answer is a filled button in the verdict's colour with a redo icon, full width on
+  phones (`.btn.again`, Abi, 25 December 2026); after a right answer it stays the quiet text button. Test: again.js.
 - A theme switcher (gothic + the original "classic" answer-sheet look) was started and parked at Abi's request.
   The work is in `src/wip_themes/` if she asks for it again.
 
@@ -262,7 +264,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Progress counts each question once, as its lead (`lecLeads`, like the quest and lecture lists), and a copy answered
   anywhere counts for its lead (`grp`, `grpRes`: the copy checked last). No "solid" level (Abi): not started / started / done.
 - The map (`S.view = 'finals'`, `renderFinals`, only from the button): each module a plate, each lecture a tag (`.fin-tag`
-  todo dashed, part gold filled to its %, done with a star, none dotted for lectures without answers). A tag practises the
+  todo dashed, part gold filled to its %, done green with a star (Abi, 25 December 2026), none dotted for lectures without answers). A tag practises the
   lecture (`startLecture(id, 'finals')`; Back returns to the map); a module's name opens it.
 - Most asked (`mostAsked`, `practiseMostAsked`): every question asked in two or more exam sets (`repeats` `s` >= 2), one
   version each, the most asked first. On the recent card and on every module page, where it replaced "Repeated only".
@@ -1437,7 +1439,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.
