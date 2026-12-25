@@ -395,6 +395,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   or a useless test; no cases, few numbers. Repeats, 2025-2026 midterm (16): 2 back in that year's finals nearly as they were
   (R77 = R2, R81 = R28), 7 back in the 2026-2027 midterm. The mock is the better guide to the finals: 5 of its 13 different
   medical questions came back nearly the same (R52, R53, R57, R61, R63), 4 more reworked. Acute bronchitis wasn't in those finals.
+  25 December 2026 (Abi doesn't want to start with endocrinology; Zaghba is the best professor to copy: same as last year, 28 of the
+  50 questions of the 2025-2026 final, 26 of them two right out of four): `zaghba-2` sleep apnea, `zaghba-3` hypersensitivity
+  pneumonitis, `zaghba-4` pneumoconiosis, 15 each. Her other lectures wait for Abi's word on these.
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
