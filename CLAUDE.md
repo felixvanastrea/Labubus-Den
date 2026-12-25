@@ -405,7 +405,13 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   corrections only once checked (`bite`, `.bite`), folded or open as last left (`den-bite`, this device). `zaghba-1` is now in the
   lecture's order with new ids, and its 15 snippets together cover the whole deck and every past bronchitis question. Abi
   liked it (same evening): `zaghba-2` sleep apnea has them too (new ids; checked against her 2026 deck and R5, R52, R158, R208, R264).
-  Next, on her word: `zaghba-3`, `zaghba-4`, then pneumonia, COPD, TB infection, bronchiectasis. Test: bite.js (`node bite.js zaghba-2` for another list, `xmas` for the Christmas look).
+  Same night (Abi:
+  "now do the most asked"): `zaghba-5` community-acquired pneumonia, `zaghba-6` COPD (12) and cor pulmonale (3), `zaghba-7` TB
+  infection, `zaghba-8` bronchiectasis, 15 each with snippets, checked against the past questions of the lecture (a few old COPD ones, R144, R146, R196, go past her slides; sources `q_zcap`,
+  `q_zco`, `q_ztb`, `q_zbx`). Drive's text of a PDF stops at 80 slides: the COPD deck has 85, its exacerbation treatment is on 81–84
+  (download the PDF and check `pdfinfo` before trusting a deck's text); its GOLD tables are pictures. Her GOLD 2026 slides put group E
+  at 1 exacerbation, an older slide in the same deck at 2 or 1 in hospital. Next, on her word: snippets for `zaghba-3` and `zaghba-4`,
+  then sarcoidosis, asthma, nosocomial, fungal, TB treatment, ILD, acute TB; then viral, abscess, AIDS, TB disease. Test: bite.js (`node bite.js zaghba-2` for another list, `xmas` for the Christmas look).
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
