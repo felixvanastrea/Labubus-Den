@@ -416,6 +416,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   TB. Nothing on Dr Bencheqroun's lectures (Abi). `src/private/order.json` gives the card's order (her lecture order). Slides against keys, said in the
   snippets: R204 (salbutamol alone at step 1), R165 (4RH for caseous pneumonia), R116 ("always a reinfection"); her Covid slide's
   chloroquine is marked as disproved. Test: bite.js (`node bite.js zaghba-2` for another list, `xmas` for the Christmas look).
+  26 December 2026 (Abi, on asthma: "the explanations are lazy ... it doesn't teach me the lecture"): one-line snippets aren't
+  enough. A note must teach someone who hasn't read the lecture: 4 to 8 short paragraphs of plain sentences, each opening
+  on `**lead words**` (shown bold), saying why and not only what, every slide of the deck covered across the 15 (mechanism,
+  complications, differential, prevention too), then what past exams asked. Asthma is the model (`n_zas.py`, notes apart from the
+  questions, ids unchanged so her answers stay); the other 18 sets still have the old short ones. Caps: 8 paragraphs of 600.
 - The source is out of the repo, in the session's scratchpad (`hristov/q_*.py`, five options each with right ones starred;
   `pack.py` keeps 4, checks right/wrong option lengths and answer positions, shortens the why lines; `ship.py` scrambles).
   The hirsutism deck is 9 slides, the gynecomastia part a photo quiz: those questions lean on standard teaching where needed.
