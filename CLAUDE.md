@@ -301,7 +301,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `mostAsked` leaves those clusters out (endo 30 to 21, digestive 51 to 45). Abi didn't know of other changes: add a topic
   there if one comes up.
   20 December 2026, from the professors' lecture list Abi sent ("To do list", every 2026-2027 lecture by professor): Pr Hristov
-  also teaches hirsutism, hypogonadism and gynecomastia (`E-gonads`), Pr Taiymi hepatitis E (`D-hepatitis`, `c` D.hev) and
+  also teaches hirsutism, hypogonadism and gynecomastia (`E-gonads`), Pr Taiymi hepatitis E (`D-hep-e`) and
   proctology (`D-procto`, `c` D.anal); `any: true` flags a question carrying any of the listed concepts (113 tagged). New
   lecture rows with no deck yet: Viral hepatitis B (Pr Khannoussi), Viral hepatitis E (Pr Taiymi), Treatment of heart failure
   (Pr Nazzi), Chronic coronary syndrome (Pr Benouna, `C-ccs`). Dr Marchegiani on the site is the list's "Giovani". Not in the
@@ -651,6 +651,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - The build prints every topic's size and fails on a question no topic takes: when new MCQs come in, check where
   they land and add a rule or a `q` entry. Questions were assigned by reading their stems against the lectures'
   outlines (October 2026), not by concept alone: keep that care.
+- 26 December 2026 (Abi: "seperate the hepatitis lectures"): the one Viral hepatitis topic is four, one per lecture: acute
+  hepatitis (`D-hepatitis`, its old id, so old links open), A and C (`D-hep-ac`, one deck), B (`D-hep-b`), E (`D-hep-e`, Pr
+  Taiymi). Acute hepatitis has under 3 questions on its own: her choice wins over the sharing rule above.
 - Some exam topics have no lecture in the folder: pleural effusion, pneumothorax, chest trauma, mediastinal tumours,
   chronic coronary syndrome, cardiac semiology (kept as topics, `note` in the file). Dr Bencheqroun's three thoracic
   surgery decks and the skin cancers .ppt couldn't be read (too big or old format); a PDF export from Abi would do.

@@ -1099,13 +1099,9 @@
    },
    {
     "id": "D-hepatitis",
-    "name": "Viral hepatitis",
+    "name": "Acute hepatitis",
     "take": [
-     "D.hepatitis",
-     "D.hav",
-     "D.hbv",
-     "D.hcv",
-     "D.hev"
+     "D.hepatitis"
     ],
     "lectures": [
      {
@@ -1113,18 +1109,46 @@
       "by": "Pr Bahlaoui",
       "file": "1qFQUAn8bZ1tu62xwvvo6Jr85SkwDsGby",
       "y": "2026-2027"
-     },
+     }
+    ]
+   },
+   {
+    "id": "D-hep-ac",
+    "name": "Viral hepatitis A and C",
+    "take": [
+     "D.hav",
+     "D.hcv"
+    ],
+    "lectures": [
      {
       "t": "Viral hepatitis A and C",
       "by": "Pr Bahlaoui",
       "file": "1UvOMI7zAosS0JclcqmkouB_NGgJzL74g",
       "y": "2026-2027"
-     },
+     }
+    ]
+   },
+   {
+    "id": "D-hep-b",
+    "name": "Viral hepatitis B",
+    "take": [
+     "D.hbv"
+    ],
+    "lectures": [
      {
       "t": "Viral hepatitis B",
       "by": "Pr Khannoussi",
       "note": "no deck in the 2026-2027 folder (only a Lancet review)"
-     },
+     }
+    ]
+   },
+   {
+    "id": "D-hep-e",
+    "name": "Viral hepatitis E",
+    "take": [
+     "D.hev"
+    ],
+    "lectures": [
      {
       "t": "Viral hepatitis E",
       "by": "Pr Taiymi",
@@ -2342,12 +2366,8 @@
     ],
     "any": true
    },
-   "D-hepatitis": {
-    "by": "Pr Taiymi",
-    "c": [
-     "D.hev"
-    ],
-    "any": true
+   "D-hep-e": {
+    "by": "Pr Taiymi"
    }
   }
  },
