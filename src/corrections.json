@@ -748,6 +748,14 @@
    "from": "ABCD",
    "to": "D",
    "why": "2RHZE/7RH: Pr Zaghba's 2026-2027 TB treatment deck, slide 16: 7RH only for neuro-meningeal and osteoarticular TB; pulmonary TB regardless of severity, extrapulmonary and miliary TB get 2RHZE/4RH. Reported and confirmed by Abi."
+  },
+  {
+   "q": "E149",
+   "confirmed": "2026-12-26",
+   "field": "answer",
+   "from": "A",
+   "to": "AB",
+   "why": "Monogenic obesity: Pr Hristov's 2026-2027 obesity deck, slide 31 (monogenic / polygenic table, a picture): \"No environmental influence\" under Monogenic. Reported by Abi."
   }
  ]
 }

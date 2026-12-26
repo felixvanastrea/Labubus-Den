@@ -6509,9 +6509,9 @@
   },
   "E149": {
    "lecture": "endo-obesity",
-   "A": "Yes: monogenic obesity is severe and starts in early childhood.",
-   "B": "No: environment still plays a part, even if less than in common obesity.",
-   "C": "No: the environment weighs most in polygenic obesity, not here.",
+   "A": "Yes: one mutation with a large effect, so it is severe and starts in early childhood.",
+   "B": "Yes: the gene alone is enough to cause it, so the lecture's table says no environmental influence.",
+   "C": "No: that is polygenic obesity, where many small gene variants need the environment to act.",
    "D": "No: it is rare; polygenic obesity is the common form."
   },
   "E19": {
