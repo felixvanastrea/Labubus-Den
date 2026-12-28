@@ -867,6 +867,18 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Codex is now 15/20 or more on a lecture exam (`bestLectureExam`, from `S.examLog`); whoever had a lecture at Solid on
   its old diagnostic keeps it (`oldDiagSolid`, worked out from `S.clean` only when the themes are shown).
 
+## Parked idea: diagnostic mode (Abi, 28 December 2026: "keep that idea in mind will build it later")
+
+- Not built; wait for her go. Abi's idea: per module, random questions lecture by lecture, 1 minute each; a wrong or incomplete
+  answer shakes the card and restarts the question, saying only that it's wrong or missing something, never which option; a run
+  of right answers moves on to the next lecture. The aim is to find quickly what someone lacks. Gamified.
+- What Claude proposed (she hasn't confirmed the details): only the first try counts for the diagnosis; after 3 wrong tries show the answer
+  and move on; "Something's wrong" / "Something's missing"; the minute covers all tries, time out = missed; 2 questions per
+  lecture, both right first try = cleared, else up to 2 more; unseen questions first; lectures not on the final left out; the
+  module as a dark constellation, one star per lecture (gold cleared, flickering shaky, red weak); the end says "Start with
+  these 3 lectures" with buttons; saves its place; says when a lecture has too few questions to judge. One big button per
+  module: the old per-lecture diagnostic was removed because nobody used it. Digestive first, then every module.
+
 ## Accounts (Firebase)
 
 - Exam mode needs an account (Abi's choice, October 2026); practising questions, search, lectures
