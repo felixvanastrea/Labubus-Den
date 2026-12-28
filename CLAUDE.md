@@ -879,6 +879,19 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   these 3 lectures" with buttons; saves its place; says when a lecture has too few questions to judge. One big button per
   module: the old per-lecture diagnostic was removed because nobody used it. Digestive first, then every module.
 
+## To do: professor on each question, and each professor's repeat rate (Abi, 28 December 2026)
+
+- Not built; both on her to-do list with the diagnostic mode, after today's mock (28 December 2026) is in.
+- Tag each question with the professor who asked it. The exams don't name authors: go by the lecture and the year (who taught
+  that lecture that year), so the tag is "likely". `lectures.json` has this year's professor (`by`); last year's is only partly
+  in `was`, the rest is in its git history before 13 December 2026 (e.g. gastritis was Pr Bahlaoui, achalasia and digestive TB
+  Pr Khannoussi). Unknown for last year: hepatitis B and E, GI bleeding, malabsorption. Shared: stomach and esophageal cancer
+  (Pr Benammi and Pr Bouziane). Questions with no year ("Professor's questions", collected ones) stay untagged unless known.
+- Repeat rate per professor: of the questions they asked in one exam, how many came back in a later one (word for word or the same
+  idea, counted apart), midterm to final, mock to final and year to year. From `repeats.json`, checked by hand; always show the
+  counts next to the %, since most professors have few questions. Only questions the same professor could ask again count.
+- To ask her before building: does the class see the tags and rates, or only the Labubu account?
+
 ## Accounts (Firebase)
 
 - Exam mode needs an account (Abi's choice, October 2026); practising questions, search, lectures
