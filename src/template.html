@@ -6975,6 +6975,7 @@
       ${usage.here ? `<p>Anonymous stats: <button class="foot-btn" type="button" role="switch" aria-checked="${usage.on()}" aria-label="Anonymous stats" data-act="stats-toggle" title="Counts visits and which features get used, with no cookie, never names or answers">${usage.on() ? 'on' : 'off'}</button></p>` : ''}
       <p><button class="foot-btn" type="button" data-act="updates">Update log</button> · <button class="foot-btn" type="button" data-act="privacy">Privacy</button>${FB ? ` · ${askHTML('foot-btn', 'Ask the Labubu', false)}` : ''}</p>
       <p>Answers can contain mistakes. A study tool, not medical advice.</p>
+      ${MAIN_SEM ? '<p class="foot-thanks">Thank you to the Linas for their contribution to the Den.</p>' : ''}
       ${app_.slot('foot')}
       <p>Made by the Labubu</p>
     </footer>`;

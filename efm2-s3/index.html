@@ -545,6 +545,7 @@ a.semsw-o:hover, a.semsw-o:focus-visible { background: var(--plate-2); }
   font-style: italic; font-size: 1rem; color: var(--ink-3);
 }
 .foot p { margin: 0; }
+.foot .foot-thanks { margin-top: 14px; font-family: var(--f-display, inherit); font-style: italic; font-size: 1.25rem; color: var(--ink); }
 .empty { color: var(--ink-2); padding-block: 26px; }
 
 /* ---------- inner pages: frosted bar, page head, ledger ---------- */
@@ -4169,7 +4170,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '75c4a7998504', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '7fdb2a896e41', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -10025,6 +10026,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       ${usage.here ? `<p>Anonymous stats: <button class="foot-btn" type="button" role="switch" aria-checked="${usage.on()}" aria-label="Anonymous stats" data-act="stats-toggle" title="Counts visits and which features get used, with no cookie, never names or answers">${usage.on() ? 'on' : 'off'}</button></p>` : ''}
       <p><button class="foot-btn" type="button" data-act="updates">Update log</button> · <button class="foot-btn" type="button" data-act="privacy">Privacy</button>${FB ? ` · ${askHTML('foot-btn', 'Ask the Labubu', false)}` : ''}</p>
       <p>Answers can contain mistakes. A study tool, not medical advice.</p>
+      ${MAIN_SEM ? '<p class="foot-thanks">Thank you to the Linas for their contribution to the Den.</p>' : ''}
       ${app_.slot('foot')}
       <p>Made by the Labubu</p>
     </footer>`;

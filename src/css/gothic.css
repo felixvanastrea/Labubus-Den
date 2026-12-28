@@ -405,6 +405,7 @@ a.semsw-o:hover, a.semsw-o:focus-visible { background: var(--plate-2); }
   font-style: italic; font-size: 1rem; color: var(--ink-3);
 }
 .foot p { margin: 0; }
+.foot .foot-thanks { margin-top: 14px; font-family: var(--f-display, inherit); font-style: italic; font-size: 1.25rem; color: var(--ink); }
 .empty { color: var(--ink-2); padding-block: 26px; }
 
 /* ---------- inner pages: frosted bar, page head, ledger ---------- */

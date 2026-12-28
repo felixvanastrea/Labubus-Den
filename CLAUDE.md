@@ -76,6 +76,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   coloured `--part` (orange; a darker orange on the light looks and parchment). It still counts as wrong everywhere else.
 - Try again after a wrong or partly right answer is a filled button in the verdict's colour with a redo icon, full width on
   phones (`.btn.again`, Abi, 25 December 2026); after a right answer it stays the quiet text button. Test: again.js.
+- Credits (Abi, 28 December 2026): the last line of the footer thanks the Linas for their contribution (`.foot-thanks`, S5 only).
 - A theme switcher (gothic + the original "classic" answer-sheet look) was started and parked at Abi's request.
   The work is in `src/wip_themes/` if she asks for it again.
 
