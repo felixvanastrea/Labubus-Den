@@ -3880,7 +3880,7 @@
   },
   "S264": {
    "lecture": "derm-herpes",
-   "A": "No: VZV causes varicella and zona.",
+   "A": "No: VZV is in the same herpes virus family, but it causes varicella and zona. “Herpes” the disease is HSV-1 and HSV-2.",
    "B": "No: EBV causes infectious mononucleosis.",
    "C": "Yes: HSV-2, mostly genital herpes.",
    "D": "Yes: HSV-1, mostly orofacial herpes."
@@ -8752,7 +8752,7 @@
    "A": "Yes: the slide says it in these words. “Lymph node” here means the nerve ganglion (“ganglion” in French is both), so one dermatome: that’s the metameric part. Several dermatomes is the immunocompromised form.",
    "B": "Yes: mostly adults.",
    "C": "Yes: an acute posterior ganglion and root infection.",
-   "D": "Yes: reactivation of latent VZV."
+   "D": "Yes: reactivation of latent VZV. VZV isn't herpes simplex (HSV), but it is a herpes virus: the lecture lists it in the Herpesviridae family."
   },
   "S65": {
    "lecture": "derm-herpes",

@@ -653,7 +653,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   offers both), C64 C (the HTN deck puts encephalopathy under emergency only); their B lines now say why.
   24 December 2026, a report on S19 A (zona "limited to one lymph node (metameric characteristic)"): kept ABCD, the herpes deck
   2026-2027 has it word for word (a mistranslated "ganglion"; multi-metameric is its immunocompromised form); line A says so.
-  Same day, a report on D163 D (hepatitis A, 4 stages; the hepatitis A deck lists 3 clinical phases): kept D, Pr Bahlaoui's Acute
+  28 December 2026, a report on S19 D ("not a herpes virus", mixing it up with S4/S264, where herpes infections are HSV-1 and
+  HSV-2 only): kept ABCD, the deck lists VZV in the Herpesviridae group and zona as "reactivation of a latent VZV"; both lines say so.
+  24 December, a report on D163 D (hepatitis A, 4 stages; the hepatitis A deck lists 3 clinical phases): kept D, Pr Bahlaoui's Acute
   hepatitis deck 2026-2027 has "Four Phases" with incubation first, and A, B, C, E are all false; line D says so.
   25 December 2026, a report on S66 C (carbuncle "is deep, like furuncles"): kept CD (Abi's correction of 25 October), the 2026-2027
   bacterial infections deck has "Folliculitis, boils or carbuncles" under Superficial, follicular, and calls the furuncle a "deep
