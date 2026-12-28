@@ -764,6 +764,22 @@
    "from": "Aysuria.",
    "to": "Dysuria.",
    "why": "Typo in the digestive mock 2026-2027 (Q24). The hernia deck lists asthma, dysuria and constipation; past copies D31 and D153 print Dysuria. Abi asked for the best correction."
+  },
+  {
+   "q": "C117",
+   "confirmed": "2026-12-28",
+   "field": "answer",
+   "from": "CD",
+   "to": "BCD",
+   "why": "Complications of aortic stenosis: Pr Nazzi's 2026-2027 deck, section 14, lists \"Systemic cardiac embolism\" with arrhythmias and sudden death. A classmate's report, sent by Abi. C207 and C261 offer pulmonary embolism, still false."
+  },
+  {
+   "q": "C142",
+   "confirmed": "2026-12-28",
+   "field": "answer",
+   "from": "CD",
+   "to": "BCD",
+   "why": "Complications of aortic stenosis: Pr Nazzi's 2026-2027 deck, section 14, lists \"Systemic cardiac embolism\" with arrhythmias and sudden death. A classmate's report, sent by Abi. C207 and C261 offer pulmonary embolism, still false."
   }
  ]
 }

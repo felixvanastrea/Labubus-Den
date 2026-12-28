@@ -12,6 +12,19 @@
   ]
  },
  {
+  "id": "2026-12-28-corrections",
+  "date": "2026-12-28",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "C117",
+   "C142"
+  ],
+  "items": [
+   "Cardiology: embolism is a complication of aortic stenosis too (systemic embolism)."
+  ]
+ },
+ {
   "id": "2026-12-26-corrections",
   "date": "2026-12-26",
   "title": "Corrected questions",

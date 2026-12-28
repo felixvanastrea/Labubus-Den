@@ -376,6 +376,20 @@
   }
  },
  "questions": {
+  "C117": {
+   "lecture": "card-as",
+   "A": "No: a dissection isn't on the lecture's list of complications.",
+   "B": "Yes: systemic embolism is on the list: bits of the calcified valve can break off into the arteries. Pulmonary embolism isn't, it comes from the veins.",
+   "C": "Yes: the feared complication of severe aortic stenosis.",
+   "D": "Yes: the thickened left ventricle is prone to arrhythmias."
+  },
+  "C142": {
+   "lecture": "card-as",
+   "A": "No: a dissection isn't on the lecture's list of complications.",
+   "B": "Yes: systemic embolism is on the list: bits of the calcified valve can break off into the arteries. Pulmonary embolism isn't, it comes from the veins.",
+   "C": "Yes: the feared complication of severe aortic stenosis.",
+   "D": "Yes: the thickened left ventricle is prone to arrhythmias."
+  },
   "D274": {
    "lecture": "gi-ptb",
    "A": "No: that's spread from the lymph nodes.",
