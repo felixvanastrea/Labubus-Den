@@ -344,7 +344,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   placed by `lectures.json` `q` entries, joined to their older copies in `repeats.json`. Pushed after its time was over.
   By lecture: Q1-4 Pr Taiymi (one answer), Q5-8 Pr Bahlaoui, Q9-13 Pr Khannoussi, Q14-25 surgery (two answers each).
   Least sure: Q22 CD (hydatid cyst: "Chemotherapy" not counted, albendazole being its own option; the older copy D160 counts it),
-  Q11 A ("mandatory" is the slides' word). Q24 C is printed "Aysuria" (dysuria): left as printed until Abi says.
+  Q11 A ("mandatory" is the slides' word). Q24 C was printed "Aysuria": fixed to
+  Dysuria (`corrections.json`, 28 December, Abi asked). Q22 rechecked the same day: the hydatid deck never says chemotherapy.
 
 ## Must-know lists (Abi, 10 November 2026)
 
