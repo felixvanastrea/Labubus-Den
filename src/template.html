@@ -6706,6 +6706,20 @@
       </div>
     </section>`;
   }
+  // recent mocks (Abi, 28 December 2026): a small strip at the top, one tile per finals module in exam order; a module whose
+  // mock isn't in yet is locked. Which set belongs to which module: quests.json "mocks"
+  const MOCKS = BANK.mocks && FIN ? BANK.mocks : null;
+  function mocksHTML() {
+    if (!MOCKS || !finOn()) return '';
+    const tiles = finExams().map(e => {
+      const name = esc(finShort(TOPIC.get(e.m)).replace(/ in Medicine$/, '')), set = MOCKS.sets[e.m];
+      if (!set || !SRC.has(set)) return `<li class="mock is-locked"><span class="mock-go"><span class="mock-n">${name}</span><span class="mock-m">${LOCK}<span>Not in yet</span></span></span></li>`;
+      const st = stats(questionsFor('all', e.m, set)), ans = st.right + st.wrong, best = bestMark(scopeKey({ kind: 'set', id: set }));
+      const meta = best !== null ? `Best mark ${fmtPts(best)}/20` : ans ? `${fmtN(ans)} of ${fmtN(st.keyed)} done` : `${fmtN(st.keyed)} questions`;
+      return `<li class="mock"><button type="button" class="mock-go" data-mock="${esc(e.m)}" title="Practise this mock"><span class="mock-n">${name}</span><span class="mock-m">${meta}</span></button><button type="button" class="mock-x" data-exam-set="${esc(set)}" title="Take it as a timed exam" aria-label="${name} mock as a timed exam">${ICON.hourglass}</button></li>`;
+    }).join('');
+    return `<section class="mocks wrap" id="mocks" aria-labelledby="mocks-h"><h2 class="mocks-h" id="mocks-h">${esc(MOCKS.title)} <span>${esc(MOCKS.session)}</span></h2><ul class="mocks-l">${tiles}</ul></section>`;
+  }
   // the module worked on last (or, before any, the first exam's), with what to do next; on an exam's day, that module
   function recentHTML() {
     if (!finOn()) return '';
@@ -6855,6 +6869,7 @@
         </div>${lookNow() === 'codex' ? codexStripHTML() : ''}${lookNow() === 'xmas' ? xmas.treeHTML() : ''}
       </header>${lookNow() === 'blood' ? bloodLandHTML() : lookNow() === 'klimt' ? meadowHTML() : lookNow() === 'venus' ? seaHTML() : ''}
       ${focus ? '' : aboutHTML}
+      ${mocksHTML()}
       ${spotlightHTML()}
       ${recentHTML()}
       ${finalsHTML()}
@@ -9709,6 +9724,7 @@
     if (t.dataset.lec) { startLecture(t.dataset.lec); return; }
     if (t.dataset.finLec) { startLecture(t.dataset.finLec, 'finals'); return; }
     if (t.dataset.weakLec) { usage.track('weakest_opened'); S.type = 'all'; startLecture(t.dataset.weakLec, S.view === 'home' ? 'home' : undefined); return; }
+    if (t.dataset.mock) { usage.track('mock_opened', { module: t.dataset.mock }); S.topicId = t.dataset.mock; startSession(t.dataset.mock, MOCKS.sets[t.dataset.mock]); return; }
     if (t.dataset.finMod) { if (TOPIC.has(t.dataset.finMod)) openTopic(t.dataset.finMod); return; }
     if (t.dataset.sure !== undefined) { setSure(t.dataset.sure === '1'); return; }
     if (t.dataset.by) {

@@ -2960,6 +2960,28 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
 .cheat-end { margin: 2em 0 1em; }
 @media (max-width: 700px) { .cs-table table { min-width: 640px; } .cs-table:has(th:nth-child(3):last-child) table, .cs-table:has(th:nth-child(2):last-child) table { min-width: 0; } }
 
+/* recent mocks (28 December 2026): a small strip of tiles, the ones not in yet locked */
+.mocks { margin-top: 8px; margin-bottom: 22px; position: relative; z-index: 2; }
+.mocks-h { margin: 0 0 10px; font-family: var(--f-display, inherit); font-style: italic; font-weight: 400; font-size: 1.35rem; color: var(--ink); }
+.mocks-h span { font-size: .75em; color: var(--ink-2); }
+.mocks-l { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+.mock { display: flex; align-items: stretch; min-width: 0; border: 1px solid var(--hair-2, var(--hair)); background: var(--plate); color: var(--ink); }
+.mock-go { all: unset; box-sizing: border-box; flex: 1; min-width: 0; min-height: 60px; padding: 9px 11px; display: flex; flex-direction: column; justify-content: center; gap: 3px; }
+button.mock-go { cursor: pointer; }
+.mock-n { font-size: 1rem; line-height: 1.2; overflow-wrap: break-word; }
+.mock-m { display: flex; align-items: center; gap: 5px; font-size: .85rem; line-height: 1.2; color: var(--ink-2); }
+.mock-m .lk { width: 13px; height: 13px; flex: none; }
+.mock-x { all: unset; box-sizing: border-box; width: 40px; display: grid; place-items: center; cursor: pointer; color: var(--ink-2); border-left: 1px solid var(--hair); }
+.mock-x svg { width: 17px; height: 17px; }
+button.mock-go:hover, .mock-x:hover { background: var(--plate-2); color: var(--ink); }
+.mock button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+:root[data-look="aero"] .mock:not(.is-locked) { background: rgba(255, 255, 255, .2); border-color: rgba(255, 255, 255, .7); }
+:root[data-look="aero"] .mock button:hover { background: rgba(255, 255, 255, .18); }
+.mock.is-locked { border-style: dashed; background: none; }
+.mock.is-locked .mock-n { color: var(--ink-2); }
+@media (max-width: 1000px) { .mocks-l { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .mocks-l { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* the finals (12 December 2026): the finals card, the module worked on last, the map */
 .fin-mod .e-name { font-size: 1.2rem; }
 .fin-mod.is-sat, .fin-map-mod.is-sat { opacity: .5; }
@@ -4147,7 +4169,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'd5d4d48b46e0', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'ec1802a15327', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9734,6 +9756,20 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       </div>
     </section>`;
   }
+  // recent mocks (Abi, 28 December 2026): a small strip at the top, one tile per finals module in exam order; a module whose
+  // mock isn't in yet is locked. Which set belongs to which module: quests.json "mocks"
+  const MOCKS = BANK.mocks && FIN ? BANK.mocks : null;
+  function mocksHTML() {
+    if (!MOCKS || !finOn()) return '';
+    const tiles = finExams().map(e => {
+      const name = esc(finShort(TOPIC.get(e.m)).replace(/ in Medicine$/, '')), set = MOCKS.sets[e.m];
+      if (!set || !SRC.has(set)) return `<li class="mock is-locked"><span class="mock-go"><span class="mock-n">${name}</span><span class="mock-m">${LOCK}<span>Not in yet</span></span></span></li>`;
+      const st = stats(questionsFor('all', e.m, set)), ans = st.right + st.wrong, best = bestMark(scopeKey({ kind: 'set', id: set }));
+      const meta = best !== null ? `Best mark ${fmtPts(best)}/20` : ans ? `${fmtN(ans)} of ${fmtN(st.keyed)} done` : `${fmtN(st.keyed)} questions`;
+      return `<li class="mock"><button type="button" class="mock-go" data-mock="${esc(e.m)}" title="Practise this mock"><span class="mock-n">${name}</span><span class="mock-m">${meta}</span></button><button type="button" class="mock-x" data-exam-set="${esc(set)}" title="Take it as a timed exam" aria-label="${name} mock as a timed exam">${ICON.hourglass}</button></li>`;
+    }).join('');
+    return `<section class="mocks wrap" id="mocks" aria-labelledby="mocks-h"><h2 class="mocks-h" id="mocks-h">${esc(MOCKS.title)} <span>${esc(MOCKS.session)}</span></h2><ul class="mocks-l">${tiles}</ul></section>`;
+  }
   // the module worked on last (or, before any, the first exam's), with what to do next; on an exam's day, that module
   function recentHTML() {
     if (!finOn()) return '';
@@ -9883,6 +9919,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
         </div>${lookNow() === 'codex' ? codexStripHTML() : ''}${lookNow() === 'xmas' ? xmas.treeHTML() : ''}
       </header>${lookNow() === 'blood' ? bloodLandHTML() : lookNow() === 'klimt' ? meadowHTML() : lookNow() === 'venus' ? seaHTML() : ''}
       ${focus ? '' : aboutHTML}
+      ${mocksHTML()}
       ${spotlightHTML()}
       ${recentHTML()}
       ${finalsHTML()}
@@ -12737,6 +12774,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (t.dataset.lec) { startLecture(t.dataset.lec); return; }
     if (t.dataset.finLec) { startLecture(t.dataset.finLec, 'finals'); return; }
     if (t.dataset.weakLec) { usage.track('weakest_opened'); S.type = 'all'; startLecture(t.dataset.weakLec, S.view === 'home' ? 'home' : undefined); return; }
+    if (t.dataset.mock) { usage.track('mock_opened', { module: t.dataset.mock }); S.topicId = t.dataset.mock; startSession(t.dataset.mock, MOCKS.sets[t.dataset.mock]); return; }
     if (t.dataset.finMod) { if (TOPIC.has(t.dataset.finMod)) openTopic(t.dataset.finMod); return; }
     if (t.dataset.sure !== undefined) { setSure(t.dataset.sure === '1'); return; }
     if (t.dataset.by) {

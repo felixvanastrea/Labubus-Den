@@ -332,6 +332,20 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   digestive surgery. Cardiology (arrhythmias, cardiomyopathies, congenital heart disease: 29 questions) waits for Abi: the
   message has no sender or date and says "partiels". To undo one, delete its line. Test: offfinal.js.
 
+## Recent mocks (Abi, 28 December 2026)
+
+- A small strip at the top of the homepage (`mocksHTML`, before the spotlight and the recent card, until the last exam; S5 only): one
+  tile per finals module in exam order, open (tap = practise, hourglass = exam mode; shows the best mark or progress) or locked
+  ("Not in yet"). `mocks.sets` in `quests.json` maps module id to set id: add the module's line there when its mock comes in.
+  Tokens outside a `.plate` are the page's, so check a new tile style in Frutiger aero (white ink). Test: mocks.js.
+- Digestive mock 2026-2027 (D274-D298, set `s5-2627-digestive-system-disease-mock-digestive-system-disease-2026-2027`, `added`
+  2026-12-28, the day it was sat): 25 questions from the page Abi pasted (her name left out), no answers marked, `key: "official"` as
+  every 2026-2027 exam, answered from this year's decks (Bouziane's older ones; hepatitis B from standard teaching), explained,
+  placed by `lectures.json` `q` entries, joined to their older copies in `repeats.json`. Pushed after its time was over.
+  By lecture: Q1-4 Pr Taiymi (one answer), Q5-8 Pr Bahlaoui, Q9-13 Pr Khannoussi, Q14-25 surgery (two answers each).
+  Least sure: Q22 CD (hydatid cyst: "Chemotherapy" not counted, albendazole being its own option; the older copy D160 counts it),
+  Q11 A ("mandatory" is the slides' word). Q24 C is printed "Aysuria" (dysuria): left as printed until Abi says.
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.
@@ -1485,7 +1499,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

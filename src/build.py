@@ -393,6 +393,15 @@ if fin:
     bank['finals'] = dict(fin, exams=sorted(fin['exams'], key=lambda e: e['d']))
     print('finals', ', '.join(f"{e['m']} {e['d']}" for e in bank['finals']['exams']))
 
+# recent mocks (quests.json "mocks", Abi, 28 December 2026): one small tile per finals module; a module with no set yet is locked
+mk = quests.get('mocks')
+if mk:
+    srcs = {s['id']: s for s in bank['sources']}
+    for m_, set_ in mk['sets'].items():
+        assert set_ in srcs and srcs[set_]['topic'] == m_, f"mocks: {set_} is not a set of {m_}"
+    bank['mocks'] = mk
+    print('mocks', len(mk['sets']), 'open')
+
 # the update log (updates.json, newest first): what changed and when. An entry that brought questions names
 # its exam sets ("sets": set ids, or "types": exam types) and/or single questions ("questions": short ids);
 # the build stores the set ids, any single question ids, and the question count. "kind" relabels an entry

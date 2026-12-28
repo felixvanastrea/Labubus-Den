@@ -349,9 +349,208 @@
   "gi-ptb": {
    "title": "Peritoneal tuberculosis (Pr Taiymi)",
    "added": "2026-12-17"
+  },
+  "dig-procto": {
+   "title": "Proctology: hemorrhoids, anal fissure, suppurations (Pr Taiymi)",
+   "added": "2026-12-28"
+  },
+  "dig-cirrhosis": {
+   "title": "Cirrhosis and portal hypertension (Pr Bahlaoui)",
+   "added": "2026-12-28"
+  },
+  "dig-parasites": {
+   "title": "Digestive parasitosis (Pr Bahlaoui)",
+   "added": "2026-12-28"
+  },
+  "dig-hepb": {
+   "title": "Viral hepatitis B",
+   "added": "2026-12-28"
+  },
+  "dig-celiac": {
+   "title": "Celiac disease (Pr Khannoussi)",
+   "added": "2026-12-28"
+  },
+  "dig-biliary": {
+   "title": "Biliary lithiasis (Pr Bouziane)",
+   "added": "2026-12-28"
   }
  },
  "questions": {
+  "D274": {
+   "lecture": "gi-ptb",
+   "A": "No: that's spread from the lymph nodes.",
+   "B": "No: direct extension (contiguity) comes from a neighbouring organ, such as the genital tract in women.",
+   "C": "Yes: bacilli carried in the bloodstream. It's the most frequent route.",
+   "D": "No: that's from outside, by drinking contaminated raw milk."
+  },
+  "D275": {
+   "lecture": "gi-ptb",
+   "A": "No: cardiac ascites comes from portal hypertension, so the SAAG is 1.1 g/dL or more.",
+   "B": "No: the SAAG is low there too, but the fluid is poor in protein (under 25 g/L).",
+   "C": "Yes: a SAAG under 1.1, protein over 25 g/L and mostly lymphocytes, in a young woman with fever and weight loss.",
+   "D": "No: cirrhosis gives a SAAG of 1.1 or more, usually with little protein."
+  },
+  "D276": {
+   "lecture": "gi-gastritis",
+   "A": "No: endoscopy is normal in about half the cases, so it never rules gastritis out.",
+   "B": "Yes: biopsies are systematic even when the mucosa looks normal, since histology is the gold standard.",
+   "C": "No: a CT scan doesn't show gastritis.",
+   "D": "No: gastrin helps in autoimmune gastritis, never as the only test."
+  },
+  "D277": {
+   "lecture": "dig-procto",
+   "A": "No: painless bleeding points to internal hemorrhoids.",
+   "B": "No: fever suggests an abscess, not a fissure.",
+   "C": "No: a fissure is an ulcer, and it hurts.",
+   "D": "Yes: tearing or burning pain on passing stool, lasting minutes to hours afterwards."
+  },
+  "D278": {
+   "lecture": "dig-cirrhosis",
+   "A": "Yes: regenerative nodules (micro under 3 mm, macro over 3 mm) are part of the definition.",
+   "B": "No: the normal lobular architecture is lost.",
+   "C": "Yes: diffuse fibrosis that distorts the hepatic lobule.",
+   "D": "No: cirrhosis is diffuse and defined as irreversible."
+  },
+  "D279": {
+   "lecture": "dig-cirrhosis",
+   "A": "Yes: an endocrine sign of liver failure, with less body hair and amenorrhea.",
+   "B": "Yes: a skin sign of liver failure, with palmar erythema and white nails.",
+   "C": "No: collateral veins are a sign of portal hypertension.",
+   "D": "No: a big spleen is a sign of portal hypertension."
+  },
+  "D280": {
+   "lecture": "dig-parasites",
+   "A": "No: the adult worm lives in the cecum, but the female goes to the skin around the anus to lay her eggs.",
+   "B": "Yes: the female lays her eggs there at night, which causes the itching.",
+   "C": "No: proglottids (rings) in underwear are taeniasis.",
+   "D": "Yes: in the morning, before washing, or the eggs are gone."
+  },
+  "D281": {
+   "lecture": "gi-hepatitis",
+   "A": "No: cholestasis can come with any hepatitis, it doesn't define the fulminant form.",
+   "B": "Yes: rapid liver failure shows as encephalopathy.",
+   "C": "Yes: the liver stops making clotting factors, so the PT drops under 50%.",
+   "D": "No: a large liver isn't a severity criterion."
+  },
+  "D282": {
+   "lecture": "dig-hepb",
+   "A": "Yes: fibrosis is assessed without a needle first (elastography or blood scores).",
+   "B": "No: a biopsy is kept for doubtful cases, never the first test.",
+   "C": "Yes: the viral load tells how active the infection is and helps decide on treatment.",
+   "D": "No: family contacts are tested first, then vaccinated if they aren't immune."
+  },
+  "D283": {
+   "lecture": "gi-pancreatitis",
+   "A": "Yes: 25,000 units with each meal, and with snacks too.",
+   "B": "Yes: that's the slides' cut-off, along with steatorrhea over 7 g a day.",
+   "C": "No: PRSS1 multiplies the risk of pancreatic cancer by about 50.",
+   "D": "No: ERCP is only for treatment, not for diagnosis. Imaging starts with ultrasound, CT and MRCP."
+  },
+  "D284": {
+   "lecture": "dig-celiac",
+   "A": "Yes: the slides make duodenal and bulb biopsies mandatory, to show villous atrophy.",
+   "B": "No: about 30% of people carry DQ2 or DQ8 and only 1 to 3% get the disease. A negative result is the useful one: it makes it very unlikely.",
+   "C": "Yes: gluten-free for life.",
+   "D": "No: the mucosa can look normal, which is why biopsies are taken anyway."
+  },
+  "D285": {
+   "lecture": "gi-ulcer",
+   "A": "Yes: a bleeding ulcer is an emergency: admission, IV line, volume, and omeprazole 80 mg then 8 mg/h.",
+   "B": "Yes: endoscopy makes the diagnosis and stops the bleeding, guided by the Forrest classification.",
+   "C": "No: stop the NSAID, and discuss the antiplatelet with the cardiologist.",
+   "D": "No: stable or not, a bleeding ulcer is admitted."
+  },
+  "D286": {
+   "lecture": "gi-gerd",
+   "A": "Yes: alarm symptoms mean endoscopy with biopsies.",
+   "B": "No: a higher dose would only delay finding a cancer.",
+   "C": "No: pH monitoring proves reflux, it doesn't look for a cancer or a stricture.",
+   "D": "Yes: dysphagia and weight loss are alarm symptoms, and years of reflux can lead to Barrett's, adenocarcinoma or a stricture."
+  },
+  "D287": {
+   "lecture": "acute-appendicitis",
+   "A": "No: potassium doesn't help the diagnosis.",
+   "B": "Yes: white cells over 10,000/mm³, mostly neutrophils.",
+   "C": "No: prothrombin is at most part of the pre-anesthetic workup.",
+   "D": "Yes: CRP is raised and backs up the clinical diagnosis."
+  },
+  "D288": {
+   "lecture": "acute-appendicitis",
+   "A": "No: the fever is mild, 37.8 to 38.5°C.",
+   "B": "Yes: pain and guarding at McBurney's point.",
+   "C": "No: the general condition is often preserved.",
+   "D": "Yes: pain when the right hip is extended."
+  },
+  "D289": {
+   "lecture": "stomach-cancer",
+   "A": "No: vitamin levels don't decide the plan.",
+   "B": "Yes: the plan is decided by a multidisciplinary panel, curative or palliative.",
+   "C": "Yes: the stage (TNM) decides between endoscopy, surgery and chemotherapy.",
+   "D": "No: the diagnosis is made by gastroscopy with biopsies."
+  },
+  "D290": {
+   "lecture": "stomach-cancer",
+   "A": "Yes: the main modifiable risk factor.",
+   "B": "Yes: a non-modifiable risk factor.",
+   "C": "No: it's a diet high in salt that raises the risk.",
+   "D": "No: fiber, fruit and vegetables protect."
+  },
+  "D291": {
+   "lecture": "esophageal-cancer",
+   "A": "No: neck pain isn't one of the warning symptoms.",
+   "B": "No: headache isn't one either.",
+   "C": "Yes: solids then liquids, the leading symptom.",
+   "D": "Yes: pain on swallowing is one of the warning symptoms."
+  },
+  "D292": {
+   "lecture": "esophageal-cancer",
+   "A": "Yes: the stage (TNM) decides the treatment.",
+   "B": "Yes: every case goes to a multidisciplinary panel.",
+   "C": "No: a head CT isn't routine, only if signs point to the brain.",
+   "D": "No: it shows with progressive dysphagia and weight loss."
+  },
+  "D293": {
+   "lecture": "peritonitis",
+   "A": "No: the peritoneum does feel pain, and this isn't a route of infection anyway.",
+   "B": "No: ascites alone isn't a route in. It has to get infected.",
+   "C": "Yes: germs brought in from outside, by drains, surgery, trauma or dialysis.",
+   "D": "Yes: germs cross the bowel wall, as in an ischemic bowel or primary peritonitis."
+  },
+  "D294": {
+   "lecture": "hydatid-liver",
+   "A": "Yes: deworming dogs is one of the pillars of control programs.",
+   "B": "Yes: fewer stray dogs means fewer hosts spreading eggs.",
+   "C": "No: that's a way to catch it.",
+   "D": "No: home slaughter is a risk factor. Slaughter has to be controlled."
+  },
+  "D295": {
+   "lecture": "hydatid-liver",
+   "A": "No: the drug treatment is an antiparasitic, albendazole, given in its own option here. Anticancer chemotherapy has no place.",
+   "B": "No: radiotherapy has no place in a hydatid cyst.",
+   "C": "Yes: 10 to 20 mg/kg a day, for inoperable patients or multiple or disseminated cysts.",
+   "D": "Yes: surgery is the gold standard."
+  },
+  "D296": {
+   "lecture": "caustic-ingestion",
+   "A": "No: no lavage and no neutralizing, both are on the list of mistakes to avoid.",
+   "B": "No: a nasogastric tube is on the same list.",
+   "C": "Yes: keep the upper airway open and give oxygen.",
+   "D": "Yes: intubate for respiratory distress or a severe loss of consciousness, and only then."
+  },
+  "D297": {
+   "lecture": "groin-hernias",
+   "A": "No: constipation is the risk factor, because of the straining.",
+   "B": "No: high blood pressure doesn't raise abdominal pressure.",
+   "C": "Yes: this is dysuria, misspelt in the exam. Straining to urinate raises abdominal pressure.",
+   "D": "Yes: coughing raises abdominal pressure."
+  },
+  "D298": {
+   "lecture": "dig-biliary",
+   "A": "No: those are brown stones. Black ones come from too much unconjugated bilirubin, as in chronic hemolysis.",
+   "B": "Yes: cholesterol or mixed stones are about 80% of stones.",
+   "C": "No: it's a lack of bile salts, not an excess, that leaves cholesterol supersaturated.",
+   "D": "Yes: a gallbladder that doesn't empty gives the crystals time to form and grow."
+  },
   "R286": {
    "lecture": "thor-pleura",
    "A": "No: pleurodesis treats recurrent malignant effusions, not an unexplained one.",
