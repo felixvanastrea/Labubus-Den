@@ -332,6 +332,14 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   digestive surgery. Cardiology (arrhythmias, cardiomyopathies, congenital heart disease: 29 questions) waits for Abi: the
   message has no sender or date and says "partiels". To undo one, delete its line. Test: offfinal.js.
 
+## How many questions each part gets in the finals (Abi's Word table, 28 December 2026: "remember this")
+
+- 50 questions per module. The table has no title; read as the January 2027 finals (last year's were 50 too).
+  Digestive: GI pathology 25, digestive surgery 25. Cardiovascular: cardiology 35, cardiovascular surgery 15. Respiratory:
+  pulmonology 40, thoracic surgery 10. Dermatology: 50. Endocrinology: 25 + 25 (both rows just say "Endocrinology"; maybe one per
+  professor, Pr El Aziz and Pr Hristov, not confirmed). Communication: interpersonal 25, AI and digital health 25. Clinical
+  internship: none. Use it to weigh study advice; the site's mock finals draw at random and don't follow it (not asked for yet).
+
 ## Recent mocks (Abi, 28 December 2026)
 
 - A small strip at the top of the homepage (`mocksHTML`, before the spotlight and the recent card, until the last exam; S5 only): one
