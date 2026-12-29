@@ -2718,6 +2718,19 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 html.xm-lock, html.xm-lock body { overflow: hidden; overscroll-behavior: none; }
 html.xm-lock .xm-amb { visibility: hidden; }
 /* the ambience: fireplace, sleigh bells or off */
+/* the aurora's switch: beside the ambience button on a computer, under the question on a phone */
+.xm-aub { display: none; }
+:root[data-look="xmas"].xm-answering .xm-aub { position: fixed; z-index: 55; left: calc(max(16px, env(safe-area-inset-left, 0px)) + 54px); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
+  min-height: 40px; padding: 0 14px; border: 1px solid var(--hair-2); background: rgba(14, 14, 17, .86); color: var(--ink-2); font: 400 .85rem/1 var(--f-read); cursor: pointer; }
+:root[data-look="xmas"].xm-answering .xm-aub:hover { color: #fff; border-color: rgba(240, 240, 244, .7); }
+.xm-aub[aria-pressed="true"] { box-shadow: inset 3px 0 0 #8fd6bd; }
+.xm-aub[aria-pressed="true"] .xm-slash { display: none; }
+.xm-aub svg { width: 17px; height: 17px; flex: none; }
+@media (max-width: 1100px) { .xm-aub span { display: none; } }
+@media (max-width: 700px) {
+  :root[data-look="xmas"].xm-answering .xm-aub { position: relative; z-index: 3; left: auto; bottom: auto; display: flex; width: max-content; min-height: 44px; margin: 4px auto calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .xm-aub span { display: inline; }
+}
 .xm-amb { position: fixed; z-index: 55; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
   min-height: 40px; padding: 0 14px; border: 1px solid var(--hair, rgba(214, 214, 220, .16)); border-radius: 0; background: rgba(10, 10, 12, .8); color: var(--ink-2, #c2c0bc);
   font: inherit; font-size: .9rem; cursor: pointer; touch-action: manipulation; }

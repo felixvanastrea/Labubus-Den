@@ -1235,7 +1235,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   filter it has and the little dots ... i want the same"). The filter = never-black slate, indigo and plum in `AU_SKY`, warm brown by the gold,
   `.grain` at .12. A surge about every 67 s. 0.62x size, 30 frames a second (25 on
   phones), a smaller picture if the machine is late, one still frame with reduced motion, the old look with no WebGL. `window.__auroraT` /
-  `__auroraS` freeze time and surge. The look off: `git show` of this commit. Test: aurora.js.
+  `__auroraS` freeze time and surge. Off switch (Abi, same night): `.xm-aub`, bottom left beside the ambience button (under the question on phones), `efm3-aurora` = off on this device; PostHog `aurora_switched`. Test: aurora.js.
 - `src/tests/review_looks.js [blood|codex|klimt|venus|monet|aero|evil]` takes screenshots of each theme (home, cards, a module, a wrong answer,
   a phone) for a design review.
 - Each look's disc is painted once (`discURL`, `discPaint`); `LOOK_NIGHT` lists the looks and their theme colour.

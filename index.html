@@ -2859,6 +2859,19 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 html.xm-lock, html.xm-lock body { overflow: hidden; overscroll-behavior: none; }
 html.xm-lock .xm-amb { visibility: hidden; }
 /* the ambience: fireplace, sleigh bells or off */
+/* the aurora's switch: beside the ambience button on a computer, under the question on a phone */
+.xm-aub { display: none; }
+:root[data-look="xmas"].xm-answering .xm-aub { position: fixed; z-index: 55; left: calc(max(16px, env(safe-area-inset-left, 0px)) + 54px); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
+  min-height: 40px; padding: 0 14px; border: 1px solid var(--hair-2); background: rgba(14, 14, 17, .86); color: var(--ink-2); font: 400 .85rem/1 var(--f-read); cursor: pointer; }
+:root[data-look="xmas"].xm-answering .xm-aub:hover { color: #fff; border-color: rgba(240, 240, 244, .7); }
+.xm-aub[aria-pressed="true"] { box-shadow: inset 3px 0 0 #8fd6bd; }
+.xm-aub[aria-pressed="true"] .xm-slash { display: none; }
+.xm-aub svg { width: 17px; height: 17px; flex: none; }
+@media (max-width: 1100px) { .xm-aub span { display: none; } }
+@media (max-width: 700px) {
+  :root[data-look="xmas"].xm-answering .xm-aub { position: relative; z-index: 3; left: auto; bottom: auto; display: flex; width: max-content; min-height: 44px; margin: 4px auto calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .xm-aub span { display: inline; }
+}
 .xm-amb { position: fixed; z-index: 55; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: inline-flex; align-items: center; gap: 8px;
   min-height: 40px; padding: 0 14px; border: 1px solid var(--hair, rgba(214, 214, 220, .16)); border-radius: 0; background: rgba(10, 10, 12, .8); color: var(--ink-2, #c2c0bc);
   font: inherit; font-size: .9rem; cursor: pointer; touch-action: manipulation; }
@@ -3150,6 +3163,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
 <canvas class="xm-air" aria-hidden="true"></canvas>
 <div id="app"></div>
 <div class="xm-drifts" aria-hidden="true"></div>
+<button class="xm-aub" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 17c3-4 5 1 9-3s5-1 9-4"/><path d="M5 12V6M9 12V4M13 10V3M17 9V5"/><path class="xm-slash" d="M4 21 20 3"/></svg><span></span></button>
 <button class="xm-amb" type="button" data-state="off" aria-label="Ambience"><svg class="xm-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg><svg class="xm-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg><span>Ambience</span></button>
 <div class="grain" aria-hidden="true"></div>
 
@@ -4234,7 +4248,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '40e9046f0071', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'adbddf72f102', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4982,6 +4996,13 @@ void main(){
         return gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
       }
       // a surge every minute or so: up in a few seconds, down slowly
+      const AU_KEY = 'efm3-aurora'; let offHere = false;
+      const wanted = () => { try { return !offHere && localStorage.getItem(AU_KEY) !== 'off'; } catch (e) { return !offHere; } };
+      function paintBtn() {
+        const b = document.querySelector('.xm-aub'); if (!b) return; const o = wanted();
+        b.setAttribute('aria-pressed', String(o)); b.title = o ? 'Turn the aurora off' : 'Turn the aurora on'; b.setAttribute('aria-label', 'Aurora');
+        b.querySelector('span').textContent = o ? 'Aurora on' : 'Aurora off';
+      }
       const surgeAt = t => { const c = (t + 22) % 67, u = c / 5, d = (c - 5) / 16; return c < 5 ? u * u * (3 - 2 * u) : c < 21 ? Math.pow(1 - d, 1.6) : 0; };
       function draw(now) {
         const w = cv.clientWidth || window.innerWidth, h = cv.clientHeight || window.innerHeight, k = (LITE ? .8 : .62) * q;
@@ -5017,20 +5038,26 @@ void main(){
       const back = () => { try { if (cv && setup()) go(); } catch (e) { dead = true; } };
       function go() { if (cv && gl && !dead && live && !raf2 && !document.hidden) raf2 = requestAnimationFrame(tick); }
       return {
+        // the button at the bottom (Abi, 29 December 2026: "make it so you can disable it"): kept on this device
+        toggle() {
+          const n = !wanted(); try { localStorage.setItem(AU_KEY, n ? 'on' : 'off'); } catch (e) { offHere = !n; }
+          sfx.play('toggle'); usage.track('aurora_switched', { to: n ? 'on' : 'off' }); this.sync();
+        },
         // on only while a question is on screen (Abi: "only appear in the answering mcqs screen"): practice, a running
         // exam, the diagnostic. Everywhere else it's faded out and nothing is drawn
         sync() {
-          const v = S.view, want = on && (v === 'quiz' || (v === 'exam' && examScreen() === 'run') || (v === 'scan' && !S.dxEnd));
+          const v = S.view, here = on && !dead && (v === 'quiz' || (v === 'exam' && examScreen() === 'run') || (v === 'scan' && !S.dxEnd)), want = here && wanted();
+          document.documentElement.classList.toggle('xm-answering', here); paintBtn();
           if (want === live) return; clearTimeout(offT);
           document.documentElement.classList.toggle('xm-aurora', want);
           if (!want) { live = false; offT = setTimeout(() => { cancelAnimationFrame(raf2); raf2 = 0; }, 0); return; }
           cv = document.querySelector('.xm-aur'); if (!cv || dead) { document.documentElement.classList.remove('xm-aurora'); return; }
           try {
             if (!gl) { cv.addEventListener('webglcontextlost', lost); cv.addEventListener('webglcontextrestored', back); if (!setup()) throw new Error('aurora: no webgl'); }
-          } catch (e) { dead = true; gl = null; document.documentElement.classList.remove('xm-aurora'); try { usage.track('page_error', { message: String(e.message).slice(0, 200), view: S.view }); } catch (x) {} return; }
+          } catch (e) { dead = true; gl = null; document.documentElement.classList.remove('xm-aurora', 'xm-answering'); try { usage.track('page_error', { message: String(e.message).slice(0, 200), view: S.view }); } catch (x) {} return; }
           live = true; born = performance.now(); last2 = -1e9; cancelAnimationFrame(raf2); raf2 = 0; go();
         },
-        stop() { live = false; cancelAnimationFrame(raf2); raf2 = 0; document.documentElement.classList.remove('xm-aurora'); },
+        stop() { live = false; cancelAnimationFrame(raf2); raf2 = 0; document.documentElement.classList.remove('xm-aurora', 'xm-answering'); },
         state: () => ({ live, dead, w: cv && cv.width }),
         go
       };
@@ -5325,6 +5352,7 @@ void main(){
         const appEl = document.getElementById('app');
         mo = new MutationObserver(() => { scanCards(); kick(); aurora.sync(); }); if (appEl) mo.observe(appEl, { childList: true, subtree: false });
         const ab = document.querySelector('.xm-amb'); if (ab) ab.onclick = () => amb.next();
+        const au = document.querySelector('.xm-aub'); if (au) au.onclick = () => { aurora.toggle(); au.blur(); };
         amb.paintBtn(); amb.sync(); kick(); aurora.sync();
       },
       stop() {
