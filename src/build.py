@@ -287,6 +287,49 @@ if NP:
         q['np'] = rule['by']; n_np += 1
     print('new professor this year: past questions tagged', n_np)
 
+# who likely asked each question (profs.json; Abi, 29 December 2026): 'pr' is an index into bank.profs
+if MAIN:
+    PF = json.load(open(data('profs.json'), encoding='utf8'))
+    spec_of = {d['id']: d for ds in LEC['modules'].values() for d in ds}
+    in_topic = {i: d['id'] for d in diag for i in d['q']}
+    src_of = {s['id']: s for s in bank['sources']}
+    assert set(PF['blocks']) | set(PF['sets']) <= set(src_of), 'profs.json: unknown set'
+    assert set(PF['before']) | set(PF['now']) | set(PF['concepts']) <= set(spec_of), 'profs.json: unknown lecture'
+
+    def prof_of(q):
+        if q['sid'] in PF['q']:
+            return PF['q'][q['sid']]
+        if q['source'] in PF['sets']:
+            return PF['sets'][q['source']]
+        for a, z, who in PF['blocks'].get(q['source'], []):
+            if a <= int(q['n']) <= z:
+                return who
+        when = PF['years'].get(src_of[q['source']].get('year'))
+        tid = in_topic.get(q['id'])
+        if not when or not tid:
+            return None
+        by_c = PF['concepts'].get(tid)
+        if by_c:
+            c = next((c for c in Q[canon(q)]['c'] if c in by_c), None)
+            return by_c[c][when] if c else None
+        if tid in PF[when]:
+            return PF[when][tid]
+        by = {PF['short'].get(x['by'], x['by']) for x in spec_of[tid]['lectures'] if x.get('by')}
+        return by.pop() if len(by) == 1 else None    # two professors share the lecture: not known
+
+    names, untagged = [], defaultdict(list)
+    for q in bank['questions']:
+        who = prof_of(q)
+        if who:
+            if who not in names:
+                names.append(who)
+            q['pr'] = names.index(who)
+        elif src_of[q['source']].get('year') in PF['years']:
+            untagged[src_of[q['source']]['label']].append(q['sid'])
+    bank['profs'] = {'see': PF['see'], 'n': names}
+    print('likely professor:', ', '.join(f"{n} {sum(q.get('pr') == i for q in bank['questions'])}" for i, n in enumerate(names)))
+    print('  no professor in a dated exam:', dict(untagged))
+
 # lectures the finals leave out (Abi, 23 December 2026): 'off' on their questions, and on the lecture when it's all of it
 # ('offn' names the part when it isn't). The page reads it only until the last final.
 OFF = (LEC.get('offFinal') or {}).get('topics', {})

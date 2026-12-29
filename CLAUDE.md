@@ -914,7 +914,13 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 
 ## To do: professor on each question, and each professor's repeat rate (Abi, 28 December 2026)
 
-- Not built; both on her to-do list with the diagnostic mode, after today's mock (28 December 2026) is in.
+- First part done 29 December 2026 (Abi: "tag every question with its professor"): `src/profs.json` (rules, see its `about`), the build
+  sets `pr` on each question (index into `bank.profs.n`): 921 of 1,640 tagged. By lecture and year, by exam blocks (respiratory final Q29-50 and mock
+  Q15-26 Dr Bencheqroun; cardio final Q26-35 Pr Benouna, Q36-50 Pr Benyoussef; mock Q16-25), by whole set, D283 by hand. Untagged: the
+  collected and "Professor's questions" sets, 2020-2021, and 12 in dated exams (hepatitis B and E, GI bleeding, malabsorption of 2025-2026;
+  STIs and pruritus of the dermatology mock). Stomach and esophageal cancer say "Pr Bouziane or Pr Benammi". The card's "Likely asked by ..." shows only to the
+  Labubu account until Abi says the class can see it: then `see: "all"` in profs.json (the names are in the page's source either way).
+  A new exam set needs a block there if two professors share a lecture. Test: prof.js. The repeat rate and the diagnostic mode aren't built.
 - Tag each question with the professor who asked it. The exams don't name authors: go by the lecture and the year (who taught
   that lecture that year), so the tag is "likely". `lectures.json` has this year's professor (`by`); last year's is only partly
   in `was`, the rest is in its git history before 13 December 2026 (e.g. gastritis was Pr Bahlaoui, achalasia and digestive TB
@@ -1518,7 +1524,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

@@ -7661,6 +7661,8 @@
     const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
       : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
     const npNote = offQ(q.id) ? `<p class="alsoin np-note">Not on the final.</p>` : q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
+    // who likely asked it (profs.json): only the Labubu account sees it unless its 'see' says 'all'
+    const profNote = q.pr != null && BANK.profs && (BANK.profs.see === 'all' || acct.isVip() || window.__profTest) ? `<p class="alsoin prof-note">Likely asked by ${esc(BANK.profs.n[q.pr])}</p>` : '';
     const right = `${streakHTML()}<span class="bar-count num">${fmtN(sess.idx + 1)}/${fmtN(sess.qids.length)}</span>
       ${soundBtn()}
       ${sess.qids.length > 2 ? `<button class="btn quiet toggle" type="button" data-act="shuffle" aria-pressed="${!!sess.shuffle}" title="Shuffle question order">${ICON.shuffle}<span class="sr-label">Shuffle</span></button>` : ''}`;
@@ -7676,7 +7678,7 @@
             ${q.flag ? `<span class="key flag" title="This question was marked red, with no explanation">Marked red</span>` : ''}
           </div>
           ${stars ? cstCard(q, stars) : ''}
-          ${alsoIn}${npNote}
+          ${alsoIn}${profNote}${npNote}
           ${caseHTML(q)}
           <h2 class="stem" id="stem">${q.stem}</h2>
           ${figs ? `<div class="stemfigs">${figs}</div>` : ''}

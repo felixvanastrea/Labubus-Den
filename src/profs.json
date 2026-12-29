@@ -1,0 +1,115 @@
+{
+ "about": "Who likely asked each question. The exams never name the author: the build goes by the lecture and who taught it that year ('now' = lectures.json 'by'; 'before' = 2025-2026 when it was someone else, null = not known), then 'blocks' (an exam's run of questions that is one professor's: [from, to, name]), 'sets' (whole sets one professor wrote) and 'q' (single questions). Collected questions and years we know nothing about stay untagged.",
+ "see": "labubu",
+ "short": {
+  "Pr Nahid Zaghba": "Pr Zaghba",
+  "Pr Benammi, Pr Bouziane": "Pr Bouziane or Pr Benammi"
+ },
+ "years": {
+  "2026–2027": "now",
+  "2025–2026": "before"
+ },
+ "now": {
+  "S-cancer": "Pr Chiheb"
+ },
+ "before": {
+  "D-achalasia": "Pr Khannoussi",
+  "D-tb": "Pr Khannoussi",
+  "D-gastritis": "Pr Bahlaoui",
+  "D-procto": "Pr Bahlaoui",
+  "D-gibleed": null,
+  "D-hep-b": null,
+  "D-hep-e": null,
+  "C-pericarditis": "Pr Nazzi",
+  "S-cancer": "Pr Chiheb",
+  "E-dm": "Pr El Aziz",
+  "E-t1": "Pr El Aziz",
+  "E-t2": "Pr El Aziz",
+  "E-acute": "Pr El Aziz",
+  "E-macro": "Pr El Aziz",
+  "E-micro": "Pr El Aziz",
+  "E-neuropathy": "Pr El Aziz",
+  "E-gdm": "Pr El Aziz",
+  "E-obesity": "Pr El Aziz",
+  "E-gout": "Pr El Aziz",
+  "E-gonads": "Pr El Aziz"
+ },
+ "concepts": {
+  "D-malabsorption": {
+   "D.pancreas": {
+    "now": "Pr Khannoussi",
+    "before": "Pr Khannoussi"
+   },
+   "D.malabsorption": {
+    "now": "Pr Taiymi",
+    "before": null
+   }
+  }
+ },
+ "blocks": {
+  "all-s5-2526-respiratory-system-diseases-finals-respiratory-system-disease-2025-2026": [
+   [
+    1,
+    28,
+    "Pr Zaghba"
+   ],
+   [
+    29,
+    50,
+    "Dr Bencheqroun"
+   ]
+  ],
+  "all-s5-2526-respiratory-system-diseases-mock-respiratory-system-disease-2025-2026": [
+   [
+    1,
+    14,
+    "Pr Zaghba"
+   ],
+   [
+    15,
+    26,
+    "Dr Bencheqroun"
+   ]
+  ],
+  "all-s5-2526-cardio-vascular-system-disease-finals-cardio-vascular-system-disease-2025-2026": [
+   [
+    1,
+    25,
+    "Pr Nazzi"
+   ],
+   [
+    26,
+    35,
+    "Pr Benouna"
+   ],
+   [
+    36,
+    50,
+    "Pr Benyoussef"
+   ]
+  ],
+  "all-s5-2526-cardio-vascular-system-disease-mock-cardio-vascular-system-disease-2025-2026": [
+   [
+    1,
+    15,
+    "Pr Nazzi"
+   ],
+   [
+    16,
+    25,
+    "Pr Benyoussef"
+   ]
+  ]
+ },
+ "sets": {
+  "all-s5-2526-respiratory-system-diseases-midterm-respiratory-disease-2025-2026": "Pr Zaghba",
+  "s5-2627-respiratory-system-diseases-midterm-respiratory-disease-2026-2027": "Pr Zaghba",
+  "s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027": "Dr Bencheqroun",
+  "all-s5-2526-respiratory-system-diseases-practice-questions-thoracic-surgery-of-dr-b": "Dr Bencheqroun",
+  "all-s5-2526-cardio-vascular-system-disease-in-class-collected-questions-from-nazi": "Pr Nazzi",
+  "s5-2627-technical-communication-collected-ai-midterm-review-game-pr-bencheqroun": "Pr Bencheqroun"
+ },
+ "q": {
+  "D283": "Pr Khannoussi"
+ }
+}
