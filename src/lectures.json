@@ -2092,7 +2092,7 @@
   "R302": "R-fungal",
   "R303": "R-fungal",
   "R304": "R-hydatid",
-  "D274": "D-tb", "D275": "D-tb", "D276": "D-gastritis", "D277": "D-procto", "D278": "D-cirrhosis", "D279": "D-cirrhosis", "D280": "D-parasites", "D281": "D-hepatitis", "D282": "D-hep-b", "D283": "D-pancreatitis", "D284": "D-celiac", "D285": "D-ulcer", "D286": "D-gerd", "D287": "D-appendicitis", "D288": "D-appendicitis", "D289": "D-gastric-cancer", "D290": "D-gastric-cancer", "D291": "D-eso-cancer", "D292": "D-eso-cancer", "D293": "D-peritonitis", "D294": "D-hydatid", "D295": "D-hydatid", "D296": "D-caustic", "D297": "D-hernia", "D298": "D-biliary",
+  "D274": "D-tb", "D275": "D-tb", "D276": "D-gastritis", "D277": "D-procto", "D278": "D-cirrhosis", "D279": "D-cirrhosis", "D280": "D-parasites", "D281": "D-hepatitis", "D282": "D-hep-b", "D283": "D-pancreatitis", "D284": "D-celiac", "D285": "D-ulcer", "D299": "D-biliary", "D300": "D-biliary", "D301": "D-hernia", "D302": "D-hernia", "D303": "D-hernia", "D304": "D-eso-cancer", "D305": "D-eso-cancer", "D306": "D-eso-cancer", "D307": "D-eso-cancer", "D308": "D-eso-cancer", "D309": "D-eso-cancer", "D310": "D-eso-cancer", "D311": "D-eso-cancer", "D312": "D-eso-cancer", "D313": "D-biliary", "D286": "D-gerd", "D287": "D-appendicitis", "D288": "D-appendicitis", "D289": "D-gastric-cancer", "D290": "D-gastric-cancer", "D291": "D-eso-cancer", "D292": "D-eso-cancer", "D293": "D-peritonitis", "D294": "D-hydatid", "D295": "D-hydatid", "D296": "D-caustic", "D297": "D-hernia", "D298": "D-biliary",
   "R305": "R-hydatid",
   "C395": "C-pad",
   "C396": "C-pad",

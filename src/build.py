@@ -506,7 +506,7 @@ log = []
 # for the newer entry only: the older entry lists them in "x" and leaves them out
 later = set()
 for u in updates:
-    sets = list(u.get('sets', [])) + [s['id'] for s in bank['sources'] if s['type'] in u.get('types', [])]
+    sets = list(u.get('sets', [])) + [s['id'] for s in bank['sources'] if s['type'] in u.get('types', []) and s.get('added', '') <= u['date']]
     assert all(s in src_ids for s in sets), f"unknown exam set in update {u['id']}"
     single = [shortids[s] for s in u.get('questions', [])]
     skip = [q['id'] for q in bank['questions'] if q['source'] in set(sets) and q['id'] in later]

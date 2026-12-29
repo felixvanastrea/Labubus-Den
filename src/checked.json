@@ -4488,6 +4488,160 @@
     "Acute peritonitis"
    ],
    "note": "Tick B. A professor's question given in class (sent by Abi, 12 October 2026, with the answer B), confirmed word for word by Pr Bouziane's peritonitis slides."
+  },
+  "D299": {
+   "where": "In-class questions (Pr Bouziane) Q1",
+   "label": true,
+   "key": "C",
+   "options": {
+    "A": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: sludge isn't counted as lithiasis, but it helps stones form."
+    },
+    "B": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: that's stones in the gallbladder, with or without symptoms."
+    },
+    "C": {
+     "status": "tick",
+     "basis": "lecture",
+     "why": "Yes: the stones are the lithiasis; once they cause signs or abnormal tests, it's the disease."
+    },
+    "D": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: that's a stone in the common bile duct."
+    }
+   },
+   "lecture": [],
+   "note": "Asked in class (Wooclap slide in his 2026-2027 deck, no answer shown); keyed from the same deck, 29 December 2026."
+  },
+  "D300": {
+   "where": "In-class questions (Pr Bouziane) Q2",
+   "label": true,
+   "key": "B",
+   "options": {
+    "A": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: jaundice is seen in under 10% of cases, and it's mild and short-lived."
+    },
+    "B": {
+     "status": "tick",
+     "basis": "lecture",
+     "why": "Yes: the stone blocks the cystic duct, so bile still flows through the common bile duct. Clear jaundice should make you look for a stone there."
+    }
+   },
+   "lecture": [],
+   "note": "Asked in class (Wooclap slide in his 2026-2027 deck, no answer shown); keyed from the same deck, 29 December 2026."
+  },
+  "D301": {
+   "where": "In-class questions (Pr Bouziane) Q3",
+   "label": true,
+   "key": "B",
+   "options": {
+    "A": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: organs coming out through a wound is an evisceration."
+    },
+    "B": {
+     "status": "tick",
+     "basis": "lecture",
+     "why": "Yes: this is the lecture's definition. The weak point can be congenital or acquired."
+    },
+    "C": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: after surgery it's an incisional hernia (skin intact) or an evisceration (skin open)."
+    },
+    "D": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: a hernia normally comes out inside a peritoneal sac."
+    }
+   },
+   "lecture": [],
+   "note": "Asked in class (Wooclap slide in his 2026-2027 deck, no answer shown); keyed from the same deck, 29 December 2026."
+  },
+  "D302": {
+   "where": "In-class questions (Pr Bouziane) Q4",
+   "label": true,
+   "key": "B",
+   "options": {
+    "A": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: the direct hernia is acquired, from a weak abdominal wall, in adults and the elderly."
+    },
+    "B": {
+     "status": "tick",
+     "basis": "lecture",
+     "why": "Yes: the peritoneovaginal canal stays open after birth. It's seen in newborns and young adults and can go down into the scrotum."
+    },
+    "C": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: the femoral hernia is mostly seen in women, below the Malgaigne line."
+    },
+    "D": {
+     "status": "no",
+     "basis": "lecture",
+     "why": "No: the Spigelian hernia is on the side of the abdominal wall, not in the groin."
+    }
+   },
+   "lecture": [],
+   "note": "Asked in class (Wooclap slide in his 2026-2027 deck, no answer shown); keyed from the same deck, 29 December 2026."
+  },
+  "D303": {
+   "where": "In-class questions (Pr Bouziane) Q5",
+   "label": true,
+   "key": "B",
+   "options": {
+    "A": {
+     "status": "no",
+     "basis": "textbook",
+     "why": "No: stitching the tissues together puts them under tension, so the hernia comes back more often."
+    },
+    "B": {
+     "status": "tick",
+     "basis": "textbook",
+     "why": "Yes: a mesh closes the defect without pulling on the tissues, as in the Lichtenstein repair."
+    },
+    "C": {
+     "status": "no",
+     "basis": "textbook",
+     "why": "No: laparoscopy is one option. Open repair with a mesh is still standard."
+    },
+    "D": {
+     "status": "no",
+     "basis": "textbook",
+     "why": "No: a hernia never heals by itself and can strangulate; the definitive treatment is surgery."
+    }
+   },
+   "lecture": [],
+   "note": "Asked in class (Wooclap slide in his 2026-2027 deck, no answer shown); keyed from the same deck, 29 December 2026."
+  },
+  "D307": {
+   "where": "In-class questions (Pr Bouziane) Q9",
+   "label": true,
+   "key": "A",
+   "options": {
+    "A": {
+     "status": "tick",
+     "basis": "textbook",
+     "why": "Yes: with no serosa to hold it back, the tumor reaches the trachea, the aorta or the recurrent nerve early. The rich lymphatic network in the submucosa also spreads it early."
+    },
+    "B": {
+     "status": "no",
+     "basis": "textbook",
+     "why": "No: it spreads early, which is why most cases are advanced at diagnosis."
+    }
+   },
+   "lecture": [],
+   "note": "Asked in class (Wooclap slide in his 2026-2027 deck, no answer shown); keyed from the same deck, 29 December 2026."
   }
  }
 }

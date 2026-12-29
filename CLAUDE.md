@@ -363,6 +363,16 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   teaching; `S-lesions` (Q1), out of `unasked` (Pr Chiheb's email had dropped that lecture). Least sure: Q15 B (penicillin M: not on the
   erysipelas list), Q20 D (gingivostomatitis "most common": 90% are asymptomatic), Q25 B (favus scars: on the SCC slide), Q9 (B or C).
 
+## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
+
+- D299-D313, set `s5-2627-digestive-system-disease-collected-in-class-questions-pr-bouziane` (type Collected): the Wooclap multiple-choice
+  questions on the slides of his 2026-2027 decks: gallstones (3), hernias (3), esophageal cancer (9); placed by `q` entries, explained.
+  His own answer shows on 8 of the esophageal ones (`key: "official"`); the others are keyed from the decks (`checked.json`). The peritonitis
+  one was already in (D240). D313, the four F's, is an opinion poll: no key, a note instead, last because a set opens on its first keyed
+  question. D310's stem is cut on the slide after "conventional surge": "offers" is Claude's ending. Left out: open questions, warm-up polls,
+  and appendicitis' ordering, matching and find-the-point slides (not multiple choice). The hydatid, caustic and gastric decks have empty
+  quiz slides, so their questions can't be read.
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.
