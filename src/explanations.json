@@ -530,7 +530,7 @@
    "A": "Yes: first contact with the virus is mostly in childhood.",
    "B": "Yes: when it does show, it's more severe than the recurrences.",
    "C": "No: 90% are asymptomatic.",
-   "D": "No: it's the typical symptomatic form, but the most common form gives no symptoms at all."
+   "D": "Yes: it's the most common form when a primary infection shows; most of them (90%) are silent."
   },
   "S306": {
    "lecture": "derm-fungal",
@@ -9000,7 +9000,7 @@
   "S170": {
    "lecture": "derm-herpes",
    "A": "No: it is mostly asymptomatic.",
-   "B": "No: gingivostomatitis is the classic symptomatic form, not the most common.",
+   "B": "Yes: it's the most common form when a primary infection shows; most of them (90%) are silent.",
    "C": "No: a metameric arrangement is zoster.",
    "D": "No: serology can show a primary infection.",
    "E": "Yes: genital primary infection is sexually transmitted."

@@ -362,6 +362,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   and Q20 (S170) reuse old ones. Three new topics: `S-sti` (Q3, 4, 7) and `S-pruritus` (Q11, 12), no deck in the folder, from standard
   teaching; `S-lesions` (Q1), out of `unasked` (Pr Chiheb's email had dropped that lecture). Least sure: Q15 B (penicillin M: not on the
   erysipelas list), Q20 D (gingivostomatitis "most common": 90% are asymptomatic), Q25 B (favus scars: on the SCC slide), Q9 (B or C).
+  Same evening the whole key was confirmed: 20/20 on the exam platform with Q20 = ABD (19.6 with AB). S305 to ABD and its older copy S170
+  to BE (`corrections.json`). The platform keeps the questions in order but shuffles the options: give answers by text, never by letter.
 
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
 

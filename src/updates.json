@@ -1,5 +1,18 @@
 [
  {
+  "id": "2026-12-29-corrections",
+  "date": "2026-12-29",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "S305",
+   "S170"
+  ],
+  "items": [
+   "Dermatology: gingivostomatitis is the most common form of primary herpes, so that option is right too."
+  ]
+ },
+ {
   "id": "2026-12-29-bouziane-in-class",
   "date": "2026-12-29",
   "title": "Pr Bouziane's in-class questions",

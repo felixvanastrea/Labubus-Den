@@ -3827,7 +3827,7 @@
   "S170": {
    "where": "Professor's questions Q79",
    "label": true,
-   "key": "E",
+   "key": "BE",
    "options": {
     "A": {
      "status": "no",
@@ -3835,9 +3835,9 @@
      "why": "'Often asymptomatic (90%) rarely symptomatic (10%)'."
     },
     "B": {
-     "status": "unsure",
-     "basis": "none",
-     "why": "Gingivostomatitis is the main symptomatic form, but most primary infections are asymptomatic."
+     "status": "tick",
+     "basis": "official",
+     "why": "Counted right by the dermatology mock 2026-2027 (Q20, 20/20)."
     },
     "C": {
      "status": "no",
@@ -3858,7 +3858,7 @@
    "lecture": [
     "Herpes virus infections"
    ],
-   "note": "Tick E; 'most common form' for gingivostomatitis is ambiguous since most primary infections are silent."
+   "note": "Tick B and E; B settled by the dermatology mock 2026-2027."
   },
   "S172": {
    "where": "Professor's questions Q81",

@@ -780,6 +780,22 @@
    "from": "CD",
    "to": "BCD",
    "why": "Complications of aortic stenosis: Pr Nazzi's 2026-2027 deck, section 14, lists \"Systemic cardiac embolism\" with arrhythmias and sudden death. A classmate's report, sent by Abi. C207 and C261 offer pulmonary embolism, still false."
+  },
+  {
+   "q": "S305",
+   "confirmed": "2026-12-29",
+   "field": "answer",
+   "from": "AB",
+   "to": "ABD",
+   "why": "Dermatology mock 2026-2027, Q20: gingivostomatitis is counted right. Confirmed by a 20/20 on the exam platform with ABD (19.6 with AB)."
+  },
+  {
+   "q": "S170",
+   "confirmed": "2026-12-29",
+   "field": "answer",
+   "from": "E",
+   "to": "BE",
+   "why": "Same proposition as S305 (gingivostomatitis is the most common form), confirmed right by the dermatology mock's own grading."
   }
  ]
 }
