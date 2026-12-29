@@ -9681,6 +9681,13 @@
    "B": "No: that's the figure after a complete (R0) resection.",
    "C": "No: about 60% is reached only when no lymph node is involved.",
    "D": "No: survival is never that high overall."
+  },
+  "S32": {
+   "lecture": "derm-syphilis",
+   "A": "No: Neisseria gonorrhoeae causes gonorrhoea.",
+   "B": "Yes: Treponema pallidum is a spirochaete, a spiral-shaped bacterium.",
+   "C": "No: Chlamydia trachomatis causes chlamydia and lymphogranuloma venereum.",
+   "D": "Yes: Treponema pallidum subspecies pallidum."
   }
  }
 }

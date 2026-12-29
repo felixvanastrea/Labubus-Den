@@ -292,7 +292,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   hero to 12% once you scroll into the cards, and stay faint off the homepage (`xmScroll`, `--xm-top`).
 - 13 December 2026: this year's midterm questions that repeat an older one (49, from the repeat analysis that day) are in
   `repeats.json` clusters now (23 joined an old cluster, 17 new clusters, 9 were already in), so Most asked, constellations
-  and the finals progress count them; the lecture counts dropped by the merged copies. S32/S250 is the known key conflict.
+  and the finals progress count them; the lecture counts dropped by the merged copies. S32/S250 was a key conflict until 29 December (S32 to BD).
 
 - New professors this year (Abi, 19 December 2026: past questions shouldn't count as likely repeats when the teacher
   changed): `newProf` in `lectures.json` lists the lectures a new professor teaches in 2026-2027 (Pr Hristov: every diabetes
@@ -687,7 +687,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   26 December 2026: E149 (monogenic obesity) to AB, Abi's report: slide 31 of Pr Hristov's obesity deck is a picture table, "No
   environmental influence". Text-only reads miss such tables: render the slide before calling an option wrong.
   Dermatology the same night: 129 questions (lectures `derm-*`), from Pr Chiheb's skin cancers and leishmaniasis decks and
-  standard teaching for the rest. Left out: S32 (the S32/S250 key conflict) and S234, flagged (the leishmaniasis slides give
+  standard teaching for the rest. Left out: S234, flagged (the leishmaniasis slides give
   L. major rapid spontaneous healing in 3 to 5 months; E not keyed).
 - `lectures.json` lists each module's lectures in course order, as the topics the site uses (`bank.diag`): the module
   page's "By lecture" list, lecture exams and the exam results. A topic is one lecture; a lecture with under 3 past
@@ -1524,7 +1524,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   `derm-leprosy` added to explanations), with explanations. Placed by concept, no `q` entries needed. Copies of older
   questions: Q3 = S41, Q6 = S79, Q7 = S53, Q8 = S25, Q10 = S9, Q12 = S48, Q17 = S87, Q19 = S4 (same keys). Q5 (syphilis
   agent) is keyed CD (Treponema pallidum and "spirochete bacterium", the slides call it a spirochaete) while its older
-  copy S32 is keyed D only: flagged to Abi, S32 unchanged until she says. Least sure: Q20 D (macrolides; the slides only
+  copy S32 was keyed D only: corrected to BD on 29 December 2026 from a classmate's report, explained. Least sure: Q20 D (macrolides; the slides only
   give cyclins as the alternative), Q11 A.
 - The dermatology retake midterm 2026–2027 (S266–S285, `added` 2026-11-02, label "Retake midterm 2026–2027 · Dermatology",
   slug `dermatology-retake-midterm-2026-2027`): from Abi's screenshots, some questions as given with missing options (Q13

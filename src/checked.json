@@ -3272,7 +3272,7 @@
   "S32": {
    "where": "Finals 2025–2026 Q32",
    "label": true,
-   "key": "D",
+   "key": "BD",
    "options": {
     "A": {
      "status": "no",
@@ -3280,9 +3280,9 @@
      "why": "Agent is 'Treponema pallidum'; gonococcus causes gonorrhoea."
     },
     "B": {
-     "status": "unsure",
-     "basis": "none",
-     "why": "True description ('A spirochete: Spiral-shaped bacteria') but key may want only the species."
+     "status": "tick",
+     "basis": "lecture",
+     "why": "'A spirochete: Spiral-shaped bacteria'; counted right in the 2026-2027 midterm (S250)."
     },
     "C": {
      "status": "no",
@@ -3298,7 +3298,7 @@
    "lecture": [
     "Syphilis"
    ],
-   "note": "Treponema pallidum is certain; 'spirochete bacterium' is true but may not be counted."
+   "note": "Both: the species and what it is."
   },
   "S35": {
    "where": "Finals 2025–2026 Q35",

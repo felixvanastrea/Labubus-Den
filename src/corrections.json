@@ -796,6 +796,14 @@
    "from": "E",
    "to": "BE",
    "why": "Same proposition as S305 (gingivostomatitis is the most common form), confirmed right by the dermatology mock's own grading."
+  },
+  {
+   "q": "S32",
+   "confirmed": "2026-12-29",
+   "field": "answer",
+   "from": "D",
+   "to": "BD",
+   "why": "Treponema pallidum is a spirochaete, a spiral-shaped bacterium (syphilis deck); the same question in the 2026-2027 midterm (S250) counts both. A classmate's report, sent by Abi."
   }
  ]
 }
