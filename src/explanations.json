@@ -373,9 +373,196 @@
   "dig-biliary": {
    "title": "Biliary lithiasis (Pr Bouziane)",
    "added": "2026-12-28"
+  },
+  "derm-lesions": {
+   "title": "Elementary lesions",
+   "added": "2026-12-29"
+  },
+  "derm-sti": {
+   "title": "Sexually transmitted infections",
+   "added": "2026-12-29"
+  },
+  "derm-pruritus": {
+   "title": "Pruritus",
+   "added": "2026-12-29"
   }
  },
  "questions": {
+  "S286": {
+   "lecture": "derm-lesions",
+   "A": "Yes: an ulcer reaches the dermis, sometimes deeper.",
+   "B": "No: it reaches the dermis, so it heals with a scar.",
+   "C": "Yes: an erosion stays in the epidermis.",
+   "D": "No: the dermis isn't touched, so it heals without a scar."
+  },
+  "S287": {
+   "lecture": "derm-urticaria",
+   "A": "Yes: trouble breathing, swallowing or feeling unwell can come before anaphylactic shock.",
+   "B": "No: the diagnosis is clinical, no biopsy.",
+   "C": "No: wheals disappear without a trace.",
+   "D": "Yes: itchy, moving wheals that each last under 24 hours, for less than 6 weeks."
+  },
+  "S288": {
+   "lecture": "derm-sti",
+   "A": "Yes: patients are treated at the first visit, so they stop passing it on.",
+   "B": "No: it treats the syndrome without waiting for a lab result.",
+   "C": "Yes: the treatment covers the usual germs, gonococcus and chlamydia.",
+   "D": "No: it's cheap, that's one of its advantages."
+  },
+  "S289": {
+   "lecture": "derm-sti",
+   "A": "Yes: a painful ulcer, unlike the syphilitic chancre.",
+   "B": "No: the germ is Haemophilus ducreyi.",
+   "C": "Yes: painful, inflamed nodes that can turn into pus.",
+   "D": "No: it's a few days. About 3 weeks is syphilis."
+  },
+  "S290": {
+   "lecture": "derm-syphilis",
+   "A": "Yes: the chancre is painless, clean and indurated.",
+   "B": "No: incubation is 10 to 90 days, about 3 weeks, so 2 days is too short.",
+   "C": "Yes: satellite nodes come 4 to 7 days after the chancre: small, hard and painless.",
+   "D": "No: ballooning cells point to herpes."
+  },
+  "S291": {
+   "lecture": "derm-urticaria",
+   "A": "No: second-generation H1 antihistamines are the treatment.",
+   "B": "Yes: it's the most common physical urticaria, wheals where the skin is scratched or rubbed.",
+   "C": "No: the diagnosis is clinical.",
+   "D": "Yes: wheals and angioedema can come together."
+  },
+  "S292": {
+   "lecture": "derm-sti",
+   "A": "Yes: the pus is sampled to find the gonococcus.",
+   "B": "Yes: one STI means looking for the others.",
+   "C": "Yes: hepatitis B is sexually transmitted too.",
+   "D": "No: it isn't part of the workup of a simple gonorrhea."
+  },
+  "S293": {
+   "lecture": "derm-urticaria",
+   "A": "No: vitamin D deficiency isn't a trigger.",
+   "B": "Yes: effort warms the body and sets off cholinergic urticaria.",
+   "C": "Yes: infections and parasites are among the causes.",
+   "D": "Yes: viral infections, hepatitis included, are among the causes."
+  },
+  "S294": {
+   "lecture": "derm-eczema",
+   "A": "No: psoriasis gives dry, scaly plaques, not vesicles.",
+   "B": "Yes: itchy red plaques with vesicles and edema, a few days after a new product touched the hands.",
+   "C": "No: irritant dermatitis burns more than it itches, comes fast and rarely gives vesicles.",
+   "D": "No: atopic dermatitis is chronic, starts in childhood and isn't set off by one new product."
+  },
+  "S295": {
+   "lecture": "derm-eczema",
+   "A": "No: type II is antibodies against cells.",
+   "B": "No: type III is immune complexes.",
+   "C": "Yes: a delayed reaction carried by T cells.",
+   "D": "No: type I is IgE, as in contact urticaria."
+  },
+  "S296": {
+   "lecture": "derm-pruritus",
+   "A": "Yes: wheals itch and can appear anywhere.",
+   "B": "Yes: itching all over, worse at night.",
+   "C": "Yes: this skin lymphoma can itch for years before it's recognised.",
+   "D": "No: acne doesn't usually itch."
+  },
+  "S297": {
+   "lecture": "derm-pruritus",
+   "A": "Yes: chronic kidney failure causes itching with no skin lesion.",
+   "B": "No: complement isn't a first-line test for itching.",
+   "C": "Yes: it looks for lymphoma, polycythemia, iron deficiency or raised eosinophils.",
+   "D": "Yes: cholestasis is a classic cause of itching."
+  },
+  "S298": {
+   "lecture": "derm-cancer",
+   "A": "No: not always. Melanoma of the sole, for example, isn't linked to the sun.",
+   "B": "No: most melanomas arise on normal skin, and only rarely from a small nevus.",
+   "C": "No: it's the most serious one. The prognosis is good only if it's caught early.",
+   "D": "Yes: the thicker it is, the higher the risk of metastases, above all over 1 mm."
+  },
+  "S299": {
+   "lecture": "derm-hpv",
+   "A": "No: there's no specific antiviral for HPV.",
+   "B": "Yes: high-risk types can lead to cervical cancer.",
+   "C": "No: grouped vesicles are herpes. HPV gives warts and condylomas.",
+   "D": "No: 16 and 18 are the high-risk types."
+  },
+  "S300": {
+   "lecture": "derm-bacterial",
+   "A": "No: it's a non-necrotizing dermo-hypodermatitis.",
+   "B": "No: the reference is penicillin G, then amoxicillin. Penicillin M isn't on the lecture's list for erysipelas.",
+   "C": "Yes: it's one of the local complications.",
+   "D": "No: it's mostly group A beta-hemolytic streptococcus."
+  },
+  "S301": {
+   "lecture": "derm-bacterial",
+   "A": "Yes: immunosuppression favours follicular infections, like obesity and poor hygiene.",
+   "B": "No: cream alone isn't enough, the staph carriage has to be treated.",
+   "C": "Yes: boils that keep coming back over months.",
+   "D": "Yes: decolonise the staph sites, the nostrils first."
+  },
+  "S302": {
+   "lecture": "derm-herpes",
+   "A": "Yes: papules, vesicles, pustules and crusts at the same time.",
+   "B": "Yes: varicella pneumonia is the feared complication in adults.",
+   "C": "No: grouped vesicles are herpes and zona. Here they're scattered.",
+   "D": "No: it's the primary infection. The recurrence is zona."
+  },
+  "S303": {
+   "lecture": "derm-bacterial",
+   "A": "No: it's an even, well-limited pink-brown patch. A ring is a dermatophyte.",
+   "B": "Yes: coral red, that's the typical sign.",
+   "C": "Yes: oral erythromycin.",
+   "D": "No: the germ is Corynebacterium minutissimum."
+  },
+  "S304": {
+   "lecture": "derm-cancer",
+   "A": "Yes: the pearls are typical of the nodular form.",
+   "B": "Yes: 85% are on the face, and sunburns favour it.",
+   "C": "Yes: ulcerated and pigmented forms both exist.",
+   "D": "No: it invades locally but doesn't metastasise."
+  },
+  "S305": {
+   "lecture": "derm-herpes",
+   "A": "Yes: first contact with the virus is mostly in childhood.",
+   "B": "Yes: when it does show, it's more severe than the recurrences.",
+   "C": "No: 90% are asymptomatic.",
+   "D": "No: it's the typical symptomatic form, but the most common form gives no symptoms at all."
+  },
+  "S306": {
+   "lecture": "derm-fungal",
+   "A": "No: the sample isn't essential on glabrous skin.",
+   "B": "No: a biopsy isn't essential either.",
+   "C": "No: serology has no place here.",
+   "D": "Yes: an itchy ring with an active border and a healed center is enough."
+  },
+  "S307": {
+   "lecture": "derm-fungal",
+   "A": "Yes: caught mostly from cats and dogs.",
+   "B": "Yes: the most frequent human one.",
+   "C": "No: not one of the two the lecture gives for glabrous skin. It's more a germ of the folds.",
+   "D": "No: the lecture gives it for extensive, treatment-resistant forms."
+  },
+  "S308": {
+   "lecture": "derm-parasitic",
+   "A": "No: far too long.",
+   "B": "No: too long as well.",
+   "C": "Yes: less than 36 hours at room temperature.",
+   "D": "No: that's how long the eggs take to hatch."
+  },
+  "S309": {
+   "lecture": "derm-parasitic",
+   "A": "Yes: she lays 1 or 2 eggs a day in the burrow for 4 to 6 weeks.",
+   "B": "No: feeding isn't why the burrow is dug.",
+   "C": "No: she moves on the skin surface before digging in.",
+   "D": "No: the burrow is for laying eggs."
+  },
+  "S310": {
+   "lecture": "derm-cancer",
+   "A": "Yes: the classic precancerous lesion of sun-exposed skin.",
+   "B": "Yes: scars of favus are on the lecture's list of lesions that turn into squamous cell carcinoma.",
+   "C": "No: it's a melanoma in situ.",
+   "D": "No: it's linked mostly to basal cell carcinoma."
+  },
   "C117": {
    "lecture": "card-as",
    "A": "No: a dissection isn't on the lecture's list of complications.",

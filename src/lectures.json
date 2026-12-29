@@ -1513,6 +1513,24 @@
       "y": "2026-2027"
      }
     ]
+   },
+   {
+    "id": "S-lesions",
+    "name": "Elementary lesions",
+    "take": [],
+    "lectures": [{"t": "Elementary lesions", "by": "Pr Chiheb", "file": "1BNaKP8FVMFC6gd0VBmTLJ67e-va0NgQs"}]
+   },
+   {
+    "id": "S-sti",
+    "name": "Sexually transmitted infections",
+    "take": [],
+    "lectures": [], "note": "no lecture in the folder: urethral discharge, gonorrhea, chancroid (mock of 29 December 2026)"
+   },
+   {
+    "id": "S-pruritus",
+    "name": "Pruritus",
+    "take": [],
+    "lectures": [], "note": "no lecture in the folder (mock of 29 December 2026)"
    }
   ],
   "endocrinology": [
@@ -2225,6 +2243,7 @@
   "D240": "D-appendicitis",
   "S114": "S-bacterial",
   "S243": "S-leish",
+  "S286": "S-lesions", "S287": "S-urticaria", "S288": "S-sti", "S289": "S-sti", "S290": "S-syphilis", "S291": "S-urticaria", "S292": "S-sti", "S293": "S-urticaria", "S294": "S-eczema", "S295": "S-eczema", "S296": "S-pruritus", "S297": "S-pruritus", "S298": "S-cancer", "S299": "S-hpv", "S300": "S-bacterial", "S301": "S-bacterial", "S302": "S-herpes", "S303": "S-bacterial", "S304": "S-cancer", "S305": "S-herpes", "S306": "S-fungal", "S307": "S-fungal", "S308": "S-scabies", "S309": "S-scabies", "S310": "S-cancer",
   "E24": "E-thyroiditis",
   "E39": "E-obesity",
   "E46": "E-t2",
@@ -2277,13 +2296,6 @@
      "by": "Dr Marchegiani",
      "file": "1FK55xpUSTmygr5Nl3tuTdkZ2mZN9dVlN"
     }
-   }
-  ],
-  "dermatology": [
-   {
-    "t": "Elementary lesions",
-    "by": "Pr Chiheb",
-    "file": "1BNaKP8FVMFC6gd0VBmTLJ67e-va0NgQs"
    }
   ],
   "endocrinology": [

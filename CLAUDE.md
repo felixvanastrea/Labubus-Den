@@ -356,6 +356,13 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Q11 A ("mandatory" is the slides' word). Q24 C was printed "Aysuria": fixed to
   Dysuria (`corrections.json`, 28 December, Abi asked). Q22 rechecked the same day: the hydatid deck never says chemotherapy.
 
+- Dermatology mock 2026-2027 (S286-S310, set `s5-2627-dermatology-mock-dermatology-2026-2027`, `added` 2026-12-29): 25 questions from
+  the page Abi pasted (her name left out), `key: "official"`, answered from Pr Kelati's and Pr Chiheb's 2026-2027 decks, explained; Q23
+  "might" typed "mite". Pushed at once (Abi: "don't wait"; the mocks stay open all day). Almost all new: only Q10 (S108), Q15 (S124)
+  and Q20 (S170) reuse old ones. Three new topics: `S-sti` (Q3, 4, 7) and `S-pruritus` (Q11, 12), no deck in the folder, from standard
+  teaching; `S-lesions` (Q1), out of `unasked` (Pr Chiheb's email had dropped that lecture). Least sure: Q15 B (penicillin M: not on the
+  erysipelas list), Q20 D (gingivostomatitis "most common": 90% are asymptomatic), Q25 B (favus scars: on the SCC slide), Q9 (B or C).
+
 ## Must-know lists (Abi, 10 November 2026)
 
 - Abi wanted only the questions the exams keep asking, almost to memorise, and only she may see which ones they are.
