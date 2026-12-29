@@ -2716,10 +2716,19 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 .xm-bg, .xm-air { display: none; }
 :root[data-look="xmas"] :is(.xm-bg, .xm-air) { display: block; position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: 0; pointer-events: none; transition: opacity 1s var(--ease); }
 :root[data-look="xmas"] .xm-air { z-index: 1; }
+/* the aurora: only while a question is on screen (html.xm-aurora); it comes up slowly, the dark veil lifts to let it in */
+.xm-aur, .xm-gold { display: none; }
+:root[data-look="xmas"] :is(.xm-aur, .xm-gold) { display: block; position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: 0; pointer-events: none; opacity: 0; transition: opacity .7s ease; }
+:root[data-look="xmas"].xm-aurora :is(.xm-aur, .xm-gold) { opacity: 1; transition: opacity 2.6s ease; }
+:root[data-look="xmas"].xm-aurora .grain { opacity: .12; }
+:root[data-look="xmas"].xm-aurora .qcard::before { background: none; opacity: 0; }
+:root[data-look="xmas"].xm-aurora .cell:not(.right, .wrong) { background-color: rgba(9, 9, 13, .74); color: var(--ink-2); border-color: var(--hair-2); }
+:root[data-look="xmas"].xm-aurora .cell.cur:not(.right, .wrong) { color: var(--ink); border-color: var(--ink); }
 :root[data-look="xmas"].intro-on :is(.xm-bg, .xm-air) { opacity: 0; transition: none; }
 /* a veil under the words: the left of the homepage, and heavier on the inner pages so the questions read */
 :root[data-look="xmas"] .paper { background: rgba(6, 6, 8, .18); transition: background .8s var(--ease); }
 :root[data-look="xmas"] body:not([data-view="home"]) .paper { background: rgba(6, 6, 8, .55); }
+:root[data-look="xmas"].xm-aurora body:not([data-view="home"]) .paper { background: rgba(6, 6, 8, .12); }
 :root[data-look="xmas"].intro-on .paper { opacity: 0; transition: none; }
 :root[data-look="xmas"] :is(#sky, .rmoon, .astro) { display: none; }
 :root[data-look="xmas"] .grain { opacity: .06; }
@@ -3050,6 +3059,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   .fin-recent .fin-grid .btn { padding-inline: .5rem; font-size: .95rem; }
 }
 :root[data-look="xmas"]:not(.intro-on) .xm-bg { opacity: calc(.12 + .88 * var(--xm-top, 1)); transition: none; }
+:root[data-look="xmas"].xm-aurora:not(.intro-on) .xm-bg { opacity: 0; }
 /* Christmas: questions and explanations in a plain reading face; the typewriter stays for titles and buttons */
 :root[data-look="xmas"] :is(.stem, .otext, .case-b, .why-b, .ex-block p, .qnote, .note-b) { font-family: "EB Garamond", Georgia, serif; font-size: 1.08em; letter-spacing: 0; }
 :root[data-look="xmas"] .stem { font-weight: 500; font-size: calc(var(--t-stem) * 1.08); }
@@ -3135,6 +3145,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
 <canvas class="ev-bg" aria-hidden="true"></canvas>
 <canvas class="ev-air" aria-hidden="true"></canvas>
 <canvas class="xm-bg" aria-hidden="true"></canvas>
+<canvas class="xm-aur" aria-hidden="true"></canvas>
+<canvas class="xm-gold" aria-hidden="true"></canvas>
 <canvas class="xm-air" aria-hidden="true"></canvas>
 <div id="app"></div>
 <div class="xm-drifts" aria-hidden="true"></div>
@@ -4222,7 +4234,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'c8bfd329786f', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '40e9046f0071', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -4757,6 +4769,273 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       const avg = c.d.h.reduce((a, b) => a + b, 0) / c.d.h.length; if (avg > 2.5) shake(el);
     }
 
+    // ----- the aurora (Abi, 29 December 2026: "dreamy and awe striking", after three pictures she sent) -----
+    // Real curtains, not a gradient. A first pass draws where they hang, seen from above: silk ribbons that drift, coil and
+    // cross. The second looks up at them from the ground and adds up the light along each line of sight, so they rise,
+    // fold behind each other and lean together toward the zenith, with needles of light in them. Moonlit colours: white
+    // hot at the foot, ice blue, mint, lavender. Two ribbons climb the sides of the question, gold at their folds, with
+    // gold dust riding them. Every minute or so it surges. Drawn small and stretched (it's soft light).
+    const AU_NOISE = `
+precision highp float;
+float h1(vec2 p){ p = fract(p * vec2(.1031, .1030)); p += dot(p, p.yx + 33.33); return fract((p.x + p.y) * p.x); }
+float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*f*(f*(f*6.-15.)+10.);
+  return mix(mix(h1(i), h1(i+vec2(1.,0.)), f.x), mix(h1(i+vec2(0.,1.)), h1(i+vec2(1.,1.)), f.x), f.y); }
+float n2(vec2 p){ return vn(p)*.67 + vn(p*2.03+17.1)*.33; }`;
+    const AU_PLAN = AU_NOISE + `
+uniform float t; uniform float surge;
+varying vec2 uv;
+// one curtain: a ribbon along x at depth z0, bent and coiled by slow noise. Returns brightness, height, hue
+vec3 curtain(vec2 p, float z0, float s, float thick, float sp){
+  vec2 w = vec2(n2(vec2(p.x*.32 + s, p.y*.28 - t*.021*sp)), n2(vec2(p.x*.30 - t*.017*sp + 7., p.y*.34 + s*1.7))) - .5;
+  vec2 q = p + w * vec2(2.6, 1.5);
+  vec2 c = vec2(vn(vec2(q.x*1.15 + s*3. + t*.05*sp, q.y*.9)), vn(vec2(q.x*1.3 - t*.043*sp, q.y + s*5.))) - .5;
+  q += c * vec2(1.25, .62);
+  float ripple = (vn(vec2(q.x*4.6 - t*.33*sp, s*9.)) - .5) * .13;
+  float bow = z0*(.17*sin(q.x*.95/sqrt(z0*.6) + s*2. + t*.045*sp) + .10*sin(q.x*2.1/sqrt(z0*.6) - t*.06*sp + s*4.));   // long sweeping arcs
+  float d = q.y - z0 - bow - ripple;
+  float th = thick * (.65 + .8*vn(vec2(q.x*1.1 + s, t*.05)));
+  float body = exp(-d*d/(th*th)) * .55;
+  // silk: a few thin strands that wander across the ribbon and cross each other
+  float k1 = (vn(vec2(q.x*1.7 + t*.06, s*7.)) - .5)*3.4, k2 = (vn(vec2(q.x*2.3 - t*.05, s*8.+4.)) - .5)*4.2, k3 = (vn(vec2(q.x*1.2 + t*.04, s*9.+9.)) - .5)*5.;
+  float sw = th*.26;
+  body += .95*exp(-pow((d - k1*th)/sw, 2.)) + .75*exp(-pow((d - k2*th)/(sw*.8), 2.)) + .6*exp(-pow((d - k3*th)/(sw*1.2), 2.));
+  float veil = exp(-abs(d)/(th*4.5)) * .16;                         // the soft light around the ribbon
+  // rays: fine pleats along the ribbon, sliding; a few stand much taller
+  float a = q.x + t*.05*sp;
+  float fine = vn(vec2(a*21. , s*3. + t*.21));
+  float mid  = vn(vec2(a*7.3 - t*.11, s*4. + t*.09));
+  float hair = vn(vec2(a*47., s*5. - t*.35));
+  float rays = mix(.34, 1.35, fine*fine) * mix(.4, 1.3, mid) * mix(.7, 1.25, hair);
+  float patchy = smoothstep(.16, .70, n2(vec2(q.x*.5 - t*.035*sp, s*2.3 + t*.012)));
+  float race = pow(vn(vec2(q.x*1.6 - t*1.15, s*6.)), 3.) * surge * 1.9;   // a surge running along it
+  float needle = pow(vn(vec2(a*12.5 - t*.03, s*8. + t*.16)), 7.)*3.6;
+  float b = (body*(rays*.8 + needle) + veil*mid*1.5) * (.22 + patchy*.85 + race*patchy);
+  float tall = .30 + .55*mid*patchy + .16*fine + needle*.16 + race*.3;
+  return vec3(b, tall, vn(vec2(q.x*.42 + s*2., t*.03)));
+}
+void main(){
+  float ax = (uv.x - .5) * 3.6, iz = mix(.14, 1.75, uv.y);          // the plan is stored by bearing and 1/distance
+  float z = 1./iz; vec2 p = vec2(ax*z, z);
+  vec3 a = curtain(p, 1.55, 2.3, .062, 1.);
+  vec3 b = curtain(p + vec2(3.1, 0.), 2.55, 6.1, .095, .8);
+  vec3 c = curtain(p + vec2(-5.2, 0.), 3.9, 9.7, .15, .65);
+  a.x *= 1.; b.x *= .9; c.x *= .75;
+  float s = a.x + b.x + c.x + 1e-4;
+  float hh = (a.y*a.x + b.y*b.x + c.y*c.x)/s*.7, hu = (a.z*a.x + b.z*b.x + c.z*c.x)/s;
+  s *= smoothstep(.15, .27, iz) * smoothstep(1.55, .72, iz);
+  gl_FragColor = vec4(sqrt(clamp(s*.55, 0., 1.)), hh, hu, 1.);
+}`;
+    const AU_PATH = `
+float path(float y, float k, float t){                                 // where a ribbon runs, bottom to top; k: 0 right, 1 left
+  float m = mix(.865, .115, k), g = mix(1., -1., k);
+  return m + g*(.062*sin(y*4.6 + t*.07 + k*2.1) + .034*sin(y*9.3 - t*.05 + k*4.) + (y - .5)*.07);
+}`;
+    const AU_SKY = AU_NOISE + AU_PATH + `
+uniform sampler2D plan; uniform vec2 res; uniform float t, surge, rise, portrait;
+varying vec2 uv;
+const int N = __N__;
+vec3 ribbon(vec2 uv, float k){
+  float y = uv.y, x0 = path(y, k, t), sq = mix(1., 1.9, portrait);
+  float tw = sin(y*5.2 - t*.10 + k*3.) ;                              // it twists as it climbs: wide, then edge-on
+  float w = (.010 + .042*tw*tw) * sq, d = (uv.x - x0)/w;
+  if (abs(d) > 13.) return vec3(0.);
+  float fine = n2(vec2(d*3.1 + sin(y*7. + t*.1)*1.3 + k*9., y*2.6 - t*.045));
+  float hair = vn(vec2(d*9. + y*5., y*3.2 - t*.06 + k*5.));
+  float body = exp(-d*d*.62)*mix(.45, 1.05, fine)*mix(.85, 1.12, hair);
+  // one side burns, the other melts into the sky
+  float dl = d + .7 + .5*(vn(vec2(y*3.1 - t*.04, k*6.)) - .5);
+  float edge = exp(-pow(dl*(dl < 0. ? 2.6 : 1.), 2.))*mix(.7, 1.05, hair);
+  float core = exp(-pow(dl*(dl < 0. ? 5. : 2.6), 2.));
+  float air = exp(-abs(d)*.42)*.20;
+  float br = smoothstep(.18, .72, n2(vec2(y*2.3 - t*.05 + k*7., t*.03 + k*3.)));
+  float gold = smoothstep(.42, .75, vn(vec2(y*2.6 - t*.035 + k*11., 2.3 + t*.02)));
+  vec3 c = mix(mix(vec3(.44, .84, .64), vec3(.58, .56, .96), smoothstep(-.2, 1.5, d + (fine - .5))), vec3(.98, .77, .32), gold*.9*smoothstep(1.9, .1, d));
+  c = mix(c, vec3(1., .98, .84), clamp(core*br*1.25, 0., 1.)*.8);
+  return c * (body*.8 + edge*.75 + core*.55 + air) * (.05 + br*1.1) / (.6 + w*12.) * .86 * smoothstep(0., .16, y) * smoothstep(1.05, .82, y);
+}
+void main(){
+  float asp = res.x/res.y;
+  // looking north and up: the horizon low on the screen, the zenith above it
+  float sx = (uv.x - .5) * mix(asp, max(asp, .8), portrait) * 1.06, sy = uv.y - .14;
+  float pitch = .50, cp = cos(pitch), sp = sin(pitch);
+  vec3 d = vec3(sx, sy - .36, 1.02);
+  d = vec3(d.x, d.y*cp + d.z*sp, d.z*cp - d.y*sp);
+  float up = d.y; vec3 col = vec3(0.);
+  if (up > .02 && d.z > .02) {
+    float u = d.x/d.z/3.6 + .5, k = up/d.z;                          // along a line of sight only 1/distance changes
+    float jit = .5 + .45*(fract(52.9829189*fract(dot(gl_FragCoord.xy, vec2(.06711056, .00583715)))) - .5);
+    for (int i = 0; i < N; i++) {
+      float f = (float(i) + jit) / float(N), h = f*f*.75 + f*.75;    // height above the curtains' foot, 0 to 1.5
+      float iz = k/(1. + h), v = (iz - .14)/1.61;
+      if (v < 0. || v > 1.) continue;
+      vec4 s = texture2D(plan, vec2(u, v), -4.);
+      vec4 g = texture2D(plan, vec2(u, v), 1.5);
+      float tall = s.g/.7, b = s.r*s.r/.55, e = exp(-h/(tall*.62 + .05)) * smoothstep(1.5, .85, h);
+      float foot = smoothstep(0., .09, h);
+      // moonlit colours: a white-hot foot, ice blue, then slate and lavender toward the zenith; mint in places
+      vec3 body = mix(vec3(.46, .66, 1.), vec3(.40, .86, .80), smoothstep(.42, .78, s.b));
+      vec3 c = mix(body, vec3(.93, .97, 1.), clamp(b*1.15, 0., 1.)*exp(-h*2.2));
+      c = mix(c, vec3(.44, .44, .88), smoothstep(.34, .95, h)*.75);
+      vec3 cg = body;
+      float dh = .75 + 1.5*f;
+      col += c * (b*.75 + b*b*.9) * e * foot * dh * (1. + smoothstep(.4, 1.1, h)*.9);
+      col += cg * g.r*g.r * exp(-h*2.6) * dh * .10;                  // the glow it throws on the air around it
+    }
+    col *= 3.5/float(N);
+    float far = smoothstep(.10, .34, k);                              // the far ones sink into the haze
+    col *= mix(.0, 1., far);
+  }
+  // the night itself: a breath of indigo, and a last warm light on the horizon
+  // faded like an old print: never black, slate and indigo drifting into plum, warm brown where the gold runs
+  float m1 = n2(vec2(uv.x*asp*1.3 + t*.008, uv.y*1.4 + 3.)), m2 = n2(vec2(uv.x*asp*1.1 + 9., uv.y*1.6 - t*.007));
+  col += mix(vec3(.022, .028, .052), vec3(.050, .054, .098), m1) + vec3(.030, .012, .030)*smoothstep(.45, .8, m2);
+  float gx = min(abs(uv.x - path(uv.y, 0., t) + .02), abs(uv.x - path(uv.y, 1., t) - .02));
+  col += vec3(.052, .030, .012)*exp(-gx*gx*90.);
+  col *= .93 + .14*vn(gl_FragCoord.xy*.55);                              // the tooth of the paper
+  col += vec3(.110, .062, .058) * exp(-pow((uv.y + .03)/.10, 2.)) * exp(-pow((uv.x - .62)/.34, 2.));
+  // two silk ribbons climbing the sides, gold at their folds
+  col += ribbon(uv, 0.) + ribbon(uv, 1.)*.75;
+  // it comes in from one side, as a slow breath
+  float open = smoothstep(0., 1., rise*1.7 - abs(uv.x - .28)*.9);
+  col *= open * (.86 + .14*sin(t*.23)) * (1. + surge*.35);
+  float L = max(col.r, max(col.g, col.b)); col *= 1./(1. + L*.34);   // bright, never burnt out
+  col = 1. - exp(-col*2.1); col = mix(col, col*col*(3. - 2.*col), .45)*1.04;
+  col = mix(vec3(dot(col, vec3(.25, .6, .15))), col, 1.08);
+  col = max(col, 0.) + (h1(gl_FragCoord.xy + 3.) - .5)/255.;
+  float a = clamp(max(col.r, max(col.g, col.b)), 0., 1.);
+  gl_FragColor = vec4(clamp(col, 0., 1.), a);
+}`;
+    // the dots (Abi: "the filter it has and the little dots"), on a canvas of their own at full sharpness: thousands of
+    // pin-prick stars in clumps, a few amber ones with a halo, and gold in short threads that lie along the flow of the
+    // ribbons, gather in knots, trail off and glint
+    const AU_DUST_V = AU_NOISE + AU_PATH + `
+attribute vec4 a; attribute float kind; uniform float t, rise, portrait, px; uniform vec2 res; varying vec3 c; varying vec3 dir; varying float sh;
+void main(){
+  float asp = res.x/res.y; vec2 p; dir = vec3(1., 0., 1.); sh = 0.; float size = 1.;
+  if (kind < .5) {                                                        // stars
+    p = a.xy;
+    float cl = n2(p*vec2(asp, 1.)*5.5 + 3.)*.65 + n2(p*vec2(asp, 1.)*17.)*.35, amber = step(.9968, a.w);
+    float tw = .62 + .38*sin(t*(.5 + a.z*2.1) + a.w*190.);
+    float b = mix(smoothstep(.30, .60, cl)*(.30 + .70*pow(a.z, 2.)), 1., amber)*mix(1., tw, .75);
+    vec3 col = a.w < .55 ? vec3(.86, .88, 1.) : a.w < .8 ? vec3(1., .90, .78) : a.w < .93 ? vec3(.62, .74, 1.) : vec3(1., .72, .66);
+    c = mix(col*b*1.25, vec3(1., .66, .36)*(.55 + .45*tw), amber); size = mix(1.9 + 1.3*pow(a.z, 5.), 30., amber); sh = amber;
+  } else {                                                                // gold threads
+    float k = step(.6, a.w), y = fract(a.x + t*(.0032 + .004*a.z)), sd = a.y*2. - 1.;
+    float g = mix(1., -1., k), weave = g*(.034*sin(y*8.3 + k*2. - t*.05) - .022);   // the trail crosses the ribbon and leaves it
+    float knot = n2(vec2(y*6.5 + k*20. - t*.015, 4.)), fil = floor(fract(a.w*7.7)*5.);
+    float strand = (vn(vec2(y*7. + fil*13., k*3. + t*.03)) - .5)*.075*(.4 + knot);    // several strands, wandering apart and back
+    float sp = sd*abs(sd)*mix(.006, .085, pow(a.z, 4.))*(.5 + knot);
+    float w = mix(1., 1.6, portrait), e = .012;
+    float x = path(y, k, t) + (weave + strand + sp)*w;
+    float x2 = path(y + e, k, t) + (g*(.034*sin((y + e)*8.3 + k*2. - t*.05) - .022) + (vn(vec2((y + e)*7. + fil*13., k*3. + t*.03)) - .5)*.075*(.4 + knot) + sp)*w;
+    vec2 v = normalize(vec2((x2 - x)*res.x, e*res.y)); float jr = (fract(a.w*51.) - .5)*.9; v = vec2(v.x*cos(jr) - v.y*sin(jr), v.x*sin(jr) + v.y*cos(jr));
+    float thread = step(.45, fract(a.w*23.3));
+    float gl = .30 + .70*pow(.5 + .5*sin(t*(.6 + a.z*2.) + a.w*90.), 4.);
+    float b = smoothstep(.33, .62, knot)*gl*(1. - .8*abs(sd))*smoothstep(0., .08, y)*smoothstep(1., .9, y);
+    c = mix(vec3(1., .66, .28), vec3(1., .93, .74), fract(a.w*13.1)*gl)*b*1.9;
+    dir = vec3(v, mix(1., 3.8, thread)); size = mix(1.7 + a.z, 5. + 5.5*a.z, thread); p = vec2(x, y); sh = -thread;
+  }
+  c *= smoothstep(0., .7, rise - .3);
+  gl_Position = vec4(p*2. - 1., 0., 1.); gl_PointSize = max(1., size*px);
+}`;
+    const AU_DUST_F = `
+precision mediump float; varying vec3 c; varying vec3 dir; varying float sh;
+void main(){
+  vec2 p = gl_PointCoord*2. - 1.; p.y = -p.y; float g;
+  if (sh > .5) { float r = length(p); g = exp(-r*r*70.)*1.6 + exp(-r*5.5)*.42*(1. - smoothstep(.6, 1., r)); }
+  else if (sh < -.5) { float u = dot(p, dir.xy), v = dot(p, vec2(-dir.y, dir.x)); v += u*u*.12; g = exp(-u*u*4.5 - v*v*46.); }
+  else g = exp(-dot(p, p)*1.6)*step(dot(p, p), 1.);
+  vec3 o = c*g; if (sh > .5) o = c*exp(-length(p)*5.)*.5*(1. - smoothstep(.55, 1., length(p))) + vec3(1., .93, .82)*c.r*exp(-dot(p, p)*95.);
+  gl_FragColor = vec4(min(o, 1.), clamp(max(o.r, max(o.g, o.b)), 0., 1.)*.4);   // mostly added to the light under it, not laid over
+}`;
+    const aurora = (() => {
+      let cv = null, gl = null, P1 = null, P2 = null, P3 = null, dust = null, gc = null, g2 = null, tex = null, fb = null, buf = null, raf2 = 0, last2 = 0, born = 0, dead = false, slow = 0, live = false, offT = 0, q = 1;
+      const PW = LITE ? 512 : 1024, PH = LITE ? 256 : 512, NS = LITE ? 2600 : 7000, NG = LITE ? 2200 : 5200, T0 = 40 + Math.random() * 400;
+      function prog(fs, vs, at = ['a'], G = gl) {
+        const mk = (type, src) => { const s = G.createShader(type); G.shaderSource(s, src); G.compileShader(s); if (!G.getShaderParameter(s, G.COMPILE_STATUS)) throw new Error('aurora: ' + G.getShaderInfoLog(s)); return s; };
+        const p = G.createProgram();
+        G.attachShader(p, mk(G.VERTEX_SHADER, vs || 'attribute vec2 a; varying vec2 uv; void main(){ uv = a*.5 + .5; gl_Position = vec4(a, 0., 1.); }'));
+        G.attachShader(p, mk(G.FRAGMENT_SHADER, fs)); at.forEach((n, i) => G.bindAttribLocation(p, i, n)); G.linkProgram(p);
+        if (!G.getProgramParameter(p, G.LINK_STATUS)) throw new Error('aurora: link');
+        const U = {}; for (const n of ['t', 'surge', 'plan', 'res', 'rise', 'portrait', 'px']) U[n] = G.getUniformLocation(p, n);
+        return { p, U };
+      }
+      function setup() {
+        gl = cv.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
+        if (!gl) return false;
+        P1 = prog(AU_PLAN); P2 = prog(AU_SKY.replace('__N__', LITE ? '32' : '60'));
+        gc = document.querySelector('.xm-gold'); g2 = gc.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
+        if (g2) {
+          P3 = prog(AU_DUST_F, AU_DUST_V, ['a', 'kind'], g2);
+          const rd = mulberry(77), D = new Float32Array((NS + NG) * 5); for (let i = 0; i < NS + NG; i++) { for (let j = 0; j < 4; j++) D[i * 5 + j] = rd(); D[i * 5 + 4] = i < NS ? 0 : 1; }
+          dust = g2.createBuffer(); g2.bindBuffer(g2.ARRAY_BUFFER, dust); g2.bufferData(g2.ARRAY_BUFFER, D, g2.STATIC_DRAW);
+          g2.enableVertexAttribArray(0); g2.vertexAttribPointer(0, 4, g2.FLOAT, false, 20, 0); g2.enableVertexAttribArray(1); g2.vertexAttribPointer(1, 1, g2.FLOAT, false, 20, 16);
+          g2.useProgram(P3.p); g2.enable(g2.BLEND); g2.blendFunc(g2.ONE, g2.ONE_MINUS_SRC_COLOR); g2.clearColor(0, 0, 0, 0);
+        }
+        buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+        gl.enableVertexAttribArray(0);
+        tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, PW, PH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+        gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+        fb = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
+        return gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
+      }
+      // a surge every minute or so: up in a few seconds, down slowly
+      const surgeAt = t => { const c = (t + 22) % 67, u = c / 5, d = (c - 5) / 16; return c < 5 ? u * u * (3 - 2 * u) : c < 21 ? Math.pow(1 - d, 1.6) : 0; };
+      function draw(now) {
+        const w = cv.clientWidth || window.innerWidth, h = cv.clientHeight || window.innerHeight, k = (LITE ? .8 : .62) * q;
+        const cw = Math.max(2, Math.round(Math.min(w, 2200) * k)), ch = Math.max(2, Math.round(h * k * Math.min(1, 2200 / w)));
+        if (cv.width !== cw || cv.height !== ch) { cv.width = cw; cv.height = ch; }
+        const fixed = window.__auroraT, t = fixed != null ? fixed : T0 + (now - born) / 1000, sg = window.__auroraS != null ? window.__auroraS : surgeAt(t);
+        const rise = reduceMotion() || fixed != null ? 2 : Math.min(2, (now - born) / 4500);
+        gl.disable(gl.BLEND); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, fb); gl.viewport(0, 0, PW, PH); gl.useProgram(P1.p); gl.uniform1f(P1.U.t, t); gl.uniform1f(P1.U.surge, sg); gl.drawArrays(gl.TRIANGLES, 0, 3);
+        gl.generateMipmap(gl.TEXTURE_2D);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, cw, ch); gl.useProgram(P2.p);
+        gl.uniform1i(P2.U.plan, 0); gl.uniform2f(P2.U.res, cw, ch); gl.uniform1f(P2.U.t, t); gl.uniform1f(P2.U.surge, sg); gl.uniform1f(P2.U.rise, rise); gl.uniform1f(P2.U.portrait, w < h ? 1 : 0);
+        gl.drawArrays(gl.TRIANGLES, 0, 3);
+        if (!g2) return;
+        const gk = Math.min(LITE ? 1.5 : 2, window.devicePixelRatio || 1), gw = Math.round(w * gk), gh = Math.round(h * gk);
+        if (gc.width !== gw || gc.height !== gh) { gc.width = gw; gc.height = gh; }
+        g2.viewport(0, 0, gw, gh); g2.clear(g2.COLOR_BUFFER_BIT);
+        g2.uniform1f(P3.U.t, t); g2.uniform1f(P3.U.rise, rise); g2.uniform1f(P3.U.portrait, w < h ? 1 : 0); g2.uniform1f(P3.U.px, gk); g2.uniform2f(P3.U.res, gw, gh);
+        g2.drawArrays(g2.POINTS, 0, NS + NG);
+      }
+      function tick(now) {
+        raf2 = 0; if (!cv || dead || !live || document.hidden) return;
+        const gap = LITE ? 40 : 31;   // about 30 frames a second (25 on phones): it drifts, it doesn't race
+        if (now - last2 >= gap) {
+          const late = now - last2; last2 = now;
+          // a machine that can't keep up gets a smaller picture, not a stutter
+          if (late > gap * 1.9 && late < 400) { if (++slow > 24 && q > .45) { q *= .75; slow = 0; } } else if (slow > 0) slow -= .5;
+          try { draw(now); } catch (e) { dead = true; document.documentElement.classList.remove('xm-aurora'); return; }
+        }
+        if (!reduceMotion()) raf2 = requestAnimationFrame(tick);
+      }
+      const lost = e => { e.preventDefault(); gl = null; g2 = null; cancelAnimationFrame(raf2); raf2 = 0; };
+      const back = () => { try { if (cv && setup()) go(); } catch (e) { dead = true; } };
+      function go() { if (cv && gl && !dead && live && !raf2 && !document.hidden) raf2 = requestAnimationFrame(tick); }
+      return {
+        // on only while a question is on screen (Abi: "only appear in the answering mcqs screen"): practice, a running
+        // exam, the diagnostic. Everywhere else it's faded out and nothing is drawn
+        sync() {
+          const v = S.view, want = on && (v === 'quiz' || (v === 'exam' && examScreen() === 'run') || (v === 'scan' && !S.dxEnd));
+          if (want === live) return; clearTimeout(offT);
+          document.documentElement.classList.toggle('xm-aurora', want);
+          if (!want) { live = false; offT = setTimeout(() => { cancelAnimationFrame(raf2); raf2 = 0; }, 0); return; }
+          cv = document.querySelector('.xm-aur'); if (!cv || dead) { document.documentElement.classList.remove('xm-aurora'); return; }
+          try {
+            if (!gl) { cv.addEventListener('webglcontextlost', lost); cv.addEventListener('webglcontextrestored', back); if (!setup()) throw new Error('aurora: no webgl'); }
+          } catch (e) { dead = true; gl = null; document.documentElement.classList.remove('xm-aurora'); try { usage.track('page_error', { message: String(e.message).slice(0, 200), view: S.view }); } catch (x) {} return; }
+          live = true; born = performance.now(); last2 = -1e9; cancelAnimationFrame(raf2); raf2 = 0; go();
+        },
+        stop() { live = false; cancelAnimationFrame(raf2); raf2 = 0; document.documentElement.classList.remove('xm-aurora'); },
+        state: () => ({ live, dead, w: cv && cv.width }),
+        go
+      };
+    })();
+
     // ----- the frame: snow, the sleigh, the drifts -----
     function frame(now) {
       raf = 0; if (!on || !ax) return;
@@ -4808,7 +5087,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     }
     function kick() { if (on && !raf && !document.hidden) raf = requestAnimationFrame(frame); }
     function onResize() { clearTimeout(resizeT); resizeT = setTimeout(() => { paint(); scanCards(); kick(); }, 180); }
-    function onVis() { if (document.hidden) amb.hide(); else { amb.show(); kick(); } }
+    function onVis() { if (document.hidden) amb.hide(); else { amb.show(); kick(); aurora.go(); } }
     function onHide() { amb.hide(); }
     // while a computer scrolls (Abi, 9 December 2026: snow, GIFs and every animation froze mid-scroll): the heavy work
     // steps aside until the page is still again: the drifts skip their glints
@@ -5044,13 +5323,13 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
         document.addEventListener('touchend', onTouch, true); document.addEventListener('click', onTouch, true);
         paint(); scanCards();
         const appEl = document.getElementById('app');
-        mo = new MutationObserver(() => { scanCards(); kick(); }); if (appEl) mo.observe(appEl, { childList: true, subtree: false });
+        mo = new MutationObserver(() => { scanCards(); kick(); aurora.sync(); }); if (appEl) mo.observe(appEl, { childList: true, subtree: false });
         const ab = document.querySelector('.xm-amb'); if (ab) ab.onclick = () => amb.next();
-        amb.paintBtn(); amb.sync(); kick();
+        amb.paintBtn(); amb.sync(); kick(); aurora.sync();
       },
       stop() {
         if (!on) return;
-        on = false; cancelAnimationFrame(raf); raf = 0; fly = null; if (opening) opening.done();
+        on = false; cancelAnimationFrame(raf); raf = 0; fly = null; aurora.stop(); if (opening) opening.done();
         window.removeEventListener('resize', onResize); document.removeEventListener('visibilitychange', onVis); window.removeEventListener('scroll', onScroll); window.removeEventListener('pagehide', onHide);
         document.removeEventListener('pointerdown', onTap, true); if (io) { io.disconnect(); io = null; } window.removeEventListener('keydown', onKey, true);
         document.removeEventListener('touchend', onTouch, true); document.removeEventListener('click', onTouch, true);
@@ -5071,7 +5350,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
         return cv;
       },
       // for the tests
-      _: () => ({ on, cards: cards.length, drifts: cards.map(c => ({ top: c.ty, h: Math.max(...c.d.h) })), moon, fly: !!fly, flakes: flakes.length })
+      _: () => ({ on, cards: cards.length, drifts: cards.map(c => ({ top: c.ty, h: Math.max(...c.d.h) })), moon, fly: !!fly, flakes: flakes.length, aurora: aurora.state() })
     };
   })();
   // ---------- accounts (Firebase project labubu-s-den): sign in to keep your progress on every device ----------

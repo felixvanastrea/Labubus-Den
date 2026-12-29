@@ -1226,6 +1226,16 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   Phones only (`LITE`: a coarse pointer or under 700 px; Abi: "laggy on phone", the homepage; computers unchanged): snow at
   30 frames a second on a 1.25× canvas with fewer flakes, cards measured every 4th frame (the scroll in between), half the
   tree's lights, and in CSS no frosted glass, no text shadows, lights that only fade, no sway, no animated glow in the snow. Draft first published as a claude.ai artifact ("Labubu's Den Christmas draft").
+- Aurora (Abi, 29 December 2026: "dreamy and awe striking", "only appear in the answering mcqs screen", then "a mix of these", three
+  pictures: a gold-dusted ribbon, silver-blue silk curtains, needles of light falling from the zenith): Christmas only, `aurora` inside `xmas`,
+  canvas `.xm-aur`, on (`html.xm-aurora`) only in practice, a running exam and the diagnostic's questions; nothing is drawn elsewhere.
+  WebGL: `AU_PLAN` draws the curtains seen from above into a texture (bearing by 1/distance), `AU_SKY` looks up at them along each line of
+  sight and adds two side ribbons, `AU_DUST_V/F` the dots on their own sharp canvas `.xm-gold` (second WebGL context):
+  pin-prick stars in clumps, amber ones with a halo, gold in short threads lying along the ribbons' `path` (Abi, on the first picture: "the
+  filter it has and the little dots ... i want the same"). The filter = never-black slate, indigo and plum in `AU_SKY`, warm brown by the gold,
+  `.grain` at .12. A surge about every 67 s. 0.62x size, 30 frames a second (25 on
+  phones), a smaller picture if the machine is late, one still frame with reduced motion, the old look with no WebGL. `window.__auroraT` /
+  `__auroraS` freeze time and surge. The look off: `git show` of this commit. Test: aurora.js.
 - `src/tests/review_looks.js [blood|codex|klimt|venus|monet|aero|evil]` takes screenshots of each theme (home, cards, a module, a wrong answer,
   a phone) for a design review.
 - Each look's disc is painted once (`discURL`, `discPaint`); `LOOK_NIGHT` lists the looks and their theme colour.
@@ -1549,7 +1559,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.
