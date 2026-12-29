@@ -833,7 +833,7 @@ p.ins.quiet { font-size: 1rem; color: var(--ink-3); }
   .fx-prop { font-size: 1.28rem; }
 }
 /* on question screens the toast sits above the action bar */
-body[data-view="quiz"] .toast, body[data-view="exam"] .toast { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
+body[data-view="quiz"] .toast, body[data-view="exam"] .toast, body[data-view="scan"] .toast { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
 
 /* ---------- lightbox ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-rows: auto minmax(0, 1fr); background: var(--scrim); animation: fadein .3s var(--ease); }
@@ -2728,7 +2728,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   :root[data-look="xmas"] .navstat { padding: 0 7px; font-size: .74rem; }
   :root[data-look="xmas"] .logo .xm-lb { width: 30px; height: 32px; }
   .xm-amb span { display: none; }
-  body:is([data-view="quiz"], [data-view="exam"], [data-view="done"]) .xm-amb { display: none; }
+  body:is([data-view="quiz"], [data-view="exam"], [data-view="done"], [data-view="scan"]) .xm-amb { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root[data-look="xmas"] .title canvas, .xm-rays { animation: none; }
@@ -2886,6 +2886,7 @@ button.mock-go:hover, .mock-x:hover { background: var(--plate-2); color: var(--i
 .fin-recent .fin-grid .fin-cont { grid-column: 1 / -1; }
 .fin-recent .fin-grid .fin-cl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .fin-today .fin-grid .fin-cont { grid-column: auto; }
+.fin-recent:not(.fin-today) .fin-grid .fin-open:nth-child(even) { grid-column: 1 / -1; }
 .fin-weak { margin: 8px 0 0; font-size: .98rem; color: var(--ink-2); line-height: 1.5; }
 .fin-weak-l { all: unset; cursor: pointer; color: var(--ink); text-decoration: underline; text-decoration-color: var(--hair-2); text-underline-offset: 3px; }
 .fin-weak-l:hover { text-decoration-color: currentColor; }
@@ -2911,3 +2912,51 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
 /* Christmas: questions and explanations in a plain reading face; the typewriter stays for titles and buttons */
 :root[data-look="xmas"] :is(.stem, .otext, .case-b, .why-b, .ex-block p, .qnote, .note-b) { font-family: "EB Garamond", Georgia, serif; font-size: 1.08em; letter-spacing: 0; }
 :root[data-look="xmas"] .stem { font-weight: 500; font-size: calc(var(--t-stem) * 1.08); }
+
+:root { --dx-gold: #e6c67a; }
+:root:is([data-look="codex"], [data-look="klimt"], [data-look="venus"], [data-look="monet"]) { --dx-gold: var(--star-ink); }
+/* the diagnostic (29 December 2026): its card on a module page, the shaking question, the module's constellation, the results */
+.dx-card { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; padding: 18px 20px; margin: 0 0 18px; }
+.dx-card > div { flex: 1 1 320px; min-width: 0; }
+.dx-card p { margin: 4px 0 0; color: var(--ink-2); font-size: 1.05rem; line-height: 1.45; }
+.dx-sky { display: block; width: 100%; height: auto; margin: 4px 0 10px; overflow: visible; }
+.dx-sky.big { margin: 8px 0 22px; }
+.dx-sky line { stroke: var(--hair-2); stroke-width: .8; opacity: .55; }
+.dx-sky line.on { stroke: var(--dx-gold); opacity: .9; }
+.dx-sky .dxs { fill: var(--ink-3); }
+.dx-sky .dxs.clear { fill: var(--dx-gold); }
+.dx-sky .dxs.shaky { fill: var(--part, #e39a4b); animation: dx-flick 2.4s steps(1) infinite; }
+.dx-sky .dxs.weak { fill: var(--wrong); }
+.dx-sky .dxs.few { fill: none; stroke: var(--ink-3); stroke-width: .8; }
+.dx-sky .ring { fill: none; stroke: var(--ink); stroke-width: .7; }
+@keyframes dx-flick { 0%, 62%, 74%, 100% { opacity: 1; } 58%, 70% { opacity: .3; } }
+.dx-shake { animation: dx-shake .5s var(--ease) both !important; }
+@keyframes dx-shake { 0%, 100% { transform: none; } 15% { transform: translateX(-9px); } 32% { transform: translateX(8px); } 50% { transform: translateX(-6px); } 68% { transform: translateX(4px); } 84% { transform: translateX(-2px); } }
+.dx-msg { padding: 12px 14px; border: 1px solid var(--wrong); border-radius: var(--r); font-size: 1.08rem; color: var(--ink-2); }
+.dx-msg b { color: var(--wrong); font-weight: 600; }
+.dx-msg.missing { border-color: var(--part, #e39a4b); }
+.dx-msg.missing b { color: var(--part, #e39a4b); }
+.dx-top { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; }
+.dx-top li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px 18px; }
+.dx-top .dx-n { font-family: var(--f-display); font-style: italic; font-size: 1.4rem; line-height: 1.2; min-width: 0; }
+.dx-g { margin-top: 16px; padding: 14px 20px 8px; }
+.dx-g h2 .num { color: var(--ink-3); font-size: .8em; }
+.dx-g ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.dx-g li + li { border-top: 1px solid var(--hair); }
+.dx-lec { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 46px; padding: 6px 2px; cursor: pointer; color: var(--ink); font-size: 1.08rem; }
+.dx-lec > span { flex: 1; min-width: 0; }
+.dx-lec small { color: var(--ink-3); font-size: .86rem; }
+.dx-lec svg { width: 15px; height: 15px; flex: none; color: var(--ink-3); }
+.dx-lec:hover > span { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--hair-2); }
+.dx-lec:focus-visible { outline: 2px solid var(--ink-2); outline-offset: 2px; }
+.rates { padding: 0 20px; margin: 0 0 18px; }
+.rates summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; min-height: 48px; padding: 13px 0; cursor: pointer; font-size: 1.1rem; }
+.rates summary small { color: var(--ink-3); font-size: .86rem; }
+.rates ul { list-style: none; margin: 0; padding: 4px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 22px 32px; }
+.rates h3 { margin: 0 0 4px; font-family: var(--f-display); font-style: italic; font-weight: 400; font-size: 1.3rem; }
+.rates li p { margin: 4px 0; color: var(--ink-2); line-height: 1.4; }
+.rates li p b { color: var(--ink); font-size: 1.25em; font-weight: 500; }
+.rt-bar { display: block; height: 3px; margin: 6px 0 8px; background: var(--hair); }
+.rt-bar i { display: block; height: 100%; background: var(--dx-gold); }
+.rt-note { margin: 18px 0 16px; color: var(--ink-3); font-size: .94rem; line-height: 1.45; }
+@media (prefers-reduced-motion: reduce) { .dx-shake, .dx-sky .dxs.shaky { animation: none !important; } }

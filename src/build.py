@@ -330,6 +330,54 @@ if MAIN:
     print('likely professor:', ', '.join(f"{n} {sum(q.get('pr') == i for q in bank['questions'])}" for i, n in enumerate(names)))
     print('  no professor in a dated exam:', dict(untagged))
 
+    # each professor's repeat rate (Abi, 29 December 2026), per module: of the questions they asked, how many had come up
+    # before (same repeats.json cluster). y = this year's exams, f = last year's final, each [asked before, with nearly the
+    # same stem, questions]; fd = the final again, counting only that year's midterm and mock (the professors' lists have
+    # no date); c = that midterm's and mock's questions that came back in the final, [came back, questions].
+    from difflib import SequenceMatcher
+    WHEN = {('2025–2026', 'Midterms'): 1, ('2025–2026', 'Mock'): 2, ('2025–2026', 'Finals'): 3, ('2026–2027', 'Midterms'): 4, ('2026–2027', 'Mock'): 5}
+
+    def when_of(q):
+        s = src_of[q['source']]
+        w = WHEN.get((s.get('year'), s['type']))
+        return 4.5 if w == 4 and s['label'].startswith('Retake') else w
+    cl_q = {i: r['q'] for r in repeats for i in r['q']}
+    stem_of = lambda q: re.sub(r'<[^>]+>|&[#\w]+;|[^a-z0-9]+', ' ', q['stem'].lower()).strip()
+    same_stem = lambda a, b: SequenceMatcher(None, stem_of(a), stem_of(b)).ratio() >= .9
+    asked = defaultdict(list)
+    for q in bank['questions']:
+        if when_of(q) and 'pr' in q:
+            asked[(q['topic'], PF['together'].get(names[q['pr']], names[q['pr']]))].append(q)
+    rates = {}
+    for (mod, who), qs in asked.items():
+        def before(q, dated=False):
+            t = when_of(q)
+            return [m for m in (Q[i] for i in cl_q.get(q['id'], [])) if (when_of(m) and when_of(m) < t) or
+                    (not dated and not when_of(m) and not src_of[m['source']].get('added') and m['id'] != q['id'])]
+
+        def rate(part):
+            hit = [(q, before(q)) for q in part]
+            return [sum(bool(m) for _, m in hit), sum(any(same_stem(q, x) for x in m) for q, m in hit), len(part)]
+        year = [q for q in qs if when_of(q) > 3]
+        fin = [q for q in qs if when_of(q) == 3]
+        mid = [q for q in qs if when_of(q) < 3]
+        row = {'n': who}
+        if year:
+            row['y'] = rate(year)
+            row['yl'] = [[lab, *rate(p)[::2]] for lab, lo, hi in (('Midterm', 4, 4), ('Retake', 4.5, 4.5), ('Mock', 5, 5))
+                         if (p := [q for q in year if lo <= when_of(q) <= hi])]
+        if fin:
+            row['f'] = rate(fin)
+            row['fd'] = sum(bool(before(q, True)) for q in fin)
+            if mid:
+                row['c'] = [sum(any(when_of(Q[i]) == 3 for i in cl_q.get(q['id'], [])) for q in mid), len(mid)]
+        rates.setdefault(mod, []).append(row)
+    for mod, rows in rates.items():
+        rows.sort(key=lambda r: -sum(r[k][0] for k in 'yf' if k in r) / sum(r[k][2] for k in 'yf' if k in r))
+        for r in rows:
+            print('  repeats', mod[:12], r)
+    bank['profs']['rates'] = rates
+
 # lectures the finals leave out (Abi, 23 December 2026): 'off' on their questions, and on the lecture when it's all of it
 # ('offn' names the part when it isn't). The page reads it only until the last final.
 OFF = (LEC.get('offFinal') or {}).get('topics', {})

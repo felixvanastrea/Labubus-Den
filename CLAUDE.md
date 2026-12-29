@@ -900,19 +900,21 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Codex is now 15/20 or more on a lecture exam (`bestLectureExam`, from `S.examLog`); whoever had a lecture at Solid on
   its old diagnostic keeps it (`oldDiagSolid`, worked out from `S.clean` only when the themes are shown).
 
-## Parked idea: diagnostic mode (Abi, 28 December 2026: "keep that idea in mind will build it later")
+## Diagnostic (Abi, 28 December 2026; built 29 December: "go ahead do the other two")
 
-- Not built; wait for her go. Abi's idea: per module, random questions lecture by lecture, 1 minute each; a wrong or incomplete
-  answer shakes the card and restarts the question, saying only that it's wrong or missing something, never which option; a run
-  of right answers moves on to the next lecture. The aim is to find quickly what someone lacks. Gamified.
-- What Claude proposed (she hasn't confirmed the details): only the first try counts for the diagnosis; after 3 wrong tries show the answer
-  and move on; "Something's wrong" / "Something's missing"; the minute covers all tries, time out = missed; 2 questions per
-  lecture, both right first try = cleared, else up to 2 more; unseen questions first; lectures not on the final left out; the
-  module as a dark constellation, one star per lecture (gold cleared, flickering shaky, red weak); the end says "Start with
-  these 3 lectures" with buttons; saves its place; says when a lecture has too few questions to judge. One big button per
-  module: the old per-lecture diagnostic was removed because nobody used it. Digestive first, then every module.
+- `S.view = 'scan'`, the "diagnostic" block in `template.html` (`dx*`), for everyone, every medicine module with 3+ lectures (not the dental
+  page: its French isn't written). In from the module page's card (`dxCardHTML`) and a button on the homepage's recent card.
+- Random questions lecture by lecture (course order, off-the-final lectures left out, one per constellation, unseen first), `DX_MS` 1 minute
+  covering all tries. A miss shakes the card, clears the picks and says only "Something's wrong" or "Something's missing"; after
+  `DX_TRIES` (3) or when time is up the answer and its explanations show and wait. Right moves on by itself. Only the first try counts:
+  2 of 2 = you know it, 0 of 2 = weak, else up to `DX_MAX` (4): half or more right = shaky, less = weak; a lecture with one question =
+  too few to judge (`dxState`). The clock stops when the question isn't on screen; the place and time left are kept.
+- `S.dx[module]` = {ls, i, log {lecture: [{q, ok, t, end}]}, cur, at, fin}, this device only, apart from practice answers (doesn't
+  touch progress, Mistakes or class stats). Reset clears it. Results: the module as a constellation (gold / flickering orange / red),
+  "Start with these N lectures" (weakest first), every lecture practisable; Back returns to the results (`from: 'scan'`).
+- PostHog: `diagnostic_started`, `diagnostic_finished`, `diagnostic_lecture` (module only). Test: dx.js.
 
-## To do: professor on each question, and each professor's repeat rate (Abi, 28 December 2026)
+## Professor on each question, and each professor's repeat rate (Abi, 28 December 2026)
 
 - First part done 29 December 2026 (Abi: "tag every question with its professor"): `src/profs.json` (rules, see its `about`), the build
   sets `pr` on each question (index into `bank.profs.n`): 921 of 1,640 tagged. By lecture and year, by exam blocks (respiratory final Q29-50 and mock
@@ -920,16 +922,21 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   collected and "Professor's questions" sets, 2020-2021, and 12 in dated exams (hepatitis B and E, GI bleeding, malabsorption of 2025-2026;
   STIs and pruritus of the dermatology mock). Stomach and esophageal cancer say "Pr Bouziane or Pr Benammi". The card's "Likely asked by ..." shows only to the
   Labubu account until Abi says the class can see it: then `see: "all"` in profs.json (the names are in the page's source either way).
-  A new exam set needs a block there if two professors share a lecture. Test: prof.js. The repeat rate and the diagnostic mode aren't built.
+  A new exam set needs a block there if two professors share a lecture. Test: prof.js.
 - Tag each question with the professor who asked it. The exams don't name authors: go by the lecture and the year (who taught
   that lecture that year), so the tag is "likely". `lectures.json` has this year's professor (`by`); last year's is only partly
   in `was`, the rest is in its git history before 13 December 2026 (e.g. gastritis was Pr Bahlaoui, achalasia and digestive TB
   Pr Khannoussi). Unknown for last year: hepatitis B and E, GI bleeding, malabsorption. Shared: stomach and esophageal cancer
   (Pr Benammi and Pr Bouziane). Questions with no year ("Professor's questions", collected ones) stay untagged unless known.
+- Repeat rate built 29 December 2026: the build's `rates` (`bank.profs.rates`, printed as "repeats ..."), "Who reuses their questions" on each
+  module page (`ratesHTML`), Labubu account only like the names. Asked before = same `repeats.json` cluster in an older dated exam or in an undated
+  professors' list; "almost the same wording" = stems 90% alike. Read by hand first; five missed links joined (D260, D262, R277, S273, S284).
+  Digestive surgery: 23 of 25 of last year's final had been asked (6 in that year's midterm or mock, the rest in "Professor's questions"),
+  this year's midterm 0 of 18, mock 11 of 12. Bouziane and Benammi are one row (`together` in profs.json).
 - Repeat rate per professor: of the questions they asked in one exam, how many came back in a later one (word for word or the same
   idea, counted apart), midterm to final, mock to final and year to year. From `repeats.json`, checked by hand; always show the
   counts next to the %, since most professors have few questions. Only questions the same professor could ask again count.
-- To ask her before building: does the class see the tags and rates, or only the Labubu account?
+- Asked, not answered yet: does the class see the tags and rates, or only the Labubu account?
 
 ## Accounts (Firebase)
 
@@ -1415,7 +1422,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   deletes PostHog's cookie and storage. All of it is wrapped so PostHog failing can never break the site.
 - No names and no answers: autocapture, heatmaps, session recordings and surveys are off; only `usage.track()`
   events are sent (module and practice opened, a module listed by lecture, questions checked with their module only,
-  searches, exam mode opened / started / handed in, review, install the app opened / chosen / installed, option crossed out (first time), question marked, marked practised, sign-in sheet, locked feature clicked, sign in / sign up, report a mistake, Ask the Labubu, constellations, seals, class sky dragged (first time), spark sent, the secret code typed, challenges (made,
+  searches, exam mode opened / started / handed in, review, diagnostic started / finished / lecture opened, install the app opened / chosen / installed, option crossed out (first time), question marked, marked practised, sign-in sheet, locked feature clicked, sign in / sign up, report a mistake, Ask the Labubu, constellations, seals, class sky dragged (first time), spark sent, the secret code typed, challenges (made,
   joined, declined, started, settled, link copied or shared), message fireflies (sent, starred, deleted, switched off),
   update log, sound, the moon or a firefly opened, `new_version` (a tab reloading itself), and `page_error`: a script error's message and where, no answers).
   Never which options were ticked, never marks. The footer switch's tooltip says so; keep it true.
@@ -1524,7 +1531,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

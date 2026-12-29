@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-12-29-diagnostic",
+  "date": "2026-12-29",
+  "title": "Diagnostic for every module",
+  "items": [
+   "Finds the lectures you need to work on: 2 to 4 random questions per lecture, a minute each. It's on every module's page.",
+   "A wrong answer only says whether something is wrong or missing, and you try again. At the end: the lectures to start with."
+  ]
+ },
+ {
   "id": "dermatology-mock-2026-2027",
   "date": "2026-12-29",
   "title": "Dermatology mock 2026–2027",

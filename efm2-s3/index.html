@@ -973,7 +973,7 @@ p.ins.quiet { font-size: 1rem; color: var(--ink-3); }
   .fx-prop { font-size: 1.28rem; }
 }
 /* on question screens the toast sits above the action bar */
-body[data-view="quiz"] .toast, body[data-view="exam"] .toast { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
+body[data-view="quiz"] .toast, body[data-view="exam"] .toast, body[data-view="scan"] .toast { bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
 
 /* ---------- lightbox ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-rows: auto minmax(0, 1fr); background: var(--scrim); animation: fadein .3s var(--ease); }
@@ -2868,7 +2868,7 @@ body:is([data-view="quiz"], [data-view="exam"]) .xm-amb span { display: none; }
   :root[data-look="xmas"] .navstat { padding: 0 7px; font-size: .74rem; }
   :root[data-look="xmas"] .logo .xm-lb { width: 30px; height: 32px; }
   .xm-amb span { display: none; }
-  body:is([data-view="quiz"], [data-view="exam"], [data-view="done"]) .xm-amb { display: none; }
+  body:is([data-view="quiz"], [data-view="exam"], [data-view="done"], [data-view="scan"]) .xm-amb { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root[data-look="xmas"] .title canvas, .xm-rays { animation: none; }
@@ -3026,6 +3026,7 @@ button.mock-go:hover, .mock-x:hover { background: var(--plate-2); color: var(--i
 .fin-recent .fin-grid .fin-cont { grid-column: 1 / -1; }
 .fin-recent .fin-grid .fin-cl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .fin-today .fin-grid .fin-cont { grid-column: auto; }
+.fin-recent:not(.fin-today) .fin-grid .fin-open:nth-child(even) { grid-column: 1 / -1; }
 .fin-weak { margin: 8px 0 0; font-size: .98rem; color: var(--ink-2); line-height: 1.5; }
 .fin-weak-l { all: unset; cursor: pointer; color: var(--ink); text-decoration: underline; text-decoration-color: var(--hair-2); text-underline-offset: 3px; }
 .fin-weak-l:hover { text-decoration-color: currentColor; }
@@ -3051,6 +3052,54 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
 /* Christmas: questions and explanations in a plain reading face; the typewriter stays for titles and buttons */
 :root[data-look="xmas"] :is(.stem, .otext, .case-b, .why-b, .ex-block p, .qnote, .note-b) { font-family: "EB Garamond", Georgia, serif; font-size: 1.08em; letter-spacing: 0; }
 :root[data-look="xmas"] .stem { font-weight: 500; font-size: calc(var(--t-stem) * 1.08); }
+
+:root { --dx-gold: #e6c67a; }
+:root:is([data-look="codex"], [data-look="klimt"], [data-look="venus"], [data-look="monet"]) { --dx-gold: var(--star-ink); }
+/* the diagnostic (29 December 2026): its card on a module page, the shaking question, the module's constellation, the results */
+.dx-card { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; padding: 18px 20px; margin: 0 0 18px; }
+.dx-card > div { flex: 1 1 320px; min-width: 0; }
+.dx-card p { margin: 4px 0 0; color: var(--ink-2); font-size: 1.05rem; line-height: 1.45; }
+.dx-sky { display: block; width: 100%; height: auto; margin: 4px 0 10px; overflow: visible; }
+.dx-sky.big { margin: 8px 0 22px; }
+.dx-sky line { stroke: var(--hair-2); stroke-width: .8; opacity: .55; }
+.dx-sky line.on { stroke: var(--dx-gold); opacity: .9; }
+.dx-sky .dxs { fill: var(--ink-3); }
+.dx-sky .dxs.clear { fill: var(--dx-gold); }
+.dx-sky .dxs.shaky { fill: var(--part, #e39a4b); animation: dx-flick 2.4s steps(1) infinite; }
+.dx-sky .dxs.weak { fill: var(--wrong); }
+.dx-sky .dxs.few { fill: none; stroke: var(--ink-3); stroke-width: .8; }
+.dx-sky .ring { fill: none; stroke: var(--ink); stroke-width: .7; }
+@keyframes dx-flick { 0%, 62%, 74%, 100% { opacity: 1; } 58%, 70% { opacity: .3; } }
+.dx-shake { animation: dx-shake .5s var(--ease) both !important; }
+@keyframes dx-shake { 0%, 100% { transform: none; } 15% { transform: translateX(-9px); } 32% { transform: translateX(8px); } 50% { transform: translateX(-6px); } 68% { transform: translateX(4px); } 84% { transform: translateX(-2px); } }
+.dx-msg { padding: 12px 14px; border: 1px solid var(--wrong); border-radius: var(--r); font-size: 1.08rem; color: var(--ink-2); }
+.dx-msg b { color: var(--wrong); font-weight: 600; }
+.dx-msg.missing { border-color: var(--part, #e39a4b); }
+.dx-msg.missing b { color: var(--part, #e39a4b); }
+.dx-top { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; }
+.dx-top li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px 18px; }
+.dx-top .dx-n { font-family: var(--f-display); font-style: italic; font-size: 1.4rem; line-height: 1.2; min-width: 0; }
+.dx-g { margin-top: 16px; padding: 14px 20px 8px; }
+.dx-g h2 .num { color: var(--ink-3); font-size: .8em; }
+.dx-g ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.dx-g li + li { border-top: 1px solid var(--hair); }
+.dx-lec { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 46px; padding: 6px 2px; cursor: pointer; color: var(--ink); font-size: 1.08rem; }
+.dx-lec > span { flex: 1; min-width: 0; }
+.dx-lec small { color: var(--ink-3); font-size: .86rem; }
+.dx-lec svg { width: 15px; height: 15px; flex: none; color: var(--ink-3); }
+.dx-lec:hover > span { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--hair-2); }
+.dx-lec:focus-visible { outline: 2px solid var(--ink-2); outline-offset: 2px; }
+.rates { padding: 0 20px; margin: 0 0 18px; }
+.rates summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; min-height: 48px; padding: 13px 0; cursor: pointer; font-size: 1.1rem; }
+.rates summary small { color: var(--ink-3); font-size: .86rem; }
+.rates ul { list-style: none; margin: 0; padding: 4px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 22px 32px; }
+.rates h3 { margin: 0 0 4px; font-family: var(--f-display); font-style: italic; font-weight: 400; font-size: 1.3rem; }
+.rates li p { margin: 4px 0; color: var(--ink-2); line-height: 1.4; }
+.rates li p b { color: var(--ink); font-size: 1.25em; font-weight: 500; }
+.rt-bar { display: block; height: 3px; margin: 6px 0 8px; background: var(--hair); }
+.rt-bar i { display: block; height: 100%; background: var(--dx-gold); }
+.rt-note { margin: 18px 0 16px; color: var(--ink-3); font-size: .94rem; line-height: 1.45; }
+@media (prefers-reduced-motion: reduce) { .dx-shake, .dx-sky .dxs.shaky { animation: none !important; } }
 </style>
 </head>
 <body>
@@ -3329,7 +3378,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // ---------- state ----------
   let S = { type: 'all', view: 'home', topicId: null, session: null, answers: {}, first: {}, seals: {}, seenUpdate: null, q: '', aspect: null, repMod: 'all', scrollBack: 0,
     exam: null, examLog: [], examScreen: 'intro', examScope: null, examN: 20, examBack: { view: 'home' },
-    clean: {}, topicBy: 'lecture', stamps: {},
+    clean: {}, topicBy: 'lecture', stamps: {}, dx: {}, dxM: null, dxEnd: false,
     sure: {}, comets: {}, cometsInit: 0, moon: null, days: {}, statSent: {}, gifts: {}, marks: {}, cross: {}, firstSel: {},
     duels: {}, rivals: {}, duelSet: {}, duelSend: {}, duelId: null, unlocks: {}, musts: {} };
   let storageOK = false;
@@ -3460,6 +3509,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     sanitizeClean();
     sanitizeTonight();
     sanitizeExam();
+    sanitizeDx();
     if (S.type !== 'all' && !TYPES.includes(S.type)) S.type = 'all';
     if (S.topicId && !TOPIC.has(S.topicId)) S.topicId = null;
     if ((S.view === 'quiz' || S.view === 'done') && !S.session) S.view = 'home';
@@ -3467,7 +3517,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (S.view === 'exam' && !S.exam && !scopeInfo(S.examScope)) S.view = 'home';
     if (S.view === 'diag' || S.view === 'weak') S.view = 'home';   // weak spots were taken out on 21 November 2026
     if (S.view === 'duel' && !S.duelId) S.view = 'home';
-    if (!['home', 'topic', 'quiz', 'done', 'repeats', 'updates', 'exam', 'duel', 'cheat', 'privacy', 'finals'].includes(S.view)) S.view = 'home';
+    if (S.view === 'scan' && !(S.dxM && S.dx[S.dxM])) S.view = 'home';
+    if (!['home', 'topic', 'quiz', 'done', 'repeats', 'updates', 'exam', 'duel', 'cheat', 'privacy', 'finals', 'scan'].includes(S.view)) S.view = 'home';
     if (S.view === 'updates' && !UPDATES.length) S.view = 'home';
     // a first visit starts with nothing new: everything in the log is new to them anyway
     if (UPDATES.length && !UPDATES.some(u => u.id === S.seenUpdate)) S.seenUpdate = UPDATES[0].id;
@@ -4170,7 +4221,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '954d11224c13', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '5a757cd27d17', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -8270,6 +8321,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     else if (sess && inQuiz && sess.from === 'updates') { S.view = 'updates'; restore = true; }
     else if (sess && inQuiz && sess.from === 'home') { S.view = 'home'; restore = true; }
     else if (sess && inQuiz && sess.from === 'finals' && FIN) { S.view = 'finals'; restore = true; }
+    else if (sess && inQuiz && sess.from === 'scan' && dxRec()) { S.view = 'scan'; S.dxEnd = true; restore = true; }
     else if (sess && inQuiz && (sess.from === 'search' || sess.from === 'quest' || sess.from === 'weak' || sess.from === 'diag')) { S.view = 'home'; restore = true; }
     else if (sess && sess.topic !== '*' && inQuiz) { S.topicId = sess.topic; S.view = 'topic'; }
     else S.view = 'home';
@@ -8475,6 +8527,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (S.view === 'quiz' && S.session) return 'quiz:' + S.session.idx + ':' + S.session.qids[S.session.idx];
     if (S.view === 'exam') { const x = examScreen(); return 'exam-' + x + (x === 'run' ? ':' + S.exam.idx : x === 'review' ? ':' + S.exam.ridx : ''); }
     if (S.view === 'done') return 'done';
+    if (S.view === 'scan') { const r = dxRec(); return 'scan:' + S.dxM + (S.dxEnd ? ':end' : ':' + (r && r.cur ? r.i + '-' + r.cur.q : '')); }
     if (S.view === 'topic') return 'topic:' + S.topicId + ':' + S.topicBy;
     if (S.view === 'duel') return 'duel:' + S.duelId;
     return S.view;
@@ -8535,6 +8588,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     else if (S.view === 'cheat' && cheatOf(S.cheat)) renderCheat();
     else if (S.view === 'privacy') renderPrivacy();
     else if (S.view === 'finals' && FIN) renderFinals();
+    else if (S.view === 'scan' && dxRec()) renderDx(focusWhat);
     else if (S.view === 'cheat') { S.view = 'home'; document.body.dataset.view = 'home'; renderHome(); }
     else if (S.view === 'duel' && S.duelId) acct.renderDuel();
     else renderHome();
@@ -9475,6 +9529,236 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     return g;
   });
 
+  // ---------- diagnostic (Abi, 28 December 2026) ----------
+  // Per module, to find quickly what someone lacks: random questions lecture by lecture, a minute each. A wrong or
+  // incomplete answer shakes the card and starts the question over, saying only which of the two it is; after DX_TRIES the
+  // answer shows. Only the first try counts: DX_FIRST right first tries clear a lecture, else up to DX_MAX questions decide
+  // between shaky and weak. Kept in S.dx per module (this device), apart from practice answers, so it can be left and
+  // picked up. Lectures not on the final are left out.
+  const DX_FIRST = 2, DX_MAX = 4, DX_TRIES = 3, DX_MS = 60000;
+  const DX_NAME = { weak: 'Weak', shaky: 'Shaky', clear: 'You know these', few: 'Too few questions to judge', todo: 'Still to check' };
+  const dxPool = id => { const d = DIAG[DIAG_INDEX.get(id)]; return d ? finLeads(d).filter(keyedId) : []; };
+  const dxLecs = m => DENT ? [] : modLecs(m).filter(d => dxPool(d.id).length);
+  const dxRec = () => (S.dxM && S.dx && S.dx[S.dxM]) || null;
+  const dxStep = () => { const r = dxRec(), c = r && r.cur; return c ? c.q + c.tries + (c.end || '') + r.i : ''; };
+  // where a lecture stands from its first tries: null while undecided
+  function dxState(r, id) {
+    const log = r.log[id] || [], n = log.length, ok = log.filter(x => x.ok).length;
+    if (!n) return null;
+    if (ok >= DX_FIRST && ok === n) return 'clear';
+    if (n >= DX_FIRST && !ok) return 'weak';
+    if (n < DX_MAX && dxPool(id).some(q => !log.some(x => x.q === q))) return null;
+    return n < DX_FIRST ? 'few' : ok * 2 >= n ? 'shaky' : 'weak';
+  }
+  function sanitizeDx() {
+    if (!S.dx || typeof S.dx !== 'object' || Array.isArray(S.dx)) S.dx = {};
+    for (const [m, r] of Object.entries(S.dx)) {
+      if (!TOPIC.has(m) || !r || !Array.isArray(r.ls) || !r.log || typeof r.log !== 'object') { delete S.dx[m]; continue; }
+      r.ls = r.ls.filter(id => DIAG_INDEX.has(id));
+      for (const id of Object.keys(r.log)) r.log[id] = r.ls.includes(id) && Array.isArray(r.log[id]) ? r.log[id].filter(x => x && Q.has(x.q)) : [];
+      r.i = Math.max(0, r.i | 0);
+      if (r.cur && (!Q.has(r.cur.q) || !Array.isArray(r.cur.sel) || r.i >= r.ls.length)) r.cur = null;
+      if (!r.ls.length) delete S.dx[m]; else if (!r.cur && !r.fin) dxDraw(r);
+    }
+    if (typeof S.dxM !== 'string') S.dxM = null;
+  }
+  // the next question: this lecture's, unseen ones first, else the next lecture's; none left = finished
+  function dxDraw(r) {
+    r.cur = null;
+    for (; r.i < r.ls.length; r.i++) {
+      const id = r.ls[r.i], log = r.log[id] || (r.log[id] = []);
+      if (dxState(r, id)) continue;
+      const left = dxPool(id).filter(q => !log.some(x => x.q === q));
+      if (!left.length) continue;
+      const fresh = left.filter(q => ['todo', 'draft'].includes(grpRes(q))), from = fresh.length ? fresh : left;
+      r.cur = { q: from[Math.floor(Math.random() * from.length)], sel: [], tries: 0, left: DX_MS, first: null, end: null, msg: '' };
+      return;
+    }
+    r.fin = Date.now();
+  }
+  function dxStart(m) {
+    const ls = dxLecs(m).map(d => d.id); if (!ls.length) return;
+    const r = S.dx[m] = { ls, i: 0, log: {}, cur: null, at: Date.now(), fin: 0 };
+    dxDraw(r); S.dxM = m; S.dxEnd = false; S.view = 'scan'; streak = 0;
+    usage.track('diagnostic_started', { module: m });
+    save(); render(true, null, 'nav');
+  }
+  function dxOpen(m) {
+    const r = S.dx[m];
+    if (!r) { dxStart(m); return; }
+    S.dxM = m; S.dxEnd = !!r.fin; S.view = 'scan'; save(); render(true, null, 'nav');
+  }
+  function dxLeave() { S.topicId = S.dxM; S.view = 'topic'; S.dxEnd = false; save(); render(true, null, 'back'); }
+  function dxToggle(i) {
+    const r = dxRec(), c = r && r.cur, q = c && Q.get(c.q); if (!q || S.dxEnd || c.end || i >= q.options.length) return;
+    const k = c.sel.indexOf(i);
+    if (k === -1) c.sel.push(i); else c.sel.splice(k, 1);
+    c.sel.sort((x, y) => x - y);
+    sfx.play(k === -1 ? 'tick' : 'untick', { rate: PENTA[i % PENTA.length] });
+    save();
+    const b = app.querySelector(`.opt[data-opt="${i}"]`), go = app.querySelector('[data-act="dx-check"]');
+    if (b) b.setAttribute('aria-pressed', String(k === -1));
+    if (go) go.disabled = !c.sel.length;
+  }
+  function dxLog(r) { const c = r.cur; r.log[r.ls[r.i]].push({ q: c.q, ok: c.first === true ? 1 : 0, t: c.tries, end: c.end }); }
+  let dxAuto = 0;
+  function dxCheck() {
+    const r = dxRec(), c = r && r.cur, q = c && Q.get(c.q); if (!q || S.dxEnd || c.end || !c.sel.length) return;
+    const ok = isCorrect(q, c.sel), extra = c.sel.some(i => !q.answer.includes(i));
+    if (c.first === null) c.first = ok;
+    c.tries++;
+    if (ok) {
+      c.end = 'right'; dxLog(r); sfx.play('right'); alive.react('right'); save(); render(false, 'dx-next');
+      const step = dxStep(); clearTimeout(dxAuto);
+      dxAuto = setTimeout(() => { if (S.view === 'scan' && !S.dxEnd && dxStep() === step) dxNext(); }, c.tries === 1 ? 1100 : 1900);
+      return;
+    }
+    sfx.play(extra ? 'wrong' : 'partial'); alive.react(extra ? 'wrong' : 'partial');
+    if (c.tries >= DX_TRIES) { c.end = 'shown'; dxLog(r); save(); render(false, 'dx-next'); return; }
+    // the question starts over: no option is given away, only whether something is wrong or missing
+    c.msg = extra ? 'wrong' : 'missing'; c.sel = []; save(); render(false);
+    const card = app.querySelector('.qcard'); if (card) { card.classList.add('dx-shake'); setTimeout(() => card.classList.remove('dx-shake'), 520); }
+  }
+  function dxNext() {
+    clearTimeout(dxAuto);
+    const r = dxRec(); if (!r || S.dxEnd || !r.cur || !r.cur.end) return;
+    const was = r.i, id = r.ls[was];
+    dxDraw(r);
+    if (r.fin) { S.dxEnd = true; usage.track('diagnostic_finished', { module: S.dxM }); }
+    if (r.i !== was || r.fin) sfx.play(dxState(r, id) === 'clear' ? 'sparkle' : 'nav', { quiet: true }); else sfx.play('nav');
+    save(); render(true, null, r.fin ? 'nav' : 'next');
+  }
+  // the minute: it only runs while the question is on screen, and leaving keeps what was left of it
+  let dxT = 0, dxSaved = 0;
+  setInterval(() => {
+    const now = Date.now(), dt = Math.min(1000, now - dxT); dxT = now;
+    const r = S.view === 'scan' && !S.dxEnd && !document.hidden ? dxRec() : null, c = r && r.cur;
+    if (!c || c.end || !lb.hidden || sheetOpen()) return;
+    c.left = Math.max(0, c.left - dt);
+    if (!c.left) { if (c.first === null) c.first = false; c.end = 'time'; dxLog(r); sfx.play('wrong'); save(); render(false, 'dx-next'); return; }
+    if (now - dxSaved > 5000) { dxSaved = now; save(true); }
+    const el = app.querySelector('[data-dx-clock]'), bar = app.querySelector('.ex-time'), low = c.left <= 10000;
+    if (el) { const s = fmtClock(c.left); if (el.textContent !== s) el.textContent = s; el.classList.toggle('low', low); el.classList.toggle('last', low); }
+    if (bar) { bar.style.transform = `scaleX(${(c.left / DX_MS).toFixed(4)})`; bar.classList.toggle('low', low); }
+  }, 250);
+  function dxKey(e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || sheetOpen()) return;
+    const key = e.key.toLowerCase(), r = dxRec(), c = r && r.cur;
+    if (key === 'escape') { e.preventDefault(); if (S.dxEnd && r && !r.fin) { S.dxEnd = false; save(); render(true, null, 'back'); } else dxLeave(); return; }
+    if (S.dxEnd || !c) return;
+    const pk = optKey(e);
+    if (pk) { if (!pk.cross && pk.i < Q.get(c.q).options.length) { e.preventDefault(); dxToggle(pk.i); refocusOpt(pk.i); } return; }
+    if (optArrow(e)) return;
+    if ((key === 'backspace' || key === 'delete') && !c.end && c.sel.length) { e.preventDefault(); c.sel = []; sfx.play('untick'); save(); render(false); return; }
+    if (key === 'enter') {
+      const ae = document.activeElement;
+      if (ae && ae.tagName === 'BUTTON' && !ae.closest('.opts') && !/^dx-(check|next)$/.test(ae.dataset.act || '')) return;
+      if (ae && (ae.tagName === 'A' || ae.tagName === 'SUMMARY')) return;
+      e.preventDefault(); safely(c.end ? dxNext : dxCheck);
+    }
+  }
+  // the module as a dark constellation, a star per lecture: gold once cleared, flickering when shaky, red when weak
+  function dxSky(r, big) {
+    const n = r.ls.length, small = window.innerWidth < 600, rows = big ? Math.ceil(n / (small ? 9 : 14)) : 1, per = Math.ceil(n / rows), W = 640, RH = big ? (small ? 100 : 74) : 46, H = rows * RH;
+    const rnd = mulberry(hashStr(S.dxM)), pts = r.ls.map((id, i) => {
+      const row = Math.floor(i / per), cols = Math.min(per, n - row * per), k = i % per;
+      return [cols === 1 ? W / 2 : 20 + k * (W - 40) / (cols - 1), row * RH + RH * (.24 + rnd() * .52)];
+    });
+    let lines = '', stars = '';
+    pts.forEach(([x, y], i) => {
+      const st = dxState(r, r.ls[i]) || 'todo', cur = !r.fin && !S.dxEnd && i === r.i, prev = i && dxState(r, r.ls[i - 1]);
+      if (i % per) lines += `<line class="${st === 'clear' && prev === 'clear' ? 'on' : ''}" x1="${pts[i - 1][0].toFixed(1)}" y1="${pts[i - 1][1].toFixed(1)}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
+      const s = big ? (small ? 2.4 : 1.7) : 1.2;
+      stars += `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${s})"><title>${esc(DIAG[DIAG_INDEX.get(r.ls[i])].n)}: ${esc(st === 'clear' ? 'you know it' : DX_NAME[st].toLowerCase())}</title>${cur ? '<circle class="ring" r="8.5"/>' : ''}${st === 'todo' || st === 'few' ? `<circle class="dxs ${st}" r="${cur ? 3 : 2}"/>` : `<path class="dxs ${st}" d="${STAR_D}"/>`}</g>`;
+    });
+    return `<svg class="dx-sky${big ? ' big' : ''}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(dxCount(r))}">${lines}${stars}</svg>`;
+  }
+  function dxGroups(r) { const g = { weak: [], shaky: [], clear: [], few: [], todo: [] }; r.ls.forEach(id => g[dxState(r, id) || 'todo'].push(id)); return g; }
+  function dxCount(r) {
+    const g = dxGroups(r);
+    return [g.clear.length && `${g.clear.length} you know`, g.shaky.length && `${g.shaky.length} shaky`, g.weak.length && `${g.weak.length} weak`, g.few.length && `${g.few.length} with too few questions`, g.todo.length && `${g.todo.length} still to check`].filter(Boolean).join(' · ');
+  }
+  // on the module page
+  function dxCardHTML(m) {
+    const ls = dxLecs(m); if (ls.length < 3) return '';
+    const r = S.dx[m], n = ls.length;
+    const p = !r ? `Finds the lectures you need to work on: 2 to 4 questions from each of the ${fmtN(n)} lectures, a minute each. Stop whenever you like, it keeps your place.`
+      : r.fin ? `${dxCount(r)}.` : `Lecture ${fmtN(Math.min(r.i + 1, r.ls.length))} of ${fmtN(r.ls.length)}. So far: ${dxCount(r)}.`;
+    return `<section class="dx-card plate" aria-labelledby="dx-h"><div><h2 class="h3" id="dx-h">Diagnostic</h2><p>${esc(p)}</p></div>
+      <button class="btn primary" type="button" data-dx="${esc(m)}">${!r ? 'Find my weak lectures' : r.fin ? 'See my results' : 'Carry on'} ${ICON.next}</button></section>`;
+  }
+  // how often each professor reuses questions (profs.json, the build's `rates`); only the Labubu account, like the names
+  function ratesHTML(m) {
+    const P = BANK.profs, rows = P && P.rates && P.rates[m];
+    if (!rows || !(P.see === 'all' || acct.isVip() || window.__profTest)) return '';
+    const bar = (k, n) => `<span class="rt-bar" aria-hidden="true"><i style="width:${pct(k, n)}%"></i></span>`;
+    const li = rows.map(r => {
+      const y = (r.yl || []).map(([lab, k, n]) => `${lab.toLowerCase()} ${k} of ${n}`).join(', ');
+      return `<li><h3>${esc(r.n)}</h3>
+        ${r.f ? `<p><b class="num">${pct(r.f[0], r.f[2])}%</b> of last year’s final had been asked before: ${r.f[0]} of ${r.f[2]}${r.f[1] ? `, ${r.f[1] === r.f[0] ? 'all' : r.f[1]} with almost the same wording` : ''}.</p>${bar(r.f[0], r.f[2])}` : ''}
+        ${r.y ? `<p>${r.f ? '' : `<b class="num">${pct(r.y[0], r.y[2])}%</b> `}${r.f ? 'This year' : 'this year'}: ${esc(y)}.</p>${r.f ? '' : bar(r.y[0], r.y[2])}` : ''}
+        ${r.c ? `<p>${r.c[0]} of ${r.c[1]} questions from last year’s midterm and mock came back in that final.</p>` : ''}</li>`;
+    }).join('');
+    return `<details class="rates plate"><summary><span>Who reuses their questions</span><small>Only you see this</small></summary><ul>${li}</ul>
+      <p class="rt-note">“Asked before” means the same question or the same idea in an older exam or in the professors’ question lists. Those lists have no date, so a few could have been written down after the final.</p></details>`;
+  }
+  function renderDx(focusWhat) {
+    const r = dxRec();
+    if (S.dxEnd || !r.cur) { renderDxEnd(r); return; }
+    const c = r.cur, q = Q.get(c.q), d = DIAG[DIAG_INDEX.get(r.ls[r.i])], log = r.log[r.ls[r.i]], nth = log.length + (c.end ? 0 : 1), low = c.left <= 10000;
+    const opts = q.options.map((html, i) => {
+      const inKey = q.answer.includes(i), on = c.sel.includes(i);
+      const cls = c.end ? (inKey ? (c.end === 'right' ? ' is-hit' : ' is-missed') : on ? ' is-miss' : ' is-rest') : '';
+      return `<button type="button" class="opt${cls}" data-opt="${i}" style="--i:${i}"${c.end ? ' aria-disabled="true"' : ` aria-pressed="${on}"`}>
+        <span class="bub">${c.end && inKey ? ICON.check : LETTERS[i]}</span><span class="otext">${html}${c.end && inKey ? '<span class="sr-label"> (correct answer)</span>' : ''}</span><span class="otag"></span></button>`;
+    }).join('');
+    const figs = (q.stemImgs || []).map(n => `<figure class="fig"><button type="button" data-zoom="${esc(n.src)}" aria-label="Enlarge figure"><img src="${esc(n.src)}" width="${n.w}" height="${n.h}" loading="lazy" alt="Figure for this question"></button></figure>`).join('');
+    const left = DX_TRIES - c.tries;
+    const say = c.end === 'right' ? `<div class="verdict right" role="status"><span class="v-main">${ICON.check} ${c.first ? 'Right first time' : 'Got it'}</span>${c.first ? '' : '<span class="v-sub">Only the first try counts here.</span>'}</div>`
+      : c.end ? `<div class="verdict wrong" role="status"><span class="v-main">${c.end === 'time' ? 'Time’s up' : 'Here’s the answer'}</span><span class="v-sub"><b>${letters(q.answer)}</b></span></div>${explainHTML(q)}`
+      : c.msg ? `<div class="dx-msg ${c.msg}" role="status"><b>${c.msg === 'wrong' ? 'Something’s wrong.' : 'Something’s missing.'}</b> Start again: ${left === 1 ? 'one try' : `${left} tries`} left.</div>` : '';
+    app.innerHTML = `
+      ${barHTML('dx-back', '', `Diagnostic · ${finShort(TOPIC.get(S.dxM))}`, `<span class="ex-clock num${low && !c.end ? ' low last' : ''}" role="timer" aria-label="Time left" data-dx-clock>${fmtClock(c.left)}</span>${soundBtn()}`)}
+      <main class="wrap narrow stage dx">
+        ${dxSky(r)}
+        <article class="qcard plate" aria-labelledby="stem">
+          <div class="qmeta"><span class="qn">${esc(d.n)}</span><span>Lecture ${fmtN(r.i + 1)} of ${fmtN(r.ls.length)}</span><span>Question ${nth}</span></div>
+          ${caseHTML(q)}
+          <h2 class="stem" id="stem">${q.stem}</h2>
+          ${figs ? `<div class="stemfigs">${figs}</div>` : ''}
+          <div class="opts${c.end ? ' checked' : ''}" role="group" aria-labelledby="stem">${opts}</div>
+          ${say}
+          ${c.end ? reportHTML(q, true) : ''}
+        </article>
+        <div class="actions">
+          <button class="btn quiet" type="button" data-act="dx-see">Results so far</button><span class="grow"></span>
+          ${c.end ? `<button class="btn primary" type="button" data-act="dx-next">Next ${ICON.next}</button>` : `<button class="btn primary" type="button" data-act="dx-check"${c.sel.length ? '' : ' disabled'}>Check answer</button>`}
+        </div>
+        <p class="kbd-hint">Keys: A–E to pick, Backspace to clear, Enter to check and go on, Esc to leave (your place is kept)</p>
+      </main>`;
+    app.querySelector('.bar').insertAdjacentHTML('beforeend', `<i class="ex-time${low ? ' low' : ''}" aria-hidden="true" style="transform:scaleX(${(c.left / DX_MS).toFixed(4)})"></i>`);
+    if (focusWhat === 'dx-next') { const b = app.querySelector('[data-act="dx-next"]'); if (b) b.focus({ preventScroll: true }); }
+  }
+  function renderDxEnd(r) {
+    const g = dxGroups(r), t = TOPIC.get(S.dxM), share = id => { const l = r.log[id] || []; return l.filter(x => x.ok).length / Math.max(1, l.length); };
+    // weakest first; between two as weak, the lecture with more past questions
+    const by = (a, b) => share(a) - share(b) || dxPool(b).length - dxPool(a).length;
+    g.weak.sort(by); g.shaky.sort(by);
+    const top = g.weak.concat(g.shaky).slice(0, 3), nm = id => DIAG[DIAG_INDEX.get(id)].n;
+    const row = id => { const l = r.log[id] || []; return `<li><button type="button" class="dx-lec" data-dx-lec="${esc(id)}"><span>${esc(nm(id))}</span><small class="num">${l.length ? `${l.filter(x => x.ok).length} of ${l.length} first time` : ''}</small>${ICON.next}</button></li>`; };
+    const head = r.fin ? (top.length ? `Start with ${top.length === 1 ? 'this lecture' : `these ${top.length} lectures`}` : g.clear.length ? 'You know them all' : 'Too few questions to judge') : 'Your results so far';
+    app.innerHTML = `
+      ${barHTML('dx-back', '', `Diagnostic · ${finShort(t)}`)}
+      <main class="wrap narrow stage dx dx-end">
+        <header class="page-head"><div><p class="eyebrow">${esc(t.name)}</p><h1 class="h1">${esc(head)}</h1><p class="ph-stats">${esc(dxCount(r))}</p></div></header>
+        ${dxSky(r, true)}
+        ${top.length ? `<ol class="dx-top">${top.map(id => `<li class="plate"><span class="dx-n">${esc(nm(id))}</span><button class="btn primary" type="button" data-dx-lec="${esc(id)}">Practise it ${ICON.next}</button></li>`).join('')}</ol>` : ''}
+        <div class="row">${r.fin ? '' : `<button class="btn${top.length ? '' : ' primary'}" type="button" data-act="dx-on">Carry on ${ICON.next}</button>`}<button class="btn quiet" type="button" data-act="dx-again">${r.fin ? 'Do it again' : 'Start over'}</button></div>
+        ${Object.entries(g).filter(([, l]) => l.length).map(([k, l]) => `<section class="dx-g plate ${k}"><h2 class="h3">${esc(DX_NAME[k])} <span class="num">${l.length}</span></h2><ul>${l.map(row).join('')}</ul></section>`).join('')}
+        ${footHTML()}
+      </main>`;
+  }
+
   // answers from before the diagnostic: a first try that was retried only left whether it was right
   function sanitizeClean() {
     if (!S.clean || typeof S.clean !== 'object') S.clean = {};
@@ -9784,6 +10068,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     const most = ma ? `<button class="btn${today ? ' primary' : ''}" type="button" data-act="fin-most" data-m="${esc(m)}" title="Every question asked in two or more exams, the most asked first">Most asked <span class="n">${fmtN(ma)}</span></button>` : '';
     const cont = `<button class="btn fin-cont${today || examRunning() ? '' : ' primary'}" type="button" data-act="fin-continue" data-m="${esc(m)}"><span class="fin-cl">${esc(finContLabel(m, mine ? r.id : null))}</span> ${ICON.next}</button>`;
     const mock = canExam ? `<button class="btn" type="button" data-act="fin-mock" data-m="${esc(m)}" title="A timed mock of the module, out of 20">${acct.member() ? ICON.hourglass : LOCK}Mock final</button>` : '';
+    const dxb = dxLecs(m).length >= 3 ? `<button class="btn" type="button" data-dx="${esc(m)}" title="Random questions lecture by lecture, a minute each, to find your weak lectures">Diagnostic</button>` : '';
     return `<section class="quest wrap fin-recent${today ? ' fin-today' : ''}" id="recent" aria-labelledby="rec-h">
       <div class="quest-plate plate">
         <div class="qp-main">
@@ -9791,7 +10076,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
           <h2 class="h2" id="rec-h">${esc(t.name)}</h2>
           ${today ? `<p class="qp-note">Last look before the exam: the questions the exams keep asking, then your mistakes.</p>` : ''}
           <div class="qp-progress">${barLine(st)}<p class="qp-stats">${st.keyed ? `${fmtN(ans)} of ${fmtN(st.keyed)} done${ans ? ` · ${pct(st.right, ans)}% right` : ''}` : 'No answers yet'}</p>${weakHTML(m)}</div>
-          <div class="qp-actions fin-grid">${today ? most + mist + cont + mock : cont + most + mist + mock}
+          <div class="qp-actions fin-grid">${today ? most + mist + cont + mock : cont + most + mist + mock}${dxb}
             <button class="btn fin-open" type="button" data-fin-mod="${esc(m)}">Open the module</button>
           </div>
         </div>
@@ -10049,7 +10334,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   function doReset(scope) {
     sfx.play('erase');
     // the moon stays: it counts nights studied, not answers
-    if (scope === 'all') { S.answers = {}; S.first = {}; S.seals = {}; S.session = null; S.exam = null; S.examLog = []; S.clean = {}; S.sure = {}; S.comets = {}; examStop(); }
+    if (scope === 'all') { S.answers = {}; S.first = {}; S.seals = {}; S.session = null; S.exam = null; S.examLog = []; S.clean = {}; S.sure = {}; S.comets = {}; S.dx = {}; S.dxM = null; examStop(); }
     else {
       const QX = scope.startsWith('quest:') ? questById(scope.slice(6)) : null, qset = new Set(QX ? QX.q : []);
       const hit = id => QX ? qset.has(id) : (Q.get(id) || {}).topic === scope;
@@ -10058,6 +10343,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       for (const id of Object.keys(S.clean)) if (hit(id)) delete S.clean[id];
       for (const id of Object.keys(S.sure)) if (hit(id)) delete S.sure[id];
       for (const id of Object.keys(S.comets)) if (hit(id)) delete S.comets[id];
+      if (!QX && S.dx) delete S.dx[scope];
       for (const x of QUESTS) if (x.q.some(hit)) delete S.seals[x.id];
       if (S.session && (QX ? S.session.from === 'quest' && (S.session.qid || QUESTS[0].id) === QX.id : (S.session.topic === scope || S.session.qids.some(hit)))) S.session = null;
     }
@@ -10128,6 +10414,8 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
           </div>
           <div class="ph-art">${windowSVG(t.id, stats(questionsFor('all', t.id)))}</div>
         </header>
+        ${dxCardHTML(t.id)}
+        ${ratesHTML(t.id)}
         <div class="controls by-row">${lecs.length && nsets ? `<div class="seg by-seg" role="tablist" aria-label="List the questions by">
           <button type="button" role="tab" aria-selected="${!byLec}" data-by="set">By exam</button>
           <button type="button" role="tab" aria-selected="${byLec}" data-by="lecture">By lecture <span class="n">${fmtN(lecs.length)}</span></button></div>` : ''}${BANK.questions.length ? typeTabs() : ''}</div>
@@ -10518,13 +10806,13 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       ${barHTML('home', 'Home', 'Privacy')}
       <main class="wrap narrow stage">
         <header class="page-head"><div>
-          <p class="eyebrow">Last updated 12 November 2026</p>
+          <p class="eyebrow">Last updated 29 December 2026</p>
           <h1 class="h1">Privacy</h1>
         </div></header>
         <article class="cheat">
           <p>The Den is a free study site made by a student for the class. It sells nothing and shows no ads. This page says what it keeps, who can see it, and how to delete it.</p>
           <h2>Without an account</h2>
-          <ul><li>Your answers, marks and settings are saved in this browser only. Nothing about you leaves your device, apart from the anonymous stats below.</li>
+          <ul><li>Your answers, marks, diagnostics and settings are saved in this browser only. Nothing about you leaves your device, apart from the anonymous stats below.</li>
           <li>"Reset all answers" at the bottom of the homepage erases them.</li></ul>
           <h2>With an account</h2>
           <ul><li>Sign-in is handled by Google Firebase. Firebase keeps the email you signed in with (or your Google account's), so you can sign in again.</li>
@@ -12736,7 +13024,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // an iPad tap on Next (or Check) that never turned into a click (5 November 2026, couldn't be reproduced here): if no
   // click comes 450 ms after a short, still press on one of these buttons, it's pressed for it. Reported to PostHog too.
   {
-    const TAP = new Set(['primary', 'prev', 'exam-next', 'exam-prev']);
+    const TAP = new Set(['primary', 'prev', 'exam-next', 'exam-prev', 'dx-check', 'dx-next']);
     let lastClick = 0, down = null;
     app.addEventListener('click', () => { lastClick = Date.now(); }, true);
     app.addEventListener('pointerdown', e => { down = { x: e.clientX, y: e.clientY, t: Date.now() }; }, { passive: true, capture: true });
@@ -12744,10 +13032,10 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       const b = e.target.closest && e.target.closest('button[data-act]');
       if (!b || b.disabled || !TAP.has(b.dataset.act) || !down) return;
       if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 10 || Date.now() - down.t > 800) return;
-      const at = Date.now(), act = b.dataset.act, q = S.session && S.session.idx, x = S.exam && S.exam.idx;
+      const at = Date.now(), act = b.dataset.act, q = S.session && S.session.idx, x = S.exam && S.exam.idx, dk = S.view === 'scan' ? dxStep() : '';
       setTimeout(() => {
         if (lastClick >= at || !b.isConnected || b.disabled) return;
-        if ((S.session && S.session.idx) !== q || (S.exam && S.exam.idx) !== x) return;
+        if ((S.session && S.session.idx) !== q || (S.exam && S.exam.idx) !== x || (S.view === 'scan' ? dxStep() : '') !== dk) return;
         oops.report(new Error('tap without click: ' + act)); b.click();
       }, 450);
     }, { passive: true });
@@ -12779,13 +13067,15 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (t.dataset.finLec) { startLecture(t.dataset.finLec, 'finals'); return; }
     if (t.dataset.weakLec) { usage.track('weakest_opened'); S.type = 'all'; startLecture(t.dataset.weakLec, S.view === 'home' ? 'home' : undefined); return; }
     if (t.dataset.mock) { usage.track('mock_opened', { module: t.dataset.mock }); S.topicId = t.dataset.mock; startSession(t.dataset.mock, MOCKS.sets[t.dataset.mock]); return; }
+    if (t.dataset.dx) { dxOpen(t.dataset.dx); return; }
+    if (t.dataset.dxLec) { usage.track('diagnostic_lecture', { module: S.dxM }); startLecture(t.dataset.dxLec, 'scan'); return; }
     if (t.dataset.finMod) { if (TOPIC.has(t.dataset.finMod)) openTopic(t.dataset.finMod); return; }
     if (t.dataset.sure !== undefined) { setSure(t.dataset.sure === '1'); return; }
     if (t.dataset.by) {
       if (S.topicBy !== t.dataset.by) { S.topicBy = t.dataset.by === 'lecture' ? 'lecture' : 'set'; sfx.play('toggle'); usage.track('module_view', { by: S.topicBy, module: S.topicId }); save(); render(false, null, 'next'); }
       return;
     }
-    if (t.dataset.opt !== undefined) { if (Date.now() - crossedAt < 700) return; if (S.view === 'exam') examToggle(+t.dataset.opt); else toggle(+t.dataset.opt); return; }
+    if (t.dataset.opt !== undefined) { if (Date.now() - crossedAt < 700) return; if (S.view === 'scan') { dxToggle(+t.dataset.opt); return; } if (S.view === 'exam') examToggle(+t.dataset.opt); else toggle(+t.dataset.opt); return; }
     if (t.dataset.jump !== undefined) { if (S.view === 'exam') examJump(+t.dataset.jump); else jump(+t.dataset.jump); return; }
     if (t.dataset.zoom) { openLightbox(t.dataset.zoom); return; }
     if (t.hasAttribute('data-more')) {
@@ -12845,6 +13135,12 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
       case 'tick-gone': tickGone(); break;
       case 'quest-repeated': startQuest(null, true, 'go'); break;
       case 'home': goHome(); break;
+      case 'dx-check': safely(dxCheck); break;
+      case 'dx-next': safely(dxNext); break;
+      case 'dx-see': S.dxEnd = true; save(); render(true, null, 'nav'); break;
+      case 'dx-on': S.dxEnd = false; save(); render(true, null, 'nav'); break;
+      case 'dx-again': dxStart(S.dxM); break;
+      case 'dx-back': dxLeave(); break;
       case 'back': goBack(); break;
       case 'resume': resume(); break;
       case 'primary': primaryAction(); break;
@@ -12947,6 +13243,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     }
     if (e.key === 'Escape') { const card = document.getElementById('cst-card'); if (card && card.classList.contains('on')) { cstOpen(false, true); const c = app.querySelector('.cst-chip'); if (c) c.focus(); return; } }
     if (S.view === 'exam') { examKey(e); return; }
+    if (S.view === 'scan') { dxKey(e); return; }
     if ((S.view !== 'quiz' && S.view !== 'done') || !S.session || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target && e.target.closest && e.target.closest('summary')) return;
     if (sheetOpen()) return;

@@ -111,5 +111,9 @@
  },
  "q": {
   "D283": "Pr Khannoussi"
+ },
+ "together": {
+  "Pr Bouziane": "Pr Bouziane and Pr Benammi",
+  "Pr Bouziane or Pr Benammi": "Pr Bouziane and Pr Benammi"
  }
 }
