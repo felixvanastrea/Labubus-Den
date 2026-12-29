@@ -689,6 +689,12 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - 26 December 2026 (Abi: "seperate the hepatitis lectures"): the one Viral hepatitis topic is four, one per lecture: acute
   hepatitis (`D-hepatitis`, its old id, so old links open), A and C (`D-hep-ac`, one deck), B (`D-hep-b`), E (`D-hep-e`, Pr
   Taiymi). Acute hepatitis has under 3 questions on its own: her choice wins over the sharing rule above.
+- 29 December 2026 (Abi re-uploaded the digestive folder, `11wscDi11ZANLhJ6qD3Iv2roXU583sw_U`; the 13 December copies are in her trash, so every
+  digestive file id changed). 27 files are the same; new: hepatitis B (Pr Khannoussi), hepatitis E and proctology (Pr Taiymi), and Pr Bouziane's
+  hydatid cyst, peritonitis, hernias (same content as before plus Wooclap slides), gastric and esophageal cancer 2026-2027. Every digestive
+  lecture now has a 2026-2027 deck. No key contradicts them. Groups follow the decks: chronic pancreatitis (`D-pancreatitis`, 5) left
+  malabsorption (5); cirrhosis and portal hypertension, one deck, are one topic (`D-cirrhosis`, 13; `D-portal` is gone). Explanations added
+  for hepatitis B and proctology; D116 B corrected (hepatitis E can turn chronic in the immunocompromised). GI bleeding stays off the finals.
 - Some exam topics have no lecture in the folder: pleural effusion, pneumothorax, chest trauma, mediastinal tumours,
   chronic coronary syndrome, cardiac semiology (kept as topics, `note` in the file). Dr Bencheqroun's three thoracic
   surgery decks and the skin cancers .ppt couldn't be read (too big or old format); a PDF export from Abi would do.

@@ -6454,9 +6454,12 @@
     if (!S.dx || typeof S.dx !== 'object' || Array.isArray(S.dx)) S.dx = {};
     for (const [m, r] of Object.entries(S.dx)) {
       if (!TOPIC.has(m) || !r || !Array.isArray(r.ls) || !r.log || typeof r.log !== 'object') { delete S.dx[m]; continue; }
+      // a lecture that's gone (two merged, say): keep the place, and draw again if it was the one being asked
+      const at = r.ls[r.i | 0];
+      if (at !== undefined && !DIAG_INDEX.has(at)) r.cur = null;
+      r.i = r.ls.slice(0, Math.max(0, r.i | 0)).filter(id => DIAG_INDEX.has(id)).length;
       r.ls = r.ls.filter(id => DIAG_INDEX.has(id));
       for (const id of Object.keys(r.log)) r.log[id] = r.ls.includes(id) && Array.isArray(r.log[id]) ? r.log[id].filter(x => x && Q.has(x.q)) : [];
-      r.i = Math.max(0, r.i | 0);
       if (r.cur && (!Q.has(r.cur.q) || !Array.isArray(r.cur.sel) || r.i >= r.ls.length)) r.cur = null;
       if (!r.ls.length) delete S.dx[m]; else if (!r.cur && !r.fin) dxDraw(r);
     }

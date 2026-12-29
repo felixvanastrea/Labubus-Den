@@ -906,7 +906,7 @@
      {
       "t": "Gastroesophageal reflux disease",
       "by": "Pr Khannoussi",
-      "file": "1M7QclZTGhe4Oz7s9fZvjXpXDjIHkEhOG",
+      "file": "18G45JMGbPKgzlDmd1DDaSvX4JWWmp458",
       "y": "2026-2027"
      }
     ]
@@ -921,7 +921,7 @@
      {
       "t": "Esophageal motility disorders (achalasia)",
       "by": "Pr Taiymi",
-      "file": "10H8Z5sxD716Q-9o7IlPGPlKpsQOwXnNT",
+      "file": "1hA7hs7UADvdWU-REuZ4TcROV4Aq0Td7m",
       "y": "2026-2027"
      }
     ]
@@ -937,7 +937,7 @@
      {
       "t": "Acute and chronic gastritis",
       "by": "Pr Taiymi",
-      "file": "1f5G2sv5g7ucVtG_-zSIykr_N_aKu5_bD",
+      "file": "18sbbAzMX9EdvCkaszO9vK_8K3gRz3VgF",
       "y": "2026-2027"
      }
     ]
@@ -952,7 +952,7 @@
      {
       "t": "Gastroduodenal ulcers",
       "by": "Pr Khannoussi",
-      "file": "1Fy2LMV6nKpsCDKfPUtqfee7QZXyxDA8P",
+      "file": "1nC3enOMreeiA4CNECsL73iC2SHgHUy9p",
       "y": "2026-2027"
      }
     ]
@@ -967,29 +967,37 @@
      {
       "t": "GI bleeding",
       "by": "Pr Taiymi",
-      "file": "1S_xdgWSjljk-lH_J_84q5sIT7BV7LRl6",
+      "file": "1FnDU3VdlgM6EXI4QlqXQCz5fDm8WafO4",
       "y": "2026-2027"
      }
     ]
    },
    {
     "id": "D-malabsorption",
-    "name": "Malabsorption and chronic pancreatitis",
+    "name": "Malabsorption syndromes",
     "take": [
-     "D.malabsorption",
-     "D.pancreas"
+     "D.malabsorption"
     ],
     "lectures": [
      {
       "t": "Malabsorption syndromes",
       "by": "Pr Taiymi",
-      "file": "1nIax_WMnpFtmTxwyqJ-iXJxEaY399dKi",
+      "file": "1UnCbI4zvYhwFEfGhd9-RzOyrQ5OKFhoi",
       "y": "2026-2027"
-     },
+     }
+    ]
+   },
+   {
+    "id": "D-pancreatitis",
+    "name": "Chronic pancreatitis",
+    "take": [
+     "D.pancreas"
+    ],
+    "lectures": [
      {
       "t": "Chronic pancreatitis",
       "by": "Pr Khannoussi",
-      "file": "13UkyKtPd4M5fT892SjuShIwjCDogGH76",
+      "file": "1Tv50eDKPH_a8ZA5DihU1_USgBDciPKt2",
       "y": "2026-2027"
      }
     ]
@@ -1004,7 +1012,7 @@
      {
       "t": "Celiac disease",
       "by": "Pr Khannoussi",
-      "file": "1jhLDw9N_XogxwR0LpMC65Fk5roQErVIw",
+      "file": "1D4WfQc8HPIbnTEiuT8_mchXDhRbSiCg1",
       "y": "2026-2027"
      }
     ]
@@ -1019,13 +1027,13 @@
      {
       "t": "Intestinal tuberculosis",
       "by": "Pr Taiymi",
-      "file": "1SzZRNMNrdOc5izZboZ-9IPBXpEyoZ_kO",
+      "file": "1Vl95mOda7VCIOhMS22xZidL-jGIPdxHt",
       "y": "2026-2027"
      },
      {
       "t": "Peritoneal tuberculosis",
       "by": "Pr Taiymi",
-      "file": "1iG1IM5SQQbQvofvJVgqMbs24vu-LxNst",
+      "file": "1oLpzwKP3Ux2KNfS9IzyzIl5_vCc-e5so",
       "y": "2026-2027"
      }
     ]
@@ -1042,7 +1050,7 @@
      {
       "t": "Inflammatory bowel diseases",
       "by": "Pr Bahlaoui",
-      "file": "10nnGILDaejf6rb8vasOxokrghEzggVp7",
+      "file": "1rTng_V5yl17beniHUTkZYlAKDYYIM1bn",
       "y": "2026-2027"
      }
     ]
@@ -1057,7 +1065,7 @@
      {
       "t": "Digestive parasitosis",
       "by": "Pr Bahlaoui",
-      "file": "1NWp9gu9MvDLBSkfBMj_fqZgfWi8SWNMm",
+      "file": "1w0qBrxAwLsNdPGV3w4q8sk9oO2Pzlaoy",
       "y": "2026-2027"
      }
     ]
@@ -1072,7 +1080,7 @@
      {
       "t": "Functional intestinal disorders",
       "by": "Pr Bahlaoui",
-      "file": "1Y2HNf2Voc5Lc2d_YFh0xTqcZjCGGkw3d",
+      "file": "1DTYuoZrq-dcbcRF29hwlKhWq9ZxC9ZrX",
       "y": "2026-2027"
      }
     ]
@@ -1088,12 +1096,12 @@
      {
       "t": "Proctological pathology",
       "by": "Pr Taiymi",
-      "file": "1_56gJ7WvQOhVNmbIWH9v62SDjUDUtk6a",
+      "file": "1tn0_-UnhMWKx09Zr6f8gtr4sLfS_m2xz",
+      "y": "2026-2027",
       "was": {
        "by": "Pr Bahlaoui",
        "file": "1_56gJ7WvQOhVNmbIWH9v62SDjUDUtk6a"
-      },
-      "note": "no deck in the 2026-2027 folder"
+      }
      }
     ]
    },
@@ -1107,7 +1115,7 @@
      {
       "t": "Acute hepatitis",
       "by": "Pr Bahlaoui",
-      "file": "1qFQUAn8bZ1tu62xwvvo6Jr85SkwDsGby",
+      "file": "10Y_OF4wer9N2vEubsmdBTGijCR693il3",
       "y": "2026-2027"
      }
     ]
@@ -1123,7 +1131,7 @@
      {
       "t": "Viral hepatitis A and C",
       "by": "Pr Bahlaoui",
-      "file": "1UvOMI7zAosS0JclcqmkouB_NGgJzL74g",
+      "file": "1lK18AcNloBNAIxn-DGENxXBKgqLnYu-7",
       "y": "2026-2027"
      }
     ]
@@ -1138,7 +1146,8 @@
      {
       "t": "Viral hepatitis B",
       "by": "Pr Khannoussi",
-      "note": "no deck in the 2026-2027 folder (only a Lancet review)"
+      "file": "1Zd8-il24bR3hQtmeugOxYR7_V8-KbS04",
+      "y": "2026-2027"
      }
     ]
    },
@@ -1152,35 +1161,22 @@
      {
       "t": "Viral hepatitis E",
       "by": "Pr Taiymi",
-      "note": "no deck in the 2026-2027 folder"
+      "file": "1jCfirIptlKR9S3chvMRE2dl_dt4-DgcJ",
+      "y": "2026-2027"
      }
     ]
    },
    {
     "id": "D-cirrhosis",
-    "name": "Cirrhosis",
+    "name": "Cirrhosis and portal hypertension",
     "take": [
-     "D.cirrhosis"
-    ],
-    "lectures": [
-     {
-      "t": "Cirrhosis and portal hypertension",
-      "file": "1mnnvQ0xYKD4_ozVcqWSnLs66TCKI6Hmb",
-      "y": "2026-2027",
-      "by": "Pr Bahlaoui"
-     }
-    ]
-   },
-   {
-    "id": "D-portal",
-    "name": "Portal hypertension",
-    "take": [
+     "D.cirrhosis",
      "D.portal"
     ],
     "lectures": [
      {
       "t": "Cirrhosis and portal hypertension",
-      "file": "1mnnvQ0xYKD4_ozVcqWSnLs66TCKI6Hmb",
+      "file": "1UEM9gt5BbYM1Q-hOgfIg3v8_1bKd0KFz",
       "y": "2026-2027",
       "by": "Pr Bahlaoui"
      }
@@ -1196,7 +1192,12 @@
      {
       "t": "Esophageal cancer",
       "by": "Pr Benammi, Pr Bouziane",
-      "file": "1xOlvtdiHmK-Yh3FjN8E44nrXh7ST99P3"
+      "file": "1R3DNOhC2RT_L9EELcUszlq-CRTsKog1F",
+      "y": "2026-2027",
+      "was": {
+       "by": "Pr Benammi, Pr Bouziane",
+       "file": "1xOlvtdiHmK-Yh3FjN8E44nrXh7ST99P3"
+      }
      }
     ]
    },
@@ -1210,7 +1211,7 @@
      {
       "t": "Caustic ingestion",
       "by": "Pr Bouziane",
-      "file": "18iHz08bm5Lk-KAFsdabkEZTeV3v3QKqK",
+      "file": "1jeb00KfQpX9VKANVoaZrwVheFhniZTlB",
       "y": "2026-2027"
      }
     ]
@@ -1225,7 +1226,12 @@
      {
       "t": "Stomach cancer",
       "by": "Pr Benammi, Pr Bouziane",
-      "file": "1kQiOBR2XAPg43h5FsXqL5DMXt1q1V8b1"
+      "file": "1HTPauojZZYIE2TsdvLE5CjWBoN73We62",
+      "y": "2026-2027",
+      "was": {
+       "by": "Pr Benammi, Pr Bouziane",
+       "file": "1kQiOBR2XAPg43h5FsXqL5DMXt1q1V8b1"
+      }
      }
     ]
    },
@@ -1239,7 +1245,12 @@
      {
       "t": "Hydatid cyst of the liver",
       "by": "Pr Bouziane",
-      "file": "1QzbWWCBFTMvEdkjuyLTZtBIWb3pYsEmg"
+      "file": "1TtoRhwcA1idHEPg26ALeI3pf4AiTlLdG",
+      "y": "2026-2027",
+      "was": {
+       "by": "Pr Bouziane",
+       "file": "1QzbWWCBFTMvEdkjuyLTZtBIWb3pYsEmg"
+      }
      }
     ]
    },
@@ -1253,7 +1264,7 @@
      {
       "t": "Biliary lithiasis and its complications",
       "by": "Pr Bouziane",
-      "file": "1WXslNviWES-mPVkMN4PiG5AOUgzummhZ",
+      "file": "1PODf6eZqzTSSVsZ9nRbG0ZLFrZDgYAs3",
       "y": "2026-2027"
      }
     ]
@@ -1268,7 +1279,7 @@
      {
       "t": "Acute appendicitis",
       "by": "Pr Bouziane",
-      "file": "1OFzuZImXmVeyq5elU5EKCNjUNyptLahg",
+      "file": "1lowEz-sDkS6gG2JxIGkUt3-Qlbr2WBvb",
       "y": "2026-2027"
      }
     ]
@@ -1283,7 +1294,12 @@
      {
       "t": "Acute peritonitis",
       "by": "Pr Bouziane",
-      "file": "1I2MjX9Wuf4GuyyiPFImL3oeQCSmHH7e8"
+      "file": "1G4vbj9FgPnFq4yBv0Zd-pCYbgHXWj3xY",
+      "y": "2026-2027",
+      "was": {
+       "by": "Pr Bouziane",
+       "file": "1I2MjX9Wuf4GuyyiPFImL3oeQCSmHH7e8"
+      }
      }
     ]
    },
@@ -1297,7 +1313,12 @@
      {
       "t": "Groin hernias and other abdominal wall hernias",
       "by": "Pr Bouziane",
-      "file": "1oqKN_Da1ltCRpGsF8vBjQ70kGw-Zyvvk"
+      "file": "1yB4wUPKpAxqv8WqXYHJrpiAFoo1dVHmp",
+      "y": "2026-2027",
+      "was": {
+       "by": "Pr Bouziane",
+       "file": "1oqKN_Da1ltCRpGsF8vBjQ70kGw-Zyvvk"
+      }
      }
     ]
    }
@@ -2071,7 +2092,7 @@
   "R302": "R-fungal",
   "R303": "R-fungal",
   "R304": "R-hydatid",
-  "D274": "D-tb", "D275": "D-tb", "D276": "D-gastritis", "D277": "D-procto", "D278": "D-cirrhosis", "D279": "D-cirrhosis", "D280": "D-parasites", "D281": "D-hepatitis", "D282": "D-hep-b", "D283": "D-malabsorption", "D284": "D-celiac", "D285": "D-ulcer", "D286": "D-gerd", "D287": "D-appendicitis", "D288": "D-appendicitis", "D289": "D-gastric-cancer", "D290": "D-gastric-cancer", "D291": "D-eso-cancer", "D292": "D-eso-cancer", "D293": "D-peritonitis", "D294": "D-hydatid", "D295": "D-hydatid", "D296": "D-caustic", "D297": "D-hernia", "D298": "D-biliary",
+  "D274": "D-tb", "D275": "D-tb", "D276": "D-gastritis", "D277": "D-procto", "D278": "D-cirrhosis", "D279": "D-cirrhosis", "D280": "D-parasites", "D281": "D-hepatitis", "D282": "D-hep-b", "D283": "D-pancreatitis", "D284": "D-celiac", "D285": "D-ulcer", "D286": "D-gerd", "D287": "D-appendicitis", "D288": "D-appendicitis", "D289": "D-gastric-cancer", "D290": "D-gastric-cancer", "D291": "D-eso-cancer", "D292": "D-eso-cancer", "D293": "D-peritonitis", "D294": "D-hydatid", "D295": "D-hydatid", "D296": "D-caustic", "D297": "D-hernia", "D298": "D-biliary",
   "R305": "R-hydatid",
   "C395": "C-pad",
   "C396": "C-pad",
@@ -2281,7 +2302,7 @@
    {
     "t": "Pancreatic ductal adenocarcinoma",
     "by": "Dr Marchegiani",
-    "file": "1JQq4JF0rgTJMSkl-ctfJegiG82TeZF1s",
+    "file": "1XgikX6bf2ItGMPvWygnuiE9cocMCZkZM",
     "was": {
      "by": "Dr Marchegiani",
      "file": "1FqF2RjBnxh0e7VuFzIx2McVD0Q7UUWwV"
@@ -2291,7 +2312,7 @@
    {
     "t": "Pancreatic cystic tumours (IPMN, SCA, MCN, NET)",
     "by": "Dr Marchegiani",
-    "file": "1fTHBvEBF3aHjyFXSrxCqSe28ztPSinAo",
+    "file": "1MwttQXDLaebqZpNzXS8mUi7rI3q5Tq2o",
     "was": {
      "by": "Dr Marchegiani",
      "file": "1FK55xpUSTmygr5Nl3tuTdkZ2mZN9dVlN"

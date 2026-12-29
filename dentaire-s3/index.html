@@ -4221,7 +4221,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = 'e3780517e3dc', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = '477ec3aa5ba6', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -9554,9 +9554,12 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
     if (!S.dx || typeof S.dx !== 'object' || Array.isArray(S.dx)) S.dx = {};
     for (const [m, r] of Object.entries(S.dx)) {
       if (!TOPIC.has(m) || !r || !Array.isArray(r.ls) || !r.log || typeof r.log !== 'object') { delete S.dx[m]; continue; }
+      // a lecture that's gone (two merged, say): keep the place, and draw again if it was the one being asked
+      const at = r.ls[r.i | 0];
+      if (at !== undefined && !DIAG_INDEX.has(at)) r.cur = null;
+      r.i = r.ls.slice(0, Math.max(0, r.i | 0)).filter(id => DIAG_INDEX.has(id)).length;
       r.ls = r.ls.filter(id => DIAG_INDEX.has(id));
       for (const id of Object.keys(r.log)) r.log[id] = r.ls.includes(id) && Array.isArray(r.log[id]) ? r.log[id].filter(x => x && Q.has(x.q)) : [];
-      r.i = Math.max(0, r.i | 0);
       if (r.cur && (!Q.has(r.cur.q) || !Array.isArray(r.cur.sel) || r.i >= r.ls.length)) r.cur = null;
       if (!r.ls.length) delete S.dx[m]; else if (!r.cur && !r.fin) dxDraw(r);
     }

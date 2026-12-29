@@ -20,6 +20,7 @@
   "D-gibleed": null,
   "D-hep-b": null,
   "D-hep-e": null,
+  "D-malabsorption": null,
   "C-pericarditis": "Pr Nazzi",
   "S-cancer": "Pr Chiheb",
   "E-dm": "Pr El Aziz",
@@ -34,18 +35,7 @@
   "E-gout": "Pr El Aziz",
   "E-gonads": "Pr El Aziz"
  },
- "concepts": {
-  "D-malabsorption": {
-   "D.pancreas": {
-    "now": "Pr Khannoussi",
-    "before": "Pr Khannoussi"
-   },
-   "D.malabsorption": {
-    "now": "Pr Taiymi",
-    "before": null
-   }
-  }
- },
+ "concepts": {},
  "blocks": {
   "all-s5-2526-respiratory-system-diseases-finals-respiratory-system-disease-2025-2026": [
    [

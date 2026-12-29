@@ -363,7 +363,7 @@
    "added": "2026-12-28"
   },
   "dig-hepb": {
-   "title": "Viral hepatitis B",
+   "title": "Viral hepatitis B (Pr Khannoussi)",
    "added": "2026-12-28"
   },
   "dig-celiac": {
@@ -384,6 +384,10 @@
   },
   "derm-pruritus": {
    "title": "Pruritus",
+   "added": "2026-12-29"
+  },
+  "dig-hepe": {
+   "title": "Viral hepatitis E (Pr Taiymi)",
    "added": "2026-12-29"
   }
  },
@@ -4500,21 +4504,21 @@
    "D": "No: fistulas belong to Crohn's."
   },
   "D2": {
-   "lecture": "gi-hepatitis",
+   "lecture": "dig-hepe",
    "A": "No: 50% overstates it.",
    "B": "No: 10% understates it.",
    "C": "No: 1% is closer to fulminant hepatitis A or B.",
    "D": "Yes: fulminant hepatitis E kills about 30% of pregnant women."
   },
   "D116": {
-   "lecture": "gi-hepatitis",
+   "lecture": "dig-hepe",
    "A": "Yes: it's severe in pregnancy.",
-   "B": "Yes: like hepatitis A, it's self-limiting, with no chronicity.",
+   "B": "Yes: it usually clears by itself in 2 to 6 weeks. It turns chronic mainly in immunocompromised patients.",
    "C": "Yes: transmission is fecal-oral, and the virus is found in stool.",
-   "D": "No: blood transmission is hepatitis B, C and D."
+   "D": "No: the route the slides give is fecal-oral. Blood is the route of hepatitis B and C."
   },
   "D215": {
-   "lecture": "gi-hepatitis",
+   "lecture": "dig-hepe",
    "A": "No: healthcare work isn't a severity factor.",
    "B": "Yes: in the immunocompromised it can become chronic and severe.",
    "C": "No: smoking isn't a severity factor.",
@@ -4817,7 +4821,7 @@
    "D": "No: transmural inflammation with skip lesions is Crohn's disease."
   },
   "D271": {
-   "lecture": "gi-hepatitis",
+   "lecture": "dig-hepe",
    "A": "No: sexual transmission isn't the route of HEV.",
    "B": "Yes: genotypes 1 and 2 spread fecal-orally through contaminated water, in epidemics.",
    "C": "No: HEV isn't spread by air.",
@@ -9513,6 +9517,76 @@
    "B": "No, not first: the ascites is already found on examination. Ultrasound helps (volume, loculation, peritoneal thickening), but it doesn't give the cause.",
    "C": "No: MRI isn't in the work-up; the deck uses ultrasound and CT.",
    "D": "Yes: new ascites with no portal hypertension (no collaterals, normal liver and spleen) in a young man losing weight needs a diagnostic tap. The fluid tells exudate or transudate, lymphocytes, ADA and Xpert, which points to TB."
+  },
+  "D3": {
+   "lecture": "dig-procto",
+   "A": "Yes: it's a linear ulcer of the anal canal. Most sit at the back, where the blood supply is poorest; the front is more common in women than in men.",
+   "B": "Yes: pain makes the sphincter spasm, spasm cuts the blood supply, and the fissure can't heal.",
+   "C": "No: a fissure hurts, with tearing or burning pain on passing stool. Painless bleeding is hemorrhoids.",
+   "D": "No: it comes second, after hemorrhoids."
+  },
+  "D16": {
+   "lecture": "dig-procto",
+   "A": "No: the treatment is drainage, which relieves the pain at once. NSAIDs aren't part of it.",
+   "B": "Yes: pus collects when the anal glands get infected.",
+   "C": "Yes: throbbing, continuous pain that has nothing to do with stools, and a red, tender swelling.",
+   "D": "No: an abscess is opened and drained. Antibiotics alone don't treat it."
+  },
+  "D51": {
+   "lecture": "dig-procto",
+   "A": "Yes: a lateral or painless fissure should make you look for tuberculosis or an STI (syphilis, HIV).",
+   "B": "No: grade III hemorrhoids are a prolapse you push back by hand, not a fissure.",
+   "C": "No: a typical fissure is painful and in the posterior midline. This one is neither.",
+   "D": "Yes: Crohn's disease is on the list for any lateral or painless fissure."
+  },
+  "D52": {
+   "lecture": "dig-procto",
+   "A": "Yes: it runs from the anal verge up to the pectinate line, not beyond.",
+   "B": "Yes: tearing or burning pain with stools, which can last minutes to hours.",
+   "C": "No: fever points to an abscess.",
+   "D": "No: the bleeding is bright red but painful. Painless bleeding is hemorrhoids."
+  },
+  "D7": {
+   "lecture": "dig-hepb",
+   "A": "No: anti-HBs are the protective antibodies.",
+   "B": "Yes: immunocompromised patients need more than 50 to 100 IU/L.",
+   "C": "No: 5 IU/L protects no one.",
+   "D": "No: above 10 IU/L is enough only when immunity is normal."
+  },
+  "D23": {
+   "lecture": "dig-hepb",
+   "A": "No: acute hepatitis B has HBsAg and IgM anti-HBc.",
+   "B": "No: chronic hepatitis B keeps HBsAg positive.",
+   "C": "No: after a past infection, anti-HBc is positive too.",
+   "D": "Yes: anti-HBs alone means vaccination. The vaccine holds only the surface antigen, so there's no anti-HBc."
+  },
+  "D63": {
+   "lecture": "dig-hepb",
+   "A": "Yes: the newborn is vaccinated at birth, since the virus passes from mother to child at delivery.",
+   "B": "No: HBV DNA comes after a positive HBsAg, to measure the viral load.",
+   "C": "Yes: HBsAg is the screening test.",
+   "D": "No: every pregnant woman is screened."
+  },
+  "D127": {
+   "lecture": "dig-hepb",
+   "A": "Yes: transfusions, tattoos, dental care, shared needles.",
+   "B": "No: contaminated seafood is hepatitis A or E.",
+   "C": "No: contaminated water is hepatitis A or E.",
+   "D": "Yes: from an infected mother to her baby during birth."
+  },
+  "D133": {
+   "lecture": "dig-hepb",
+   "A": "Yes: over 90% of adults clear the virus and make anti-HBs. Babies infected at birth do the opposite and mostly become chronic.",
+   "B": "No: under 10% is about the share of adults who become chronic.",
+   "C": "No: far more than half of adults recover.",
+   "D": "No: chronic infection remains possible in a few adults."
+  },
+  "D212": {
+   "lecture": "dig-hepb",
+   "A": "No: hygiene prevents hepatitis A and E, which are fecal-oral.",
+   "B": "Yes: immunosuppression can wake the virus up, so patients are screened first.",
+   "C": "Yes: vaccination is the key measure.",
+   "D": "Yes: all pregnant women are screened, to protect the newborn."
   }
  }
 }
