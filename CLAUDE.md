@@ -368,8 +368,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Respiratory mock 2026-2027 (R306-R330, set `s5-2627-respiratory-system-diseases-mock-respiratory-system-diseases-2026-2027`, `added`
   2026-12-30): 25 questions from the page Abi pasted (her name left out), `key: "official"`, answered from Pr Zaghba's 2026-2027 decks, explained.
   Q1-20 Pr Zaghba (two answers each; 18 of 20 asked before), Q21-25 Dr Bencheqroun (one each, with a "Refresher"). Q14 "cold militaries"
-  typed "miliaries". Key: BD BC BC AD AD BC AD BC BC AC CD AD CD BD AC AD AC AD AD CD C C A A A. She got 19.6/20 with it: half a point lost on
-  one question, so probably one right option is missing somewhere. Which one isn't known; least sure was Q17 D (CT confirms an aspergilloma).
+  typed "miliaries". Key: BD BC BC AD AD BC AD BC BC AC CD AD CD BD AC AD AC AD AD CD C C A A A. She got 19.6/20 with it.
+  Second try the same day, only Q17 changed (CT added, ACD): 19.2, so Q17 is AC, confirmed. It also means one extra wrong tick cost 0.4, half the
+  question, not all of it as in our exam mode's rule. So the 0.4 still missing is one option somewhere, either left out or ticked by mistake;
+  best guess Q19 B (swallowing disorders). Not known, key unchanged.
 
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
 
