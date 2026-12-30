@@ -371,7 +371,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   typed "miliaries". Key: BD BC BC AD AD BC AD BC BC AC CD AD CD BD AC AD AC AD AD CD C C A A A. She got 19.6/20 with it.
   Second try the same day, only Q17 changed (CT added, ACD): 19.2, so Q17 is AC, confirmed. It also means one extra wrong tick cost 0.4, half the
   question, not all of it as in our exam mode's rule. So the 0.4 still missing is one option somewhere, either left out or ticked by mistake;
-  best guess Q19 B (swallowing disorders). Not known, key unchanged.
+  not known which. Third and last try, only Q19 B (swallowing disorders) added: 19.2 again, so Q19 is AD, confirmed. Key unchanged.
 
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
 
