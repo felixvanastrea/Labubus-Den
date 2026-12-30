@@ -326,8 +326,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   off, `offn` on one partly off. Until the last exam (`finOn`): `offQ`, `offLec`, `finLeads` keep them out of the finals
   progress, Continue, Most asked, Mistakes, weakest and the module mock; the module page lists those lectures last with "Not on
   the final", the map strikes them through, the card says so. Off now: GI bleeding (`D-gibleed`; a classmate said "probably",
-  waiting for confirmation; the ulcers lecture, which covers bleeding ulcers, stays on), leprosy (Pr Chiheb's email, which also drops
-  scleroderma, Raynaud, dermatomyositis, Behçet, bullous diseases and elementary lesions, none with questions of their own),
+  waiting for confirmation; the ulcers lecture, which covers bleeding ulcers, stays on). Leprosy came back on 30 December (Abi: "it is in the final"; Pr Chiheb's email had dropped it, and also drops
+  scleroderma, Raynaud, dermatomyositis, Behçet, bullous diseases and elementary lesions, none with questions of their own);
   nothing in endocrinology: a classmate's message dropped the parathyroids, hyperuricemia and dyslipidemias, but Abi put the
   parathyroids and gout back on 24 December (no professor named). Pr Bouziane: nothing cut in
   digestive surgery. Cardiology (arrhythmias, cardiomyopathies, congenital heart disease: 29 questions) waits for Abi: the

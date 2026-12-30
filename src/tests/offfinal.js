@@ -20,7 +20,7 @@ let fails = 0; const check = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m
   const B = await p.evaluate(() => JSON.parse(document.getElementById('bank').textContent));
   const off = new Set(B.questions.filter(q => q.off).map(q => q.id)), offL = B.diag.filter(d => d.off);
   check(offL.length > 0 && off.size > 0, `${offL.length} lectures off, ${off.size} questions`);
-  check(B.questions.filter(q => (q.c || []).includes('S.leprosy')).every(q => q.off) && !B.questions.some(q => q.off && (q.c || []).includes('S.tb')), 'leprosy off, cutaneous tuberculosis on');
+  check(!B.questions.some(q => q.off && q.topic === 'dermatology'), 'dermatology: nothing off, leprosy back on (30 December)');
   for (const m of [...new Set(B.questions.filter(q => q.off).map(q => q.topic))]) {
     await p.click('[data-act="home"]').catch(() => {}); await p.waitForTimeout(250);
     await p.click(`#finals [data-fin-mod="${m}"]`); await p.waitForTimeout(300);
