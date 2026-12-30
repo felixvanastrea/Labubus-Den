@@ -389,6 +389,10 @@
   "dig-hepe": {
    "title": "Viral hepatitis E (Pr Taiymi)",
    "added": "2026-12-29"
+  },
+  "resp-fungal": {
+   "title": "Respiratory fungal infections (Pr Zaghba)",
+   "added": "2026-12-30"
   }
  },
  "questions": {
@@ -9688,6 +9692,181 @@
    "B": "Yes: Treponema pallidum is a spirochaete, a spiral-shaped bacterium.",
    "C": "No: Chlamydia trachomatis causes chlamydia and lymphogranuloma venereum.",
    "D": "Yes: Treponema pallidum subspecies pallidum."
+  },
+  "R306": {
+   "lecture": "viral-pneumonia",
+   "A": "No: vaccination (influenza, COVID-19), hand washing and masks help prevent it.",
+   "B": "Yes: mostly in winter, as seasonal outbreaks and sometimes pandemics.",
+   "C": "No: it's usually mild; severe forms are the exception.",
+   "D": "Yes: fine reticular or micronodular opacities, on one or both sides."
+  },
+  "R307": {
+   "lecture": "nosocomial-pneumonia",
+   "A": "No: it's caught in hospital, and wasn't there or incubating on admission.",
+   "B": "Yes: enterobacteria and Pseudomonas lead, along with Staphylococcus aureus.",
+   "C": "Yes: in a ventilated patient, it counts from 48 hours of ventilation.",
+   "D": "No: the limit is 7 days after discharge."
+  },
+  "R308": {
+   "lecture": "nosocomial-pneumonia",
+   "A": "No: the risk is age over 70, not youth.",
+   "B": "Yes: it's on the list: pain and weak coughing after surgery leave secretions behind.",
+   "C": "Yes: the tube bypasses the upper airway defenses and lets germs reach the lungs.",
+   "D": "No: it's losing the cough reflex that raises the risk; keeping it protects."
+  },
+  "R309": {
+   "lecture": "pulmonary-abscess",
+   "A": "Yes: vomica: the abscess empties into a bronchus and the patient suddenly coughs up pus.",
+   "B": "No: it comes from ordinary bacteria, often anaerobes. A tuberculous cavity is another disease.",
+   "C": "No: perinasal herpes points to pneumococcal lobar pneumonia.",
+   "D": "Yes: the cavity holds pus with air above it, so a level shows on the X-ray."
+  },
+  "R310": {
+   "lecture": "cap",
+   "A": "Yes: dullness, increased vocal fremitus and crackles over the affected lobe.",
+   "B": "No: the X-ray shows an opacity with an air bronchogram. Hyperlucency means too much air.",
+   "C": "No: fever is the rule, 39 to 40°C with chills.",
+   "D": "Yes: it starts suddenly, unlike atypical pneumonia, which is gradual."
+  },
+  "R311": {
+   "lecture": "resp-osas",
+   "A": "No: polysomnography or polygraphy confirms it. Daytime blood gases are usually normal.",
+   "B": "Yes: it rises with age, with a peak between 50 and 70.",
+   "C": "Yes: each apnea ends in a micro-arousal, hence the daytime sleepiness.",
+   "D": "No: obesity is a risk factor. The criteria are sleepiness or other symptoms, plus an apnea-hypopnea index of 5 or more."
+  },
+  "R312": {
+   "lecture": "resp-tb-inf",
+   "A": "Yes: that's why several drugs are always combined: one alone would select the resistant mutants.",
+   "B": "No: M. tuberculosis hominis causes 99% of cases; africanum is exceptional.",
+   "C": "No: it's slow: it divides about every 20 hours, so cultures take weeks.",
+   "D": "Yes: it needs oxygen, which is why it likes the well-aired upper parts of the lung."
+  },
+  "R313": {
+   "lecture": "resp-tb-inf",
+   "A": "No: they're usually positive: that's how the latent infection is found.",
+   "B": "Yes: the person isn't contagious, so there's no need to isolate them.",
+   "C": "Yes: the bacteria are dormant and contained, so none are spread.",
+   "D": "No: smears and cultures are negative in latent infection."
+  },
+  "R314": {
+   "lecture": "resp-tb-inf",
+   "A": "No: it's usually positive. It can be negative early on or in an immunocompromised patient, but not always.",
+   "B": "Yes: the lymphocytes have met the bacteria and release interferon gamma.",
+   "C": "Yes: Ghon focus (a nodule low in the lung) plus its hilar lymph node.",
+   "D": "No: the treatment is 2RHZE/4RH. Seven months of RH is for meningeal and bone tuberculosis."
+  },
+  "R315": {
+   "lecture": "resp-tb-inf",
+   "A": "Yes: sleeping bacteria can wake up years later and cause tuberculosis disease.",
+   "B": "No: miliary is an early complication, from spread through the blood.",
+   "C": "Yes: the nodes calcify with time; with a calcified Ghon focus, it's the Ranke complex.",
+   "D": "No: the node breaking into a bronchus is an early, local complication."
+  },
+  "R316": {
+   "lecture": "resp-tb-inf",
+   "A": "No: clubbing goes with long-standing lung disease, such as bronchiectasis.",
+   "B": "No: the typhoid-like form has fever at 39 to 40°C, but without digestive signs: that's what sets it apart from typhoid.",
+   "C": "Yes: pleurisy is one of the active forms.",
+   "D": "Yes: it's an allergic-type reaction, together with phlyctenular keratoconjunctivitis."
+  },
+  "R317": {
+   "lecture": "resp-tb-disease",
+   "A": "Yes: it comes from old bacteria waking up, long after the first infection.",
+   "B": "No: the acute forms are caseous pneumonia, bronchopneumonia and miliary.",
+   "C": "No: they usually have symptoms: cough, sputum, fever, night sweats, weight loss. It's latent infection that is silent.",
+   "D": "Yes: signs and X-ray images vary a lot: nodules, infiltrates, cavities."
+  },
+  "R318": {
+   "lecture": "resp-tb-acute",
+   "A": "No: this one develops gradually; it isn't an acute form.",
+   "B": "No: it belongs to tuberculosis infection, a separate group.",
+   "C": "Yes: acute form: the bacteria spread through the blood and scatter small nodules everywhere.",
+   "D": "Yes: acute form: a whole lobe fills with caseous material, with a sudden onset."
+  },
+  "R319": {
+   "lecture": "resp-tb-acute",
+   "A": "No: it's poor: high fever, severe weakness, loss of appetite.",
+   "B": "Yes: the blood is the usual route, but the lymphatic one explains some cold forms.",
+   "C": "No: treat urgently without waiting: \"to treat for sure is to treat too late\".",
+   "D": "Yes: with caseous pneumonia and tuberculous bronchopneumonia."
+  },
+  "R320": {
+   "lecture": "acute-bronchitis",
+   "A": "Yes: viruses cause most cases.",
+   "B": "No: it's the bronchial mucosa that is inflamed. The parenchyma is spared, unlike in pneumonia.",
+   "C": "Yes: it's the most common one.",
+   "D": "No: being viral, it heals with symptomatic treatment."
+  },
+  "R321": {
+   "lecture": "resp-pneumoconiosis",
+   "A": "Yes: it's the most common, from breathing in crystalline silica.",
+   "B": "No: it's a sclerogen one: silica causes fibrosis. The overload ones are coal, iron and barium.",
+   "C": "No: there's no cure by surgery. Exposure is stopped, and a transplant is only for advanced respiratory failure.",
+   "D": "Yes: silica damages the macrophages that should kill the bacteria."
+  },
+  "R322": {
+   "lecture": "resp-fungal",
+   "A": "Yes: a crescent of air around the fungus ball, which moves with position.",
+   "B": "No: hemoptysis is the main sign, because of the abnormal vessels around the cavity.",
+   "C": "Yes: often an old tuberculosis cavity: the fungus grows in it as a ball.",
+   "D": "No: CT makes it likely. Aspergillus serology and the surgical specimen make it certain."
+  },
+  "R323": {
+   "lecture": "cap",
+   "A": "Yes: one of the classic atypical germs, mostly in children and young adults.",
+   "B": "No: it gives typical bacterial pneumonia.",
+   "C": "No: the pneumococcus is the main germ of typical lobar pneumonia.",
+   "D": "Yes: an atypical germ, caught from birds."
+  },
+  "R324": {
+   "lecture": "cap",
+   "A": "Yes: COPD is on the list of mortality risk factors.",
+   "B": "No: they raise the risk of catching pneumonia (by aspiration), but aren't on the mortality list.",
+   "C": "No: fever is a sign of the infection, not a mortality risk factor.",
+   "D": "Yes: with kidney disease, cirrhosis and immunodeficiency, it's on the list."
+  },
+  "R325": {
+   "lecture": "bronchiectasis",
+   "A": "No: obstruction is only one cause. Infections, such as childhood ones and tuberculosis, are common causes too.",
+   "B": "No: chest CT confirms it. Bronchoscopy looks for a local cause or a source of bleeding.",
+   "C": "Yes: the bronchial vessels are enlarged and bleed easily.",
+   "D": "Yes: the bronchi stay dilated for good."
+  },
+  "R326": {
+   "lecture": "thor-trauma",
+   "A": "No: absent sliding alone isn't proof: apnea, adhesions or a contusion can do it too.",
+   "B": "No: B-lines come from the lung itself. A hemothorax shows as fluid above the diaphragm.",
+   "C": "Yes: B-lines from the pleural line mean the two layers touch there, so there's no air between them. Other sites still need checking.",
+   "D": "No: one site can't exclude every cause: hemothorax, contusion or a pneumothorax elsewhere."
+  },
+  "R327": {
+   "lecture": "thor-trauma",
+   "A": "No: it would raise a hemidiaphragm, not leak air.",
+   "B": "No: outside the pleura, it gives no air leak.",
+   "C": "Yes: the tube works, yet air keeps pouring in and the lung stays down: the hole is in a large airway. Bronchoscopy confirms it.",
+   "D": "No: a bruised chest wall doesn't leak air."
+  },
+  "R328": {
+   "lecture": "thor-infect",
+   "A": "Yes: the clear salty fluid and membranes come from the cyst, opened into a bronchus. A needle could spill it and cause anaphylaxis.",
+   "B": "No: nothing here points to a pleural effusion.",
+   "C": "No: coughing it up isn't a cure: the cyst is still there, open, and can get infected.",
+   "D": "No: it's the opposite: these membranes are typical of a hydatid cyst."
+  },
+  "R329": {
+   "lecture": "thor-periop",
+   "A": "Yes: if both remove the cancer properly, keep the most lung, and finish the assessment (FEV1, DLCO, predicted values).",
+   "B": "No: FEV1 alone isn't enough: DLCO, the predicted values and exercise capacity count too.",
+   "C": "No: a bigger operation isn't always better, and it costs lung this patient can't spare.",
+   "D": "No: being technically possible doesn't mean the patient would tolerate it."
+  },
+  "R330": {
+   "lecture": "thor-periop",
+   "A": "Yes: pain is what stops the deep breaths and the coughing. Relieve it, and the patient can move, breathe and clear the secretions.",
+   "B": "No: oxygen raises the saturation but leaves the cause: shallow breathing and retained secretions.",
+   "C": "No: bed rest makes the low volumes and the secretions worse.",
+   "D": "No: clamping doesn't help breathing, and is risky if air is still leaking."
   }
  }
 }
