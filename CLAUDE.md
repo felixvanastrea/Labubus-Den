@@ -138,6 +138,9 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - If the lecture contradicts an answer key, don't explain it: flag it to Abi first (rule above). That's how
   the lobar pneumonia management question was caught (her CAP lecture includes physio and smoking cessation).
 - On the site the lines show under "Notes & explanations" once a question is checked, labelled with the lecture.
+- Never restate the option (Abi, 31 December 2026: "I need to know why it's correct, not the same sentence repeated"): each line gives the
+  reason, the mechanism or what the wrong option really belongs to, in one or two plain sentences. 2,572 of the 5,591 S5 lines were rewritten that day,
+  mostly from standard teaching, keys unchanged. About 730 short lines (under 48 characters) were left: most give a reason, some are thin.
 - 11 October 2026: the digestive surgery quest's 100 questions, written from the seven decks in Abi's Drive (Pr Bouziane,
   Pr Benammi), all 100 since 13 October (D150 corrected to AC by Abi; D168 kept at C: the slides drain a collected abscess).
 
