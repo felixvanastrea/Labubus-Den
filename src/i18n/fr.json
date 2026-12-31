@@ -574,8 +574,8 @@
    "$1 corrigées, $2 % justes."
   ],
   [
-   "(\\d[\\d,  ]*) questions came up in two or more exam sets, word for word or reworded\\.",
-   "$1 questions sont tombées dans au moins deux examens, mot pour mot ou reformulées."
+   "(\\d[\\d,  ]*) questions came up in two or more exam sets: the same question, or the same idea\\.",
+   "$1 questions sont tombées dans au moins deux examens : la même question, ou la même idée."
   ],
   [
    "(\\d[\\d,  ]*) questions",
@@ -863,6 +863,18 @@
   ],
   [
    "Asked (\\d+) times",
+   "Tombée $1 fois"
+  ],
+  [
+   "In (\\d+) exam sets",
+   "Dans $1 examens"
+  ],
+  [
+   "This question, or another one on the same idea, came up in (\\d+) exam sets",
+   "Cette question, ou une autre sur la même idée, est tombée dans $1 examens"
+  ],
+  [
+   "Asked (\\d+)×",
    "Tombée $1 fois"
   ],
   [

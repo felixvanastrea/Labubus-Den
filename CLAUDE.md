@@ -266,6 +266,10 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   module (`finCtaHTML`). Ended quest cards are hidden while the finals are on. No daily plan (Abi didn't want it).
 - Progress counts each question once, as its lead (`lecLeads`, like the quest and lecture lists), and a copy answered
   anywhere counts for its lead (`grp`, `grpRes`: the copy checked last). No "solid" level (Abi): not started / started / done.
+- "Also in" and "Asked N times" on a card and in search (Abi, 31 December 2026: a 2020-2021 miliary TB question said "Mock 2026-2027" while the mock's had
+  other options; "never do that again", classmates thought it was in the mock): only exams that had the same question, the same stem and the same options or
+  like them, one apart at most (`same` on the question, `constellations.same_question`; `sameSets`, `askedBadge`). The rest of a `repeats.json` cluster is the
+  same topic asked another way: never name an exam from it on a card. Clusters still rank Most asked and Most repeated ("In N exam sets"). Test: alsoin.js.
 - The map (`S.view = 'finals'`, `renderFinals`, only from the button): each module a plate, each lecture a tag (`.fin-tag`
   todo dashed, part gold filled to its %, done green with a star (Abi, 25 December 2026), none dotted for lectures without answers). A tag practises the
   lecture (`startLecture(id, 'finals')`; Back returns to the map); a module's name opens it.
@@ -328,7 +332,7 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   off, `offn` on one partly off. Until the last exam (`finOn`): `offQ`, `offLec`, `finLeads` keep them out of the finals
   progress, Continue, Most asked, Mistakes, weakest and the module mock; the module page lists those lectures last with "Not on
   the final", the map strikes them through, the card says so. Off now: GI bleeding (`D-gibleed`; a classmate said "probably",
-  waiting for confirmation; the ulcers lecture, which covers bleeding ulcers, stays on). Leprosy came back on 30 December (Abi: "it is in the final"; Pr Chiheb's email had dropped it, and also drops
+  waiting for confirmation; the ulcers lecture, which covers bleeding ulcers, stays on; the bleeding ulcer questions D263, D81, D117 and D9 moved to it on 31 December, Abi: "they are part of ulcers"; D174, lower bleeding, and D230, upper GI bleeding in general, stay here). Leprosy came back on 30 December (Abi: "it is in the final"; Pr Chiheb's email had dropped it, and also drops
   scleroderma, Raynaud, dermatomyositis, Behçet, bullous diseases and elementary lesions, none with questions of their own);
   nothing in endocrinology: a classmate's message dropped the parathyroids, hyperuricemia and dyslipidemias, but Abi put the
   parathyroids and gout back on 24 December (no professor named). Pr Bouziane: nothing cut in
@@ -1591,7 +1595,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node newyear.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node newyear.js; node alsoin.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

@@ -143,6 +143,16 @@ for i, ids in enumerate(cst):
     for qid in ids:
         Q[qid]['cst'] = i
 bank['cst'] = cst
+# the copies of a question that are really the same question (same options, one apart at most): only these make "Also in"
+# and "Asked N times" on a card. The rest of its cluster is the same topic asked another way, and is never named there.
+case_html = {c['id']: c['html'] for c in bank['cases']}
+for r in rep['repeats']:
+    for x in r['q']:
+        same = [y for y in r['q'] if y != x and (('cst' in Q[x] and Q[x].get('cst') == Q[y].get('cst'))
+                or Q[x].get('dupOf') == y or Q[y].get('dupOf') == x or constellations.same_question(Q[x], Q[y], case_html))]
+        if same:
+            Q[x]['same'] = same
+print('  same question in another set:', sum(1 for q in bank['questions'] if any(Q[y]['source'] != q['source'] for y in q.get('same', []))), 'questions')
 
 # explanations (explanations.json): why each proposition is right or wrong, from Abi's lecture summaries. An entry
 # also covers its constellation's other stars and word-for-word copies, matched option by option.

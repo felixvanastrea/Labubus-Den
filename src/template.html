@@ -7483,7 +7483,7 @@ void main(){
         <div class="f-text">
           <p class="eyebrow">High yield</p>
           <h2 class="h2" id="rep-h">Most repeated</h2>
-          <p class="f-lead">${fmtN(REPS.length)} questions came up in two or more exam sets, word for word or reworded.</p>
+          <p class="f-lead">${fmtN(REPS.length)} questions came up in two or more exam sets: the same question, or the same idea.</p>
           <p class="f-body">They're ranked by how many sets they appear in, and every question in the bank shows how many times it was asked.</p>
           <div><button class="btn primary" type="button" data-act="repeats">Open the list ${ICON.next}</button></div>
         </div>
@@ -8191,9 +8191,9 @@ void main(){
     const primaryDisabled = hasKey && !checked && !a.sel.length;
     const topicName = sess.topic === '*' ? `<span>${esc((TOPIC.get(q.topic) || {}).name || '')}</span>` : '';
     const figs = (q.stemImgs || []).map(n => `<figure class="fig"><button type="button" data-zoom="${esc(n.src)}" aria-label="Enlarge figure"><img src="${esc(n.src)}" width="${n.w}" height="${n.h}" loading="lazy" alt="Figure for this question"></button></figure>`).join('');
-    const rep = repOf(q);
     const stars = (sess.from === 'quest' || sess.lec) && CST.has(q.id) && CST.get(q.id)[0] === q.id ? CST.get(q.id) : null;
-    const others = rep ? [...new Set(rep.q.map(id => Q.get(id).source))].filter(s => s !== q.source && SRC.has(s)).sort((x, y) => SRC_ORDER.get(x) - SRC_ORDER.get(y)) : [];
+    // only exams that had this very question, never one on the same topic with other options (Abi, 31 December 2026)
+    const others = sameSets(q).sort((x, y) => SRC_ORDER.get(x) - SRC_ORDER.get(y));
     // one line on phones (Abi, 13 December 2026): "Also in N exams", tap to see which
     const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
       : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
@@ -8210,7 +8210,7 @@ void main(){
         <article class="qcard plate" aria-labelledby="stem">
           <div class="qmeta">
             <span class="qn" title="Question number in this exam set">Q${esc(q.n)}</span>${topicName}<span>${esc(setLabel(q))}${q.chapter ? ' · ' + esc(q.chapter) : ''}</span>
-            ${stars ? cstChip(q, stars) : repBadge(rep)}
+            ${stars ? cstChip(q, stars) : askedBadge(q)}
             <span class="key ${k}">${KEY_LONG[k]}</span>
             ${q.flag ? `<span class="key flag" title="This question was marked red, with no explanation">Marked red</span>` : ''}
           </div>
@@ -8641,7 +8641,13 @@ void main(){
     return txt ? `<span class="e-opts">${esc(txt)}</span>` : '';
   }
   function repBadge(r) {
-    return r ? `<span class="rep" title="Asked in ${r.s} different exam sets">Asked ${r.s}×</span>` : '';
+    return r ? `<span class="rep" title="This question, or another one on the same idea, came up in ${r.s} exam sets">In ${r.s} exam sets</span>` : '';
+  }
+  // the other exam sets that had the same question with the same options ('same', from the build)
+  const sameSets = q => [...new Set((q.same || []).map(id => Q.get(id)).filter(Boolean).map(x => x.source))].filter(s => s !== q.source && SRC.has(s));
+  function askedBadge(q) {
+    const n = sameSets(q).length + 1;
+    return n > 1 ? `<span class="rep" title="Asked in ${n} different exam sets">Asked ${n}×</span>` : '';
   }
   function statusTag(q) {
     const r = result(q);
@@ -8650,7 +8656,7 @@ void main(){
   function resRow(q, list, i) {
     return `<li><button type="button" class="entry" data-res="${list}:${i}">
       <span class="e-main"><span class="e-stem">${plainQ(q)}</span>${optsPreview(q)}
-      <span class="e-meta"><span>${esc(setLabel(q))}</span><span class="num">Q${esc(q.n)}</span>${repBadge(repOf(q))}${statusTag(q)}</span></span>
+      <span class="e-meta"><span>${esc(setLabel(q))}</span><span class="num">Q${esc(q.n)}</span>${askedBadge(q)}${statusTag(q)}</span></span>
       <span class="e-side"><span class="e-go">${ICON.next}</span></span>
     </button></li>`;
   }
@@ -8852,7 +8858,7 @@ void main(){
           <div>
             <p class="eyebrow">Asked in two or more exam sets</p>
             <h1 class="h1">Most repeated</h1>
-            <p class="ph-lead">Each of these came up in at least two different exam sets, word for word or reworded. The more sets, the higher it ranks. Tap one to practice all its versions.</p>
+            <p class="ph-lead">Each of these came up in at least two different exam sets: the same question, or the same idea with other options. The more sets, the higher it ranks. Tap one to practice all its versions.</p>
             <div class="row"><button class="btn primary" type="button" data-act="practice-top" data-n="${top}">${list.length > top ? `Practice the top ${top}` : `Practice all ${fmtN(list.length)}`} ${ICON.next}</button></div>
           </div>
         </header>

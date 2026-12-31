@@ -130,6 +130,32 @@ def same_stem(x, y, cases):
     return same_text(sx, sy, need=.5)
 
 
+def like_text(a, b):
+    """The same proposition or its mirror ("fever is rare" / "fever is absent"): meaning words don't count here."""
+    if compact(a) and compact(a) == compact(b):
+        return True
+    ka, kb = key(a) - FLIP, key(b) - FLIP
+    if not ka or not kb:
+        return plain(a).lower() == plain(b).lower()
+    shared, only_a, only_b = overlap(ka, kb)
+    return len(shared) / (len(shared) + len(only_a) + len(only_b)) >= .6
+
+
+def same_question(x, y, cases):
+    """What "Also in" may say (Abi, 31 December 2026): the same stem and the same options, or like them, one apart at
+    most. A question on the same topic with other options is not the same question."""
+    if not same_stem(x, y, cases):
+        return False
+    left, n = list(y['options']), 0
+    for o in x['options']:
+        hit = next((p for p in left if like_text(o, p)), None)
+        if hit is not None:
+            left.remove(hit)
+            n += 1
+    m = min(len(x['options']), len(y['options']))
+    return m > 0 and n >= (m - 1 if m >= 4 else m)
+
+
 def find(bank, clusters):
     """Returns (constellations, conflicts). A constellation is a list of question ids, the lead first."""
     Q = {q['id']: q for q in bank['questions']}
