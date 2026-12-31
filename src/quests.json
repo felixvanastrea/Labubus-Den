@@ -401,6 +401,6 @@
   }
  ],
  "spotlight": {"set": "s5-2627-respiratory-system-diseases-midterm-thoracic-surgery-2026-2027", "module": "respiratory-system-diseases", "title": "Thoracic surgery midterm 2026–2027", "from": "2026-12-10", "until": "2026-12-11", "note": "Today’s thoracic surgery midterm, as it was given, every option explained."},
- "mocks": {"title": "Recent mocks", "session": "2026–2027", "sets": {"digestive-system-disease": "s5-2627-digestive-system-disease-mock-digestive-system-disease-2026-2027", "dermatology": "s5-2627-dermatology-mock-dermatology-2026-2027", "respiratory-system-diseases": "s5-2627-respiratory-system-diseases-mock-respiratory-system-diseases-2026-2027"}},
+ "mocks": {"title": "Recent mocks", "session": "2026–2027", "sets": {"digestive-system-disease": "s5-2627-digestive-system-disease-mock-digestive-system-disease-2026-2027", "dermatology": "s5-2627-dermatology-mock-dermatology-2026-2027", "respiratory-system-diseases": "s5-2627-respiratory-system-diseases-mock-respiratory-system-diseases-2026-2027", "cardio-vascular-system-disease": "s5-2627-cardio-vascular-system-disease-mock-cardio-vascular-system-disease-2026-2027"}},
  "finals": {"title": "The finals", "session": "First session 2026–2027", "exams": [{"m": "digestive-system-disease", "d": "2027-01-04"}, {"m": "dermatology", "d": "2027-01-06"}, {"m": "respiratory-system-diseases", "d": "2027-01-08"}, {"m": "cardio-vascular-system-disease", "d": "2027-01-12"}, {"m": "endocrinology", "d": "2027-01-15"}, {"m": "technical-communication", "d": "2027-01-18"}]}
 }

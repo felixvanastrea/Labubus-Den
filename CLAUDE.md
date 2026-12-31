@@ -375,6 +375,16 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   question, not all of it as in our exam mode's rule. So the 0.4 still missing is one option somewhere, either left out or ticked by mistake;
   not known which. Third and last try, only Q19 B (swallowing disorders) added: 19.2 again, so Q19 is AD, confirmed. Key unchanged.
 
+- Cardiovascular mock 2026-2027 (C410-C434, set `s5-2627-cardio-vascular-system-disease-mock-cardio-vascular-system-disease-2026-2027`, `added`
+  2026-12-31): 25 questions from the page Abi pasted (her name left out). Q1-15 Pr Nazzi, Q16-25 Pr Benyoussef (all ten asked before). `key: "proposed"`,
+  not official as the other mocks: the key only got 17.6/20 (Abi: "put the mock in the website for now with the original key, we'll try later").
+  Key: AD A AB C BC AC B D BCD AC C AD D AC AD AB AB CD BC BD B D A D BD. Second try, D added to Q2, C to Q7, B to Q10: 17.2. Third and last, Q5 ABC,
+  Q9 CD, Q10 ABC, Q13 CD, Q14 ABC (Q2 and Q7 back): 17.2. At 0.4 per option that makes one of the first three changes right, and two of the last five; at
+  least 1.2 points are lost in questions never changed. Q5, 7, 9, 10, 13 and 14 have no explanation until settled. Slides behind the doubts: VSD dilates both
+  sides (congenital deck's table), junctional tachycardia listed under atrial arrhythmias, WPW's AF "can degenerate into VF", no splenomegaly in the heart
+  failure deck, "Peripheral arteritis" maybe a typo for arthritis. When a better key comes, fix it in `corrections.json` and make the set official.
+  `key: "official"` on a 2026-2027 set means Claude's answers: never use one as proof of another.
+
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
 
 - D299-D313, set `s5-2627-digestive-system-disease-collected-in-class-questions-pr-bouziane` (type Collected): the Wooclap multiple-choice

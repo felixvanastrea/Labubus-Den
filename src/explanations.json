@@ -393,6 +393,22 @@
   "resp-fungal": {
    "title": "Respiratory fungal infections (Pr Zaghba)",
    "added": "2026-12-30"
+  },
+  "card-arr": {
+   "title": "Arrhythmias (Pr Nazzi)",
+   "added": "2026-12-31"
+  },
+  "card-hf": {
+   "title": "Heart failure (Pr Nazzi)",
+   "added": "2026-12-31"
+  },
+  "vasc-dvt": {
+   "title": "Deep vein thrombosis (Pr Benyoussef)",
+   "added": "2026-12-31"
+  },
+  "vasc-mes": {
+   "title": "Mesenteric ischemia (Pr Benyoussef)",
+   "added": "2026-12-31"
   }
  },
  "questions": {
@@ -9867,6 +9883,139 @@
    "B": "No: oxygen raises the saturation but leaves the cause: shallow breathing and retained secretions.",
    "C": "No: bed rest makes the low volumes and the secretions worse.",
    "D": "No: clamping doesn't help breathing, and is risky if air is still leaking."
+  },
+  "C410": {
+   "lecture": "card-mr",
+   "A": "Yes: the murmur of MR lasts all of systole (pansystolic) and is loudest at the apex.",
+   "B": "No: a diastolic murmur in the mitral area is mitral stenosis.",
+   "C": "No: mitral valve prolapse is one of its main causes.",
+   "D": "Yes: an infarct can break a chorda, and the valve suddenly leaks."
+  },
+  "C411": {
+   "lecture": "card-as",
+   "A": "Yes: the crescendo-decrescendo ejection murmur is the hallmark.",
+   "B": "No: endocarditis is a complication of AS, not a cause.",
+   "C": "No: the angina is functional in 75%, from the thick left ventricle, with normal coronaries.",
+   "D": "No: severe AS without symptoms can be followed up; surgery is for symptoms or warning signs."
+  },
+  "C412": {
+   "lecture": "card-htn",
+   "A": "Yes: over 180 mmHg with target organ damage is the definition of an emergency.",
+   "B": "Yes: encephalopathy is one of the organ damages that make it an emergency.",
+   "C": "No: without organ damage it’s an urgency.",
+   "D": "No: an emergency is treated in hospital."
+  },
+  "C413": {
+   "lecture": "card-ms",
+   "A": "No: a continuous murmur suggests a patent ductus arteriosus.",
+   "B": "No: a harsh systolic murmur suggests aortic stenosis.",
+   "C": "Yes: the stiff valve snaps open, then blood rumbles through it in diastole.",
+   "D": "No: a holosystolic murmur at the mitral area is mitral regurgitation."
+  },
+  "C415": {
+   "lecture": "card-ie",
+   "A": "Yes: fever with a stroke in a young patient suggests a piece of vegetation that has embolised.",
+   "B": "No: fever with a sore throat is first a throat infection.",
+   "C": "Yes: fever with a murmur is endocarditis until proven otherwise.",
+   "D": "No: angina points to the coronary arteries."
+  },
+  "C417": {
+   "lecture": "card-hf",
+   "A": "No: COPD strains the right heart (cor pulmonale).",
+   "B": "No: pericarditis isn’t a usual cause of left heart failure.",
+   "C": "No: mitral stenosis protects the left ventricle; the pressure backs up into the lungs.",
+   "D": "Yes: coronary disease with infarction comes first in the list of causes."
+  },
+  "C420": {
+   "lecture": "card-pericarditis",
+   "A": "No: it comes from fluid in the pericardium: trauma, pericarditis, cancer, aortic dissection.",
+   "B": "No: draining it urgently is what saves the patient.",
+   "C": "Yes: the heart swings in the fluid, so the QRS changes height from beat to beat.",
+   "D": "No: pulsus paradoxus is a typical sign."
+  },
+  "C421": {
+   "lecture": "card-ar",
+   "A": "Yes: the murmur of AR is diastolic, along the left sternal border.",
+   "B": "No: that’s the murmur of aortic stenosis.",
+   "C": "No: severe AR is treated by surgical valve replacement; TAVI is mainly for aortic stenosis.",
+   "D": "Yes: endocarditis can destroy the cusps, the classic cause of acute AR."
+  },
+  "C424": {
+   "lecture": "card-hf",
+   "A": "Yes: beta-blockers and MRAs are two of the four pillars.",
+   "B": "No: diuretics relieve congestion and anticoagulants need their own indication; neither is a pillar.",
+   "C": "No: alpha-blockers aren’t a treatment of heart failure.",
+   "D": "Yes: SGLT2 inhibitors and ARNI are the other two pillars."
+  },
+  "C425": {
+   "lecture": "vasc-dvt",
+   "A": "Yes: a tense, swollen calf with pain when the foot is bent up (Homans) is the classic picture.",
+   "B": "Yes: calf pain, spontaneous or provoked, in someone at risk.",
+   "C": "No: the skin is warmer in DVT; a cold limb suggests an arterial problem.",
+   "D": "No: hemiplegia is a risk factor, because the leg doesn’t move, not a sign."
+  },
+  "C426": {
+   "lecture": "vasc-dvt",
+   "A": "Yes: slow blood is the first part of the triad.",
+   "B": "Yes: a damaged vein wall is the second part.",
+   "C": "No: the third part is abnormal blood composition.",
+   "D": "No: pulmonary edema has no place in the triad."
+  },
+  "C427": {
+   "lecture": "vasc-pad",
+   "A": "No: the pulses are weak or absent.",
+   "B": "No: smoking, diabetes, hypertension and cholesterol are usually there.",
+   "C": "Yes: at the last stage the poorly fed tissue ulcerates and dies.",
+   "D": "Yes: narrowed or blocked arteries, mostly from atherosclerosis."
+  },
+  "C428": {
+   "lecture": "vasc-ali",
+   "A": "No: the limb can’t wait; the full search for the cause comes after.",
+   "B": "Yes: the clot is pulled out with a Fogarty catheter, as an emergency.",
+   "C": "Yes: atrial fibrillation is the classic source of the clot.",
+   "D": "No: valve disease such as mitral stenosis is a known source of emboli."
+  },
+  "C429": {
+   "lecture": "vasc-aaa",
+   "A": "No: Behçet affects young patients.",
+   "B": "Yes: mouth and genital ulcers (bipolar aphthosis) are the signature of Behçet.",
+   "C": "No: those point to an atherosclerotic aneurysm.",
+   "D": "Yes: Behçet also inflames the veins, so clots are common."
+  },
+  "C430": {
+   "lecture": "vasc-aaa",
+   "A": "No: a swollen leg without pain isn’t a rupture.",
+   "B": "Yes: sudden severe belly or back pain with low blood pressure means it’s bleeding.",
+   "C": "No: a rupture is sudden and violent.",
+   "D": "No: a stable, slowly growing mass is an unruptured aneurysm."
+  },
+  "C431": {
+   "lecture": "vasc-aaa",
+   "A": "No: far too low.",
+   "B": "No: far too low.",
+   "C": "No: still too low.",
+   "D": "Yes: more than half of the patients die."
+  },
+  "C432": {
+   "lecture": "vasc-mes",
+   "A": "Yes: the bowel lacks blood when digestion needs more of it, 15 to 30 minutes after eating.",
+   "B": "No: sepsis and shock belong to acute ischemia with bowel death.",
+   "C": "No: patients lose weight, because they’re afraid to eat.",
+   "D": "No: massive bleeding isn’t a feature of the chronic form."
+  },
+  "C433": {
+   "lecture": "vasc-mes",
+   "A": "No: a clot on a narrowed artery can turn it acute.",
+   "B": "No: it needs treatment, precisely to avoid the acute form.",
+   "C": "No: mortality is high and every hour counts.",
+   "D": "Yes: without quick reperfusion the bowel dies."
+  },
+  "C434": {
+   "lecture": "vasc-ali",
+   "A": "No: that’s chronic arterial disease.",
+   "B": "Yes: pallor, cold and absent pulses are classic signs.",
+   "C": "No: that’s a healthy limb.",
+   "D": "Yes: the pain starts abruptly."
   }
  }
 }
