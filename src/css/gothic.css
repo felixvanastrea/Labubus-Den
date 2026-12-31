@@ -2991,3 +2991,69 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
 .rt-bar i { display: block; height: 100%; background: var(--dx-gold); }
 .rt-note { margin: 18px 0 16px; color: var(--ink-3); font-size: .94rem; line-height: 1.45; }
 @media (prefers-reduced-motion: reduce) { .dx-shake, .dx-sky .dxs.shaky { animation: none !important; } }
+
+/* ---------- New Year's Eve 2026 (ny in template.html): the countdown, then the fireworks ---------- */
+.ny-t { display: flex; justify-content: center; align-items: baseline; font-weight: inherit; line-height: 1; }
+.ny-t span { display: inline-flex; }
+.ny-t u { display: inline-block; width: .6em; text-align: center; text-decoration: none; }
+.ny-t i { font-style: normal; width: .3em; text-align: center; opacity: .7; }
+/* Christmas: cut into the moon like its craters, scrolling away with it */
+.ny-moon { display: none; }
+:root[data-look="xmas"] .ny-moon:not([hidden]) {
+  position: fixed; z-index: 0; display: grid; place-content: center; justify-items: center; gap: calc(var(--r) * .09); width: calc(var(--r) * 2); height: calc(var(--r) * 2);
+  transform: translate(-50%, -50%); border-radius: 50%; pointer-events: none; opacity: var(--xm-top, 1);
+  font-family: "Special Elite", "Courier Prime", monospace; font-size: calc(var(--r) * .4); color: #26262b;
+  text-shadow: 0 .025em 0 rgba(255, 255, 255, .75), 0 -.012em .02em rgba(0, 0, 0, .5);
+  background: radial-gradient(circle, rgba(236, 235, 232, .55) 30%, rgba(236, 235, 232, 0) 72%);
+}
+.ny-moon small { font-size: max(13px, calc(var(--r) * .135)); }
+.ny-moon .ny-t { padding-top: .22em; }
+.ny-moon .ny-t.last { font-size: 2.3em; }
+.ny-moon .ny-t.done { font-size: 1.6em; }
+.intro-on .ny-moon, .ny-on .ny-moon { opacity: 0 !important; }
+.ny-day[data-look="xmas"] .hero .meta { visibility: hidden; }
+/* gothic, Blood moon, Codex: the heart of the astrolabe; the others: a big line where the caption was */
+.ny-clock { font-family: var(--f-display); color: var(--ink); }
+.ny-clock small { font-family: var(--f-read); font-size: 1.15rem; color: var(--ink-2); }
+.ny-day:is([data-look="klimt"], [data-look="venus"], [data-look="monet"], [data-look="aero"], [data-look="evil"]) .hero :is(.caption, .meta) { display: none; }
+.hero > .ny-clock { grid-column: 1 / -1; grid-row: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; font-size: clamp(3.6rem, 7vw, 6rem); padding-top: .12em; text-shadow: 0 0 10px var(--night), 0 0 22px var(--night); }
+:root:is([data-look="venus"], [data-look="monet"]) .hero > .ny-clock { flex-direction: column; }
+.ny-day[data-look="klimt"] .ny-clock .ny-t { color: #9a6d16; }
+.ny-day .rmoon { display: none; }
+@media (min-width: 900px) {
+  .ny-day:not([data-look]) .hero > .ny-clock, .ny-day:is([data-look="gothic"], [data-look="blood"], [data-look="codex"]) .hero > .ny-clock {
+    --aw: min(660px, 80vw); position: absolute; z-index: 1; right: calc(-9% + var(--aw) * .25); top: 50%; width: calc(var(--aw) * .5); aspect-ratio: 1; transform: translate(4%, -50%);
+    display: grid; place-content: center; justify-items: center; gap: 10px; padding: 0; font-size: calc(var(--aw) * .088); border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle, var(--night) 34%, transparent 70%);
+  }
+  .ny-day[data-look="blood"] .hero > .ny-clock { color: #fff1e6; background: radial-gradient(circle, rgba(30, 4, 8, .62) 30%, transparent 70%); text-shadow: 0 0 18px rgba(255, 60, 60, .7); }
+  .ny-day[data-look="codex"] .hero > .ny-clock { transform: translate(8%, -50%); font-size: calc(var(--aw) * .08); background: radial-gradient(circle, rgba(247, 236, 208, .82) 34%, transparent 70%); text-shadow: none; }
+  .ny-clock .ny-t.last { font-size: 1.9em; } .ny-clock .ny-t.done { font-size: 1.35em; }
+}
+@media (max-width: 899px) { .ny-day .hero :is(.caption, .meta) { display: none; } .hero > .ny-clock { font-size: clamp(3.2rem, 17vw, 6rem); } }
+@media (max-width: 899px) { .ny-day[data-look="xmas"] .hero :is(.caption, .meta) { display: block; visibility: hidden; } }
+
+/* midnight: the page steps aside for the sky */
+#app { transition: opacity .8s var(--ease); }
+.ny-on, .ny-on body { overflow: hidden; }
+.ny-on #app, .ny-on .xm-drifts, .ny-on .xm-amb, .ny-on .xm-aub { opacity: 0 !important; pointer-events: none; }
+.ny-on[data-look="xmas"] .xm-bg { opacity: .5 !important; }
+.ny { position: fixed; inset: 0; z-index: 400; background: linear-gradient(rgba(5, 6, 14, .9), rgba(9, 9, 18, .86)); animation: ny-in .8s ease both; transition: opacity .7s ease; overflow: auto; }
+.ny-on[data-look="xmas"] .ny { background: linear-gradient(rgba(4, 4, 8, .5), rgba(4, 4, 8, .72)); }
+.ny.off { opacity: 0; pointer-events: none; }
+.ny canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ny-msg { position: relative; min-height: 100%; box-sizing: border-box; padding: 47vh 22px 32px; display: flex; flex-direction: column; align-items: center; text-align: center; color: #f5efe4; text-shadow: 0 0 14px rgba(0, 0, 0, .9), 0 0 4px rgba(0, 0, 0, .8); }
+.ny-msg:focus { outline: none; }
+.ny-msg > * { margin: 0; animation: ny-up .9s var(--ease) both; animation-delay: 3.2s; }
+.ny-h { font-family: var(--f-display); font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.2; }
+.ny-n { margin-top: 14px; display: grid; justify-items: center; animation-delay: 3.6s; }
+.ny-n[hidden] { display: none; }
+.ny-n b { font-family: var(--f-display); font-weight: 500; font-size: clamp(3.6rem, 10vw, 6rem); line-height: 1.05; font-variant-numeric: tabular-nums; }
+.ny-n span { font-family: var(--f-read); font-size: 1.2rem; }
+.ny-w { margin-top: 16px; max-width: 30rem; font-family: var(--f-read); font-size: 1.15rem; line-height: 1.5; text-wrap: balance; animation-delay: 5s; }
+.ny-msg .btn { margin-top: 24px; text-shadow: none; animation-delay: 5.6s; }
+.ny-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.ny.still, .ny.still .ny-msg > * { animation: none; }
+@keyframes ny-in { from { opacity: 0; } }
+@keyframes ny-up { from { opacity: 0; transform: translateY(14px); } }
+@media (max-height: 640px) { .ny-msg { padding-top: 44vh; } .ny-n b { font-size: 3.2rem; } }

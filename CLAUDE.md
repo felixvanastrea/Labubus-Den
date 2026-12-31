@@ -1251,6 +1251,18 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
 - Each look's disc is painted once (`discURL`, `discPaint`); `LOOK_NIGHT` lists the looks and their theme colour.
   Test: looks.js.
 
+## New Year's Eve (Abi, 31 December 2026)
+
+- `ny` in `template.html` (before the lightbox), styles at the end of `gothic.css`. All of 31 December (the device's clock) the homepage
+  counts down to midnight: in Christmas inside the moon, painted bigger that day (`scene`, `nyOn()`; `.ny-moon` sits on `xmas.moonAt()` and fades with the
+  scroll); in the astrolabe, the eclipse, the halo (gothic, Blood moon, Codex, wide screens); a big line above the title elsewhere and on
+  phones, where the caption was. The last minute shows seconds only; on 1 January it reads 2027. From the 2nd everything is as before.
+- At midnight, or on the first homepage visit of 1 January, once per device (`efm3-ny-2027`): the page fades, fireworks in the theme's colours write
+  2027 (`show`: two canvases, trails and digits), then "N questions answered in 2026" (`count`: each question once, S5 and the other semesters,
+  nothing first answered after midnight) and a line of motivation with the days to the next final. No number at zero. Never over a question, an
+  exam, a sheet or an opening. French on the dental page. Reduced motion: a still picture. Automated browsers only with `window.__nyTest`
+  (`__nyOff` shifts the time). Test: newyear.js. For another year change `T0`, `KEY`, `nyOn` and the 2027 / 2026 in the words.
+
 ## The class (social)
 
 - How the class did: every member's first tries (`S.first`) are counted once per question and person (`S.statSent`,
@@ -1569,7 +1581,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node newyear.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

@@ -36,6 +36,7 @@
 <canvas class="xm-bg" aria-hidden="true"></canvas>
 <canvas class="xm-aur" aria-hidden="true"></canvas>
 <canvas class="xm-gold" aria-hidden="true"></canvas>
+<div class="ny-moon" hidden></div>
 <canvas class="xm-air" aria-hidden="true"></canvas>
 <div id="app"></div>
 <div class="xm-drifts" aria-hidden="true"></div>
@@ -1458,6 +1459,7 @@
     function scene(g, w, h) {
       const phone = w < 640, rnd = mulberry(11);
       moon = { x: w * .72, y: h * (phone ? .2 : .27), r: Math.min(w * (phone ? .17 : .105), h * .15) };
+      if (nyOn()) { const r = phone ? Math.min(w * .275, 118) : Math.min(w * .125, h * .185); moon = { x: w * (phone ? .5 : .74), y: phone ? 78 + r : Math.max(h * .262, r + 62), r }; }   // New Year's Eve: big enough for the countdown
       let gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#030303'); gr.addColorStop(.5, '#09090a'); gr.addColorStop(1, '#141414');
       g.fillStyle = gr; g.fillRect(0, 0, w, h);
       const halo = (r, a) => { const n = g.createRadialGradient(moon.x, moon.y, 0, moon.x, moon.y, r); n.addColorStop(0, `rgba(255,255,255,${a})`); n.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = n; g.fillRect(0, 0, w, h); };
@@ -2242,7 +2244,7 @@ void main(){
         if (bg) { bg.width = bg.height = 0; air.width = air.height = 0; } painted = ''; W = H = 0; ax = null;
         amb.stop(); amb.paintBtn();
       },
-      treeHTML, open, replay, opening: () => !!opening,
+      treeHTML, open, replay, opening: () => !!opening, moonAt: () => on && moon.r ? moon : null,
       amb: () => amb.next(), ambSync: () => amb.sync(),
       // the theme list's picture: the moon with the sleigh crossing it
       disc(px) {
@@ -2946,7 +2948,7 @@ void main(){
       }
     }
     const any = f => Object.values(st).some(o => { try { return !!f(o); } catch (e) { return false; } });
-    return { fromDoc, any };
+    return { fromDoc, any, all: () => Object.values(st) };
   })();
   // a theme earned in another semester (the same rules as themeGoal, on that semester's saved copy)
   function earnedIn(o, id) {
@@ -7392,7 +7394,7 @@ void main(){
         </nav>
         <div class="hero">
           ${astrolabeSVG()}${lookNow() === 'gothic' ? '' : discHTML(lookNow())}
-          <p class="caption rise-in" style="--d:0"><span class="greet" data-greet>${esc(skyclock.greet())}</span>An archive of past ${esc(SEM.year)} exam questions, sorted by module and by exam.</p>
+          ${ny.clockHTML()}<p class="caption rise-in" style="--d:0"><span class="greet" data-greet>${esc(skyclock.greet())}</span>An archive of past ${esc(SEM.year)} exam questions, sorted by module and by exam.</p>
           <ul class="meta mono rise-in" style="--d:1">
             <li>${esc(SEM.label)}</li><li>${BANK.topics.length} modules</li>${BANK.questions.length ? `<li>${BANK.sources.length} exam sets</li><li class="num">${fmtN(BANK.questions.length)} questions</li>` : `<li>${fmtN(DIAG.length)} lectures</li><li>No questions yet</li>`}
           </ul>
@@ -10540,6 +10542,169 @@ void main(){
     }, 160);
   });
 
+  // ---------- New Year's Eve (Abi, 31 December 2026) ----------
+  // All of 31 December the homepage counts down to midnight (this device's clock): inside the big moon in Christmas
+  // (.ny-moon, placed on the painted moon), in the astrolabe, the eclipse or the halo (gothic, Blood moon, Codex), a big
+  // line above the title in the others (.ny-clock). At midnight, or the first time the homepage is opened on 1 January,
+  // once per device (efm3-ny-2027): the page fades, fireworks, their sparks write 2027, and each person sees how many
+  // questions they answered in 2026 with a line to go on. Homepage only, never over an exam, a sheet or an opening. The
+  // clock reads 2027 for the rest of the day. window.__nyTest turns it on in automated browsers, __nyOff shifts the time.
+  function nyNow() { return Date.now() + (window.__nyOff || 0); }
+  function nyOn() {
+    if (navigator.webdriver && !window.__nyTest) return false;
+    const n = nyNow(); return n >= +new Date(2026, 11, 31) && n < +new Date(2027, 0, 2);
+  }
+  const ny = (() => {
+    const T0 = +new Date(2027, 0, 1), KEY = 'efm3-ny-2027', FR = DENT;
+    let tm = 0, box = null, raf = 0;
+    const left = () => Math.max(0, Math.ceil((T0 - nyNow()) / 1000));
+    const two = n => { const t = String(n).padStart(2, '0'); return `<span><u>${t[0]}</u><u>${t[1]}</u></span>`; };
+    function face() {
+      const s = left();
+      if (!s) return ['done', '<span><u>2</u><u>0</u><u>2</u><u>7</u></span>', FR ? 'Bonne année' : 'Happy new year'];
+      if (s <= 60) return ['last', two(s), FR ? 'avant 2027' : 'until 2027'];
+      return ['', [s / 3600 | 0, (s / 60 | 0) % 60, s % 60].map(two).join('<i>:</i>'), FR ? 'avant 2027' : 'until 2027'];
+    }
+    const inner = () => { const f = face(); return `<b class="ny-t ${f[0]}">${f[1]}</b><small>${f[2]}</small>`; };
+    const clockHTML = () => nyOn() && lookNow() !== 'xmas' ? `<div class="ny-clock" role="timer">${inner()}</div>` : '';
+    function draw() {
+      const m = document.querySelector('.ny-moon'), at = lookNow() === 'xmas' && S.view === 'home' && xmas.moonAt();
+      m.hidden = !at;
+      if (at) { m.style.left = at.x + 'px'; m.style.top = at.y + 'px'; m.style.setProperty('--r', at.r + 'px'); m.innerHTML = inner(); }
+      const c = app.querySelector('.ny-clock'); if (c) c.innerHTML = inner();
+    }
+    function tick() {
+      clearTimeout(tm);
+      const on = nyOn(); document.documentElement.classList.toggle('ny-day', on);
+      if (!on) { const m = document.querySelector('.ny-moon'); if (m) m.hidden = true; if (box) return; if (nyNow() > T0) return; }
+      else { draw(); if (!left()) party(); }
+      tm = setTimeout(tick, on ? 1000 - (nyNow() % 1000) + 8 : 30000);
+    }
+
+    // questions answered in 2026: every question checked, tried first or handed in, once each, on this page and the
+    // person's other semesters; what was first answered after midnight isn't counted
+    function count() {
+      let n = 0;
+      for (const o of [S, ...elsewhere.all()]) {
+        const st = o.stamps || {}, ids = new Set([...Object.keys(o.first || {}), ...Object.keys(o.clean || {})]);
+        for (const [id, a] of Object.entries(o.answers || {})) if (a && a.checked) ids.add(id);
+        for (const id of ids) {
+          const ts = ['first/', 'clean/', 'answers/'].map(k => st[k + id]).filter(Boolean);
+          if (!ts.length || Math.min(...ts) < T0) n++;
+        }
+      }
+      return n;
+    }
+    function words(n) {
+      const e = finExams().find(x => finDays(x.d) > 0), d = e ? finDays(e.d) : 0;
+      if (FR) return n ? 'Chacune est une question qui ne peut plus te surprendre. Belle année, et bon courage.' : 'Page blanche. La première question de 2027 t’attend.';
+      const go = !d ? 'Go make 2027 yours.' : `Finals start ${d === 1 ? 'tomorrow' : `in ${d} days`}. You’ve got this.`;
+      return n >= 300 ? `Every one of them is a question that can’t surprise you anymore. ${go}` : n ? `Every one of them counts, and there’s still time for more. ${go}` : `A clean page. The first question of 2027 is waiting for you. ${go}`;
+    }
+    const done = () => { try { return !!localStorage.getItem(KEY); } catch (e) { return true; } };
+    function party() {
+      if (box || done() || S.view !== 'home' || document.hidden || intro.active() || intro.needsPick() || xmas.opening() || examRunning() || sayEl || !lb.hidden) return;
+      if ([...document.querySelectorAll('[aria-modal="true"]')].some(x => x.getClientRects().length) || /^(INPUT|TEXTAREA)$/.test((document.activeElement || {}).tagName || '')) return;
+      try { localStorage.setItem(KEY, '1'); } catch (e) {}
+      const root = document.documentElement, still = reduceMotion(), back = document.activeElement;
+      let n = count();
+      box = document.createElement('div'); box.className = 'ny' + (still ? ' still' : '');
+      box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-labelledby', 'ny-h');
+      box.innerHTML = `<canvas aria-hidden="true"></canvas><canvas aria-hidden="true"></canvas><div class="ny-msg" tabindex="-1"><p class="ny-h" id="ny-h">${FR ? 'Bonne année' : 'Happy new year'}<span class="ny-sr"> 2027</span></p>
+        <p class="ny-n"><b></b><span></span></p><p class="ny-w"></p><button class="btn primary" type="button">${FR ? 'C’est parti' : 'Let’s go'}</button></div>`;
+      const num = box.querySelector('.ny-n b'), t0 = performance.now();
+      const say = k => {
+        box.querySelector('.ny-n').hidden = !n; num.textContent = FR ? String(k).replace(/\B(?=(\d{3})+$)/g, ' ') : fmtN(k);
+        box.querySelector('.ny-n span').textContent = FR ? (n > 1 ? 'questions répondues en 2026' : 'question répondue en 2026') : `question${n === 1 ? '' : 's'} answered in 2026`;
+        box.querySelector('.ny-w').textContent = words(n);
+      };
+      say(still ? n : 0);
+      document.body.appendChild(box); app.inert = true; root.classList.add('ny-on');
+      box.querySelector('.ny-msg').focus({ preventScroll: true });
+      const close = () => {
+        if (!box) return; const b = box; box = null; cancelAnimationFrame(raf); app.inert = false; root.classList.remove('ny-on');
+        b.classList.add('off'); setTimeout(() => b.remove(), still ? 0 : 700); window.removeEventListener('keydown', key, true);
+        if (back && back.isConnected && back.focus) back.focus({ preventScroll: true });
+      };
+      const key = e => { e.stopPropagation(); if (e.key === 'Escape' || e.key === 'Enter') { e.preventDefault(); close(); } else if (e.key === 'Tab') { e.preventDefault(); if (box) box.querySelector('button').focus(); } };
+      window.addEventListener('keydown', key, true);
+      box.querySelector('button').addEventListener('click', () => { sfx.play('tick', { quiet: true }); close(); });
+      // the account's answers can land a moment later: the number follows
+      let shown = still ? n : 0;
+      const roll = () => { if (!box) return; const m = count(), k = still ? 1 : Math.min(1, Math.max(0, (performance.now() - t0 - 3600) / 1600)), v = Math.round(m * (1 - Math.pow(1 - k, 3))); if (v !== shown || m !== n) { n = m; shown = v; say(v); } };
+      const rt = setInterval(() => box ? roll() : clearInterval(rt), 60);
+      show(...box.querySelectorAll('canvas'), still);
+    }
+
+    // the fireworks: rockets, bursts with trails, and sparks that settle into "2027"
+    const PAL = { xmas: ['#ffd58a', '#ff4458', '#ffffff'], blood: ['#ff3b46', '#ffb27a', '#f3e6d8'], codex: ['#ffd56b', '#6f94ff', '#ff6f4d'], klimt: ['#ffd76a', '#59c9b4', '#ff7b54'],
+      venus: ['#ffb9cc', '#ffe0a0', '#a9dcff'], monet: ['#c9b6ff', '#ffb3d9', '#a6e6c0'], aero: ['#7fe0ff', '#ffffff', '#b6f58a'], evil: ['#cfe3ff', '#7fa8e8', '#ffb45c'], gothic: ['#ffd58a', '#f3ead8', '#a9c4ff'] };
+    function show(cv, dc, still) {   // cv: the fireworks, with trails; dc: the digits, drawn clean every frame
+      const g = cv.getContext('2d'), dg = dc.getContext('2d'), pal = PAL[lookNow()] || PAL.gothic, lite = window.innerWidth < 700, R = Math.random;
+      let W = 0, H = 0, pts = [], P = [], rk = [], next = 0, last = 0, wrote = false; const t0 = performance.now();
+      const pick = () => pal[R() * pal.length | 0];
+      const spr = {}; const dot = c => spr[c] || (spr[c] = (() => { const s = document.createElement('canvas'); s.width = s.height = 32; const x = s.getContext('2d'), r = x.createRadialGradient(16, 16, 0, 16, 16, 16); r.addColorStop(0, '#fff'); r.addColorStop(.18, c); r.addColorStop(.45, c + '55'); r.addColorStop(1, c + '00'); x.fillStyle = r; x.fillRect(0, 0, 32, 32); return s; })());
+      function size() {
+        const k = Math.min(lite ? 1.25 : 1.5, window.devicePixelRatio || 1); W = window.innerWidth; H = window.innerHeight; cv.width = W * k; cv.height = H * k; dc.width = cv.width; dc.height = cv.height; g.setTransform(k, 0, 0, k, 0, 0); dg.setTransform(k, 0, 0, k, 0, 0);
+        // where the sparks go: points inside the digits
+        const s = document.createElement('canvas'), w = s.width = Math.round(Math.min(W * .86, 780, H * .92)), h = s.height = Math.round(w * .42), x = s.getContext('2d', { willReadFrequently: true });
+        x.font = `700 ${h * .95}px ${getComputedStyle(app).getPropertyValue('--f-display') || 'Georgia, serif'}`; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+        const mw = x.measureText('2027').width; if (mw > w * .96) x.font = x.font.replace(/[\d.]+px/, h * .95 * w * .96 / mw + 'px');
+        const b = x.measureText('2027'); x.fillText('2027', w / 2, h / 2 + (b.actualBoundingBoxAscent - b.actualBoundingBoxDescent) / 2);
+        const d = x.getImageData(0, 0, w, h).data, all = [];
+        for (let j = 0; j < h; j += 3) for (let i = 0; i < w; i += 3) if (d[(j * w + i) * 4 + 3] > 128) all.push([i, j]);
+        for (let i = all.length - 1; i > 0; i--) { const j = R() * (i + 1) | 0;[all[i], all[j]] = [all[j], all[i]]; }
+        const n = Math.min(all.length, lite ? 620 : 1100), old = pts;
+        pts = all.slice(0, n).map(([i, j], k) => ({ tx: (W - w) / 2 + i + R() * 2, ty: H * .27 - h / 2 + j + R() * 2, c: old[k] ? old[k].c : R() < .72 ? pal[0] : pick(), s: (4.2 + R() * 4.8) * (.45 + .55 * w / 780), p: R() * 6.3, d: R() * .5, x0: 0, y0: 0 }));
+        for (const p of pts) { const q = [.3, .5, .7][R() * 3 | 0]; const a = R() * 6.283, r = Math.sqrt(R()) * Math.min(W, H) * .3; p.x0 = W * q + Math.cos(a) * r; p.y0 = H * .27 + Math.sin(a) * r; p.ox = W * q; }
+      }
+      const spark = (x, y, vx, vy, c, life) => { if (P.length < (lite ? 700 : 1500)) P.push({ x, y, vx, vy, c, t: 0, life }); };
+      function burst(x, y, big) {
+        const c = pick(), c2 = pick(), n = Math.round((lite ? 60 : 110) * big), sp = Math.min(W, H) * .42 * big, ring = R() < .3;
+        for (let i = 0; i < n; i++) { const a = i / n * 6.283 + R() * .1, v = sp * (ring ? .9 + R() * .1 : Math.sqrt(R())); spark(x, y, Math.cos(a) * v, Math.sin(a) * v, R() < .75 ? c : c2, 1.1 + R() * 1.1); }
+        const f = g.createRadialGradient(x, y, 0, x, y, sp * .8); f.addColorStop(0, c + '55'); f.addColorStop(1, c + '00'); g.fillStyle = f; g.fillRect(x - sp, y - sp, sp * 2, sp * 2);
+        if (R() < .6) sfx.play('sparkle', { quiet: true, gain: .35 + R() * .25, rate: .8 + R() * .5 });
+      }
+      const rocket = (x, y, big) => rk.push({ x, y0: H + 10, y, t: 0, d: .75 + R() * .25, big, px: x, py: H + 10 });
+      function writeStill() { dg.clearRect(0, 0, W, H); for (const p of pts) dg.drawImage(dot(p.c), p.tx - p.s, p.ty - p.s, p.s * 2, p.s * 2); }
+      size();
+      const rs = () => { if (!cv.isConnected) return window.removeEventListener('resize', rs); size(); if (still) writeStill(); }; window.addEventListener('resize', rs);
+      if (still) return writeStill();
+      for (const x of [.3, .5, .7]) rocket(W * x, H * .27, .8);
+      setTimeout(() => sfx.play('finish', { quiet: true }), 2600);
+      function frame(now) {
+        if (!box) return; raf = requestAnimationFrame(frame);
+        const dt = Math.min(.04, (now - (last || now)) / 1000), t = (now - t0) / 1000; last = now;
+        g.globalCompositeOperation = 'destination-out'; g.globalAlpha = 1; g.fillStyle = `rgba(0,0,0,${1 - Math.pow(.0012, dt)})`; g.fillRect(0, 0, W, H);
+        g.globalCompositeOperation = 'lighter'; g.lineCap = 'round';
+        if (t > 1.6 && now > next) { const busy = t < 14; next = now + (busy ? 260 + R() * 620 : 1500 + R() * 2200); if (t < 60) { const y = .08 + R() * .5, x = y > .36 && !lite ? (R() < .5 ? .05 + R() * .22 : .73 + R() * .22) : .06 + R() * .88; rocket(W * x, H * (lite && y > .4 ? y - .32 : y), .55 + R() * .6); } }   // not behind the words
+        for (const r of rk) {
+          r.t += dt / r.d; const k = 1 - Math.pow(1 - Math.min(1, r.t), 2), y = r.y0 + (r.y - r.y0) * k;
+          g.globalAlpha = .8; g.strokeStyle = '#ffe9c4'; g.lineWidth = 1.8; g.beginPath(); g.moveTo(r.px, r.py); g.lineTo(r.x, y); g.stroke(); r.py = y;
+          if (r.t >= 1) { burst(r.x, r.y, r.big); if (!wrote) { wrote = true; for (const p of pts) p.at = t; } }
+        }
+        rk = rk.filter(r => r.t < 1);
+        const drag = Math.pow(.18, dt);
+        for (const p of P) {
+          const x = p.x, y = p.y; p.t += dt; p.vx *= drag; p.vy = p.vy * drag + 95 * dt; p.x += p.vx * dt; p.y += p.vy * dt;
+          const a = 1 - p.t / p.life; if (a <= 0) continue;
+          g.globalAlpha = a * (p.t > p.life * .55 && R() < .3 ? .25 : 1); g.strokeStyle = p.c; g.lineWidth = 1.2 + a; g.beginPath(); g.moveTo(x, y); g.lineTo(p.x, p.y); g.stroke();
+        }
+        P = P.filter(p => p.t < p.life);
+        // the digits: out from the burst, a hang, then home
+        dg.clearRect(0, 0, W, H); dg.globalCompositeOperation = 'lighter';
+        if (wrote) for (const p of pts) {
+          const u = t - p.at, o = 1 - Math.pow(1 - Math.min(1, u / .7), 3), q = Math.min(1, Math.max(0, (u - .6 - p.d) / 1.3)), e = q * q * (3 - 2 * q);
+          const x = (p.ox + (p.x0 - p.ox) * o) * (1 - e) + p.tx * e, y = (H * .27 + (p.y0 - H * .27) * o) * (1 - e) + p.ty * e;
+          const tw = .55 + .45 * Math.sin(now / 260 + p.p), s = p.s * (.8 + .3 * tw); dg.globalAlpha = .45 + .5 * tw; dg.drawImage(dot(p.c), x - s, y - s, s * 2, s * 2);
+        }
+        g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+      }
+      raf = requestAnimationFrame(frame);
+    }
+    return { tick, clockHTML, count };
+  })();
+
   // ---------- lightbox ----------
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lb-img');
@@ -10564,6 +10729,7 @@ void main(){
     S.duelId = id; S.view = 'duel'; confirmReset = false; save(); render(true, null, 'nav');
   }
   const duelHash = () => { const m = /^#duel-([a-z0-9]{6,24})$/.exec(location.hash || ''); if (m) try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} return m ? m[1] : null; };
+  new MutationObserver(() => { if (nyOn()) ny.tick(); }).observe(app, { childList: true });
   window.addEventListener('hashchange', () => { const id = duelHash(); if (id) openDuel(id); else openLink(readLink()); });
 
   // ---------- boot ----------
@@ -10581,7 +10747,7 @@ void main(){
     // the opening animation plays when the site opens on the home page (not for automated page captures)
     const opening = !dh && !lk && !fresh.reloaded && S.view === 'home' && introOn() && !reduceMotion() && (!navigator.webdriver || /#intro$/.test(location.hash));
     titleHold = opening;
-    skyclock.start();
+    skyclock.start(); setTimeout(ny.tick, 0);
     // Christmas has its own opening, on the homepage itself (the sleigh, then the tree), once the semester is picked
     const xo = opening && lookNow() === 'xmas' && !intro.needsPick() && xmas.open();
     render(false);
