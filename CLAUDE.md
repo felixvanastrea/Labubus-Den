@@ -392,6 +392,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   least 1.2 points are lost in questions never changed. Q5, 7, 9, 10, 13 and 14 have no explanation until settled. Slides behind the doubts: VSD dilates both
   sides (congenital deck's table), junctional tachycardia listed under atrial arrhythmias, WPW's AF "can degenerate into VF", no splenomegaly in the heart
   failure deck, "Peripheral arteritis" maybe a typo for arthritis. When a better key comes, fix it in `corrections.json` and make the set official.
+  31 December, evening: Q2 (C411) to AB, from Abi: someone got 18 with it (17.6 + 0.4). The older official keys C134 and C137 count "secondary to infective
+  endocarditis" false in aortic stenosis; those, and the copies C58, C262 and C385, weren't changed: waiting for Abi.
   `key: "official"` on a 2026-2027 set means Claude's answers: never use one as proof of another.
 
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")

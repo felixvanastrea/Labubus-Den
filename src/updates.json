@@ -1,5 +1,17 @@
 [
  {
+  "id": "2026-12-31-corrections",
+  "date": "2026-12-31",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "C411"
+  ],
+  "items": [
+   "Cardiovascular mock 2026–2027, Q2 (aortic stenosis): infective endocarditis is counted as a possible cause, so the answer is A and B."
+  ]
+ },
+ {
   "id": "2026-12-31-cardio-mock",
   "date": "2026-12-31",
   "title": "Cardiovascular mock 2026–2027",
