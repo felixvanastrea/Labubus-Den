@@ -76,6 +76,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   coloured `--part` (orange; a darker orange on the light looks and parchment). It still counts as wrong everywhere else.
 - Try again after a wrong or partly right answer is a filled button in the verdict's colour with a redo icon, full width on
   phones (`.btn.again`, Abi, 25 December 2026); after a right answer it stays the quiet text button. Test: again.js.
+- The buttons under a question (`.actions`, sticky; Abi, 31 December 2026: the black gradient behind them "sticks like a sore thumb"): nothing
+  behind them at rest; while the page scrolls under them, a solid framed bar (`.stuck`, set by `dock()`, an IntersectionObserver). Test: dock.js.
 - Credits (Abi, 28 December 2026): the last line of the footer thanks the Linas for their contribution (`.foot-thanks`, S5 only).
 - A theme switcher (gothic + the original "classic" answer-sheet look) was started and parked at Abi's request.
   The work is in `src/wip_themes/` if she asks for it again.
@@ -1567,7 +1569,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.

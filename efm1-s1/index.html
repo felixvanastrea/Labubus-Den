@@ -817,8 +817,15 @@ details.case[open] .case-b { margin-top: 6px; }
   position: sticky; bottom: 0; z-index: 15; margin-top: 16px;
   display: flex; align-items: center; gap: 10px;
   padding-block: 14px calc(14px + env(safe-area-inset-bottom, 0px));
-  background: linear-gradient(to top, var(--night) 60%, transparent);
 }
+/* nothing behind the buttons at rest; while the page passes under them (.stuck, set by dock()), a framed bar like the cards */
+.actions::before {
+  content: ""; position: absolute; z-index: -1; inset: 2px -12px 0; pointer-events: none;
+  background: var(--night); border: 1px solid var(--hair-2); border-bottom: 0;
+  border-radius: var(--r) var(--r) 0 0; box-shadow: 0 -14px 30px -18px rgba(0, 0, 0, .55); opacity: 0; transition: opacity .22s var(--ease);
+}
+.actions.stuck::before { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .actions::before { transition: none; } }
 .actions .grow { flex: 1; }
 .actions .btn.primary { min-width: 11rem; }
 .kbd-hint { margin: 0; padding-bottom: 34px; text-align: center; font-family: var(--f-mono); font-size: .72rem; color: var(--ink-3); }
@@ -2755,6 +2762,7 @@ body[data-view]:not([data-view="home"]) .km-bg { opacity: .45; }
 :root[data-look="xmas"] *, :root[data-look="xmas"] *::before, :root[data-look="xmas"] *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 :root[data-look="xmas"] { --sheen: rgba(235, 238, 242, .045); --sheen-blend: normal; }
 /* the buttons: a row of the menu. In focus: lighter, with a thin bright outline; the main one has a red mark on its left */
+:root[data-look="xmas"] .actions::before { border-radius: 0; background: #0f1018; }
 :root[data-look="xmas"] .btn { border-radius: 0; border: 1px solid var(--hair); background: rgba(16, 16, 20, .74); color: var(--ink); font-weight: 400; }
 :root[data-look="xmas"] .btn:hover { background: var(--sel-wash); border-color: rgba(232, 236, 240, .75); color: #fff; }
 :root[data-look="xmas"] .btn.primary { background: rgba(150, 150, 160, .22); border-color: rgba(240, 240, 244, .75); color: #fff; box-shadow: inset 3px 0 0 var(--blood); }
@@ -4247,7 +4255,7 @@ details.alsoin-n[open] summary .pill::after { content: " ▴"; }
   // and lands back where it was (everything is saved) without the opening animation. Not safe yet: a note offers it,
   // and the next safe moment (the next screen, say) takes it. One try per version, so a slow CDN can't loop it.
   const fresh = (() => {
-    const V = '6edfd475123c', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
+    const V = 'e0bf8258788d', TRY = 'efm3-fresh', EVERY = 15 * 60e3;
     const here = (/(^|\.)github\.io$/.test(location.hostname) || !!window.__freshTest) && !/^__DEN/.test(V);
     let newer = null, last = 0, note = null;
     const ss = { get: k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} } };
@@ -8842,6 +8850,15 @@ void main(){
   // Safari (and every iPhone and iPad browser, all WebKit) gets the CSS fallback below instead of view transitions
   const NO_VT = (() => { try { const u = navigator.userAgent; return /AppleWebKit/.test(u) && (/iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1) || !/Chrome|Chromium|CriOS|Edg|OPR|Android/.test(u)); } catch (e) { return false; } })();
   const VT_MAX = 1200;
+  /* the buttons under a question stick to the bottom of the screen: .stuck while the page passes behind them, for their frame */
+  let dockIO = null;
+  function dock() {
+    if (dockIO) { dockIO.disconnect(); dockIO = null; }
+    const el = app.querySelector('.actions'); if (!el || !window.IntersectionObserver) return;
+    dockIO = new IntersectionObserver(es => { const e = es[es.length - 1]; el.classList.toggle('stuck', e.intersectionRatio < 1 && e.boundingClientRect.bottom >= innerHeight - 1); }, { rootMargin: '0px 0px -1px 0px', threshold: [0, .5, .9, 1] });
+    dockIO.observe(el);
+  }
+  new MutationObserver(dock).observe(app, { childList: true });   // every screen is drawn by replacing what's in app
   // vt: how the screen changes ('nav' forward, 'back', 'next' / 'prev' question); after: runs once the new screen is in place
   function render(scrollTop, focusWhat, vt, after) {
     questFor();

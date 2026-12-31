@@ -5719,6 +5719,15 @@ void main(){
   // Safari (and every iPhone and iPad browser, all WebKit) gets the CSS fallback below instead of view transitions
   const NO_VT = (() => { try { const u = navigator.userAgent; return /AppleWebKit/.test(u) && (/iPhone|iPad|iPod/.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1) || !/Chrome|Chromium|CriOS|Edg|OPR|Android/.test(u)); } catch (e) { return false; } })();
   const VT_MAX = 1200;
+  /* the buttons under a question stick to the bottom of the screen: .stuck while the page passes behind them, for their frame */
+  let dockIO = null;
+  function dock() {
+    if (dockIO) { dockIO.disconnect(); dockIO = null; }
+    const el = app.querySelector('.actions'); if (!el || !window.IntersectionObserver) return;
+    dockIO = new IntersectionObserver(es => { const e = es[es.length - 1]; el.classList.toggle('stuck', e.intersectionRatio < 1 && e.boundingClientRect.bottom >= innerHeight - 1); }, { rootMargin: '0px 0px -1px 0px', threshold: [0, .5, .9, 1] });
+    dockIO.observe(el);
+  }
+  new MutationObserver(dock).observe(app, { childList: true });   // every screen is drawn by replacing what's in app
   // vt: how the screen changes ('nav' forward, 'back', 'next' / 'prev' question); after: runs once the new screen is in place
   function render(scrollTop, focusWhat, vt, after) {
     questFor();
