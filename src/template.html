@@ -7114,6 +7114,7 @@ void main(){
   // the finals progress, Continue, Most asked, Mistakes or the mock finals; back to normal after the last exam
   const offQ = id => finOn() && !!(Q.get(id) || {}).off;
   const offLec = d => finOn() && !!d.off;
+  const lowOn = x => finOn() && !!(x || {}).low;   // "Not to focus on": a label only, still counted
   const finLeads = d => lecLeads(d).filter(k => !offQ(k));
   const modLecs = m => DIAG.filter(d => d.m === m && d.q.length && !offLec(d));
   function modLeads(m) { const s = new Set(); modLecs(m).forEach(d => finLeads(d).forEach(k => s.add(k))); return [...s]; }
@@ -7292,8 +7293,8 @@ void main(){
       const tags = modLecs(e.m).map(d => {
         const st = finStats(finLeads(d)), a = st.right + st.wrong;
         const cls = !st.keyed ? 'none' : !a ? 'todo' : st.left ? 'part' : 'done';
-        const tip = !st.keyed ? 'No answers yet' : `${fmtN(a)} of ${fmtN(st.keyed)} done${a ? `, ${pct(st.right, a)}% right` : ''}`;
-        return `<button type="button" class="fin-tag ${cls}" data-fin-lec="${esc(d.id)}" style="--p:${st.keyed ? pct(a, st.keyed) : 0}%" title="${esc(tip)}" aria-label="${esc(d.n + ': ' + tip)}">${esc(d.n)}</button>`;
+        const tip = (lowOn(d) ? 'Not to focus on. ' : '') + (!st.keyed ? 'No answers yet' : `${fmtN(a)} of ${fmtN(st.keyed)} done${a ? `, ${pct(st.right, a)}% right` : ''}`);
+        return `<button type="button" class="fin-tag ${cls}${lowOn(d) ? ' low' : ''}" data-fin-lec="${esc(d.id)}" style="--p:${st.keyed ? pct(a, st.keyed) : 0}%" title="${esc(tip)}" aria-label="${esc(d.n + ': ' + tip)}">${esc(d.n)}${lowOn(d) ? '<small>Not to focus on</small>' : ''}</button>`;
       }).join('') + DIAG.filter(d => d.m === e.m && d.q.length && offLec(d)).map(d =>
         `<button type="button" class="fin-tag off" data-fin-lec="${esc(d.id)}" title="Not on the final" aria-label="${esc(d.n)}: not on the final">${esc(d.n)}</button>`).join('');
       return `<section class="fin-map-mod plate${sat ? ' is-sat' : ''}" aria-labelledby="fm-${esc(e.m)}">
@@ -7571,7 +7572,7 @@ void main(){
         const ls = stats(lq), best = bestMark('topic:' + d.id), canExam = lq.some(q => q.answer.length);
         const dg = canExam ? `<button type="button" class="set-exam${best !== null ? ' has-best' : ''}" data-exam-lec="${esc(d.id)}" title="Take it as a timed exam, out of 20" aria-label="Take ${esc(d.n)} as an exam${best !== null ? `, best mark ${fmtPts(best)} out of 20` : ''}">${acct.member() ? ICON.hourglass : LOCK}<span>${best !== null ? `${fmtPts(best)}<small>/20</small>` : 'Exam'}</span></button>` : '';
         return `<li class="set-row${offLec(d) ? ' is-off' : ''}"><button type="button" class="entry" data-lec="${esc(d.id)}">
-          <span class="e-main"><span class="e-name">${esc(d.n)}</span>${lecsHTML(d, 'e-lecs')}${offLec(d) ? '<span class="off-tag">Not on the final</span>' : d.offn && finOn() ? `<span class="off-tag">${esc(d.offn)} not on the final</span>` : ''}${barLine(ls)}<span class="e-meta">${metaLine(ls)}</span></span>
+          <span class="e-main"><span class="e-name">${esc(d.n)}</span>${lecsHTML(d, 'e-lecs')}${offLec(d) ? '<span class="off-tag">Not on the final</span>' : d.offn && finOn() ? `<span class="off-tag">${esc(d.offn)} not on the final</span>` : lowOn(d) ? '<span class="off-tag">Not to focus on</span>' : ''}${barLine(ls)}<span class="e-meta">${metaLine(ls)}</span></span>
           <span class="e-side"><span class="e-count num">${fmtN(lq.length)} Qs</span><span class="e-go">${ICON.next}</span></span>
         </button>${dg}${shareBtn('lecture', d.id, d.n)}</li>`;
       }).join('');
@@ -8197,7 +8198,7 @@ void main(){
     // one line on phones (Abi, 13 December 2026): "Also in N exams", tap to see which
     const alsoIn = others.length === 1 ? `<div class="alsoin"><span>Also in</span><span class="pill">${esc(SRC.get(others[0]).label)}</span></div>`
       : others.length ? `<details class="alsoin alsoin-n"><summary><span>Also in</span><span class="pill">${fmtN(others.length)} exams</span></summary><div class="alsoin-list">${others.map(s => `<span class="pill">${esc(SRC.get(s).label)}</span>`).join('')}</div></details>` : '';
-    const npNote = offQ(q.id) ? `<p class="alsoin np-note">Not on the final.</p>` : q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
+    const npNote = offQ(q.id) ? `<p class="alsoin np-note">Not on the final.</p>` : lowOn(q) ? `<p class="alsoin np-note">Not to focus on.</p>` : q.np ? `<p class="alsoin np-note">New professor this year (${esc(q.np)}): less likely to come back.</p>` : '';
     // who likely asked it (profs.json): only the Labubu account sees it unless its 'see' says 'all'
     const profNote = q.pr != null && BANK.profs && (BANK.profs.see === 'all' || acct.isVip() || window.__profTest) ? `<p class="alsoin prof-note">Likely asked by ${esc(BANK.profs.n[q.pr])}</p>` : '';
     const right = `${streakHTML()}<span class="bar-count num">${fmtN(sess.idx + 1)}/${fmtN(sess.qids.length)}</span>

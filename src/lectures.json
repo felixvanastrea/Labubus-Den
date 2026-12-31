@@ -2408,6 +2408,10 @@
    }
   }
  },
+ "lowFocus": {
+  "about": "Lectures tagged 'Not to focus on' until the last final. Only a label: they still count everywhere. To undo one, take it out.",
+  "topics": ["S-acne"]
+ },
  "offFinal": {
   "about": "Lectures the January 2027 finals leave out (Abi, 23 December 2026). Their questions stay open to practise, but leave Most asked, mock finals, Continue and the finals progress until the last exam. 'c' = only the questions tagged with these concepts, 'n' = what to call that part. To undo one, delete its line.",
   "topics": {

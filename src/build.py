@@ -405,6 +405,15 @@ for d in diag:
         d['offn'] = rule['n']
     print(f"not on the final: {d['n']} {len(off)} of {len(d['q'])}")
 
+# lectures not to focus on (Abi, 31 December 2026): only a label, they still count everywhere
+LOW = (LEC.get('lowFocus') or {}).get('topics', [])
+assert set(LOW) <= {d['id'] for d in diag}, 'lectures.json lowFocus: unknown lecture'
+for d in diag:
+    if d['id'] in LOW:
+        d['low'] = 1
+        for i in d['q']:
+            Q[i]['low'] = 1
+
 # the current quest (quests.json): every question in its module tagged with one of each topic's concepts,
 # plus hand-picked extras ("add") minus exclusions ("drop"), by short id. A topic can instead name a lecture
 # ("lecture": a lectures.json topic id) and take exactly that lecture's questions. Word-for-word copies are left

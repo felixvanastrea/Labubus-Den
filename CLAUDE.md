@@ -338,6 +338,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   parathyroids and gout back on 24 December (no professor named). Pr Bouziane: nothing cut in
   digestive surgery. Cardiology (arrhythmias, cardiomyopathies, congenital heart disease: 29 questions) waits for Abi: the
   message has no sender or date and says "partiels". To undo one, delete its line. Test: offfinal.js.
+- Not to focus on (Abi, 31 December 2026: acne): `lowFocus` in `lectures.json`, a list of lecture topics. Only a label ("Not to focus on") on the
+  lecture's row, its map tag and its question cards until the last exam; it still counts in progress, Most asked, Continue and the mocks. Test: lowfocus.js.
 
 ## How many questions each part gets in the finals (Abi's Word table, 28 December 2026: "remember this")
 
@@ -1595,7 +1597,7 @@ python3 src/build.py && python3 src/tests/mk_test.py     # test copy with local 
 cd src/tests && npm install && python3 -m http.server 8765 &
 node search_repeats.js; node search_quiz_flow.js; node reset.js; node no_view_transitions.js
 node intro_controls.js; node intro_frames.js; node intro_pick.js; node intro_star.js; node quest.js; node finals.js; node update_log.js; node feedback.js; node constellation.js
-node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node newyear.js; node alsoin.js; node efm1.js; node s3.js
+node sound.js; node exam.js; node stats.js; node scopes.js; node lectures.js; node account.js; node looks.js; node class.js; node gift.js; node sky_intro.js; node app.js; node tools.js; node stars.js; node sky.js; node duel.js; node news.js; node alive.js; node tick.js; node fresh.js; node links.js; node notes.js; node ipad_next.js; node must.js; node must_pub.js; node priv.js; node vip.js; node bite.js; node again.js; node mocks.js; node prof.js; node dx.js; node aurora.js; node dock.js; node newyear.js; node alsoin.js; node lowfocus.js; node efm1.js; node s3.js
 node screenshots.js   # screenshots land in src/tests/shots/
 ```
 Playwright and Chromium are expected to be preinstalled; the tests only need the fonts from `npm install`.
