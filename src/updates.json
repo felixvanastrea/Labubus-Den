@@ -1,5 +1,17 @@
 [
  {
+  "id": "2027-01-01-corrections-2",
+  "date": "2027-01-01",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "D160"
+  ],
+  "items": [
+   "Digestive surgery: chemotherapy is not a treatment of the hydatid cyst of the liver. The drug is albendazole, so the answer is PAIR and surgery."
+  ]
+ },
+ {
   "id": "2027-01-01-endocrinology-mock",
   "date": "2027-01-01",
   "title": "Endocrinology mock 2026–2027",

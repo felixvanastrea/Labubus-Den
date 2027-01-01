@@ -365,7 +365,8 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   By lecture: Q1-4 Pr Taiymi (one answer), Q5-8 Pr Bahlaoui, Q9-13 Pr Khannoussi, Q14-25 surgery (two answers each).
   Least sure: Q22 CD (hydatid cyst: "Chemotherapy" not counted, albendazole being its own option; the older copy D160 counts it),
   Q11 A ("mandatory" is the slides' word). Q24 C was printed "Aysuria": fixed to
-  Dysuria (`corrections.json`, 28 December, Abi asked). Q22 rechecked the same day: the hydatid deck never says chemotherapy.
+  Dysuria (`corrections.json`, 28 December, Abi asked). Q22 rechecked the same day: the hydatid deck never says chemotherapy. 1 January 2027: D160 to CD too (Abi: he names the drug
+  when he means it).
 
 - Dermatology mock 2026-2027 (S286-S310, set `s5-2627-dermatology-mock-dermatology-2026-2027`, `added` 2026-12-29): 25 questions from
   the page Abi pasted (her name left out), `key: "official"`, answered from Pr Kelati's and Pr Chiheb's 2026-2027 decks, explained; Q23

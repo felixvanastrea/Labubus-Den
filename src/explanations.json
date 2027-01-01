@@ -2305,10 +2305,10 @@
   },
   "D160": {
    "lecture": "hydatid-liver",
-   "A": "Here it means antiparasitic drugs: albendazole, for inoperable patients or multiple or disseminated cysts.",
+   "A": "No: this is cancer treatment, like radiotherapy below. A hydatid cyst is a parasite, and its drug is albendazole, an antiparasitic.",
    "B": "No: rays target dividing cancer cells. A hydatid cyst is a parasite in a bag of fluid.",
-   "C": "Puncture, aspiration, scolicide injection, re-aspiration, guided by ultrasound or CT. Not with a cysto-biliary fistula.",
-   "D": "Surgery is the gold standard treatment."
+   "C": "Yes: the needle empties the cyst, a product kills the parasite, then everything is sucked back out, so no operation is needed. Not if the cyst leaks into the bile ducts.",
+   "D": "Yes: it removes the parasite and its membrane and treats a leak into the bile ducts. It's the gold standard."
   },
   "D185": {
    "lecture": "hydatid-liver",

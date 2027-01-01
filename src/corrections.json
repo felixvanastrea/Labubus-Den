@@ -820,6 +820,14 @@
    "from": "BD",
    "to": "BDE",
    "why": "The case is from Zagora, so L. major. Pr Chiheb's 2026-2027 deck, L. major CL: 'rapid spontaneous healing in 3-5 months'. Abi's report."
+  },
+  {
+   "q": "D160",
+   "confirmed": "2027-01-01",
+   "field": "answer",
+   "from": "ACD",
+   "to": "CD",
+   "why": "Abi: the professor's hydatid deck never says chemotherapy, he names albendazole; the 2026-2027 mock (D295) offers Chemotherapy and albendazole side by side, so chemotherapy is the cancer trap, next to radiotherapy. Not confirmed by the professor."
   }
  ]
 }
