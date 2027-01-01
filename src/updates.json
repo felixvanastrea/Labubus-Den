@@ -1,5 +1,17 @@
 [
  {
+  "id": "2027-01-01-corrections",
+  "date": "2027-01-01",
+  "title": "Corrected questions",
+  "kind": "Corrections",
+  "questions": [
+   "S234"
+  ],
+  "items": [
+   "Dermatology: in the Zagora area, cutaneous leishmaniasis (L. major) heals by itself in 3 to 5 months, so spontaneous healing is right too."
+  ]
+ },
+ {
   "id": "2026-12-31-corrections",
   "date": "2026-12-31",
   "title": "Corrected questions",

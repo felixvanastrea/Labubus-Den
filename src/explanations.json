@@ -10016,6 +10016,14 @@
    "B": "Yes: pallor, cold and absent pulses are classic signs.",
    "C": "No: warm with strong pulses means blood is arriving. Here the artery is blocked.",
    "D": "Yes: a clot stops the flow in a second, so the patient can often say the exact moment."
+  },
+  "S234": {
+   "lecture": "derm-leish",
+   "A": "No: that's L. tropica, in the centre and north, which passes from human to human through the sandfly. In Zagora it's L. major, which comes from rodents.",
+   "B": "Yes: Zagora is in the arid south-east, L. major land. The parasite lives in wild rodents, and humans only catch it by accident.",
+   "C": "No: Ph. sergenti carries L. tropica. L. major is carried by another sandfly, Ph. papatasi.",
+   "D": "Yes: this wild desert rodent keeps L. major going between seasons, and sandflies bite it in its burrows.",
+   "E": "Yes: the body's immunity ends up clearing L. major by itself, in about 3 to 5 months. It still leaves a scar."
   }
  }
 }

@@ -812,6 +812,14 @@
    "from": "A",
    "to": "AB",
    "why": "Cardio mock 2026-2027, Q2: Abi says AB; someone who sat the mock with it got 18 (17.6 with A). The older official keys C134 and C137 count the endocarditis option false: left as they are."
+  },
+  {
+   "q": "S234",
+   "confirmed": "2027-01-01",
+   "field": "answer",
+   "from": "BD",
+   "to": "BDE",
+   "why": "The case is from Zagora, so L. major. Pr Chiheb's 2026-2027 deck, L. major CL: 'rapid spontaneous healing in 3-5 months'. Abi's report."
   }
  ]
 }
