@@ -396,6 +396,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   endocarditis" false in aortic stenosis; those, and the copies C58, C262 and C385, weren't changed: waiting for Abi.
   `key: "official"` on a 2026-2027 set means Claude's answers: never use one as proof of another.
 
+- Endocrinology mock 2026-2027 (E191-E215, set `s5-2627-endocrinology-mock-endocrinology-2026-2027`, `added` 2027-01-01): 25 questions, all Pr El Aziz, from
+  the page Abi pasted, `key: "official"` (Abi asked), answered from her 2026 decks and 19 older copies, explained. **The whole key got 20/20 on the first try**,
+  so here it is real proof: AB AB B BC AB D ABC BC BC AD BCD CD ACD ABC CD BC AD C AD AD AC C CD CD AD. "Witch" typed "Which" (Q10, Q25); Q3 is kept
+  as printed (Mrs. Lamia, then Mrs. Sofia).
+
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
 
 - D299-D313, set `s5-2627-digestive-system-disease-collected-in-class-questions-pr-bouziane` (type Collected): the Wooclap multiple-choice

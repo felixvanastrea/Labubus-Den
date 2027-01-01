@@ -10024,6 +10024,181 @@
    "C": "No: Ph. sergenti carries L. tropica. L. major is carried by another sandfly, Ph. papatasi.",
    "D": "Yes: this wild desert rodent keeps L. major going between seasons, and sandflies bite it in its burrows.",
    "E": "Yes: the body's immunity ends up clearing L. major by itself, in about 3 to 5 months. It still leaves a scar."
+  },
+  "E191": {
+   "lecture": "endo-pituitary",
+   "A": "Yes: the optic chiasm sits just above the pituitary. A tumor growing upward presses on the fibers that cross there, which carry the outer half of each visual field.",
+   "B": "Yes: the growing tumor stretches the membrane around the pituitary, and the pain is felt behind the eyes.",
+   "C": "No: milk comes from too much prolactin, so it's a sign of hormone hypersecretion, not of the tumor's size.",
+   "D": "No: high prolactin or a lack of LH and FSH stops the periods. That's the endocrine syndrome, not the mass effect."
+  },
+  "E192": {
+   "lecture": "endo-hypopit",
+   "A": "Yes: the polyuria comes from a lack of ADH effect, not from sugar. Normal glucose rules out diabetes mellitus.",
+   "B": "Yes: without ADH the kidney can't take water back, so the urine is almost pure water.",
+   "C": "No: serum calcium is normal in diabetes insipidus. High calcium can cause the nephrogenic form, but it doesn't support the diagnosis.",
+   "D": "No: sugar in the urine pulls water out with it: that's diabetes mellitus."
+  },
+  "E193": {
+   "lecture": "endo-pituitary",
+   "A": "No: it does stop the periods after a severe delivery hemorrhage, but the dead pituitary makes no prolactin, so there is no milk at all.",
+   "B": "Yes: prolactin makes the milk and also blocks GnRH, so periods stop. The two signs together point straight to it.",
+   "C": "No: it can disturb the periods, but it doesn't make milk. You'd expect a round red face and purple stretch marks.",
+   "D": "No: GH makes the hands, feet and jaw grow. That would be the first thing you notice."
+  },
+  "E194": {
+   "lecture": "endo-adrenal",
+   "A": "No: it's the infiltrated skin of hypothyroidism. In Cushing the skin is thin.",
+   "B": "Yes: cortisol moves fat to the face and trunk, while the limbs get thin.",
+   "C": "Yes: cortisol thins the skin, so the small vessels show through and the face looks red.",
+   "D": "No: they point to hyperthyroidism, where the nerves and muscles react too fast."
+  },
+  "E195": {
+   "lecture": "endo-pituitary",
+   "A": "Yes: the adenoma suddenly bleeds or dies, with brutal headache and visual loss. It's an emergency.",
+   "B": "Yes: a tumor growing upward crushes the optic chiasm, and the optic nerve can end up atrophied.",
+   "C": "No: it belongs to hyperparathyroidism, where high calcium irritates the pancreas.",
+   "D": "No: stones come from high calcium in the urine, so think of the parathyroids."
+  },
+  "E196": {
+   "lecture": "endo-adrenal",
+   "A": "No: it explores the thyroid. It says nothing about where the cortisol comes from.",
+   "B": "No: it's the hypothalamic hormone of the gonadal axis and isn't measured here.",
+   "C": "No: it's the test for amenorrhea with galactorrhea. It doesn't sort the causes of Cushing.",
+   "D": "Yes: it splits the causes in two: high or normal means the pituitary or an ectopic tumor, low means the adrenal itself."
+  },
+  "E197": {
+   "lecture": "endo-pituitary",
+   "A": "Yes: prolactin blocks GnRH, so LH, FSH and then testosterone fall.",
+   "B": "Yes: low testosterone lets estrogen dominate on breast tissue.",
+   "C": "Yes: without GnRH pulses there's no ovulation, so periods become rare or stop.",
+   "D": "No: this comes from the very rare TSH-secreting adenoma."
+  },
+  "E198": {
+   "lecture": "endo-hypopit",
+   "A": "No: it's the face of cortisol excess. Here cortisol is low and the face is pale and finely wrinkled.",
+   "B": "Yes: ACTH and its sister hormone MSH feed the skin's pigment cells. When they drop, the areolas and genitals turn pale.",
+   "C": "Yes: without thyroid, sex and adrenal hormones, the skin loses its thickness and its oil.",
+   "D": "No: that's Cushing's fat distribution, from too much cortisol."
+  },
+  "E199": {
+   "lecture": "endo-hypopara",
+   "A": "No: calcium in the blood is low, so little is filtered and the urine calcium is low too.",
+   "B": "Yes: without PTH, bone releases less calcium and the kidney and gut hold on to less of it.",
+   "C": "Yes: low calcium should push PTH up. A PTH that is low, or only \"normal\", means the glands don't answer.",
+   "D": "No: cortisol comes from the adrenals, which aren't involved."
+  },
+  "E200": {
+   "lecture": "endo-hypopara",
+   "A": "Yes: low calcium makes neurons fire too easily, and it can go as far as a seizure.",
+   "B": "No: it's a bone lesion made by osteoclasts driven by too much PTH, so calcium is high.",
+   "C": "No: stones need a lot of calcium in the urine, which means hyperparathyroidism.",
+   "D": "Yes: squeezing the arm cuts the blood flow, and the irritable nerves throw the hand into spasm."
+  },
+  "E201": {
+   "lecture": "endo-hyperpara",
+   "A": "No: surgery can damage the parathyroids, so calcium goes down, not up.",
+   "B": "Yes: bone metastases release calcium, and some tumors make a PTH-like hormone.",
+   "C": "Yes: PTH pulls calcium out of bone and makes the kidney keep it. It's the classic cause.",
+   "D": "Yes: in sarcoidosis or tuberculosis, the granulomas activate vitamin D by themselves, so the gut absorbs too much calcium."
+  },
+  "E202": {
+   "lecture": "endo-hypopit",
+   "A": "No: the patient simply drinks too much. ADH is fine, so it's a separate cause of polyuria.",
+   "B": "No: a damaged kidney stops obeying ADH: that's the nephrogenic form.",
+   "C": "Yes: it destroys the cells that make ADH, or cuts the stalk that carries it.",
+   "D": "Yes: the immune attack reaches the stalk and posterior pituitary, so ADH is no longer released."
+  },
+  "E203": {
+   "lecture": "endo-hyperpara",
+   "A": "Yes: the kidney filters too much calcium, and it crystallizes again and again, often on both sides.",
+   "B": "No: protein loss comes from a sick glomerulus. Calcium harms the tubules and the urinary tract.",
+   "C": "Yes: calcium settles in the kidney tissue itself, as small calcifications.",
+   "D": "Yes: stones, calcium deposits and dehydration slowly wear the kidney down."
+  },
+  "E204": {
+   "lecture": "endo-hyperpara",
+   "A": "Yes: high calcium slows the smooth muscle of the gut.",
+   "B": "Yes: high calcium speeds up the ventricles' recharge, so QT gets shorter. Low calcium makes it longer.",
+   "C": "Yes: calcium crystals settle in the joint cartilage, and the attack can look like gout.",
+   "D": "No: tetany comes from low calcium. Here calcium is high, so nerves and muscles are less excitable."
+  },
+  "E205": {
+   "lecture": "endo-nodule",
+   "A": "No: smooth, regular edges suggest a benign nodule. Cancer invades, so its edges are irregular.",
+   "B": "No: a cancer tends to grow fast: more than 20% in a year is a warning.",
+   "C": "Yes: it no longer moves because it has grown into the tissue around it.",
+   "D": "Yes: the recurrent laryngeal nerve runs just behind the thyroid. An invading tumor paralyzes the vocal cord."
+  },
+  "E206": {
+   "lecture": "endo-thyroiditis",
+   "A": "No: pain belongs to subacute (De Quervain) thyroiditis. This one is also called silent because it doesn't hurt.",
+   "B": "Yes: the immune system, held back during pregnancy, rebounds after delivery and attacks the thyroid in the following months.",
+   "C": "Yes: the inflammation is mild, so the gland grows only a little.",
+   "D": "No: bulging eyes come from the antibodies of Graves' disease."
+  },
+  "E207": {
+   "lecture": "endo-hyper",
+   "A": "Yes: nodules take years to form and become autonomous. Graves' mostly hits young women.",
+   "B": "No: it's specific to Graves': the antibodies also attack the tissue behind the eyes.",
+   "C": "No: same antibodies, same disease: it's the skin version of the Graves' eye signs.",
+   "D": "Yes: several nodules work on their own here, while the Graves' goiter is smooth and diffuse."
+  },
+  "E208": {
+   "lecture": "endo-hyper",
+   "A": "No: it can happen, but it's mild and isn't the one that makes you stop the drug.",
+   "B": "No: joint pain is possible but minor.",
+   "C": "Yes: the white cells collapse, so a simple sore throat can turn into sepsis. Fever or sore throat means an urgent blood count.",
+   "D": "No: these drugs harm the liver and the bone marrow, not the kidney."
+  },
+  "E209": {
+   "lecture": "endo-hyperpara",
+   "A": "Yes: high calcium stimulates gastrin and so acid secretion, which digs ulcers.",
+   "B": "No: it's the opposite: high calcium slows the gut, so constipation.",
+   "C": "No: coughing up blood isn't digestive, and it has nothing to do with calcium.",
+   "D": "Yes: calcium activates the enzymes inside the pancreas and can block its ducts."
+  },
+  "E210": {
+   "lecture": "endo-thyroiditis",
+   "A": "Yes: it usually follows a flu-like infection by a few weeks.",
+   "B": "No: the eye signs need the Graves' antibodies. Here the antibodies are negative.",
+   "C": "No: it heals in weeks to a few months, not years.",
+   "D": "Yes: the inflamed gland swells and hurts, with pain going up to the ear or jaw."
+  },
+  "E211": {
+   "lecture": "endo-thyroiditis",
+   "A": "Yes: thyroglobulin is the protein stored in the follicles. The immune system attacks it as the gland is destroyed.",
+   "B": "No: they target the pancreas' hormone and go with type 1 diabetes.",
+   "C": "Yes: TPO is the enzyme that makes thyroid hormone. These antibodies are the most useful marker.",
+   "D": "No: they stimulate the thyroid: that's Graves' disease."
+  },
+  "E212": {
+   "lecture": "endo-nodule",
+   "A": "No: you don't operate before knowing what the cells look like.",
+   "B": "No: at this size, a low-risk nodule still has to be checked.",
+   "C": "Yes: for EU-TIRADS 3, the threshold is 20 mm, and this one is 22.",
+   "D": "No: it's for a nodule with a low TSH, to look for a hot one. Nothing here says TSH is low."
+  },
+  "E213": {
+   "lecture": "endo-adrenal",
+   "A": "No: adrenaline and noradrenaline squeeze the vessels, so blood pressure shoots up.",
+   "B": "No: catecholamines burn energy, so patients tend to lose weight.",
+   "C": "Yes: the surge switches on the sweat glands. With headache and palpitations, it makes the classic triad.",
+   "D": "Yes: catecholamines hit the heart's beta receptors, so it races in bursts."
+  },
+  "E214": {
+   "lecture": "endo-adrenal",
+   "A": "No: she is dying from a lack of steroids. Stopping them suddenly is a typical trigger of the crisis.",
+   "B": "No: she's in shock: slowing the heart would make the low pressure worse.",
+   "C": "Yes: she has lost salt, water and glucose, so you refill all of them at once.",
+   "D": "Yes: it replaces the missing cortisol at once, and at high dose it also does aldosterone's job."
+  },
+  "E215": {
+   "lecture": "endo-hyper",
+   "A": "Yes: the thyroid makes too much hormone without being asked, so the pituitary stops sending TSH.",
+   "B": "No: thyroid hormone burns cholesterol, so it goes down. High cholesterol suggests hypothyroidism.",
+   "C": "No: low sodium is seen in severe hypothyroidism, when the kidney can't get rid of water.",
+   "D": "Yes: these antibodies press the TSH button nonstop. They prove the cause is Graves'."
   }
  }
 }
