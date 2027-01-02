@@ -402,6 +402,11 @@ One static page: all questions, notes and code are inlined into `index.html`; fi
   so here it is real proof: AB AB B BC AB D ABC BC BC AD BCD CD ACD ABC CD BC AD C AD AD AC C CD CD AD. "Witch" typed "Which" (Q10, Q25); Q3 is kept
   as printed (Mrs. Lamia, then Mrs. Sofia).
 
+- Communication and AI mock 2026-2027 (T96-T108 and A35-A46, set `s5-2627-technical-communication-mock-technical-communication-2026-2027`, `added` 2027-01-02):
+  25 questions, one answer each, from the page Abi pasted, `key: "official"`, explained. **The whole key got 20/20 on the first try**, so it is real proof: D A C D A B C B C A A B A A B C B
+  C B D D C B C A. Q1-13 Pr Fourtassi, all from the 2025-2026 mock (T5, T23, T18, T2, T8, T24, T10, T6, T9, T12, T20, T15, T19: same keys, so those are confirmed
+  too), Q14-25 Pr Bencheqroun, all new. That was the last of the six mocks.
+
 ## Pr Bouziane's in-class questions (Abi, 29 December 2026: "check all lectures of his ... and add them")
 
 - D299-D313, set `s5-2627-digestive-system-disease-collected-in-class-questions-pr-bouziane` (type Collected): the Wooclap multiple-choice

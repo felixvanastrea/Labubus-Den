@@ -10199,6 +10199,181 @@
    "B": "No: thyroid hormone burns cholesterol, so it goes down. High cholesterol suggests hypothyroidism.",
    "C": "No: low sodium is seen in severe hypothyroidism, when the kidney can't get rid of water.",
    "D": "Yes: these antibodies press the TSH button nonstop. They prove the cause is Graves'."
+  },
+  "T96": {
+   "lecture": "comm-foundations",
+   "A": "No: that noise comes from the patient's own body, like pain, fatigue or hearing loss. Here the obstacle is in the room.",
+   "B": "No: it's about words that aren't understood, like jargon. He asks for repeats because he can't hear, not because the words are hard.",
+   "C": "No: it comes from emotions or prejudice that block listening. Nothing here says fear is what stops him.",
+   "D": "Yes: voices, alarms and stretchers are sounds from the environment that cover the message before it reaches him."
+  },
+  "T97": {
+   "lecture": "comm-foundations",
+   "A": "Yes: a clear message uses words the listener knows. The nod hid the fact that the jargon wasn't understood.",
+   "B": "No: nothing says information was left out. It was all there, in words the patient couldn't use.",
+   "C": "No: the physician wasn't rude. Politeness wouldn't have made the jargon easier to follow.",
+   "D": "No: the diagnosis was accurate and the source was trustworthy, so belief wasn't the problem."
+  },
+  "T98": {
+   "lecture": "comm-foundations",
+   "A": "No: nothing was missing from what the resident said.",
+   "B": "No: the facts were correct, and the patient still left unhappy.",
+   "C": "Yes: the rushed look, the lack of eye contact and the place by the door all say \"I want to leave\", and patients believe the body over the words.",
+   "D": "No: the words weren't confusing. It's the attitude around them that hurt."
+  },
+  "T99": {
+   "lecture": "comm-foundations",
+   "A": "No: asking the patient to correct you does the opposite: it gives them the last word.",
+   "B": "No: the talk stays on the same subject. It only pauses to check it.",
+   "C": "No: it adds a step. The gain is fewer mistakes, not less time.",
+   "D": "Yes: the patient hears your version and can fix an error before it goes into the plan."
+  },
+  "T100": {
+   "lecture": "comm-foundations",
+   "A": "Yes: looking at the patient shows you are with them, and silence leaves them room to finish their thought.",
+   "B": "No: there you are the one talking. It's useful, but it isn't listening.",
+   "C": "No: cutting in breaks the story, and the patient may never come back to what mattered.",
+   "D": "No: comforting too early closes the subject before you know what the worry is."
+  },
+  "T101": {
+   "lecture": "comm-foundations",
+   "A": "No: it's the other way round: empathy is the one linked with trust and adherence.",
+   "B": "Yes: you try to see the situation from the patient's side. Sympathy stays outside and feels sorry for them.",
+   "C": "No: distance is what empathy crosses, while keeping a professional frame.",
+   "D": "No: sympathy is pity or concern. It doesn't look for solutions."
+  },
+  "T102": {
+   "lecture": "comm-foundations",
+   "A": "No: it's an order. It ignores the exhaustion, and the patient may simply stop the pills.",
+   "B": "No: comparing makes the patient feel judged, and the problem is still there.",
+   "C": "Yes: it takes the complaint seriously and turns it into something the two of you can change.",
+   "D": "No: it blames the patient for speaking, so next time they'll stay quiet."
+  },
+  "T103": {
+   "lecture": "comm-foundations",
+   "A": "No: it reads as closed or defensive, even if you are only cold.",
+   "B": "Yes: moving a little toward the patient shows that you want to hear the rest.",
+   "C": "No: it tells the patient that you're waiting for the end.",
+   "D": "No: it puts you above the patient and looks like you're about to leave."
+  },
+  "T104": {
+   "lecture": "comm-foundations",
+   "A": "No: body language doesn't remove any task from the day.",
+   "B": "No: it may help the patient say more, but that's indirect. The diagnosis still rests on history, exam and tests.",
+   "C": "Yes: an open, attentive body tells the patient they're respected, and that feeling comes before anything else.",
+   "D": "No: a patient who feels listened to often talks more, so it isn't about speed."
+  },
+  "T105": {
+   "lecture": "comm-foundations",
+   "A": "Yes: you find out what the expression means for this patient instead of guessing.",
+   "B": "No: the strange expression may hold the key symptom, and you would lose it.",
+   "C": "No: images and idioms lose their meaning word for word, so you could write down the wrong symptom.",
+   "D": "No: it shames the patient and teaches you nothing about the pain."
+  },
+  "T106": {
+   "lecture": "comm-foundations",
+   "A": "Yes: ethics guides how you should communicate. It isn't something that distorts a message on its way.",
+   "B": "No: different customs and beliefs can change how the same message is understood.",
+   "C": "No: a bad line or a frozen video call cuts or distorts the message.",
+   "D": "No: stress, fear or prejudice can stop someone from taking in what they hear."
+  },
+  "T107": {
+   "lecture": "comm-foundations",
+   "A": "No: numbers don't reach someone who is afraid. They help later, once the patient feels heard.",
+   "B": "Yes: emotion first: naming the fear calms it, and then the patient can listen to the facts.",
+   "C": "No: the fear stays, trust drops, and consent is no longer really informed.",
+   "D": "No: \"it's nothing\" tells the patient their fear is silly. Reassurance already failed here."
+  },
+  "T108": {
+   "lecture": "comm-foundations",
+   "A": "Yes: being able to say \"stop\" or choose a position makes the patient less helpless, and helplessness feeds anxiety.",
+   "B": "No: the fear doesn't go away because nobody mentions it. The patient is just alone with it.",
+   "C": "No: orders add pressure and take away what little control is left.",
+   "D": "No: words they don't understand leave room to imagine the worst."
+  },
+  "A35": {
+   "lecture": "ai-s1",
+   "A": "Yes: AI is the top step of the ladder. If the two systems can't understand each other's data, the agent has nothing reliable to work with.",
+   "B": "No: patient data would go into a public tool, and the two systems still couldn't talk to each other.",
+   "C": "No: a model can be very sure and wrong. Confidence says nothing about whether data crosses correctly.",
+   "D": "No: a sharper scan is still a picture. The computer can't read it as a value."
+  },
+  "A36": {
+   "lecture": "ai-s1",
+   "A": "No: it's past the planning stage, since two sites have really used and evaluated it.",
+   "B": "Yes: tested in a limited setting is exactly that stage, and giving the real coverage corrects the false \"whole country\" claim.",
+   "C": "No: a target is an ambition. It proves nothing about what works today.",
+   "D": "No: one user doesn't make a service available everywhere. You have to look at the scope that is really running."
+  },
+  "A37": {
+   "lecture": "ai-s1",
+   "A": "No: without its unit, a number means nothing. That's the very error that created the false jump.",
+   "B": "No: 110 against 1.24 looks huge only because the units differ. It's the same kidney function.",
+   "C": "Yes: 1.24 mg/dL is about 110 µmol/L, so nothing changed. Keeping source and time lets someone check it later.",
+   "D": "No: you would lose real results from the other hospital, and maybe a true rise in creatinine."
+  },
+  "A38": {
+   "lecture": "ai-s1",
+   "A": "No: the withheld anticoagulant is one of those changes, so the patient could get it again by mistake.",
+   "B": "Yes: the team needs to know it's stopped, why, and who restarts it. Confirming makes sure someone really received it.",
+   "C": "No: a drive can get lost or stay unread, and nobody would be in charge of the decision.",
+   "D": "No: more text hides the key point, and alphabetical order says nothing about why or who."
+  },
+  "A39": {
+   "lecture": "ai-s1",
+   "A": "No: installed doesn't mean working. Many hospitals find out on the day of the attack.",
+   "B": "No: a copy that is always connected can be encrypted in the same attack. That's why one copy stays offline.",
+   "C": "Yes: it proves the data come back, in how long, and that the wards can work in the meantime.",
+   "D": "No: the copy exists, but it may be damaged or impossible to open."
+  },
+  "A40": {
+   "lecture": "ai-s1",
+   "A": "No: they're the only trace of what was given during the outage. Without them, doses get repeated or missed.",
+   "B": "Yes: one person is in charge of matching paper and computer, and everyone changes system at the same moment, so no dose is given twice.",
+   "C": "No: the old orders don't know what was given or stopped on paper, so some would be wrong.",
+   "D": "No: several people would enter the same order twice, and others would be forgotten."
+  },
+  "A41": {
+   "lecture": "ai-s2",
+   "A": "No: the images are patient data too, and they'd go to an unknown address.",
+   "B": "No: AI can copy a voice from a few seconds of audio, so sounding the same proves nothing.",
+   "C": "No: the number comes from the same suspicious message, so the scammer would be the one answering.",
+   "D": "Yes: you call a number you already had. Urgency and a strange link are classic signs of a scam."
+  },
+  "A42": {
+   "lecture": "ai-s2",
+   "A": "No: the diagnosis is in the rest of the file, so she would still learn it.",
+   "B": "No: organizing the ride doesn't require the diagnosis. Helping isn't a right to know.",
+   "C": "No: a summary written by AI holds the same secrets as one written by a doctor.",
+   "D": "Yes: the patient is competent, so she decides who knows what. For now, that's only the transport."
+  },
+  "A43": {
+   "lecture": "ai-s2",
+   "A": "No: another big ICU has the same habits, like frequent lactates. It tells you nothing about this ward at night.",
+   "B": "No: nights are exactly when lactate is missing, so you would skip the weak spot.",
+   "C": "Yes: the tool has to work with the data this ward really has, and an alert is useless if nobody can come.",
+   "D": "No: a good average can hide failure in one place or at one time of day."
+  },
+  "A44": {
+   "lecture": "ai-s2",
+   "A": "No: it only looks at women who managed to come. Those who never arrived stay invisible.",
+   "B": "Yes: \"completed visit\" measures access, not illness. You need another way to know who was really sick.",
+   "C": "No: other data, like the address, can stand in for sex, and the barriers to access remain.",
+   "D": "No: more of the same biased data makes the same bias look more solid."
+  },
+  "A45": {
+   "lecture": "ai-s2",
+   "A": "No: the assistant changes its tone, not its source. The number stays wrong.",
+   "B": "No: the study is real, but the number belongs to another group of patients. A true citation can carry a false claim.",
+   "C": "Yes: AI tools often mix two columns of a PDF. Only the original table shows who was counted and out of how many.",
+   "D": "No: two summaries can repeat the same mistake. Agreement isn't proof."
+  },
+  "A46": {
+   "lecture": "ai-s2",
+   "A": "Yes: a patient with low oxygen or confusion may need intensive care. Without those facts, any answer is a guess, and the clinician carries the decision.",
+   "B": "No: you hide the false confidence, but the unsafe decision is still there.",
+   "C": "No: a source doesn't replace the missing oxygen level and mental status.",
+   "D": "No: the second chatbot doesn't have the missing data either, so both can be wrong together."
   }
  }
 }
